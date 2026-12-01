@@ -1,0 +1,535 @@
+{
+ "stage1": {
+  "Actinomycetales": {
+   "abbrev": "act",
+   "equation": "0.7406329",
+   "complexity": 1,
+   "val_mse": 0.4626016891012109,
+   "r_all": 2.534952348915526e-17,
+   "parents": []
+  },
+  "Alteromonadales": {
+   "abbrev": "alt",
+   "equation": "MKD - ((MPO * -16.505495) + -7.2639503)",
+   "complexity": 7,
+   "val_mse": 13.973817539982791,
+   "r_all": 0.4690194875702632,
+   "parents": [
+    "MKD",
+    "MPO"
+   ]
+  },
+  "Bacillales": {
+   "abbrev": "bac",
+   "equation": "MLD * 0.025851257",
+   "complexity": 3,
+   "val_mse": 0.3444331872761587,
+   "r_all": 0.22049108713505694,
+   "parents": [
+    "MLD"
+   ]
+  },
+  "Burkholderiales": {
+   "abbrev": "bur",
+   "equation": "0.734287",
+   "complexity": 1,
+   "val_mse": 0.24719278750491266,
+   "r_all": -2.1228915257984041e-16,
+   "parents": []
+  },
+  "Cyanobacteria": {
+   "abbrev": "cya",
+   "equation": "2.02278",
+   "complexity": 1,
+   "val_mse": 1.4250500169487137,
+   "r_all": -8.215032837280833e-17,
+   "parents": []
+  },
+  "Desulfobacterales": {
+   "abbrev": "des",
+   "equation": "MKD * (((0.017785788 * (MTM * MPO)) * (MLD * MPO)) * MTM)",
+   "complexity": 13,
+   "val_mse": 0.06229729477396351,
+   "r_all": 0.8767891815135482,
+   "parents": [
+    "MKD",
+    "MLD",
+    "MPO",
+    "MTM"
+   ]
+  },
+  "Enterobacteriales": {
+   "abbrev": "ent",
+   "equation": "0.39180943",
+   "complexity": 1,
+   "val_mse": 0.07423077352676692,
+   "r_all": 4.0766561382028165e-17,
+   "parents": []
+  },
+  "Flavobacteriales": {
+   "abbrev": "fla",
+   "equation": "(((MLD * -0.8681615) + -27.401999) * MPO) + 25.08475",
+   "complexity": 9,
+   "val_mse": 72.3701202182496,
+   "r_all": 0.5810169093700776,
+   "parents": [
+    "MLD",
+    "MPO"
+   ]
+  },
+  "Legionellales": {
+   "abbrev": "leg",
+   "equation": "MTM * (((MPO * -0.22556977) - 0.018722339) * -0.55957097)",
+   "complexity": 9,
+   "val_mse": 0.023021871420049873,
+   "r_all": 0.5364276649709528,
+   "parents": [
+    "MPO",
+    "MTM"
+   ]
+  },
+  "Methylophilales": {
+   "abbrev": "met",
+   "equation": "1.472726",
+   "complexity": 1,
+   "val_mse": 0.5515841036502814,
+   "r_all": 3.801062077228571e-16,
+   "parents": []
+  },
+  "Oceanospirillales": {
+   "abbrev": "oce",
+   "equation": "MTM / (MCH - -0.59718513)",
+   "complexity": 5,
+   "val_mse": 34.39751811618585,
+   "r_all": 0.5788092163163004,
+   "parents": [
+    "MCH",
+    "MTM"
+   ]
+  },
+  "Opitutales": {
+   "abbrev": "opi",
+   "equation": "((((MKD + MKD) / (MCH - 0.76452565)) + MO2) * 1.9221548e-6) * MNT",
+   "complexity": 13,
+   "val_mse": 2.491918874859658e-05,
+   "r_all": 0.740307383085255,
+   "parents": [
+    "MCH",
+    "MKD",
+    "MNT",
+    "MO2"
+   ]
+  },
+  "Planctomycetales": {
+   "abbrev": "pla",
+   "equation": "MPO * ((MKD * 8.844082) + -1.3525981)",
+   "complexity": 7,
+   "val_mse": 0.00019471210479083922,
+   "r_all": 0.6437899732367591,
+   "parents": [
+    "MKD",
+    "MPO"
+   ]
+  },
+  "Prochlorales": {
+   "abbrev": "pro",
+   "equation": "0.041984495 / (MSL * (MO2 * ((MSL * MSL) * MO2)))",
+   "complexity": 11,
+   "val_mse": 2.306253312493881e-22,
+   "r_all": NaN,
+   "parents": [
+    "MO2",
+    "MSL"
+   ]
+  },
+  "Pseudomonadales": {
+   "abbrev": "pse",
+   "equation": "1.1038193",
+   "complexity": 1,
+   "val_mse": 2.92212843634898,
+   "r_all": 2.6765219980952965e-16,
+   "parents": []
+  },
+  "Rhizobiales": {
+   "abbrev": "rhi",
+   "equation": "((MSL / MSL) / (MSL - ((MSL - MLD) / -0.13738956))) + 0.23492563",
+   "complexity": 13,
+   "val_mse": 0.02337445588110319,
+   "r_all": 0.4855530071599328,
+   "parents": [
+    "MLD",
+    "MSL"
+   ]
+  },
+  "Rhodobacterales": {
+   "abbrev": "rho",
+   "equation": "(MLD * -0.5704161) + 33.946888",
+   "complexity": 5,
+   "val_mse": 71.37784528121918,
+   "r_all": 0.7293199864387823,
+   "parents": [
+    "MLD"
+   ]
+  },
+  "Rhodospirillales": {
+   "abbrev": "rhs",
+   "equation": "((MPO * 0.11970836) * ((MLD * (MTM + -6.3070893)) * MPO)) - -0.16342485",
+   "complexity": 13,
+   "val_mse": 0.08117051195514051,
+   "r_all": 0.8828697193544498,
+   "parents": [
+    "MLD",
+    "MPO",
+    "MTM"
+   ]
+  },
+  "Rickettsiales": {
+   "abbrev": "ric",
+   "equation": "(MLD * (MPO - 0.5247613)) + (MLD + 15.495855)",
+   "complexity": 9,
+   "val_mse": 137.11306380881763,
+   "r_all": 0.7266078155214354,
+   "parents": [
+    "MLD",
+    "MPO"
+   ]
+  },
+  "Sphingobacteriales": {
+   "abbrev": "spb",
+   "equation": "((0.0045860084 / (-0.24107276 - ((0.8890943 - MNT) - 0.024775648))) * MLD) - -0.09621114",
+   "complexity": 13,
+   "val_mse": 0.014623132081659647,
+   "r_all": 0.417647414752044,
+   "parents": [
+    "MLD",
+    "MNT"
+   ]
+  },
+  "Sphingomonadales": {
+   "abbrev": "sph",
+   "equation": "MNT * 0.05075695",
+   "complexity": 3,
+   "val_mse": 0.1626791048179832,
+   "r_all": 0.342461013228844,
+   "parents": [
+    "MNT"
+   ]
+  },
+  "Verrucomicrobiales": {
+   "abbrev": "ver",
+   "equation": "((MTM * ((MTM * 0.55463654) * MKD)) * 0.0023635395) * MTM",
+   "complexity": 11,
+   "val_mse": 0.17656304897489083,
+   "r_all": 0.556761115851029,
+   "parents": [
+    "MKD",
+    "MTM"
+   ]
+  },
+  "Vibrionales": {
+   "abbrev": "vib",
+   "equation": "0.684227",
+   "complexity": 1,
+   "val_mse": 3.269695275224122,
+   "r_all": NaN,
+   "parents": []
+  },
+  "Xanthomonadales": {
+   "abbrev": "xan",
+   "equation": "((-0.33459732 / (0.47032383 / MPO)) / ((MTM - MNT) - 0.8672854)) - -0.3544262",
+   "complexity": 13,
+   "val_mse": 0.1441250973621355,
+   "r_all": 0.7625099007351623,
+   "parents": [
+    "MNT",
+    "MPO",
+    "MTM"
+   ]
+  }
+ },
+ "stage2": {
+  "Actinomycetales": {
+   "abbrev": "act",
+   "equation": "0.7406329",
+   "complexity": 1,
+   "val_mse": 0.4626016891012109,
+   "r_all": 2.534952348915526e-17,
+   "parents": []
+  },
+  "Alteromonadales": {
+   "abbrev": "alt",
+   "equation": "rhs + 8.758951",
+   "complexity": 3,
+   "val_mse": 16.403118393469274,
+   "r_all": 0.49120586191288784,
+   "parents": [
+    "rhs"
+   ]
+  },
+  "Bacillales": {
+   "abbrev": "bac",
+   "equation": "act - sph",
+   "complexity": 3,
+   "val_mse": 0.27573435901355864,
+   "r_all": 0.645894531438491,
+   "parents": [
+    "act",
+    "sph"
+   ]
+  },
+  "Burkholderiales": {
+   "abbrev": "bur",
+   "equation": "0.734287",
+   "complexity": 1,
+   "val_mse": 0.24719278750491266,
+   "r_all": -2.1228915257984041e-16,
+   "parents": []
+  },
+  "Cyanobacteria": {
+   "abbrev": "cya",
+   "equation": "2.0228155",
+   "complexity": 1,
+   "val_mse": 1.4251137616629823,
+   "r_all": -8.215032837280833e-17,
+   "parents": []
+  },
+  "Desulfobacterales": {
+   "abbrev": "des",
+   "equation": "(rhs / rho) * (4.4161673 + 0.5112128)",
+   "complexity": 7,
+   "val_mse": 0.04860592244463674,
+   "r_all": 0.9280475686314258,
+   "parents": [
+    "rho",
+    "rhs"
+   ]
+  },
+  "Enterobacteriales": {
+   "abbrev": "ent",
+   "equation": "0.39180943",
+   "complexity": 1,
+   "val_mse": 0.07423077352676692,
+   "r_all": 4.0766561382028165e-17,
+   "parents": []
+  },
+  "Flavobacteriales": {
+   "abbrev": "fla",
+   "equation": "(((MLD * -0.8681615) + -27.401999) * MPO) + 25.08475",
+   "complexity": 9,
+   "val_mse": 72.3701202182496,
+   "r_all": 0.5810169093700776,
+   "parents": [
+    "MLD",
+    "MPO"
+   ]
+  },
+  "Legionellales": {
+   "abbrev": "leg",
+   "equation": "((0.84490347 + (rhi + des)) * 0.2322318) - 0.023325864",
+   "complexity": 9,
+   "val_mse": 0.019120315500919104,
+   "r_all": 0.7346279868989705,
+   "parents": [
+    "des",
+    "rhi"
+   ]
+  },
+  "Methylophilales": {
+   "abbrev": "met",
+   "equation": "1.472726",
+   "complexity": 1,
+   "val_mse": 0.5515841036502814,
+   "r_all": 3.801062077228571e-16,
+   "parents": []
+  },
+  "Oceanospirillales": {
+   "abbrev": "oce",
+   "equation": "((((MTM - rhs) + bac) / (MCH + 0.5935601)) - (spb + ent)) + 0.18743299",
+   "complexity": 15,
+   "val_mse": 31.62094447116059,
+   "r_all": 0.634889722199474,
+   "parents": [
+    "MCH",
+    "MTM",
+    "bac",
+    "ent",
+    "rhs",
+    "spb"
+   ]
+  },
+  "Opitutales": {
+   "abbrev": "opi",
+   "equation": "((((MKD + MKD) / (MCH - 0.76452565)) + MO2) * 1.9221548e-6) * MNT",
+   "complexity": 13,
+   "val_mse": 2.491918874859658e-05,
+   "r_all": 0.740307383085255,
+   "parents": [
+    "MCH",
+    "MKD",
+    "MNT",
+    "MO2"
+   ]
+  },
+  "Planctomycetales": {
+   "abbrev": "pla",
+   "equation": "opi + ((des * (des + ent)) * 0.016555782)",
+   "complexity": 9,
+   "val_mse": 0.00016917169312822934,
+   "r_all": 0.8442061811696797,
+   "parents": [
+    "des",
+    "ent",
+    "opi"
+   ]
+  },
+  "Prochlorales": {
+   "abbrev": "pro",
+   "equation": "pla - pla",
+   "complexity": 3,
+   "val_mse": 0.0,
+   "r_all": NaN,
+   "parents": [
+    "pla"
+   ]
+  },
+  "Pseudomonadales": {
+   "abbrev": "pse",
+   "equation": "(bur + ent) / 0.8931233",
+   "complexity": 5,
+   "val_mse": 1.5887745135843583,
+   "r_all": 0.9009520216850453,
+   "parents": [
+    "bur",
+    "ent"
+   ]
+  },
+  "Rhizobiales": {
+   "abbrev": "rhi",
+   "equation": "((MSL / MSL) / (MSL - ((MSL - MLD) / -0.13738956))) + 0.23492563",
+   "complexity": 13,
+   "val_mse": 0.02337445588110319,
+   "r_all": 0.4855530071599328,
+   "parents": [
+    "MLD",
+    "MSL"
+   ]
+  },
+  "Rhodobacterales": {
+   "abbrev": "rho",
+   "equation": "((MSL - ((rhs + 1.3683457) * 4.9001217)) - cya) / ((MLD / MSL) + 0.621681)",
+   "complexity": 15,
+   "val_mse": 65.62643795301052,
+   "r_all": 0.8047024697441824,
+   "parents": [
+    "MLD",
+    "MSL",
+    "cya",
+    "rhs"
+   ]
+  },
+  "Rhodospirillales": {
+   "abbrev": "rhs",
+   "equation": "((MPO * 0.11970836) * ((MLD * (MTM + -6.3070893)) * MPO)) - -0.16342485",
+   "complexity": 13,
+   "val_mse": 0.08117051195514051,
+   "r_all": 0.8828697193544498,
+   "parents": [
+    "MLD",
+    "MPO",
+    "MTM"
+   ]
+  },
+  "Rickettsiales": {
+   "abbrev": "ric",
+   "equation": "(((MLD * 0.50838655) - (xan + (fla * 0.7243716))) - (bur - 32.517265)) - -0.3419385",
+   "complexity": 15,
+   "val_mse": 62.71249592777946,
+   "r_all": 0.8704196824072759,
+   "parents": [
+    "MLD",
+    "bur",
+    "fla",
+    "xan"
+   ]
+  },
+  "Sphingobacteriales": {
+   "abbrev": "spb",
+   "equation": "0.14084062",
+   "complexity": 1,
+   "val_mse": 0.02022411882476603,
+   "r_all": -3.422132529124901e-17,
+   "parents": []
+  },
+  "Sphingomonadales": {
+   "abbrev": "sph",
+   "equation": "(((rho * 0.015467035) * act) + MPO) - 0.069746815",
+   "complexity": 9,
+   "val_mse": 0.07189409453236444,
+   "r_all": 0.7174415108663649,
+   "parents": [
+    "MPO",
+    "act",
+    "rho"
+   ]
+  },
+  "Verrucomicrobiales": {
+   "abbrev": "ver",
+   "equation": "MTM * 0.041922294",
+   "complexity": 3,
+   "val_mse": 0.2142763494193742,
+   "r_all": 0.5048747709672344,
+   "parents": [
+    "MTM"
+   ]
+  },
+  "Vibrionales": {
+   "abbrev": "vib",
+   "equation": "0.684227",
+   "complexity": 1,
+   "val_mse": 3.269695275224122,
+   "r_all": NaN,
+   "parents": []
+  },
+  "Xanthomonadales": {
+   "abbrev": "xan",
+   "equation": "rhi",
+   "complexity": 1,
+   "val_mse": 0.10925514399627168,
+   "r_all": 0.7280199830807864,
+   "parents": [
+    "rhi"
+   ]
+  }
+ },
+ "predictors": [
+  "MO2",
+  "MNT",
+  "MPO",
+  "MCH",
+  "MKD",
+  "MTM",
+  "MSL",
+  "MLD"
+ ],
+ "args": {
+  "abundance": "V6_24orders_by_date_relabund_test2.tsv",
+  "env": "L4_matched_copernicus_V6_by_sampling_date_test2.tsv",
+  "vars": "8vars",
+  "niterations": 60,
+  "maxsize": 15,
+  "seed": 0,
+  "procs": 0,
+  "quick": false,
+  "stage1_only": false,
+  "auto_exclude": 15.0,
+  "n_dominant": 5,
+  "exclude_dates": "",
+  "outdir": "MAP_V6_8vars_max15_auto15",
+  "excluded_from_fit": [
+   "2003-06-09",
+   "2003-08-04",
+   "2007-03-26",
+   "2008-10-27"
+  ]
+ }
+}

@@ -1,0 +1,25 @@
+taxon	abbrev	nonANN_equation	MAP_equation	MAP_parents	nonANN_r	MAP_r
+Actinomycetales	act	0.57799566	0.57799566		nan	nan
+Alteromonadales	alt	(((MTM + -1.7608852) * (10.21619 - (MSL / MPO))) * 0.00012422618) + 11.932702	(0.98726 - ((leg * -0.53031516) + (0.004857782 / MPO))) * 10.131091	MPO,leg	0.562	0.639
+Bacillales	bac	0.7765088	act	act	0.000	0.867
+Burkholderiales	bur	(MSL * -0.7581241) + 27.130726	(MSL * -0.7581241) + 27.130726	MSL	0.190	0.190
+Cyanobacteria	cya	(MTM * 40.732143) / MO2	ver + met	met,ver	0.255	0.369
+Desulfobacterales	des	(((MKD * MLD) + MCH) * MTM) * (MPO * (MPO * MKD))	(((MKD * MLD) + MCH) * MTM) * (MPO * (MPO * MKD))	MCH,MKD,MLD,MPO,MTM	0.876	0.876
+Enterobacteriales	ent	0.3315564	pse * 0.5927418	pse	nan	0.904
+Flavobacteriales	fla	16.8209	((ric * 2.9468465) * -0.16706465) + 32.45056	ric	-0.000	0.775
+Legionellales	leg	0.31516024	0.31516024		nan	nan
+Methylophilales	met	1.5019522	1.530261 - (0.5636949 / ((pse + MKD) / (0.38777396 - bur)))	MKD,bur,pse	0.000	0.614
+Oceanospirillales	oce	((MTM + -0.8065064) / (MCH + MKD)) * 0.6304313	bac + (((MTM - des) - des) / (MCH + (MCH + spb)))	MCH,MTM,bac,des,spb	0.718	0.769
+Opitutales	opi	0.0043915026	0.00439172		nan	0.000
+Planctomycetales	pla	(MTM - 7.0112534) * ((MPO * MKD) * MPO)	((((leg * leg) * 7.9594736) / rho) / rho) + opi	leg,opi,rho	0.648	0.898
+Prochlorales	pro	0.0	-0.18828405 - -0.18828405		nan	nan
+Pseudomonadales	pse	(MTM * -0.06686685) + 1.438213	(MTM * -0.06686685) + 1.438213	MTM	0.324	0.324
+Rhizobiales	rhi	0.24967039	0.24967039		nan	nan
+Rhodobacterales	rho	(-52.965473 / (((MSL * MCH) + (MLD + 20.277842)) / MLD)) + 37.825672	(MSL - (((ric - MSL) / 1.8645264) - -5.7657423)) / (rhs + 1.12828)	MSL,rhs,ric	0.754	0.877
+Rhodospirillales	rhs	MPO * ((MTM + -8.587265) + (MTM * ((MPO * MPO) + MPO)))	des + leg	des,leg	0.883	0.874
+Rickettsiales	ric	((MPO * MSL) - ((MLD + MNT) * -0.5099435)) + 12.8302555	((MPO * MSL) - ((MLD + MNT) * -0.5099435)) + 12.8302555	MLD,MNT,MPO,MSL	0.757	0.757
+Sphingobacteriales	spb	0.11087069 - (0.025544222 / ((MNT - (0.06924547 / MPO)) + 0.06924547))	((opi / -1.0305381) / ((des + 0.008781719) / -0.37448382)) + 0.072396666	des,opi	0.763	0.765
+Sphingomonadales	sph	MNT / (MSL - MTM)	bur * 0.44230136	bur	0.277	0.352
+Verrucomicrobiales	ver	(MTM * 0.0909389) + -0.6418429	MTM * 0.043841988	MTM	0.524	0.524
+Vibrionales	vib	0.6554193	(0.8582301 - spb) / met	met,spb	nan	0.497
+Xanthomonadales	xan	0.5265693	rhi	rhi	0.000	0.737

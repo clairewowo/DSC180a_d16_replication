@@ -1,0 +1,25 @@
+taxon	abbrev	nonANN_equation	MAP_equation	MAP_parents	nonANN_r	MAP_r
+Actinomycetales	act	0.8058829	0.8058829		0.000	0.000
+Alteromonadales	alt	7.2233014 - (MPO * -17.660501)	rhs + 8.734718	rhs	0.496	0.567
+Bacillales	bac	0.7035527	act - sph	act,sph	0.000	0.640
+Burkholderiales	bur	0.7919454	0.7919454		-0.000	-0.000
+Cyanobacteria	cya	2.0023177	2.002141		nan	nan
+Desulfobacterales	des	(MTM * (MPO * 0.10969497)) * (MTM * MPO)	rhs * 0.54517317	rhs	0.849	0.867
+Enterobacteriales	ent	0.44432676	0.44432676		0.000	0.000
+Flavobacteriales	fla	((MPO * -374.45526) * MKD) + 26.949467	(ric * -0.56423587) + 35.672184	ric	0.588	0.756
+Legionellales	leg	MPO + (MTM * 0.013846219)	0.30347297		0.527	-0.000
+Methylophilales	met	1.4152464	1.4152447		nan	0.000
+Oceanospirillales	oce	MTM / 1.2407783	MTM * 0.80596477	MTM	0.373	0.373
+Opitutales	opi	0.0052538496	pla * spb	pla,spb	0.000	0.731
+Planctomycetales	pla	MPO * ((-0.15983987 / MKD) - -1.111719)	MPO * ((-0.15983987 / MKD) - -1.111719)	MKD,MPO	0.626	0.626
+Prochlorales	pro	3.7252903e-9 / MO2	MPO - MPO	MPO	nan	nan
+Pseudomonadales	pse	1.2590693	(bur + ((ent + ((bur / alt) - 0.27892533)) / (alt * 0.0773443))) + 0.0060603837	alt,bur,ent	0.000	0.968
+Rhizobiales	rhi	MKD - (-0.0664655 / ((MTM - 1.1104417) - (MNT - MPO)))	(leg * (spb + (spb + ((leg * leg) * leg)))) + 0.100835554	leg,spb	0.784	0.866
+Rhodobacterales	rho	(((MSL / MTM) + 9.231179) / (MLD - -9.766572)) * (MSL + (MSL / 3.5175567))	MSL - (cya + (MLD * 0.56725305))	MLD,MSL,cya	0.746	0.770
+Rhodospirillales	rhs	((MPO + (MTM - MCH)) - 4.9767385) * MPO	((MPO + (MTM - MCH)) - 4.9767385) * MPO	MCH,MPO,MTM	0.874	0.874
+Rickettsiales	ric	(((MKD * 43.872032) - ((MPO * (4.479516 - MLD)) - MKD)) * 10.301846) / 3.7785826	((MSL + MNT) + (rho * -0.75263906)) + MNT	MNT,MSL,rho	0.732	0.793
+Sphingobacteriales	spb	(MPO / (MNT - 1.1495014)) + 0.07077631	0.12762272		0.506	-0.000
+Sphingomonadales	sph	(MPO / 0.016529152) / MLD	act * 0.2621229	act	0.455	0.522
+Verrucomicrobiales	ver	(MTM * 0.0030775408) * MTM	(((cya / (MSL - ((cya / cya) / MPO))) - MPO) - -0.58817583) + pla	MPO,MSL,cya,pla	0.490	0.731
+Vibrionales	vib	0.6795818	(-0.6783246 / ((ric - cya) / ((-3.8386602 / ric) + 3.6238627))) - -0.82323706	cya,ric	0.000	0.340
+Xanthomonadales	xan	(0.5593349 / ((((MPO - 0.624314) + MPO) / -0.0062047215) - 0.19733477)) + 0.053670242	((rhi * des) + 0.1406828) * (act + 0.52315336)	act,des,rhi	0.740	0.853

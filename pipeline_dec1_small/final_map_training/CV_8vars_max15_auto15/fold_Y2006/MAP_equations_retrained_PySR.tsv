@@ -1,0 +1,25 @@
+taxon	abbrev	nonANN_equation	MAP_equation	MAP_parents	nonANN_r	MAP_r
+Actinomycetales	act	0.67994547 - (-0.3597935 / ((MTM - MNT) - (2.2747028 / MTM)))	0.67994547 - (-0.3597935 / ((MTM - MNT) - (2.2747028 / MTM)))	MNT,MTM	0.587	0.587
+Alteromonadales	alt	(MTM * MPO) - -8.10462	(4.763466 * (MCH * rhs)) + 7.753473	MCH,rhs	0.414	0.588
+Bacillales	bac	0.7445037	act	act	nan	0.552
+Burkholderiales	bur	0.7036533	0.7036533		nan	nan
+Cyanobacteria	cya	((MKD * (MLD * (MKD / (MNT + -2.3849766)))) * 0.53448343) + 1.4246488	2.031903		0.586	nan
+Desulfobacterales	des	(((MKD * (MKD * MTM)) * MLD) * MPO) * MPO	((5.48851 + -1.6597314) / rho) * (0.26155293 * ((5.48851 * rhs) - ver))	rho,rhs,ver	0.894	0.936
+Enterobacteriales	ent	(MPO + 0.18248142) + ((MKD / ((MKD * 1.4489784) + (MNT - MTM))) * -1.6491168)	sph	sph	0.808	0.552
+Flavobacteriales	fla	MNT * ((17.885767 / (MNT + -0.57131857)) + (MNT * -0.14775585))	((ric * -0.50186646) - (-34.38201 + -0.97969234)) - met	met,ric	0.595	0.765
+Legionellales	leg	-0.09594002 / (MPO + -0.47591278)	(MKD - (ent * -0.10341026)) - ((rhs * rhs) * -0.10611864)	MKD,ent,rhs	0.483	0.793
+Methylophilales	met	(0.61803734 - (-8.097913 / MTM)) - (-2.3648903 / MLD)	((rhs * 12.039502) / (ric - 2.7396452)) + 1.1805853	rhs,ric	0.265	0.467
+Oceanospirillales	oce	(MTM - MCH) - ((MLD / MNT) / MNT)	MTM - ((MCH - ((-0.9370577 - fla) / MTM)) + MCH)	MCH,MTM,fla	0.591	0.553
+Opitutales	opi	0.0039741406	0.003974145		0.000	-0.000
+Planctomycetales	pla	((MTM * MPO) * (MTM * MPO)) * (MPO / (419.60336 / (MTM - 1.4933316)))	opi + ((0.19782086 / rho) * (rhi + rhs))	opi,rhi,rho,rhs	0.658	0.832
+Prochlorales	pro	0.0	pla - pla	pla	nan	nan
+Pseudomonadales	pse	((MTM / ((((MPO / MLD) * -558.3259) - MPO) + MTM)) + -0.16100496) - MPO	(bur * 1.4642125) + ent	bur,ent	0.600	0.893
+Rhizobiales	rhi	0.23581716	0.23581716		-0.000	-0.000
+Rhodobacterales	rho	((MCH + -0.40354013) + (659.4436 / ((MLD + MPO) + (MCH + MTM)))) - MPO	(ric / -1.8577473) - -36.754524	ric	0.749	0.788
+Rhodospirillales	rhs	(((MPO * (MTM * MKD)) * MTM) * MPO) + (MSL / MO2)	(((MPO * (MTM * MKD)) * MTM) * MPO) + (MSL / MO2)	MKD,MO2,MPO,MSL,MTM	0.838	0.838
+Rickettsiales	ric	MLD + 6.4870334	MLD + 6.4870334	MLD	0.688	0.688
+Sphingobacteriales	spb	0.15202676	(opi / (des + 0.032314897)) + 0.120441474	des,opi	nan	0.506
+Sphingomonadales	sph	MPO / (0.01828267 * MLD)	MPO	MPO	0.490	0.238
+Verrucomicrobiales	ver	(MTM * 0.09147898) - 0.7626584	MTM * 0.036114566	MTM	0.589	0.589
+Vibrionales	vib	((1.0533257 / (MTM - -0.40677527)) / (1.2874844 - MNT)) + 0.9004903	((0.15384002 / (bac - ((bur * leg) * -1.7012377))) + leg) + MPO	MPO,bac,bur,leg	0.624	0.678
+Xanthomonadales	xan	(0.5209522 / (MNT + (0.929972 - MTM))) - -0.35783187	(rhi * (met - (sph + -0.8104176))) * act	act,met,rhi,sph	0.794	0.882

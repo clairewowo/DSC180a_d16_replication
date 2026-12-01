@@ -1,0 +1,57 @@
+MAP cross-validation: scheme=loyo, predictors=['MO2', 'MNT', 'MPO', 'MCH', 'MKD', 'MTM', 'MSL', 'MLD'], niterations=60, maxsize=15, seed=0, excluded from fitting (all-dates rule view)=['2003-06-09', '2003-08-04', '2007-03-26', '2008-10-27'], auto_exclude=15, clip=True
+Parents are predicted, never observed. Paper reference: held-out BC ~74 (SIM inputs), ~89 (in situ).
+
+All held-out dates
+       bc_map  bc_nonann  bc_baseline
+fold                                 
+Y2003    74.7       74.3         69.4
+Y2004    78.9       80.7         73.4
+Y2005    82.0       82.0         76.1
+Y2006    82.7       81.7         76.8
+Y2007    75.2       75.0         72.3
+Y2008    77.1       80.1         71.8
+  ALL held-out dates (n=72):  MAP 78.4   non-ANN 79.0   baseline (mean of training dates) 73.3
+  MAP minus baseline: mean +5.1  (bootstrap 95% CI over dates +3.3 to +6.9; ignores date autocorrelation, so optimistic)   beats baseline on 56/72 dates
+  non-ANN minus baseline: mean +5.7  (bootstrap 95% CI over dates +3.7 to +7.5; ignores date autocorrelation, so optimistic)   beats baseline on 57/72 dates
+
+Excluding ['2003-06-09', '2003-08-04', '2007-03-26', '2008-10-27'] from the scores
+       bc_map  bc_nonann  bc_baseline
+fold                                 
+Y2003    81.5       81.0         75.3
+Y2004    78.9       80.7         73.4
+Y2005    82.0       82.0         76.1
+Y2006    82.7       81.7         76.8
+Y2007    75.4       75.1         72.6
+Y2008    78.2       80.8         73.0
+  ALL held-out dates (n=68):  MAP 79.8   non-ANN 80.3   baseline (mean of training dates) 74.6
+  MAP minus baseline: mean +5.2  (bootstrap 95% CI over dates +3.4 to +7.1; ignores date autocorrelation, so optimistic)   beats baseline on 53/68 dates
+  non-ANN minus baseline: mean +5.7  (bootstrap 95% CI over dates +3.7 to +7.6; ignores date autocorrelation, so optimistic)   beats baseline on 54/68 dates
+
+Per-Order Pearson r, held-out predictions pooled over all folds (NaN = constant prediction):
+                    mean_obs_pct  r_nonann  r_map
+Rickettsiales              31.52      0.69   0.66
+Rhodobacterales            19.40      0.71   0.70
+Flavobacteriales           16.99      0.27   0.32
+Oceanospirillales          10.19      0.40   0.25
+Alteromonadales             9.35      0.19   0.08
+Vibrionales                 2.39     -0.04  -0.01
+Cyanobacteria               1.76     -0.04  -0.32
+Methylophilales             1.46     -0.07  -0.06
+Pseudomonadales             1.30     -0.18  -0.27
+Burkholderiales             0.76     -0.48  -0.53
+Actinomycetales             0.71     -0.13  -0.13
+Bacillales                  0.67     -0.08   0.01
+Rhodospirillales            0.66      0.83   0.84
+Verrucomicrobiales          0.51      0.38   0.09
+Rhizobiales                 0.47     -0.24  -0.24
+Enterobacteriales           0.41     -0.18  -0.00
+Xanthomonadales             0.41     -0.09   0.09
+Desulfobacterales           0.34      0.83   0.72
+Legionellales               0.30      0.38   0.36
+Sphingomonadales            0.25      0.10  -0.09
+Sphingobacteriales          0.13     -0.04  -0.04
+Planctomycetales            0.02      0.40   0.05
+Prochlorales                0.00       NaN    NaN
+Opitutales                  0.00     -0.04  -0.05
+  r_nonann: median -0.04, 8 Orders above 0.3
+  r_map: median 0.01, 6 Orders above 0.3
