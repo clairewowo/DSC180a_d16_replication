@@ -1,0 +1,194 @@
+ENTRY       R09993                      Reaction
+NAME        4-amino-5-aminomethyl-2-methylpyrimidine aminohydrolase
+DEFINITION  4-Amino-5-aminomethyl-2-methylpyrimidine + H2O <=> 4-Amino-5-hydroxymethyl-2-methylpyrimidine + Ammonia
+EQUATION    C20267 + C00001 <=> C01279 + C00014
+RCLASS      RC02832  C01279_C20267
+ENZYME      3.5.99.2        3.5.99.-
+PATHWAY     rn00730  Thiamine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.99  In other compounds
+                3.5.99.2
+                 R09993  4-Amino-5-aminomethyl-2-methylpyrimidine + H2O <=> 4-Amino-5-hydroxymethyl-2-methylpyrimidine + Ammonia
+                3.5.99.-
+                 R09993  4-Amino-5-aminomethyl-2-methylpyrimidine + H2O <=> 4-Amino-5-hydroxymethyl-2-methylpyrimidine + Ammonia
+ORTHOLOGY   K00877  hydroxymethylpyrimidine/phosphomethylpyrimidine kinase / thiaminase [EC:2.7.1.49 2.7.4.7 3.5.99.2]
+            K03707  thiaminase (transcriptional activator TenA) [EC:3.5.99.2]
+            K20896  formylaminopyrimidine deformylase / aminopyrimidine aminohydrolase [EC:3.5.1.- 3.5.99.-]
+            K22911  thiamine phosphate phosphatase / amino-HMP aminohydrolase [EC:3.1.3.100 3.5.99.-]
+DBLINKS     RHEA: 31802
+///
+
+ENTRY       R10035                      Reaction
+NAME        beta-D-glucoside glucohydrolase
+DEFINITION  Dhurrin + H2O <=> (S)-4-Hydroxymandelonitrile + beta-D-Glucose
+EQUATION    C05143 + C00001 <=> C03742 + C00221
+RCLASS      RC00397  C03742_C05143
+            RC00746  C00221_C05143
+ENZYME      3.2.1.21
+PATHWAY     rn00460  Cyanoamino acid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.21
+                 R10035  Dhurrin + H2O <=> (S)-4-Hydroxymandelonitrile + beta-D-Glucose
+ORTHOLOGY   K01188  beta-glucosidase [EC:3.2.1.21]
+            K05349  beta-glucosidase [EC:3.2.1.21]
+            K05350  beta-glucosidase [EC:3.2.1.21]
+///
+
+ENTRY       R10039                      Reaction
+NAME        beta-D-glucoside glucohydrolase
+DEFINITION  Lotaustralin + H2O <=> (2R)-2-Hydroxy-2-methylbutanenitrile + beta-D-Glucose
+EQUATION    C08334 + C00001 <=> C18796 + C00221
+RCLASS      RC00262  C08334_C18796
+            RC01248  C00221_C08334
+ENZYME      3.2.1.21
+PATHWAY     rn00460  Cyanoamino acid metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.21
+                 R10039  Lotaustralin + H2O <=> (2R)-2-Hydroxy-2-methylbutanenitrile + beta-D-Glucose
+ORTHOLOGY   K01188  beta-glucosidase [EC:3.2.1.21]
+            K05349  beta-glucosidase [EC:3.2.1.21]
+            K05350  beta-glucosidase [EC:3.2.1.21]
+///
+
+ENTRY       R10040                      Reaction
+NAME        beta-D-glucoside glucohydrolase
+DEFINITION  Linamarin + H2O <=> Acetone cyanohydrin + beta-D-Glucose
+EQUATION    C01594 + C00001 <=> C02659 + C00221
+RCLASS      RC00262  C01594_C02659
+            RC01248  C00221_C01594
+ENZYME      3.2.1.21
+PATHWAY     rn00460  Cyanoamino acid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.21
+                 R10040  Linamarin + H2O <=> Acetone cyanohydrin + beta-D-Glucose
+ORTHOLOGY   K01188  beta-glucosidase [EC:3.2.1.21]
+            K05349  beta-glucosidase [EC:3.2.1.21]
+            K05350  beta-glucosidase [EC:3.2.1.21]
+///
+
+ENTRY       R10052                      Reaction
+NAME        (2R,3S)-3-isopropylmalate:NAD+ oxidoreductase
+DEFINITION  (2R,3S)-3-Isopropylmalate + NAD+ <=> 4-Methyl-2-oxopentanoate + CO2 + NADH + H+
+EQUATION    C04411 + C00003 <=> C00233 + C00011 + C00004 + C00080
+COMMENT     two-step reaction (see R04426+R01652)
+RCLASS      RC00001  C00003_C00004
+            RC03036  C00233_C04411
+ENZYME      1.1.1.85
+PATHWAY     rn01210  2-Oxocarboxylic acid metabolism
+            rn01230  Biosynthesis of amino acids
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.85
+                 R10052  (2R,3S)-3-Isopropylmalate + NAD+ <=> 4-Methyl-2-oxopentanoate + CO2 + NADH + H+
+ORTHOLOGY   K00052  3-isopropylmalate dehydrogenase [EC:1.1.1.85]
+            K21360  3-isopropylmalate/methylthioalkylmalate dehydrogenase [EC:1.1.1.85 1.1.1.-]
+DBLINKS     RHEA: 32274
+///
+
+ENTRY       R10053                      Reaction
+NAME        L-gulono-1,4-lactone:oxygen 3-oxidoreductase
+DEFINITION  L-Gulono-1,4-lactone + Oxygen <=> Ascorbate + Hydrogen peroxide
+EQUATION    C01040 + C00007 <=> C00072 + C00027
+COMMENT     two-step reaction (see R03184+R00647)
+RCLASS      RC00195  C00072_C01040
+            RC02755  C00007_C00027
+ENZYME      1.1.3.8
+PATHWAY     rn01240  Biosynthesis of cofactors
+MODULE      M00129  Ascorbate biosynthesis, animals, glucose-1P => ascorbate
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.3  With oxygen as acceptor
+                1.1.3.8
+                 R10053  L-Gulono-1,4-lactone + Oxygen <=> Ascorbate + Hydrogen peroxide
+ORTHOLOGY   K00103  L-gulonolactone oxidase [EC:1.1.3.8]
+DBLINKS     RHEA: 32366
+///
+
+ENTRY       R10068                      Reaction
+NAME        magnesium-protoporphyrin-IX 13-monomethyl ester,NADPH:oxygen oxidoreductase (hydroxylating)
+DEFINITION  Magnesium protoporphyrin monomethyl ester + 3 NADPH + 3 H+ + 3 Oxygen <=> Divinylprotochlorophyllide + 3 NADP+ + 5 H2O
+EQUATION    C04536 + 3 C00005 + 3 C00080 + 3 C00007 <=> C11831 + 3 C00006 + 5 C00001
+COMMENT     three-step reaction (see R06265+R06266+R06267)
+RCLASS      RC00001  C00005_C00006
+            RC03042  C04536_C11831
+ENZYME      1.14.13.81
+PATHWAY     rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.13  With NADH or NADPH as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.13.81
+                 R10068  Magnesium protoporphyrin monomethyl ester + 3 NADPH + 3 H+ + 3 Oxygen <=> Divinylprotochlorophyllide + 3 NADP+ + 5 H2O
+ORTHOLOGY   K04035  magnesium-protoporphyrin IX monomethyl ester (oxidative) cyclase [EC:1.14.13.81]
+DBLINKS     RHEA: 33238
+///
+
+ENTRY       R10072                      Reaction
+NAME        (+)-epi-isozizaene,reduced-ferredoxin:oxygen oxidoreductase (5-hydroxylating)
+DEFINITION  (+)-epi-Isozizaene + 4 Reduced [2Fe-2S] ferredoxin + 4 H+ + 2 Oxygen <=> Albaflavenone + 4 Oxidized [2Fe-2S] ferredoxin + 3 H2O
+EQUATION    C16269 + 4 C22150 + 4 C00080 + 2 C00007 <=> C17954 + 4 C22151 + 3 C00001
+COMMENT     two-step reaction (see R08851+R08852, R08853+R08854)
+RCLASS      RC01900  C16269_C17954
+ENZYME      1.14.15.39
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.15  With reduced iron-sulfur protein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.15.39
+                 R10072  (+)-epi-Isozizaene + 4 Reduced [2Fe-2S] ferredoxin + 4 H+ + 2 Oxygen <=> Albaflavenone + 4 Oxidized [2Fe-2S] ferredoxin + 3 H2O
+ORTHOLOGY   K12645  epi-isozizaene 5-monooxygenase / beta-farnesene synthase [EC:1.14.15.39 4.2.3.47]
+DBLINKS     RHEA: 32442
+///
+
+ENTRY       R10079                      Reaction
+NAME        carbamate hydro-lyase;
+            cyanate hydratase
+DEFINITION  Cyanate + HCO3- + H+ <=> Ammonia + 2 CO2
+EQUATION    C01417 + C00288 + C00080 <=> C00014 + 2 C00011
+COMMENT     two-step reaction (see R03546+R07316)
+            bicarbonate is recycled (see R10092)
+RCLASS      RC02807  C00011_C00288
+ENZYME      4.2.1.104
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.104
+                 R10079  Cyanate + HCO3- + H+ <=> Ammonia + 2 CO2
+ORTHOLOGY   K01725  cyanate lyase [EC:4.2.1.104]
+///
+
+ENTRY       R10086                      Reaction
+NAME        L-glutamate:ferredoxin oxidoreductase (deaminating)
+DEFINITION  L-Glutamate + 2 Oxidized ferredoxin + H2O <=> Ammonia + 2-Oxoglutarate + 2 Reduced ferredoxin + 2 H+
+EQUATION    C00025 + 2 C00139 + C00001 <=> C00014 + C00026 + 2 C00138 + 2 C00080
+COMMENT     the second step of two-step reaction (see R00021, R00256+R10086)
+RCLASS      RC00006  C00025_C00026
+            RC02799  C00014_C00025
+ENZYME      1.4.7.1
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.7  With an iron-sulfur protein as acceptor
+                1.4.7.1
+                 R10086  L-Glutamate + 2 Oxidized ferredoxin + H2O <=> Ammonia + 2-Oxoglutarate + 2 Reduced ferredoxin + 2 H+
+ORTHOLOGY   K00284  glutamate synthase (ferredoxin) [EC:1.4.7.1]
+DBLINKS     RHEA: 32194
+///

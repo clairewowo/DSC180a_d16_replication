@@ -1,0 +1,216 @@
+ENTRY       R01481                      Reaction
+NAME        L-gulonate:NADP+ 6-oxidoreductase
+DEFINITION  L-Gulonate + NADP+ <=> D-Glucuronate + NADPH + H+
+EQUATION    C00800 + C00006 <=> C00191 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00108  C00191_C00800
+ENZYME      1.1.1.2         1.1.1.19
+PATHWAY     rn00040  Pentose and glucuronate interconversions
+            rn00053  Ascorbate and aldarate metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00014  Glucuronate pathway (uronate pathway)
+            M00129  Ascorbate biosynthesis, animals, glucose-1P => ascorbate
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.2
+                 R01481  L-Gulonate + NADP+ <=> D-Glucuronate + NADPH + H+
+                1.1.1.19
+                 R01481  L-Gulonate + NADP+ <=> D-Glucuronate + NADPH + H+
+ORTHOLOGY   K00002  alcohol dehydrogenase (NADP+) [EC:1.1.1.2]
+DBLINKS     RHEA: 14912
+///
+
+ENTRY       R01482                      Reaction
+NAME        D-glucuronate aldose-ketose-isomerase
+DEFINITION  D-Glucuronate <=> D-Fructuronate
+EQUATION    C00191 <=> C00905
+RCLASS      RC00376  C00191_C00905
+ENZYME      5.3.1.12
+PATHWAY     rn00040  Pentose and glucuronate interconversions
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+MODULE      M00061  Glucuronate degradation, glucuronate => pyruvate + glyceraldehyde-3P
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.3  Intramolecular oxidoreductases
+               5.3.1  Interconverting aldoses and ketoses, and related compounds
+                5.3.1.12
+                 R01482  D-Glucuronate <=> D-Fructuronate
+ORTHOLOGY   K01812  glucuronate isomerase [EC:5.3.1.12]
+DBLINKS     RHEA: 13052
+///
+
+ENTRY       R01487                      Reaction
+NAME        aromatic alcohol:NAD+ oxidoreductase
+DEFINITION  Aromatic primary alcohol + NAD+ <=> Aromatic aldehyde + NADH + H+
+EQUATION    C03485 + C00003 <=> C00193 + C00004 + C00080
+COMMENT     general reaction
+RCLASS      RC00001  C00003_C00004
+            RC00116  C00193_C03485
+ENZYME      1.1.1.90
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.90
+                 R01487  Aromatic primary alcohol + NAD+ <=> Aromatic aldehyde + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.90
+               R01487  Aromatic primary alcohol <=> Aromatic aldehyde
+DBLINKS     RHEA: 12079
+///
+
+ENTRY       R01488                      Reaction
+NAME        aromatic alcohol:NADP+ oxidoreductase
+DEFINITION  Aromatic primary alcohol + NADP+ <=> Aromatic aldehyde + NADPH + H+
+EQUATION    C03485 + C00006 <=> C00193 + C00005 + C00080
+COMMENT     general reaction
+RCLASS      RC00001  C00005_C00006
+            RC00116  C00193_C03485
+ENZYME      1.1.1.91
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.91
+                 R01488  Aromatic primary alcohol + NADP+ <=> Aromatic aldehyde + NADPH + H+
+DBLINKS     RHEA: 17764
+///
+
+ENTRY       R01492                      Reaction
+NAME        ATP:cob(I)alamin Co-beta-adenosyltransferase
+DEFINITION  ATP + Cob(I)alamin <=> Triphosphate + Cobamide coenzyme
+EQUATION    C00002 + C00853 <=> C00536 + C00194
+RCLASS      RC00533  C00194_C00853
+ENZYME      2.5.1.17        2.5.1.154
+PATHWAY     rn00860  Porphyrin metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.17
+                 R01492  ATP + Cob(I)alamin <=> Triphosphate + Cobamide coenzyme
+                2.5.1.154
+                 R01492  ATP + Cob(I)alamin <=> Triphosphate + Cobamide coenzyme
+ORTHOLOGY   K00798  cob(I)alamin adenosyltransferase [EC:2.5.1.17]
+            K04032  ethanolamine utilization cobalamin adenosyltransferase [EC:2.5.1.154]
+            K19221  cob(I)alamin adenosyltransferase [EC:2.5.1.17]
+DBLINKS     RHEA: 28674
+///
+
+ENTRY       R01497                      Reaction
+NAME        UDP-glucose:N-acylsphingosine D-glucosyltransferase
+DEFINITION  UDP-glucose + N-Acylsphingosine <=> UDP + Glucosylceramide
+EQUATION    C00029 + C00195 <=> C00015 + C01190
+REMARK      Same as: R06275
+RCLASS      RC00005  C00015_C00029
+            RC00059  C00195_C01190
+ENZYME      2.4.1.80
+PATHWAY     rn00600  Sphingolipid metabolism
+            rn01100  Metabolic pathways
+MODULE      M00066  Lactosylceramide biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.80
+                 R01497  UDP-glucose + N-Acylsphingosine <=> UDP + Glucosylceramide
+ORTHOLOGY   K00720  ceramide glucosyltransferase [EC:2.4.1.80]
+DBLINKS     RHEA: 12091
+///
+
+ENTRY       R01498                      Reaction
+NAME        D-glucosyl-N-acylsphingosine glucohydrolase
+DEFINITION  Glucosylceramide + H2O <=> D-Glucose + N-Acylsphingosine
+EQUATION    C01190 + C00001 <=> C00031 + C00195
+RCLASS      RC00059  C00195_C01190
+            RC00451  C00031_C01190
+ENZYME      3.2.1.45
+PATHWAY     rn00600  Sphingolipid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.45
+                 R01498  Glucosylceramide + H2O <=> D-Glucose + N-Acylsphingosine
+ORTHOLOGY   K01201  glucosylceramidase [EC:3.2.1.45]
+            K17108  non-lysosomal glucosylceramidase [EC:3.2.1.45]
+DBLINKS     RHEA: 13272
+///
+
+ENTRY       R01504                      Reaction
+NAME        ATP:2,3-dihydroxybenzoate adenylyltransferase
+DEFINITION  ATP + 2,3-Dihydroxybenzoate <=> Diphosphate + (2,3-Dihydroxybenzoyl)adenylate
+EQUATION    C00002 + C00196 <=> C00013 + C04030
+COMMENT     the first step of two-step reaction (see R12777, R01504+R12776)
+RCLASS      RC00043  C00196_C04030
+ENZYME      6.2.1.71
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.2  Forming carbon-sulfur bonds
+               6.2.1  Acid-thiol ligases
+                6.2.1.71
+                 R01504  ATP + 2,3-Dihydroxybenzoate <=> Diphosphate + (2,3-Dihydroxybenzoyl)adenylate
+DBLINKS     RHEA: 20232
+///
+
+ENTRY       R01505                      Reaction
+NAME        2,3-dihydro-2,3-dihydroxybenzoate:NAD+ oxidoreductase
+DEFINITION  (2S,3S)-2,3-Dihydro-2,3-dihydroxybenzoate + NAD+ <=> 2,3-Dihydroxybenzoate + NADH + H+
+EQUATION    C04171 + C00003 <=> C00196 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00534  C00196_C04171
+ENZYME      1.3.1.28
+PATHWAY     rn01053  Biosynthesis of siderophore group nonribosomal peptides
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.1  With NAD+ or NADP+ as acceptor
+                1.3.1.28
+                 R01505  (2S,3S)-2,3-Dihydro-2,3-dihydroxybenzoate + NAD+ <=> 2,3-Dihydroxybenzoate + NADH + H+
+ORTHOLOGY   K00216  2,3-dihydro-2,3-dihydroxybenzoate dehydrogenase [EC:1.3.1.28]
+DBLINKS     RHEA: 23827
+///
+
+ENTRY       R01512                      Reaction
+NAME        ATP:3-phospho-D-glycerate 1-phosphotransferase
+DEFINITION  ATP + 3-Phospho-D-glycerate <=> ADP + 3-Phospho-D-glyceroyl phosphate
+EQUATION    C00002 + C00197 <=> C00008 + C00236
+RCLASS      RC00002  C00002_C00008
+            RC00043  C00197_C00236
+ENZYME      2.7.2.3
+PATHWAY     rn00010  Glycolysis / Gluconeogenesis
+            rn00710  Carbon fixation by Calvin cycle
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+            rn01230  Biosynthesis of amino acids
+MODULE      M00001  Glycolysis (Embden-Meyerhof pathway), glucose => pyruvate
+            M00002  Glycolysis, core module involving three-carbon compounds
+            M00003  Gluconeogenesis, oxaloacetate => fructose-6P
+            M00165  Reductive pentose phosphate cycle (Calvin cycle)
+            M00308  Semi-phosphorylative Entner-Doudoroff pathway, gluconate => glycerate-3P
+            M00552  Galactonate degradation, De Ley-Doudoroff pathway, galactonate => glycerate-3P
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.2  Phosphotransferases with a carboxy group as acceptor
+                2.7.2.3
+                 R01512  ATP + 3-Phospho-D-glycerate <=> ADP + 3-Phospho-D-glyceroyl phosphate
+            Overall reaction [br08210.html]
+             Oxygenic photosynthesis
+              R01512
+             Carbon fixation
+              R01512
+ORTHOLOGY   K00927  phosphoglycerate kinase [EC:2.7.2.3]
+DBLINKS     RHEA: 14804
+///

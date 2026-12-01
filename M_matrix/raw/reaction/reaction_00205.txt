@@ -1,0 +1,206 @@
+ENTRY       R05679                      Reaction
+NAME        sn-glycerol-1-phosphate:NAD 2-oxidoreductase
+DEFINITION  sn-Glycerol 1-phosphate + NAD+ <=> Glycerone phosphate + NADH + H+
+EQUATION    C00623 + C00003 <=> C00111 + C00004 + C00080
+COMMENT     see R05680 (NADPH)
+RCLASS      RC00001  C00003_C00004
+            RC00029  C00111_C00623
+ENZYME      1.1.1.261
+PATHWAY     rn00564  Glycerophospholipid metabolism
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.261
+                 R05679  sn-Glycerol 1-phosphate + NAD+ <=> Glycerone phosphate + NADH + H+
+ORTHOLOGY   K00096  glycerol-1-phosphate dehydrogenase [NAD(P)+] [EC:1.1.1.261]
+DBLINKS     RHEA: 21415
+///
+
+ENTRY       R05680                      Reaction
+NAME        sn-glycerol-1-phosphate:NADP 2-oxidoreductase
+DEFINITION  sn-Glycerol 1-phosphate + NADP+ <=> Glycerone phosphate + NADPH + H+
+EQUATION    C00623 + C00006 <=> C00111 + C00005 + C00080
+COMMENT     see NADH (R05679)
+RCLASS      RC00001  C00005_C00006
+            RC00029  C00111_C00623
+ENZYME      1.1.1.261
+PATHWAY     rn00564  Glycerophospholipid metabolism
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.261
+                 R05680  sn-Glycerol 1-phosphate + NADP+ <=> Glycerone phosphate + NADPH + H+
+ORTHOLOGY   K00096  glycerol-1-phosphate dehydrogenase [NAD(P)+] [EC:1.1.1.261]
+DBLINKS     RHEA: 21419
+///
+
+ENTRY       R05681                      Reaction
+NAME        NAD-dependent threonine 4-phosphate dehydrogenase
+DEFINITION  O-Phospho-4-hydroxy-L-threonine + NAD+ <=> 2-Amino-3-oxo-4-phosphonooxybutyrate + NADH + H+
+EQUATION    C06055 + C00003 <=> C07335 + C00004 + C00080
+COMMENT     the first step of two-step reaction (see R05837, R05681+R07406)
+RCLASS      RC00001  C00003_C00004
+            RC00089  C06055_C07335
+ENZYME      1.1.1.262
+PATHWAY     rn00750  Vitamin B6 metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00124  Pyridoxal phosphate biosynthesis, erythrose-4P => pyridoxal-P
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.262
+                 R05681  O-Phospho-4-hydroxy-L-threonine + NAD+ <=> 2-Amino-3-oxo-4-phosphonooxybutyrate + NADH + H+
+ORTHOLOGY   K00097  4-hydroxythreonine-4-phosphate dehydrogenase [EC:1.1.1.262]
+///
+
+ENTRY       R05683                      Reaction
+NAME        L-idonate:NAD oxidoreductase
+DEFINITION  L-Idonate + NAD+ <=> 5-Dehydro-D-gluconate + NADH + H+
+EQUATION    C00770 + C00003 <=> C01062 + C00004 + C00080
+COMMENT     see R05684 (NADPH)
+RCLASS      RC00001  C00003_C00004
+            RC00089  C00770_C01062
+ENZYME      1.1.1.264       1.1.1.366
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.264
+                 R05683  L-Idonate + NAD+ <=> 5-Dehydro-D-gluconate + NADH + H+
+                1.1.1.366
+                 R05683  L-Idonate + NAD+ <=> 5-Dehydro-D-gluconate + NADH + H+
+DBLINKS     RHEA: 21175
+///
+
+ENTRY       R05684                      Reaction
+NAME        L-idonate:NADP oxidoreductase
+DEFINITION  L-Idonate + NADP+ <=> 5-Dehydro-D-gluconate + NADPH + H+
+EQUATION    C00770 + C00006 <=> C01062 + C00005 + C00080
+COMMENT     see R05683 (NADH)
+RCLASS      RC00001  C00005_C00006
+            RC00089  C00770_C01062
+ENZYME      1.1.1.264
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.264
+                 R05684  L-Idonate + NADP+ <=> 5-Dehydro-D-gluconate + NADPH + H+
+ORTHOLOGY   K00098  L-idonate 5-dehydrogenase [EC:1.1.1.264]
+DBLINKS     RHEA: 21179
+///
+
+ENTRY       R05688                      Reaction
+NAME        1-deoxy-D-xylulose-5-phosphate isomeroreductase
+DEFINITION  2-C-Methyl-D-erythritol 4-phosphate + NADP+ <=> 1-Deoxy-D-xylulose 5-phosphate + NADPH + H+
+EQUATION    C11434 + C00006 <=> C11437 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC01452  C11434_C11437
+ENZYME      1.1.1.267
+PATHWAY     rn00900  Terpenoid backbone biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00096  C5 isoprenoid biosynthesis, non-mevalonate pathway
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.267
+                 R05688  2-C-Methyl-D-erythritol 4-phosphate + NADP+ <=> 1-Deoxy-D-xylulose 5-phosphate + NADPH + H+
+ORTHOLOGY   K00099  1-deoxy-D-xylulose-5-phosphate reductoisomerase [EC:1.1.1.267]
+DBLINKS     RHEA: 13720
+///
+
+ENTRY       R05692                      Reaction
+NAME        GDP-L-fucose:NADP+ 4-oxidoreductase (3,5-epimerizing)
+DEFINITION  GDP-L-fucose + NADP+ <=> GDP-4-dehydro-6-deoxy-D-mannose + NADPH + H+
+EQUATION    C00325 + C00006 <=> C01222 + C00005 + C00080
+COMMENT     two-step reaction (see R07059+R07060), bifunctional enzyme
+RCLASS      RC00001  C00005_C00006
+            RC01014  C00325_C01222
+ENZYME      1.1.1.271
+PATHWAY     rn00051  Fructose and mannose metabolism
+            rn00541  Biosynthesis of various nucleotide sugars
+            rn01100  Metabolic pathways
+            rn01250  Biosynthesis of nucleotide sugars
+MODULE      M01016  GDP-L-Fuc biosynthesis, GDP-Man => GDP-L-Fuc
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.271
+                 R05692  GDP-L-fucose + NADP+ <=> GDP-4-dehydro-6-deoxy-D-mannose + NADPH + H+
+ORTHOLOGY   K02377  GDP-L-fucose synthase [EC:1.1.1.271]
+DBLINKS     RHEA: 18888
+///
+
+ENTRY       R05700                      Reaction
+NAME        coniferyl aldehyde:NAD oxidoreductase
+DEFINITION  Coniferyl aldehyde + H2O + NAD+ <=> Ferulate + NADH + H+
+EQUATION    C02666 + C00001 + C00003 <=> C01494 + C00004 + C00080
+COMMENT     see R05701 (NADP)
+RCLASS      RC00001  C00003_C00004
+            RC00218  C01494_C02666
+ENZYME      1.2.1.68
+PATHWAY     rn00940  Phenylpropanoid biosynthesis
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.68
+                 R05700  Coniferyl aldehyde + H2O + NAD+ <=> Ferulate + NADH + H+
+ORTHOLOGY   K12355  coniferyl-aldehyde dehydrogenase [EC:1.2.1.68]
+DBLINKS     RHEA: 23971
+///
+
+ENTRY       R05701                      Reaction
+NAME        coniferyl aldehyde:NADP oxidoreductase
+DEFINITION  Coniferyl aldehyde + H2O + NADP+ <=> Ferulate + NADPH + H+
+EQUATION    C02666 + C00001 + C00006 <=> C01494 + C00005 + C00080
+COMMENT     see R05700 (NADH)
+RCLASS      RC00001  C00005_C00006
+            RC00218  C01494_C02666
+ENZYME      1.2.1.68
+PATHWAY     rn00940  Phenylpropanoid biosynthesis
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.68
+                 R05701  Coniferyl aldehyde + H2O + NADP+ <=> Ferulate + NADPH + H+
+ORTHOLOGY   K12355  coniferyl-aldehyde dehydrogenase [EC:1.2.1.68]
+DBLINKS     RHEA: 23967
+///
+
+ENTRY       R05704                      Reaction
+NAME        glycine:acceptor oxidoreductase (hydrogen-cyanide-forming)
+DEFINITION  Glycine + 2 Acceptor <=> Hydrogen cyanide + CO2 + 2 Reduced acceptor
+EQUATION    C00037 + 2 C00028 <=> C01326 + C00011 + 2 C00030
+RCLASS      RC02808  C00037_C01326
+ENZYME      1.4.99.5
+PATHWAY     rn00460  Cyanoamino acid metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.99  With unknown physiological acceptors
+                1.4.99.5
+                 R05704  Glycine + 2 Acceptor <=> Hydrogen cyanide + CO2 + 2 Reduced acceptor
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.4.99.5
+               R05704  Hydrogen cyanide
+ORTHOLOGY   K10814  hydrogen cyanide synthase HcnA [EC:1.4.99.5]
+            K10815  hydrogen cyanide synthase HcnB [EC:1.4.99.5]
+            K10816  hydrogen cyanide synthase HcnC [EC:1.4.99.5]
+DBLINKS     RHEA: 15824
+///

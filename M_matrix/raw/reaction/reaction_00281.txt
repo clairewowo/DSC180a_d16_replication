@@ -1,0 +1,192 @@
+ENTRY       R10164                      Reaction
+NAME        hydroxylamine:ferricytochrome-c oxidoreductase
+DEFINITION  Hydroxylamine + H2O + 4 Ferricytochrome c <=> Nitrite + 4 Ferrocytochrome c + 5 H+
+EQUATION    C00192 + C00001 + 4 C00125 <=> C00088 + 4 C00126 + 5 C00080
+RCLASS      RC00016  C00125_C00126
+            RC00383  C00088_C00192
+ENZYME      1.7.2.6
+PATHWAY     rn00910  Nitrogen metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01310  Nitrogen cycle
+MODULE      M00528  Nitrification, ammonia => nitrite
+            M00804  Complete nitrification, comammox, ammonia => nitrite => nitrate
+            M01069  Nitrogen cycle
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.7  Acting on other nitrogenous compounds as donors
+               1.7.2  With a cytochrome as acceptor
+                1.7.2.6
+                 R10164  Hydroxylamine + H2O + 4 Ferricytochrome c <=> Nitrite + 4 Ferrocytochrome c + 5 H+
+ORTHOLOGY   K10535  hydroxylamine dehydrogenase [EC:1.7.2.6]
+DBLINKS     RHEA: 45035
+///
+
+ENTRY       R10170                      Reaction
+NAME        (2R,3S)-3-isopropylmalate hydro-lyase (2-isopropylmaleate-forming)
+DEFINITION  (2R,3S)-3-Isopropylmalate <=> alpha-Isopropylmalate
+EQUATION    C04411 <=> C02504
+RCLASS      RC03072  C02504_C04411
+ENZYME      4.2.1.33
+PATHWAY     rn01210  2-Oxocarboxylic acid metabolism
+            rn01230  Biosynthesis of amino acids
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.33
+                 R10170  (2R,3S)-3-Isopropylmalate <=> alpha-Isopropylmalate
+ORTHOLOGY   K01702  3-isopropylmalate dehydratase [EC:4.2.1.33]
+            K01703  3-isopropylmalate/(R)-2-methylmalate dehydratase large subunit [EC:4.2.1.33 4.2.1.35]
+            K01704  3-isopropylmalate/(R)-2-methylmalate dehydratase small subunit [EC:4.2.1.33 4.2.1.35]
+            K21359  3-isopropylmalate/methylthioalkylmalate dehydratase small subunit [EC:4.2.1.33 4.2.1.170]
+DBLINKS     RHEA: 32290
+///
+
+ENTRY       R10177                      Reaction
+NAME        geranylgeranyl-diphosphate:geranylgeranyl-diphosphate geranylgeranyltransferase (15-cis-phytoene forming)
+DEFINITION  2 Geranylgeranyl diphosphate <=> 15-cis-Phytoene + 2 Diphosphate
+EQUATION    2 C00353 <=> C05421 + 2 C00013
+COMMENT     multistep reaction (see R02065+R04218)
+ENZYME      2.5.1.32
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.32
+                 R10177  2 Geranylgeranyl diphosphate <=> 15-cis-Phytoene + 2 Diphosphate
+ORTHOLOGY   K02291  15-cis-phytoene synthase [EC:2.5.1.32]
+DBLINKS     RHEA: 34478
+///
+
+ENTRY       R10206                      Reaction
+NAME        methanesulfonate,FMNH2:oxygen oxidoreductase
+DEFINITION  Methanesulfonic acid + Reduced FMN + Oxygen <=> FMN + Sulfite + H2O + Formaldehyde
+EQUATION    C11145 + C01847 + C00007 <=> C00061 + C00094 + C00001 + C00067
+RCLASS      RC00126  C00061_C01847
+            RC02556  C00067_C11145
+ENZYME      1.14.14.5       1.14.14.34
+PATHWAY     rn00920  Sulfur metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.5
+                 R10206  Methanesulfonic acid + Reduced FMN + Oxygen <=> FMN + Sulfite + H2O + Formaldehyde
+                1.14.14.34
+                 R10206  Methanesulfonic acid + Reduced FMN + Oxygen <=> FMN + Sulfite + H2O + Formaldehyde
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.14.14.5
+               R07210  Alkanesulfonate <=> Aldehyde
+                R10206  Methanesulfonic acid <=> Formaldehyde
+ORTHOLOGY   K00299  FMN reductase [EC:1.5.1.38]
+            K04091  alkanesulfonate monooxygenase [EC:1.14.14.5 1.14.14.34]
+DBLINKS     RHEA: 29310
+///
+
+ENTRY       R10209                      Reaction
+NAME        tRNA-guanosine34:7-aminomethyl-7-carbaguanine tRNA-D-ribosyltransferase
+DEFINITION  tRNA guanine + 7-Aminomethyl-7-carbaguanine <=> tRNA 7-aminomethyl-7-carbaguanine + Guanine
+EQUATION    C01977 + C16675 <=> C20446 + C00242
+RCLASS      RC00063  C00242_C01977  C16675_C20446
+ENZYME      2.4.2.29
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.2  Pentosyltransferases
+                2.4.2.29
+                 R10209  tRNA guanine + 7-Aminomethyl-7-carbaguanine <=> tRNA 7-aminomethyl-7-carbaguanine + Guanine
+ORTHOLOGY   K00773  queuine tRNA-ribosyltransferase [EC:2.4.2.29]
+DBLINKS     RHEA: 24107
+///
+
+ENTRY       R10230                      Reaction
+NAME        hydroxylamine:oxygen oxidoreductase
+DEFINITION  Hydroxylamine + Oxygen <=> Nitrite + H2O + H+
+EQUATION    C00192 + C00007 <=> C00088 + C00001 + C00080
+COMMENT     two-step reaction (see R10913+R10914)
+RCLASS      RC00383  C00088_C00192
+ENZYME      1.7.3.6
+PATHWAY     rn00910  Nitrogen metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.7  Acting on other nitrogenous compounds as donors
+               1.7.3  With oxygen as acceptor
+                1.7.3.6
+                 R10230  Hydroxylamine + Oxygen <=> Nitrite + H2O + H+
+DBLINKS     RHEA: 19972
+///
+
+ENTRY       R10244                      Reaction
+NAME        purine-deoxynucleoside:phosphate ribosyltransferase
+DEFINITION  Purine deoxyribonucleoside + Orthophosphate <=> Purine + 2-Deoxy-D-ribose 1-phosphate
+EQUATION    C20463 + C00009 <=> C15587 + C00672
+COMMENT     general reaction (see R01969, R02557 and R02748) 
+RCLASS      RC00122  C15587_C20463
+ENZYME      2.4.2.1
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.2  Pentosyltransferases
+                2.4.2.1
+                 R10244  Purine deoxyribonucleoside + Orthophosphate <=> Purine + 2-Deoxy-D-ribose 1-phosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.4.2.1
+               R10244  Purine deoxyribonucleoside <=> Purine
+ORTHOLOGY   K03783  purine-nucleoside phosphorylase [EC:2.4.2.1]
+            K03784  purine-nucleoside phosphorylase [EC:2.4.2.1]
+///
+
+ENTRY       R10245                      Reaction
+DEFINITION  Iminoglycine + H2O <=> Glyoxylate + Ammonia
+EQUATION    C15809 + C00001 <=> C00048 + C00014
+COMMENT     spontaneous (in vitro)
+            following after R07463 or R10246 in the absence of ec 2.8.1.10
+RCLASS      RC03094  C00048_C15809
+ENZYME      1.4.3.19
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.3  With oxygen as acceptor
+                1.4.3.19
+                 R10245  Iminoglycine + H2O <=> Glyoxylate + Ammonia
+DBLINKS     RHEA: 33350
+///
+
+ENTRY       R10301                      Reaction
+NAME        S-(hydroxymethyl)mycothiol:NAD+ oxidoreductase
+DEFINITION  S-(Hydroxymethyl)mycothiol + NAD+ + H2O <=> Formate + Mycothiol + NADH + H+
+EQUATION    C18235 + C00003 + C00001 <=> C00058 + C06717 + C00004 + C00080
+COMMENT     two-step reaction
+RCLASS      RC00001  C00003_C00004
+            RC00069  C06717_C18235
+ENZYME      1.1.1.306
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.306
+                 R10301  S-(Hydroxymethyl)mycothiol + NAD+ + H2O <=> Formate + Mycothiol + NADH + H+
+ORTHOLOGY   K00153  S-(hydroxymethyl)mycothiol dehydrogenase [EC:1.1.1.306]
+///
+
+ENTRY       R10306                      Reaction
+NAME        S-adenosyl-L-methionine:2-(3-carboxy-3-aminopropyl)-L-histidine-[translation elongation factor 2] methyltransferase
+DEFINITION  3 S-Adenosyl-L-methionine + Peptide 2-(3-carboxy-3-aminopropyl)-L-histidine <=> 3 S-Adenosyl-L-homocysteine + Peptide diphthine
+EQUATION    3 C00019 + C04441 <=> 3 C00021 + C01573
+RCLASS      RC00003  C00019_C00021
+            RC02308  C01573_C04441
+ENZYME      2.1.1.98
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.98
+                 R10306  3 S-Adenosyl-L-methionine + Peptide 2-(3-carboxy-3-aminopropyl)-L-histidine <=> 3 S-Adenosyl-L-homocysteine + Peptide diphthine
+ORTHOLOGY   K20215  diphthine synthase [EC:2.1.1.98]
+DBLINKS     RHEA: 36418
+///

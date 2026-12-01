@@ -1,0 +1,210 @@
+ENTRY       R02189                      Reaction
+NAME        polyphosphate:D-glucose 6-phosphotransferase
+DEFINITION  Polyphosphate + alpha-D-Glucose <=> Polyphosphate + alpha-D-Glucose 6-phosphate
+EQUATION    C00404 + C00267 <=> C00404 + C00668
+RCLASS      RC00017  C00267_C00668
+ENZYME      2.7.1.63
+PATHWAY     rn00010  Glycolysis / Gluconeogenesis
+            rn00520  Amino sugar and nucleotide sugar metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+            rn01250  Biosynthesis of nucleotide sugars
+MODULE      M00001  Glycolysis (Embden-Meyerhof pathway), glucose => pyruvate
+            M00549  UDP-Glc biosynthesis, Glc => UDP-Glc
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.63
+                 R02189  Polyphosphate + alpha-D-Glucose <=> Polyphosphate + alpha-D-Glucose 6-phosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.7.1.63
+               R02185  D-Glucose <=> D-Glucose 6-phosphate
+                R02189  alpha-D-Glucose <=> alpha-D-Glucose 6-phosphate
+ORTHOLOGY   K00886  polyphosphate glucokinase [EC:2.7.1.63]
+///
+
+ENTRY       R02190                      Reaction
+NAME        N -carbamoyl-D-amino acid amidohydrolase
+DEFINITION  N-Carbamoyl-D-amino acid + H2O <=> D-Amino acid + Ammonia + CO2
+EQUATION    C05226 + C00001 <=> C00405 + C00014 + C00011
+RCLASS      RC00064  C00405_C05226
+ENZYME      3.5.1.77
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.1  In linear amides
+                3.5.1.77
+                 R02190  N-Carbamoyl-D-amino acid + H2O <=> D-Amino acid + Ammonia + CO2
+DBLINKS     RHEA: 11003
+///
+
+ENTRY       R02192                      Reaction
+NAME        N-acyl-D-amino acid amidohydrolase
+DEFINITION  N-Acyl-D-amino acid + H2O <=> Carboxylate + D-Amino acid
+EQUATION    C06378 + C00001 <=> C00060 + C00405
+RCLASS      RC00064  C00405_C06378
+            RC00328  C00060_C06378
+ENZYME      3.5.1.81
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.1  In linear amides
+                3.5.1.81
+                 R02192  N-Acyl-D-amino acid + H2O <=> Carboxylate + D-Amino acid
+ORTHOLOGY   K06015  N-acyl-D-amino-acid deacylase [EC:3.5.1.81]
+DBLINKS     RHEA: 18312
+///
+
+ENTRY       R02194                      Reaction
+NAME        ferulate:CoA ligase (AMP-forming)
+DEFINITION  ATP + Ferulate + CoA <=> AMP + Diphosphate + Feruloyl-CoA
+EQUATION    C00002 + C01494 + C00010 <=> C00020 + C00013 + C00406
+RCLASS      RC00004  C00010_C00406
+            RC00131  C00406_C01494
+ENZYME      6.2.1.12
+PATHWAY     rn00940  Phenylpropanoid biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.2  Forming carbon-sulfur bonds
+               6.2.1  Acid-thiol ligases
+                6.2.1.12
+                 R02194  ATP + Ferulate + CoA <=> AMP + Diphosphate + Feruloyl-CoA
+ORTHOLOGY   K01904  4-coumarate--CoA ligase [EC:6.2.1.12]
+DBLINKS     RHEA: 36254
+///
+
+ENTRY       R02196                      Reaction
+NAME        L-isoleucine:NAD+ oxidoreductase(deaminating)
+DEFINITION  L-Isoleucine + NAD+ + H2O <=> (S)-3-Methyl-2-oxopentanoic acid + Ammonia + NADH + H+
+EQUATION    C00407 + C00003 + C00001 <=> C00671 + C00014 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00036  C00407_C00671
+ENZYME      1.4.1.9
+PATHWAY     rn00290  Valine, leucine and isoleucine biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.1  With NAD+ or NADP+ as acceptor
+                1.4.1.9
+                 R02196  L-Isoleucine + NAD+ + H2O <=> (S)-3-Methyl-2-oxopentanoic acid + Ammonia + NADH + H+
+ORTHOLOGY   K00263  leucine dehydrogenase [EC:1.4.1.9]
+DBLINKS     RHEA: 32962
+///
+
+ENTRY       R02199                      Reaction
+NAME        L-isoleucine:2-oxoglutarate aminotransferase
+DEFINITION  L-Isoleucine + 2-Oxoglutarate <=> (S)-3-Methyl-2-oxopentanoic acid + L-Glutamate
+EQUATION    C00407 + C00026 <=> C00671 + C00025
+RCLASS      RC00006  C00025_C00026
+            RC00036  C00407_C00671
+ENZYME      2.6.1.42
+PATHWAY     rn00280  Valine, leucine and isoleucine degradation
+            rn00290  Valine, leucine and isoleucine biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01210  2-Oxocarboxylic acid metabolism
+            rn01230  Biosynthesis of amino acids
+MODULE      M00019  Valine/isoleucine biosynthesis, pyruvate => valine / 2-oxobutanoate => isoleucine
+            M00570  Isoleucine biosynthesis, threonine => 2-oxobutanoate => isoleucine
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.6  Transferring nitrogenous groups
+               2.6.1  Transaminases
+                2.6.1.42
+                 R02199  L-Isoleucine + 2-Oxoglutarate <=> (S)-3-Methyl-2-oxopentanoic acid + L-Glutamate
+ORTHOLOGY   K00826  branched-chain amino acid aminotransferase [EC:2.6.1.42]
+DBLINKS     RHEA: 24804
+///
+
+ENTRY       R02216                      Reaction
+NAME        pregnenolone:NAD+ 3-oxidoreductase
+DEFINITION  Pregnenolone + NAD+ <=> Progesterone + NADH + H+
+EQUATION    C01953 + C00003 <=> C00410 + C00004 + C00080
+COMMENT     3beta-hydroxysteroid dehydrogenase/ Delta5-Delta4-isomerase
+            two-step reaction
+RCLASS      RC00001  C00003_C00004
+            RC00146  C00410_C01953
+ENZYME      1.1.1.145       5.3.3.1
+PATHWAY     rn00140  Steroid hormone biosynthesis
+            rn01100  Metabolic pathways
+MODULE      M00107  Steroid hormone biosynthesis, cholesterol => pregnenolone => progesterone
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.145
+                 R02216  Pregnenolone + NAD+ <=> Progesterone + NADH + H+
+             5. Isomerase reactions
+              5.3  Intramolecular oxidoreductases
+               5.3.3  Transposing C=C bonds
+                5.3.3.1
+                 R02216  Pregnenolone + NAD+ <=> Progesterone + NADH + H+
+ORTHOLOGY   K00070  3beta-hydroxy-Delta5-steroid dehydrogenase / steroid Delta-isomerase [EC:1.1.1.145 5.3.3.1]
+///
+
+ENTRY       R02221                      Reaction
+NAME        sinapate:CoA ligase (AMP-forming)
+DEFINITION  ATP + Sinapate + CoA <=> AMP + Diphosphate + Sinapoyl-CoA
+EQUATION    C00002 + C00482 + C00010 <=> C00020 + C00013 + C00411
+RCLASS      RC00004  C00010_C00411
+            RC00131  C00411_C00482
+ENZYME      6.2.1.12
+PATHWAY     rn00940  Phenylpropanoid biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.2  Forming carbon-sulfur bonds
+               6.2.1  Acid-thiol ligases
+                6.2.1.12
+                 R02221  ATP + Sinapate + CoA <=> AMP + Diphosphate + Sinapoyl-CoA
+ORTHOLOGY   K01904  4-coumarate--CoA ligase [EC:6.2.1.12]
+DBLINKS     RHEA: 72590
+///
+
+ENTRY       R02222                      Reaction
+NAME        steroyl-CoA,hydrogen-donor:oxygen oxidoreductase
+DEFINITION  Stearoyl-CoA + 2 Ferrocytochrome b5 + Oxygen + 2 H+ <=> Oleoyl-CoA + 2 Ferricytochrome b5 + 2 H2O
+EQUATION    C00412 + 2 C00999 + C00007 + 2 C00080 <=> C00510 + 2 C00996 + 2 C00001
+RCLASS      RC00917  C00412_C00510
+ENZYME      1.14.19.1
+PATHWAY     rn01040  Biosynthesis of unsaturated fatty acids
+            rn01212  Fatty acid metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.19  With oxidation of a pair of donors resulting in the reduction of O2 to two molecules of water
+                1.14.19.1
+                 R02222  Stearoyl-CoA + 2 Ferrocytochrome b5 + Oxygen + 2 H+ <=> Oleoyl-CoA + 2 Ferricytochrome b5 + 2 H2O
+ORTHOLOGY   K00507  stearoyl-CoA desaturase (Delta-9 desaturase) [EC:1.14.19.1]
+DBLINKS     RHEA: 19724
+///
+
+ENTRY       R02225                      Reaction
+NAME        ATP:streptomycin 6-phosphotransferase
+DEFINITION  ATP + Streptomycin <=> ADP + Streptomycin 6-phosphate
+EQUATION    C00002 + C00413 <=> C00008 + C01138
+RCLASS      RC00002  C00002_C00008
+            RC00078  C00413_C01138
+ENZYME      2.7.1.72
+PATHWAY     rn00521  Streptomycin biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.72
+                 R02225  ATP + Streptomycin <=> ADP + Streptomycin 6-phosphate
+ORTHOLOGY   K04343  streptomycin 6-kinase [EC:2.7.1.72]
+            K12570  streptomycin 6-kinase [EC:2.7.1.72]
+DBLINKS     RHEA: 22271
+///

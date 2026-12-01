@@ -1,0 +1,309 @@
+ENTRY       R04747                      Reaction
+NAME        hexanoyl-CoA:acetyl-CoA C-acyltransferase
+DEFINITION  Hexanoyl-CoA + Acetyl-CoA <=> CoA + 3-Oxooctanoyl-CoA
+EQUATION    C05270 + C00024 <=> C00010 + C05267
+RCLASS      RC00004  C00010_C05270
+            RC00326  C00024_C05267
+ENZYME      2.3.1.16
+PATHWAY     rn00062  Fatty acid elongation
+            rn00071  Fatty acid degradation
+            rn01100  Metabolic pathways
+            rn01212  Fatty acid metabolism
+MODULE      M00085  Fatty acid elongation in mitochondria
+            M00087  beta-Oxidation
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.16
+                 R04747  Hexanoyl-CoA + Acetyl-CoA <=> CoA + 3-Oxooctanoyl-CoA
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.3.1.16
+               R00391  Acyl-CoA <=> 3-Oxoacyl-CoA
+                R04747  Hexanoyl-CoA <=> 3-Oxooctanoyl-CoA
+ORTHOLOGY   K00632  acetyl-CoA acyltransferase [EC:2.3.1.16]
+            K07508  acetyl-CoA acyltransferase 2 [EC:2.3.1.16]
+            K07509  acetyl-CoA acyltransferase [EC:2.3.1.16]
+            K07513  acetyl-CoA acyltransferase 1 [EC:2.3.1.16]
+DBLINKS     RHEA: 31206
+///
+
+ENTRY       R04748                      Reaction
+NAME        (S)-hydroxyhexanoyl-CoA:NAD+ oxidoreductase
+DEFINITION  (S)-Hydroxyhexanoyl-CoA + NAD+ <=> 3-Oxohexanoyl-CoA + NADH + H+
+EQUATION    C05268 + C00003 <=> C05269 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00029  C05268_C05269
+ENZYME      1.1.1.35        1.1.1.211
+PATHWAY     rn00062  Fatty acid elongation
+            rn00071  Fatty acid degradation
+            rn01100  Metabolic pathways
+            rn01212  Fatty acid metabolism
+MODULE      M00085  Fatty acid elongation in mitochondria
+            M00087  beta-Oxidation
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.35
+                 R04748  (S)-Hydroxyhexanoyl-CoA + NAD+ <=> 3-Oxohexanoyl-CoA + NADH + H+
+                1.1.1.211
+                 R04748  (S)-Hydroxyhexanoyl-CoA + NAD+ <=> 3-Oxohexanoyl-CoA + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.35
+               R01778  (3S)-3-Hydroxyacyl-CoA <=> 3-Oxoacyl-CoA
+                R04748  (S)-Hydroxyhexanoyl-CoA <=> 3-Oxohexanoyl-CoA
+              1.1.1.211
+               R01778  (3S)-3-Hydroxyacyl-CoA <=> 3-Oxoacyl-CoA
+                R04748  (S)-Hydroxyhexanoyl-CoA <=> 3-Oxohexanoyl-CoA
+ORTHOLOGY   K00022  3-hydroxyacyl-CoA dehydrogenase [EC:1.1.1.35]
+            K01782  3-hydroxyacyl-CoA dehydrogenase / enoyl-CoA hydratase / 3-hydroxybutyryl-CoA epimerase [EC:1.1.1.35 4.2.1.17 5.1.2.3]
+            K01825  3-hydroxyacyl-CoA dehydrogenase / enoyl-CoA hydratase / 3-hydroxybutyryl-CoA epimerase / enoyl-CoA isomerase [EC:1.1.1.35 4.2.1.17 5.1.2.3 5.3.3.8]
+            K07514  enoyl-CoA hydratase / 3-hydroxyacyl-CoA dehydrogenase / 3,2-trans-enoyl-CoA isomerase [EC:4.2.1.17 1.1.1.35 5.3.3.8]
+            K07515  enoyl-CoA hydratase / long-chain 3-hydroxyacyl-CoA dehydrogenase [EC:4.2.1.17 1.1.1.211]
+            K07516  3-hydroxyacyl-CoA dehydrogenase [EC:1.1.1.35]
+            K10527  enoyl-CoA hydratase/3-hydroxyacyl-CoA dehydrogenase [EC:4.2.1.17 1.1.1.35 1.1.1.211]
+DBLINKS     RHEA: 31146
+///
+
+ENTRY       R04749                      Reaction
+NAME        (S)-hydroxyhexanoyl-CoA hydro-lyase
+DEFINITION  (S)-Hydroxyhexanoyl-CoA <=> trans-Hex-2-enoyl-CoA + H2O
+EQUATION    C05268 <=> C05271 + C00001
+RCLASS      RC01095  C05268_C05271
+ENZYME      4.2.1.17        4.2.1.74
+PATHWAY     rn00062  Fatty acid elongation
+            rn00071  Fatty acid degradation
+            rn01100  Metabolic pathways
+            rn01212  Fatty acid metabolism
+MODULE      M00085  Fatty acid elongation in mitochondria
+            M00087  beta-Oxidation
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.17
+                 R04749  (S)-Hydroxyhexanoyl-CoA <=> trans-Hex-2-enoyl-CoA + H2O
+                4.2.1.74
+                 R04749  (S)-Hydroxyhexanoyl-CoA <=> trans-Hex-2-enoyl-CoA + H2O
+            IUBMB reaction hierarchy [BR:br08202]
+             4. Lyase reactions
+              4.2.1.17
+               R02685  (3S)-3-Hydroxyacyl-CoA <=> trans-2,3-Dehydroacyl-CoA
+                R04749  (S)-Hydroxyhexanoyl-CoA <=> trans-Hex-2-enoyl-CoA
+              4.2.1.74
+               R02685  (3S)-3-Hydroxyacyl-CoA <=> trans-2,3-Dehydroacyl-CoA
+                R04749  (S)-Hydroxyhexanoyl-CoA <=> trans-Hex-2-enoyl-CoA
+ORTHOLOGY   K01692  enoyl-CoA hydratase [EC:4.2.1.17]
+            K01782  3-hydroxyacyl-CoA dehydrogenase / enoyl-CoA hydratase / 3-hydroxybutyryl-CoA epimerase [EC:1.1.1.35 4.2.1.17 5.1.2.3]
+            K01825  3-hydroxyacyl-CoA dehydrogenase / enoyl-CoA hydratase / 3-hydroxybutyryl-CoA epimerase / enoyl-CoA isomerase [EC:1.1.1.35 4.2.1.17 5.1.2.3 5.3.3.8]
+            K07511  enoyl-CoA hydratase [EC:4.2.1.17]
+            K07514  enoyl-CoA hydratase / 3-hydroxyacyl-CoA dehydrogenase / 3,2-trans-enoyl-CoA isomerase [EC:4.2.1.17 1.1.1.35 5.3.3.8]
+            K07515  enoyl-CoA hydratase / long-chain 3-hydroxyacyl-CoA dehydrogenase [EC:4.2.1.17 1.1.1.211]
+            K10527  enoyl-CoA hydratase/3-hydroxyacyl-CoA dehydrogenase [EC:4.2.1.17 1.1.1.35 1.1.1.211]
+DBLINKS     RHEA: 30550
+///
+
+ENTRY       R04751                      Reaction
+NAME        hexanoyl-CoA:electron-transfer flavoprotein 2,3-oxidoreductase
+DEFINITION  Hexanoyl-CoA + FAD <=> trans-Hex-2-enoyl-CoA + FADH2
+EQUATION    C05270 + C00016 <=> C05271 + C01352
+RCLASS      RC00052  C05270_C05271
+            RC00126  C00016_C01352
+ENZYME      1.3.3.6         1.3.8.1         1.3.8.5         1.3.8.7         
+            1.3.8.8         1.3.99.-
+PATHWAY     rn00071  Fatty acid degradation
+            rn01100  Metabolic pathways
+            rn01212  Fatty acid metabolism
+MODULE      M00087  beta-Oxidation
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.3  With oxygen as acceptor
+                1.3.3.6
+                 R04751  Hexanoyl-CoA + FAD <=> trans-Hex-2-enoyl-CoA + FADH2
+               1.3.8  With a flavin as acceptor
+                1.3.8.1
+                 R04751  Hexanoyl-CoA + FAD <=> trans-Hex-2-enoyl-CoA + FADH2
+                1.3.8.5
+                 R04751  Hexanoyl-CoA + FAD <=> trans-Hex-2-enoyl-CoA + FADH2
+                1.3.8.7
+                 R04751  Hexanoyl-CoA + FAD <=> trans-Hex-2-enoyl-CoA + FADH2
+                1.3.8.8
+                 R04751  Hexanoyl-CoA + FAD <=> trans-Hex-2-enoyl-CoA + FADH2
+               1.3.99  With unknown physiological acceptors
+                1.3.99.-
+                 R04751  Hexanoyl-CoA + FAD <=> trans-Hex-2-enoyl-CoA + FADH2
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.3.8.1
+               R01178  Short-chain acyl-CoA <=> Electron-transferring flavoprotein
+                R04751  Hexanoyl-CoA <=> FAD
+              1.3.8.7
+               R00392  Acyl-CoA <=> Electron-transferring flavoprotein
+                R04751  Hexanoyl-CoA <=> FAD
+              1.3.8.8
+               R00392  Acyl-CoA <=> Electron-transferring flavoprotein
+                R04751  Hexanoyl-CoA <=> FAD
+ORTHOLOGY   K00232  acyl-CoA oxidase [EC:1.3.3.6]
+            K00248  butyryl-CoA dehydrogenase [EC:1.3.8.1]
+            K00249  acyl-CoA dehydrogenase [EC:1.3.8.7]
+            K00255  long-chain-acyl-CoA dehydrogenase [EC:1.3.8.8]
+            K06445  acyl-CoA dehydrogenase [EC:1.3.99.-]
+            K09478  short-chain 2-methylacyl-CoA dehydrogenase [EC:1.3.8.5]
+REFERENCE   1  [PMID:12057976]
+  AUTHORS   Campbell JW, Cronan JE Jr.
+  TITLE     The enigmatic Escherichia coli fadE gene is yafH.
+  JOURNAL   J Bacteriol 184:3759-64 (2002)
+            DOI:10.1128/JB.184.13.3759-3764.2002
+DBLINKS     RHEA: 31210
+///
+
+ENTRY       R04754                      Reaction
+NAME        decanoyl-CoA:electron-transfer flavoprotein 2,3-oxidoreductase
+DEFINITION  Decanoyl-CoA + FAD <=> trans-Dec-2-enoyl-CoA + FADH2
+EQUATION    C05274 + C00016 <=> C05275 + C01352
+RCLASS      RC00052  C05274_C05275
+            RC00126  C00016_C01352
+ENZYME      1.3.3.6         1.3.8.7         1.3.8.8         1.3.99.-
+PATHWAY     rn00071  Fatty acid degradation
+            rn01100  Metabolic pathways
+            rn01212  Fatty acid metabolism
+MODULE      M00087  beta-Oxidation
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.3  With oxygen as acceptor
+                1.3.3.6
+                 R04754  Decanoyl-CoA + FAD <=> trans-Dec-2-enoyl-CoA + FADH2
+               1.3.8  With a flavin as acceptor
+                1.3.8.7
+                 R04754  Decanoyl-CoA + FAD <=> trans-Dec-2-enoyl-CoA + FADH2
+                1.3.8.8
+                 R04754  Decanoyl-CoA + FAD <=> trans-Dec-2-enoyl-CoA + FADH2
+               1.3.99  With unknown physiological acceptors
+                1.3.99.-
+                 R04754  Decanoyl-CoA + FAD <=> trans-Dec-2-enoyl-CoA + FADH2
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.3.8.7
+               R00392  Acyl-CoA <=> Electron-transferring flavoprotein
+                R04754  Decanoyl-CoA <=> FAD
+              1.3.8.8
+               R00392  Acyl-CoA <=> Electron-transferring flavoprotein
+                R04754  Decanoyl-CoA <=> FAD
+ORTHOLOGY   K00232  acyl-CoA oxidase [EC:1.3.3.6]
+            K00249  acyl-CoA dehydrogenase [EC:1.3.8.7]
+            K00255  long-chain-acyl-CoA dehydrogenase [EC:1.3.8.8]
+            K06445  acyl-CoA dehydrogenase [EC:1.3.99.-]
+REFERENCE   1  [PMID:12057976]
+  AUTHORS   Campbell JW, Cronan JE Jr.
+  TITLE     The enigmatic Escherichia coli fadE gene is yafH.
+  JOURNAL   J Bacteriol 184:3759-64 (2002)
+            DOI:10.1128/JB.184.13.3759-3764.2002
+DBLINKS     RHEA: 28357
+///
+
+ENTRY       R04756                      Reaction
+NAME        cis,cis-3,6-dodecadienoyl-CoA delta3-cis-delta2-trans-isomerase
+DEFINITION  cis,cis-3,6-Dodecadienoyl-CoA <=> trans,cis-Lauro-2,6-dienoyl-CoA
+EQUATION    C05280 <=> C05279
+RCLASS      RC01078  C05279_C05280
+ENZYME      5.3.3.8
+PATHWAY     rn00071  Fatty acid degradation
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.3  Intramolecular oxidoreductases
+               5.3.3  Transposing C=C bonds
+                5.3.3.8
+                 R04756  cis,cis-3,6-Dodecadienoyl-CoA <=> trans,cis-Lauro-2,6-dienoyl-CoA
+ORTHOLOGY   K01825  3-hydroxyacyl-CoA dehydrogenase / enoyl-CoA hydratase / 3-hydroxybutyryl-CoA epimerase / enoyl-CoA isomerase [EC:1.1.1.35 4.2.1.17 5.1.2.3 5.3.3.8]
+            K07514  enoyl-CoA hydratase / 3-hydroxyacyl-CoA dehydrogenase / 3,2-trans-enoyl-CoA isomerase [EC:4.2.1.17 1.1.1.35 5.3.3.8]
+            K07517  Delta3-Delta2-enoyl-CoA isomerase [EC:5.3.3.8]
+            K13238  Delta3-Delta2-enoyl-CoA isomerase [EC:5.3.3.8]
+            K13239  Delta3-Delta2-enoyl-CoA isomerase [EC:5.3.3.8]
+            K18880  Delta3-Delta2-enoyl-CoA isomerase [EC:5.3.3.8]
+///
+
+ENTRY       R04762                      Reaction
+NAME        S-adenosyl-L-methionine:2-hydroxyestrone O-methyltransferase
+DEFINITION  2-Hydroxyestrone + S-Adenosyl-L-methionine <=> 2-Methoxyestrone + S-Adenosyl-L-homocysteine
+EQUATION    C05298 + C00019 <=> C05299 + C00021
+RCLASS      RC00003  C00019_C00021
+            RC00392  C05298_C05299
+ENZYME      2.1.1.6
+PATHWAY     rn00140  Steroid hormone biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.6
+                 R04762  2-Hydroxyestrone + S-Adenosyl-L-methionine <=> 2-Methoxyestrone + S-Adenosyl-L-homocysteine
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.1.1.6
+               R07330  Catechol <=> Guaiacol
+                R04762  2-Hydroxyestrone <=> 2-Methoxyestrone
+ORTHOLOGY   K00545  catechol O-methyltransferase [EC:2.1.1.6]
+///
+
+ENTRY       R04764                      Reaction
+DEFINITION  2-Hydroxyestradiol + S-Adenosyl-L-methionine <=> 2-Methoxy-17beta-estradiol + S-Adenosyl-L-homocysteine
+EQUATION    C05301 + C00019 <=> C05302 + C00021
+RCLASS      RC00003  C00019_C00021
+            RC00392  C05301_C05302
+ENZYME      2.1.1.6
+PATHWAY     rn00140  Steroid hormone biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.6
+                 R04764  2-Hydroxyestradiol + S-Adenosyl-L-methionine <=> 2-Methoxy-17beta-estradiol + S-Adenosyl-L-homocysteine
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.1.1.6
+               R07330  Catechol <=> Guaiacol
+                R04764  2-Hydroxyestradiol <=> 2-Methoxy-17beta-estradiol
+ORTHOLOGY   K00545  catechol O-methyltransferase [EC:2.1.1.6]
+///
+
+ENTRY       R04770                      Reaction
+NAME        selenomethionine methanethiol-lyase (deaminating)
+DEFINITION  L-Selenomethionine + H2O <=> Methaneselenol + Ammonia + 2-Oxobutanoate
+EQUATION    C05335 + C00001 <=> C05703 + C00014 + C00109
+RCLASS      RC01209  C00109_C05335
+            RC01210  C05335_C05703
+ENZYME      4.4.1.1         4.4.1.11
+PATHWAY     rn00450  Selenocompound metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.4  Carbon-sulfur lyases
+               4.4.1  Carbon-sulfur lyases (only sub-subclass identified to date)
+                4.4.1.1
+                 R04770  L-Selenomethionine + H2O <=> Methaneselenol + Ammonia + 2-Oxobutanoate
+                4.4.1.11
+                 R04770  L-Selenomethionine + H2O <=> Methaneselenol + Ammonia + 2-Oxobutanoate
+ORTHOLOGY   K01758  cystathionine gamma-lyase [EC:4.4.1.1]
+            K01761  methionine-gamma-lyase [EC:4.4.1.11]
+///
+
+ENTRY       R04771                      Reaction
+NAME        ATP:L-selenomethione S-adenosyltransferase
+DEFINITION  ATP + L-Selenomethionine + H2O <=> Orthophosphate + Diphosphate + Se-Adenosylselenomethionine
+EQUATION    C00002 + C05335 + C00001 <=> C00009 + C00013 + C05691
+COMMENT     possibly intermediate (triphosphate, see [CPD:C00536])
+RCLASS      RC01211  C05335_C05691
+ENZYME      2.5.1.6
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.6
+                 R04771  ATP + L-Selenomethionine + H2O <=> Orthophosphate + Diphosphate + Se-Adenosylselenomethionine
+ORTHOLOGY   K00789  S-adenosylmethionine synthetase [EC:2.5.1.6]
+DBLINKS     RHEA: 31214
+///

@@ -1,0 +1,235 @@
+ENTRY       R13221                      Reaction
+NAME        dihydrotestosterone:NAD+ 17-oxidoreductase
+DEFINITION  5alpha-Androstane-3,17-dione + NADH + H+ <=> Dihydrotestosterone + NAD+
+EQUATION    C00674 + C00004 + C00080 <=> C03917 + C00003
+RCLASS      RC00127  C00674_C03917
+ENZYME      1.1.1.51
+PATHWAY     rn00140  Steroid hormone biosynthesis
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.51
+                 R13221  5alpha-Androstane-3,17-dione + NADH + H+ <=> Dihydrotestosterone + NAD+
+ORTHOLOGY   K04119  aldo-keto reductase family 1 member C3 [EC:1.1.1.51 1.1.1.188 1.1.1.213 1.1.1.357]
+REFERENCE   1  [PMID:24189185]
+  AUTHORS   Rizner TL, Penning TM
+  TITLE     Role of aldo-keto reductase family 1 (AKR1) enzymes in human steroid metabolism.
+  JOURNAL   Steroids 79:49-63 (2014)
+            DOI:10.1016/j.steroids.2013.10.012
+///
+
+ENTRY       R13224                      Reaction
+NAME        quinol:ferricytochrome-c oxidoreductase
+DEFINITION  Hydroquinone + 2 Ferricytochrome c <=> Quinone + 2 Ferrocytochrome c + 2 H+
+EQUATION    C15603 + 2 C00125 <=> C15602 + 2 C00126 + 2 C00080
+ENZYME      7.1.1.8
+PATHWAY     rn01100  Metabolic pathways
+MODULE      M00151  Cytochrome bc1 complex respiratory unit
+BRITE       Enzymatic reactions [BR:br08201]
+             7. Translocase reactions
+              7.1  Catalysing the translocation of protons
+               7.1.1  Linked to oxidoreductase reactions
+                7.1.1.8
+                 R13224  Hydroquinone + 2 Ferricytochrome c <=> Quinone + 2 Ferrocytochrome c + 2 H+
+            IUBMB reaction hierarchy [BR:br08202]
+             7. Translocase reactions
+              7.1.1.8
+               R13224  Hydroquinone <=> Quinone
+///
+
+ENTRY       R13420                      Reaction
+NAME        urea amidohydrolase
+DEFINITION  Urea + 2 H2O <=> HCO3- + 2 Ammonia
+EQUATION    C00086 + 2 C00001 <=> C00288 + 2 C00014
+COMMENT     two-step reaction (see R13421+R12185)
+RCLASS      RC02798  C00014_C00086
+ENZYME      3.5.1.5
+PATHWAY     rn00220  Arginine biosynthesis
+            rn00230  Purine metabolism
+            rn00791  Atrazine degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.1  In linear amides
+                3.5.1.5
+                 R13420  Urea + 2 H2O <=> HCO3- + 2 Ammonia
+ORTHOLOGY   K01427  urease [EC:3.5.1.5]
+            K01428  urease subunit alpha [EC:3.5.1.5]
+            K01429  urease subunit beta [EC:3.5.1.5]
+            K01430  urease subunit gamma [EC:3.5.1.5]
+            K14048  urease subunit gamma/beta [EC:3.5.1.5]
+///
+
+ENTRY       R13421                      Reaction
+DEFINITION  Urea + H2O <=> Carbamate + Ammonia
+EQUATION    C00086 + C00001 <=> C01563 + C00014
+COMMENT     the first step of the two-step reaction (see R13420, R13421+R12185)
+ENZYME      3.5.1.5
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.1  In linear amides
+                3.5.1.5
+                 R13421  Urea + H2O <=> Carbamate + Ammonia
+///
+
+ENTRY       R13462                      Reaction
+NAME        2-methylacyl-CoA 2-epimerase
+DEFINITION  (25R)-3-Oxocholest-4-en-26-oyl-CoA <=> (25S)-3-Oxocholest-4-en-26-oyl-CoA
+EQUATION    C23011 <=> C20840
+RCLASS      RC02345  C20840_C23011
+ENZYME      5.1.99.4
+PATHWAY     rn00984  Steroid degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.1  Racemases and epimerases
+               5.1.99  Acting on other compounds
+                5.1.99.4
+                 R13462  (25R)-3-Oxocholest-4-en-26-oyl-CoA <=> (25S)-3-Oxocholest-4-en-26-oyl-CoA
+            IUBMB reaction hierarchy [BR:br08202]
+             5. Isomerase reactions
+              5.1.99.4
+               R04729  (2S)-2-Methylacyl-CoA <=> (2R)-2-Methylacyl-CoA
+                R13462  (25S)-3-Oxocholest-4-en-26-oyl-CoA <=> (25R)-3-Oxocholest-4-en-26-oyl-CoA
+ORTHOLOGY   K01796  alpha-methylacyl-CoA racemase [EC:5.1.99.4]
+REFERENCE   1  [PMID:26348625]
+  AUTHORS   Lu R, Schmitz W, Sampson NS.
+  TITLE     alpha-Methyl Acyl CoA Racemase Provides Mycobacterium tuberculosis Catabolic Access  to Cholesterol Esters.
+  JOURNAL   Biochemistry 54:5669-72 (2015)
+            DOI:10.1021/acs.biochem.5b00911
+///
+
+ENTRY       R13467                      Reaction
+NAME        3-oxochol-4-en-24-oyl-CoA:propanoyl-CoA C-acyltransferase
+DEFINITION  3,24-Dioxocholest-4-en-26-oyl-CoA + CoA <=> 3-Oxochol-4-en-24-oyl-CoA + Propanoyl-CoA
+EQUATION    C23013 + C00010 <=> C21906 + C00100
+ENZYME      2.3.1.16
+PATHWAY     rn00984  Steroid degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.16
+                 R13467  3,24-Dioxocholest-4-en-26-oyl-CoA + CoA <=> 3-Oxochol-4-en-24-oyl-CoA + Propanoyl-CoA
+ORTHOLOGY   K00632  acetyl-CoA acyltransferase [EC:2.3.1.16]
+REFERENCE   1  [PMID:25482540]
+  AUTHORS   Schaefer CM, Lu R, Nesbitt NM, Schiebel J, Sampson NS, Kisker C.
+  TITLE     FadA5 a thiolase from Mycobacterium tuberculosis: a steroid-binding pocket  reveals the potential for drug development against tuberculosis.
+  JOURNAL   Structure 23:21-33 (2015)
+            DOI:10.1016/j.str.2014.10.010
+REFERENCE   2  [PMID:19822655]
+  AUTHORS   Nesbitt NM, Yang X, Fontan P, Kolesnikova I, Smith I, Sampson NS, Dubnau E
+  TITLE     A thiolase of Mycobacterium tuberculosis is required for virulence and production of androstenedione and androstadienedione from cholesterol.
+  JOURNAL   Infect Immun 78:275-82 (2010)
+            DOI:10.1128/IAI.00893-09
+///
+
+ENTRY       R13471                      Reaction
+NAME        3-oxopregnene-20-carboxyl-CoA:acetyl-CoA C-acyltransferase
+DEFINITION  3,22-Dioxochol-4-en-24-oyl-CoA + CoA <=> 3-Oxopregnene-20-carboxyl-CoA + Acetyl-CoA
+EQUATION    C23016 + C00010 <=> C23017 + C00024
+ENZYME      2.3.1.16
+PATHWAY     rn00984  Steroid degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.16
+                 R13471  3,22-Dioxochol-4-en-24-oyl-CoA + CoA <=> 3-Oxopregnene-20-carboxyl-CoA + Acetyl-CoA
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.3.1.16
+               R00391  Acyl-CoA <=> 3-Oxoacyl-CoA
+                R13471  3-Oxopregnene-20-carboxyl-CoA <=> 3,22-Dioxochol-4-en-24-oyl-CoA
+ORTHOLOGY   K00632  acetyl-CoA acyltransferase [EC:2.3.1.16]
+REFERENCE   1  [PMID:25482540]
+  AUTHORS   Schaefer CM, Lu R, Nesbitt NM, Schiebel J, Sampson NS, Kisker C.
+  TITLE     FadA5 a thiolase from Mycobacterium tuberculosis: a steroid-binding pocket  reveals the potential for drug development against tuberculosis.
+  JOURNAL   Structure 23:21-33 (2015)
+            DOI:10.1016/j.str.2014.10.010
+REFERENCE   2  [PMID:19822655]
+  AUTHORS   Nesbitt NM, Yang X, Fontan P, Kolesnikova I, Smith I, Sampson NS, Dubnau E
+  TITLE     A thiolase of Mycobacterium tuberculosis is required for virulence and production of androstenedione and androstadienedione from cholesterol.
+  JOURNAL   Infect Immun 78:275-82 (2010)
+            DOI:10.1128/IAI.00893-09
+///
+
+ENTRY       R13479                      Reaction
+NAME        3-oxoacyl-CoA thiolase
+DEFINITION  3-[(3aS,4S,5R,7aS)-5-Hydroxy-7a-methyl-1-oxooctahydro-1H-inden-4-yl]-3-oxopropanoyl-CoA + CoA <=> (3aS,4S,5R,7aS)-5-Hydroxy-7a-methyl-1-oxooctahydro-1H-indene-4-carboxyl-CoA + Acetyl-CoA
+EQUATION    C23006 + C00010 <=> C23007 + C00024
+ENZYME      2.3.1.16
+PATHWAY     rn00984  Steroid degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.16
+                 R13479  3-[(3aS,4S,5R,7aS)-5-Hydroxy-7a-methyl-1-oxooctahydro-1H-inden-4-yl]-3-oxopropanoyl-CoA + CoA <=> (3aS,4S,5R,7aS)-5-Hydroxy-7a-methyl-1-oxooctahydro-1H-indene-4-carboxyl-CoA + Acetyl-CoA
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.3.1.16
+               R00391  Acyl-CoA <=> 3-Oxoacyl-CoA
+                R13479  (3aS,4S,5R,7aS)-5-Hydroxy-7a-methyl-1-oxooctahydro-1H-indene-4-carboxyl-CoA <=> 3-[(3aS,4S,5R,7aS)-5-Hydroxy-7a-methyl-1-oxooctahydro-1H-inden-4-yl]-3-oxopropanoyl-CoA
+ORTHOLOGY   K00632  acetyl-CoA acyltransferase [EC:2.3.1.16]
+REFERENCE   1  [PMID:31375491]
+  AUTHORS   Horinouchi M, Koshino H, Malon M, Hirota H, Hayashi T.
+  TITLE     Steroid Degradation in Comamonas testosteroni TA441: Identification of the Entire beta-Oxidation Cycle of the Cleaved B Ring.
+  JOURNAL   Appl Environ Microbiol 85:e01204-19 (2019)
+            DOI:10.1128/AEM.01204-19
+///
+
+ENTRY       R13483                      Reaction
+NAME        MOODA-CoA:acetyl-CoA C-acyltransferase
+DEFINITION  9-Carboxy-6-methyl-3,7-dioxononanoyl-CoA + CoA <=> 7-Carboxy-4-methyl-5-oxoheptanoyl-CoA + Acetyl-CoA
+EQUATION    C23021 + C00010 <=> C23022 + C00024
+ENZYME      2.3.1.16
+PATHWAY     rn00984  Steroid degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.16
+                 R13483  9-Carboxy-6-methyl-3,7-dioxononanoyl-CoA + CoA <=> 7-Carboxy-4-methyl-5-oxoheptanoyl-CoA + Acetyl-CoA
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.3.1.16
+               R00391  Acyl-CoA <=> 3-Oxoacyl-CoA
+                R13483  7-Carboxy-4-methyl-5-oxoheptanoyl-CoA <=> 9-Carboxy-6-methyl-3,7-dioxononanoyl-CoA
+ORTHOLOGY   K00632  acetyl-CoA acyltransferase [EC:2.3.1.16]
+REFERENCE   1  [PMID:34232729]
+  AUTHORS   Horinouchi M, Hayashi T.
+  TITLE     Identification of the Coenzyme A (CoA) Ester Intermediates and Genes Involved in  the Cleavage and Degradation of the Steroidal C-Ring by Comamonas testosteroni  TA441.
+  JOURNAL   Appl Environ Microbiol 87:e0110221 (2021)
+            DOI:10.1128/AEM.01102-21
+///
+
+ENTRY       R13545                      Reaction
+DEFINITION  D-Galactose <=> D-Tagatose
+EQUATION    C00124 <=> C00795
+COMMENT     L-arabinose isomerase
+ENZYME      5.3.1.4
+PATHWAY     rn00052  Galactose metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.3  Intramolecular oxidoreductases
+               5.3.1  Interconverting aldoses and ketoses, and related compounds
+                5.3.1.4
+                 R13545  D-Galactose <=> D-Tagatose
+ORTHOLOGY   K01804  L-arabinose isomerase [EC:5.3.1.4]
+REFERENCE   1  [PMID:31591402]
+  AUTHORS   Bober JR, Nair NU.
+  TITLE     Galactose to tagatose isomerization at moderate temperatures with high conversion  and productivity.
+  JOURNAL   Nat Commun 10:4548 (2019)
+            DOI:10.1038/s41467-019-12497-8
+///

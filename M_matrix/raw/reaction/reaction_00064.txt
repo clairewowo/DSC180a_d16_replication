@@ -1,0 +1,231 @@
+ENTRY       R01316                      Reaction
+NAME        phosphatidylcholine 1-acylhydrolase
+DEFINITION  Phosphatidylcholine + H2O <=> 2-Acyl-sn-glycero-3-phosphocholine + Fatty acid
+EQUATION    C00157 + C00001 <=> C04233 + C00162
+RCLASS      RC00020  C00157_C00162
+            RC00041  C00157_C04233
+ENZYME      3.1.1.32
+PATHWAY     rn00564  Glycerophospholipid metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.1  Carboxylic-ester hydrolases
+                3.1.1.32
+                 R01316  Phosphatidylcholine + H2O <=> 2-Acyl-sn-glycero-3-phosphocholine + Fatty acid
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.1.1.32
+               R01314  Carboxylate
+                R01316  Fatty acid
+ORTHOLOGY   K01058  phospholipase A1/A2 [EC:3.1.1.32 3.1.1.4]
+            K06900  cGAMP-activated phospholipase [EC:3.1.1.32 3.1.1.-]
+            K16817  HRAS-like suppressor 3 [EC:3.1.1.32 3.1.1.4]
+            K16818  phospholipase A1 [EC:3.1.1.32]
+            K22389  phospholipase A1 [EC:3.1.1.32]
+///
+
+ENTRY       R01320                      Reaction
+NAME        S-adenosyl-L-methionine:phosphatidyl-N-dimethylethanolamine N-methyltransferase
+DEFINITION  S-Adenosyl-L-methionine + Phosphatidyl-N-dimethylethanolamine <=> S-Adenosyl-L-homocysteine + Phosphatidylcholine
+EQUATION    C00019 + C04308 <=> C00021 + C00157
+RCLASS      RC00003  C00019_C00021
+            RC00496  C00157_C04308
+ENZYME      2.1.1.16        2.1.1.71
+PATHWAY     rn00564  Glycerophospholipid metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00091  Phosphatidylcholine (PC) biosynthesis, PE => PC
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.16
+                 R01320  S-Adenosyl-L-methionine + Phosphatidyl-N-dimethylethanolamine <=> S-Adenosyl-L-homocysteine + Phosphatidylcholine
+                2.1.1.71
+                 R01320  S-Adenosyl-L-methionine + Phosphatidyl-N-dimethylethanolamine <=> S-Adenosyl-L-homocysteine + Phosphatidylcholine
+ORTHOLOGY   K00550  phosphatidyl-N-methylethanolamine N-methyltransferase [EC:2.1.1.71]
+            K00551  phosphatidylethanolamine/phosphatidyl-N-methylethanolamine N-methyltransferase [EC:2.1.1.17 2.1.1.71]
+            K00570  phosphatidylethanolamine/phosphatidyl-N-methylethanolamine N-methyltransferase [EC:2.1.1.17 2.1.1.71]
+DBLINKS     RHEA: 32742
+///
+
+ENTRY       R01324                      Reaction
+NAME        citrate hydroxymutase
+DEFINITION  Citrate <=> Isocitrate
+EQUATION    C00158 <=> C00311
+COMMENT     two-step reaction (see R01325+R01900)
+RCLASS      RC00497  C00158_C00311
+ENZYME      4.2.1.3
+PATHWAY     rn01100  Metabolic pathways
+            rn01200  Carbon metabolism
+            rn01210  2-Oxocarboxylic acid metabolism
+            rn01230  Biosynthesis of amino acids
+MODULE      M00009  Citrate cycle (TCA cycle, Krebs cycle)
+            M00010  Citrate cycle, first carbon oxidation, oxaloacetate => 2-oxoglutarate
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.3
+                 R01324  Citrate <=> Isocitrate
+ORTHOLOGY   K01681  aconitate hydratase [EC:4.2.1.3]
+            K01682  aconitate hydratase 2 / 2-methylisocitrate dehydratase [EC:4.2.1.3 4.2.1.99]
+            K27802  aconitate hydratase A / 2-methylisocitrate dehydratase [EC:4.2.1.3 4.2.1.99]
+DBLINKS     RHEA: 10339
+///
+
+ENTRY       R01325                      Reaction
+NAME        citrate hydro-lyase (cis-aconitate-forming)
+DEFINITION  Citrate <=> cis-Aconitate + H2O
+EQUATION    C00158 <=> C00417 + C00001
+RCLASS      RC00498  C00158_C00417
+ENZYME      4.2.1.3
+PATHWAY     rn00020  Citrate cycle (TCA cycle)
+            rn00630  Glyoxylate and dicarboxylate metabolism
+            rn00720  Other carbon fixation pathways
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01210  2-Oxocarboxylic acid metabolism
+MODULE      M00009  Citrate cycle (TCA cycle, Krebs cycle)
+            M00010  Citrate cycle, first carbon oxidation, oxaloacetate => 2-oxoglutarate
+            M00012  Glyoxylate cycle
+            M00173  Reductive citrate cycle (Arnon-Buchanan cycle)
+            M00740  Methylaspartate cycle
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.3
+                 R01325  Citrate <=> cis-Aconitate + H2O
+            Overall reaction [br08210.html]
+             Carbon fixation
+              R01325
+ORTHOLOGY   K01681  aconitate hydratase [EC:4.2.1.3]
+            K01682  aconitate hydratase 2 / 2-methylisocitrate dehydratase [EC:4.2.1.3 4.2.1.99]
+            K27802  aconitate hydratase A / 2-methylisocitrate dehydratase [EC:4.2.1.3 4.2.1.99]
+DBLINKS     RHEA: 10231
+///
+
+ENTRY       R01329                      Reaction
+NAME        epimelibiose galactohydrolase
+DEFINITION  Epimelibiose + H2O <=> D-Mannose + D-Galactose
+EQUATION    C05400 + C00001 <=> C00159 + C00124
+REMARK      Same as: R06142
+RCLASS      RC00059  C00159_C05400
+            RC00451  C00124_C05400
+ENZYME      3.2.1.22
+PATHWAY     rn00052  Galactose metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.22
+                 R01329  Epimelibiose + H2O <=> D-Mannose + D-Galactose
+ORTHOLOGY   K01189  alpha-galactosidase [EC:3.2.1.22]
+            K07406  alpha-galactosidase [EC:3.2.1.22]
+            K07407  alpha-galactosidase [EC:3.2.1.22]
+///
+
+ENTRY       R01332                      Reaction
+NAME        beta-D-mannan hydrolases
+DEFINITION  1,4-beta-D-Mannan + (n-1) H2O <=> n D-Mannose
+EQUATION    C02492 + (n-1) C00001 <=> n C00159
+COMMENT     multi-step reaction
+            endo-hydrolysis (ec 3.2.1.78, see R08612)
+            exo-hydrolysis (ec 3.2.1.25, see R08614)
+RCLASS      RC00467  C00159_C02492
+ENZYME      3.2.1.25        3.2.1.78
+PATHWAY     rn00051  Fructose and mannose metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.25
+                 R01332  1,4-beta-D-Mannan + (n-1) H2O <=> n D-Mannose
+                3.2.1.78
+                 R01332  1,4-beta-D-Mannan + (n-1) H2O <=> n D-Mannose
+ORTHOLOGY   K01218  mannan endo-1,4-beta-mannosidase [EC:3.2.1.78]
+            K19355  mannan endo-1,4-beta-mannosidase [EC:3.2.1.78]
+///
+
+ENTRY       R01334                      Reaction
+NAME        2-phosphoglycolate phosphohydrolase
+DEFINITION  2-Phosphoglycolate + H2O <=> Glycolate + Orthophosphate
+EQUATION    C00988 + C00001 <=> C00160 + C00009
+RCLASS      RC00017  C00160_C00988
+ENZYME      3.1.3.18
+PATHWAY     rn00630  Glyoxylate and dicarboxylate metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01200  Carbon metabolism
+MODULE      M00532  Photorespiration
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.3  Phosphoric-monoester hydrolases
+                3.1.3.18
+                 R01334  2-Phosphoglycolate + H2O <=> Glycolate + Orthophosphate
+ORTHOLOGY   K01091  phosphoglycolate phosphatase [EC:3.1.3.18]
+            K19269  phosphoglycolate phosphatase [EC:3.1.3.18 3.1.3.48]
+            K22223  phosphoglycolate phosphatase [EC:3.1.3.18]
+            K28203  phosphoglycolate phosphatase [EC:3.1.3.18]
+DBLINKS     RHEA: 14372
+///
+
+ENTRY       R01340                      Reaction
+NAME        D-amino-acid:oxygen oxidoreductase (deaminating)
+DEFINITION  D-Amino acid + H2O + Oxygen <=> 2-Oxo acid + Ammonia + Hydrogen peroxide
+EQUATION    C00405 + C00001 + C00007 <=> C00161 + C00014 + C00027
+COMMENT     general reaction
+RCLASS      RC00025  C00161_C00405
+            RC02755  C00007_C00027
+ENZYME      1.4.3.3
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.3  With oxygen as acceptor
+                1.4.3.3
+                 R01340  D-Amino acid + H2O + Oxygen <=> 2-Oxo acid + Ammonia + Hydrogen peroxide
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.4.3.3
+               R01340  D-Amino acid <=> 2-Oxo acid
+DBLINKS     RHEA: 21819
+///
+
+ENTRY       R01341                      Reaction
+NAME        (S)-2-hydroxy-acid:oxygen 2-oxidoreductase
+DEFINITION  (S)-2-Hydroxyacid + Oxygen <=> 2-Oxo acid + Hydrogen peroxide
+EQUATION    C15565 + C00007 <=> C00161 + C00027
+RCLASS      RC00501  C00161_C15565
+            RC02755  C00007_C00027
+ENZYME      1.1.3.15
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.3  With oxygen as acceptor
+                1.1.3.15
+                 R01341  (S)-2-Hydroxyacid + Oxygen <=> 2-Oxo acid + Hydrogen peroxide
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.3.15
+               R01341  2-Oxo acid
+DBLINKS     RHEA: 16792
+///
+
+ENTRY       R01342                      Reaction
+NAME        D-amino-acid:(acceptor) oxidoreductase (deaminating)
+DEFINITION  alpha-Amino acid + H2O + Acceptor <=> 2-Oxo acid + Ammonia + Reduced acceptor
+EQUATION    C05167 + C00001 + C00028 <=> C00161 + C00014 + C00030
+COMMENT     D-amino acid specific (see R07166)
+RCLASS      RC00025  C00161_C05167
+ENZYME      1.4.99.6
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.99  With unknown physiological acceptors
+                1.4.99.6
+                 R01342  alpha-Amino acid + H2O + Acceptor <=> 2-Oxo acid + Ammonia + Reduced acceptor
+///

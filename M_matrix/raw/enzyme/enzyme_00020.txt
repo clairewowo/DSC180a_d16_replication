@@ -1,0 +1,1468 @@
+ENTRY       EC 3.6.3.40       Obsolete  Enzyme
+NAME        Transferred to 7.5.2.4
+CLASS       Hydrolases;
+            Acting on acid anhydrides;
+            Acting on acid anhydrides to catalyse transmembrane movement of substances
+COMMENT     Transferred entry: teichoic-acid-transporting ATPase. Now EC 7.5.2.4, teichoic-acid-transporting ATPase
+HISTORY     EC 3.6.3.40 created 2000, deleted 2018
+///
+
+ENTRY       EC 3.6.3.41       Obsolete  Enzyme
+NAME        Transferred to 7.6.2.5
+CLASS       Hydrolases;
+            Acting on acid anhydrides;
+            Acting on acid anhydrides to catalyse transmembrane movement of substances
+COMMENT     Transferred entry: heme-transporting ATPase. Now EC 7.6.2.5, heme-transporting ATPase
+HISTORY     EC 3.6.3.41 created 2000, deleted 2018
+///
+
+ENTRY       EC 3.6.3.6        Obsolete  Enzyme
+NAME        Transferred to 7.1.2.1
+CLASS       Hydrolases;
+            Acting on acid anhydrides;
+            Acting on acid anhydrides to catalyse transmembrane movement of substances
+COMMENT     Transferred entry: H+-exporting ATPase. Now EC 7.1.2.1, P-type H+-exporting transporter
+HISTORY     EC 3.6.3.6 created 1984 as EC 3.6.1.35, transferred 2000 to EC 3.6.3.6, deleted 2018
+///
+
+ENTRY       EC 3.6.3.8        Obsolete  Enzyme
+NAME        Transferred to 7.2.2.10
+CLASS       Hydrolases;
+            Acting on acid anhydrides;
+            Acting on acid anhydrides to catalyse transmembrane movement of substances
+COMMENT     Transferred entry: Ca2+-transporting ATPase. Now EC 7.2.2.10, Ca2+-transporting ATPase
+HISTORY     EC 3.6.3.8 created 1984 as EC 3.6.1.38, transferred 2000 to EC 3.6.3.8, modified 2001, modified 2011, deleted 2018
+///
+
+ENTRY       EC 3.6.3.9        Obsolete  Enzyme
+NAME        Transferred to 7.2.2.13
+CLASS       Hydrolases;
+            Acting on acid anhydrides;
+            Acting on acid anhydrides to catalyse transmembrane movement of substances
+COMMENT     Transferred entry: Na+/K+-exchanging ATPase. Now EC 7.2.2.13, Na+/K+-exchanging ATPase
+HISTORY     EC 3.6.3.9 created 1984 as EC 3.6.1.37, transferred 2000 to EC 3.6.3.9, modified 2001, deleted 2018
+///
+
+ENTRY       EC 3.6.4.13       Obsolete  Enzyme
+NAME        Transferred to 5.6.2.5 and 5.6.2.6 and 5.6.2.7
+CLASS       Hydrolases;
+            Acting on acid anhydrides;
+            Acting on acid anhydrides to facilitate cellular and subcellular movement
+COMMENT     Transferred entry: RNA helicase. Now covered by EC 5.6.2.5, RNA 5'-3' helicase, EC 5.6.2.6, RNA 3'-5' helicase and EC 5.6.2.7, DEAD-box RNA helicase
+HISTORY     EC 3.6.4.13 created 2009, deleted 2024
+///
+
+ENTRY       EC 3.6.4.4        Obsolete  Enzyme
+NAME        Transferred to 5.6.1.3
+CLASS       Hydrolases;
+            Acting on acid anhydrides;
+            Acting on acid anhydrides to facilitate cellular and subcellular movement
+COMMENT     Transferred entry: plus-end-directed kinesin ATPase. Now EC 5.6.1.3, plus-end-directed kinesin ATPase
+HISTORY     EC 3.6.4.4 created 2000, deleted 2018
+///
+
+ENTRY       EC 3.6.4.6                  Enzyme
+NAME        vesicle-fusing ATPase
+CLASS       Hydrolases;
+            Acting on acid anhydrides;
+            Acting on acid anhydrides to facilitate cellular and subcellular movement
+SYSNAME     ATP phosphohydrolase (vesicle-fusing)
+REACTION    ATP + H2O = ADP + phosphate
+SUBSTRATE   ATP [CPD:C00002];
+            H2O [CPD:C00001]
+PRODUCT     ADP [CPD:C00008];
+            phosphate [CPD:C00009]
+COMMENT     A large family of ATP-hydrolysing enzymes involved in the heterotypic fusion of membrane vesicles with target membranes and the homotypic fusion of various membrane compartments. They belong to the AAA-type (_A_TPase _a_ssociated with a variety of cell _a_ctivities) ATPase superfamily. They include peroxin, which apparently is involved in Zellweger's syndrome.
+HISTORY     EC 3.6.4.6 created 2000
+REFERENCE   1  [PMID:7646486]
+  AUTHORS   Confalonieri F, Duguet M.
+  TITLE     A 200-amino acid ATPase module in search of a basic function.
+  JOURNAL   Bioessays 17:639-50 (1995)
+            DOI:10.1002/bies.950170710
+REFERENCE   2  [PMID:9817926]
+  AUTHORS   Imamura A, Tamura S, Shimozawa N, Suzuki Y, Zhang Z, Tsukamoto T, Orii T, Kondo N, Osumi T, Fujiki Y.
+  TITLE     Temperature-sensitive mutation in PEX1 moderates the phenotypes of peroxisome deficiency disorders.
+  JOURNAL   Hum Mol Genet 7:2089-94 (1998)
+            DOI:10.1093/hmg/7.13.2089
+REFERENCE   3  [PMID:9606181]
+  AUTHORS   Babst M, Wendland B, Estepa EJ, Emr SD.
+  TITLE     The Vps4p AAA ATPase regulates membrane association of a Vps protein complex required for normal endosome function.
+  JOURNAL   EMBO J 17:2982-93 (1998)
+            DOI:10.1093/emboj/17.11.2982
+ORTHOLOGY   K06027  vesicle-fusing ATPase
+GENES       HSA: 4905(NSF)
+            PTR: 107968982(NSF)
+            PPS: 100991652(NSF)
+            GGO: 101135519(NSF)
+            PON: 100174078(NSF)
+            PPYG: 129017908(NSF)
+            NLE: 100597907(NSF)
+            HMH: 116474994(NSF)
+            SSYN: 129470532(NSF)
+            MCC: 715297(NSF)
+            MCF: 101866905(NSF)
+            MTHB: 126938921
+            MNI: 105468280(NSF)
+            CSAB: 103243257(NSF)
+            CATY: 105585715(NSF)
+            PANU: 101002086(NSF)
+            TGE: 112610004(NSF)
+            MLEU: 105555139(NSF)
+            RRO: 104682398(NSF)
+            RBB: 108529363(NSF)
+            TFN: 117067469(NSF)
+            PTEH: 111528376
+            CANG: 105520279(NSF)
+            CJC: 100399301(NSF)
+            SBQ: 101047038(NSF)
+            CIMI: 108296723(NSF)
+            ANAN: 105711195(NSF)
+            CSYR: 103263925(NSF)
+            MMUR: 105863665(NSF)
+            LCAT: 123620562(NSF)
+            ERUF: 138391679
+            PCOQ: 105819068(NSF)
+            OGA: 100953749(NSF)
+            MMU: 18195(Nsf)
+            MCAL: 110304882(Nsf)
+            MPAH: 110331334(Nsf)
+            RNO: 60355(Nsf)
+            MCOC: 116079012(Nsf)
+            ANU: 117710522(Nsf)
+            ASYL: 127693476(Nsf)
+            MMIU: 308425822(NSF)
+            MUN: 110545640(Nsf)
+            CGE: 100770898(Nsf)
+            MAUA: 101830954(Nsf)
+            PROB: 127217621(Nsf)
+            PLEU: 114702272(Nsf)
+            PMAV: 102914267(Nsf)
+            MORG: 121436194(Nsf)
+            MFOT: 126487544
+            AAMP: 119812776(Nsf)
+            CNL: 130877292(Nsf)
+            NGI: 103724771(Nsf)
+            HGL: 101723819(Nsf)
+            CPOC: 100734887(Nsf)
+            CCAN: 109684808(Nsf)
+            DORD: 105998549(Nsf)
+            DSP: 122103183(Nsf)
+            DMER: 138830848(Nsf)
+            PLOP: 125366516(Nsf)
+            NCAR: 124979856
+            SVUL: 306658215(NSF)
+            MMMA: 107160528(Nsf)
+            ITI: 101960679(Nsf)
+            SCIL: 308636202(NSF)
+            MAVE: 308274705(NSF)
+            OCU: 100353806
+            OPI: 101520052(NSF)
+            OCZ: 121162333(NSF)
+            TUP: 102488598(NSF)
+            GVR: 103597572(NSF)
+            CFA: 490921(NSF)
+            CLUD: 112652961(NSF)
+            VVP: 112920684(NSF)
+            VLG: 121473599(NSF)
+            NPO: 129508279(NSF)
+            AML: 100472215(NSF)
+            UMR: 103665609(NSF)
+            UAH: 113265315(NSF)
+            UAR: 123803251(NSF)
+            ELK: 111158089
+            LLV: 125087251
+            MPUF: 101683543(NSF)
+            MNP: 132003359(NSF)
+            MLK: 131815747(NSF)
+            NVS: 122906108(NSF)
+            MMAQ: 308357353(NSF)
+            ORO: 101374156(NSF)
+            EJU: 114196708(NSF)
+            ZCA: 113939305(NSF)
+            MLX: 118027175(NSF)
+            MANO: 123853903(NSF)
+            NSU: 110570452(NSF)
+            FCA: 101088797(NSF)
+            PYU: 121020158(NSF)
+            PCOO: 112862199(NSF)
+            PBG: 122485727(NSF)
+            PVIV: 125151831(NSF)
+            LRUF: 124513564
+            LGF: 123603888(NSF)
+            AJU: 106988844
+            PTG: 102966575(NSF)
+            PPAD: 109259744(NSF)
+            PUC: 125927331
+            PLEZ: 122206003(NSF)
+            HHV: 120244259(NSF)
+            CCRU: 144245047(NSF)
+            BTA: 504457(NSF)
+            BOM: 102280725(NSF)
+            BIU: 109574088(NSF)
+            BJV: 133232591(NSF)
+            BBUB: 102416575(NSF)
+            BKE: 129648874(NSF)
+            BBIS: 104982953(NSF)
+            CHX: 102190729(NSF)
+            OAS: 101120344(NSF)
+            OCAN: 138415286(NSF)
+            BTAX: 128064597(NSF)
+            CSUM: 138082937(NSF)
+            ODA: 120866986(NSF)
+            CCAD: 122440117(NSF)
+            MREE: 136149801(NSF)
+            OVR: 110124749(NSF)
+            MBEZ: 129544518(NSF)
+            SSC: 100624659(NSF)
+            CFR: 102514292(NSF)
+            CBAI: 105071485(NSF)
+            CDK: 105090436(NSF)
+            VPC: 102526232(NSF)
+            BACU: 103014548(NSF)
+            BMUS: 118886731(NSF)
+            LVE: 103082075(NSF)
+            OOR: 101279405(NSF)
+            LALB: 132511676(NSF)
+            GMF: 115849118(NSF)
+            DDP: 132414783(NSF)
+            SCOO: 307178163(NSF)
+            PCRS: 137212486(NSF)
+            DLE: 111182577(NSF)
+            PCAD: 102993946(NSF)
+            PSIU: 116745031(NSF)
+            PPHC: 136138933(NSF)
+            NASI: 112410318(NSF)
+            HAMP: 307068390(NSF)
+            ECB: 100063690(NSF)
+            EPZ: 103552910(NSF)
+            EAI: 106836491(NSF)
+            MYB: 102241084(NSF) 102249817
+            MYD: 102755866(NSF)
+            MMYO: 118671629(NSF)
+            MLF: 102429008(NSF)
+            MDT: 132216264 132218533(NSF) 132218538
+            MYUM: 138994909(NSF)
+            PKL: 118726651(NSF)
+            EFUS: 103293256(NSF)
+            POTS: 308253438(NSF)
+            MNA: 107530228(NSF)
+            DRO: 112316511(NSF)
+            SHON: 119003405(NSF)
+            AJM: 119062605(NSF)
+            PDIC: 114502643(NSF)
+            PHAS: 123817426(NSF)
+            MMF: 118633870(NSF)
+            PPAM: 129071576(NSF)
+            HAI: 109380316(NSF)
+            RFQ: 117013401(NSF)
+            RHII: 308488144(NSF)
+            PALE: 102887160(NSF)
+            PGIG: 120589262(NSF)
+            PVP: 105303452(NSF)
+            RAY: 107508174(NSF)
+            MJV: 108388960(NSF)
+            TOD: 119232841(NSF)
+            SARA: 101538478(NSF)
+            SFUM: 130035578(NSF)
+            SETR: 126016984(NSF)
+            LAV: 100659266(NSF)
+            TMU: 101341642
+            ETF: 101648369(NSF)
+            DNM: 101416453(NSF)
+            MDO: 100024726(NSF)
+            GAS: 123247159(NSF)
+            SHR: 100919423(NSF)
+            AFZ: 127560379
+            PCW: 110215749(NSF)
+            TVP: 118836590 118846979(NSF)
+            PBRV: 138152432
+            MLAO: 141513997(NSF)
+            OAA: 100082648(NSF)
+            TACU: 119942622(NSF)
+            GGA: 419972(NSF)
+            PCOC: 116233874(NSF)
+            MGP: 100550059(NSF)
+            CJO: 107325012(NSF)
+            TPAI: 128088742(NSF)
+            LMUT: 125684756(NSF)
+            NMEL: 110388428(NSF)
+            APLA: 101802966(NSF)
+            AACU: 137844404(NSF)
+            OJA: 118178838(NSF)
+            BCLA: 308453042(NSF)
+            ACYG: 106049233(NSF)
+            ABRC: 308181633(NSF)
+            CATA: 118258204(NSF)
+            AFUL: 116498364(NSF)
+            TGU: 100228489(NSF)
+            LSR: 110475619(NSF)
+            VMC: 128819889(NSF)
+            VCHA: 128800187(NSF)
+            AIB: 137486732(NSF)
+            SCAN: 103821644(NSF)
+            PMOA: 120498307(NSF)
+            OTC: 121332975(NSF)
+            PRUF: 121350562(NSF)
+            ATRC: 139601564(NSF)
+            MATE: 118696544(NSF)
+            MAEN: 136567189(NSF)
+            GFR: 102038083(NSF)
+            FAB: 101816144(NSF)
+            OMA: 130264282(NSF)
+            PHI: 102111556(NSF)
+            PMAJ: 107215181(NSF)
+            CCAE: 111940042(NSF)
+            CCW: 104698517(NSF)
+            CBRC: 103622671(NSF)
+            ACOE: 138099271(NSF)
+            ETL: 114067379(NSF)
+            ZAB: 102074441(NSF)
+            ZLE: 135458610(NSF)
+            ACHL: 103802730(NSF)
+            SVG: 106858265(NSF)
+            MMEA: 130585666(NSF)
+            LCAI: 146426434(NSF)
+            HRT: 120763671(NSF)
+            SATI: 136372357(NSF)
+            CFAI: 136301840(NSF)
+            CCIC: 134053147(NSF)
+            NNT: 104411061(NSF)
+            SHAB: 115617804(NSF)
+            POCC: 134170455(NSF)
+            PECH: 308229538(NSF)
+            FPG: 101921214(NSF)
+            FCH: 102049327(NSF)
+            FRS: 119158783(NSF)
+            ACUN: 113489208(NSF)
+            ANOC: 141970187(NSF)
+            SURA: 141953233(NSF)
+            TALA: 104360741(NSF)
+            ACHC: 115344604(NSF)
+            HALD: 104324521(NSF)
+            HLE: 104827945(NSF)
+            AGEN: 126038439
+            HHAR: 128140747(NSF)
+            BBUT: 142034601(NSF)
+            GCL: 127026508
+            CSTI: 104563553(NSF)
+            LDI: 104349762(NSF)
+            MNB: 103778505(NSF)
+            DPUB: 104308067(NSF)
+            PPUS: 135191897(NSF)
+            IIN: 128978542(NSF)
+            EGZ: 104126010(NSF)
+            NNI: 104017397(NSF)
+            PLEC: 309599802(NSF)
+            PCRI: 104033909(NSF)
+            PCAO: 104049281(NSF)
+            PARX: 142067687(NSF)
+            PADL: 103920627(NSF)
+            AFOR: 103906034(NSF)
+            FGA: 104069191(NSF)
+            CBOR: 142091808(NSF)
+            GSTE: 104250559(NSF)
+            CBOY: 140662458(NSF)
+            MAME: 142419684(NSF)
+            CLV: 102086980(NSF)
+            CNIC: 135997960(NSF)
+            NMAY: 308050083(NSF)
+            MUI: 104539304(NSF)
+            PLET: 104622904(NSF)
+            EHS: 104514544(NSF)
+            CMAC: 104487243(NSF)
+            CUCA: 104064878(NSF)
+            PCUR: 138731289(NSF)
+            TEO: 104380575
+            BREG: 104634870(NSF)
+            GAME: 129195544(NSF)
+            OHA: 104332232(NSF)
+            CEUR: 306729146(NSF)
+            CPEA: 104398729(NSF)
+            HEK: 139788523(NSF)
+            CVF: 104292977(NSF)
+            RTD: 128919305(NSF)
+            CRID: 134524783(NSF)
+            LMIC: 141732842(NSF)
+            NARQ: 141474892(NSF)
+            AAM: 106496693(NSF)
+            AROW: 112971107(NSF)
+            NPD: 112951069(NSF)
+            TGT: 104580738(NSF)
+            DNE: 112987820(NSF)
+            SCAM: 104150846(NSF)
+            ASN: 102372124(NSF)
+            AMJ: 102567906(NSF)
+            CPOO: 109322951(NSF)
+            GGN: 109302041(NSF)
+            PSS: 102444813(NSF)
+            CIZ: 142002558(NSF)
+            CMY: 102941212(NSF)
+            CCAY: 125626609(NSF)
+            LKP: 140903906(NSF)
+            NDS: 141978674(NSF)
+            DCC: 119849117(NSF)
+            CPIC: 101952206(NSF)
+            TST: 117869165(NSF)
+            EOB: 135894385(NSF)
+            CABI: 116840154(NSF)
+            MRV: 120385183(NSF)
+            EMQ: 137158452(NSF)
+            ACS: 100555215(nsf)
+            ASAO: 132778323(NSF)
+            PVT: 110081373(NSF)
+            SUND: 121934478(NSF)
+            PBI: 103061169(NSF)
+            PMUR: 107303033(NSF)
+            CTIG: 120302779(NSF)
+            TSR: 106552227(NSF)
+            PGUT: 117664730(NSF)
+            APRI: 131197425(NSF)
+            PTEX: 113447815(NSF)
+            NSS: 113422081(NSF)
+            VKO: 123031744(NSF)
+            PMUA: 114581549(NSF)
+            PRAF: 128400947(NSF)
+            ZVI: 118094495(NSF)
+            HCG: 128331981(NSF)
+            GJA: 107125526(NSF)
+            STOW: 125443996(NSF)
+            EMC: 129339002(NSF)
+            XLA: 100049722(nsf.L) 779070(nsf.S)
+            XTR: 780249(nsf)
+            NPR: 108797417(NSF)
+            RTEM: 120919293(NSF)
+            ACAT: 141114143(NSF)
+            PADS: 140333140(NSF)
+            BBUF: 121004068(NSF)
+            BGAR: 122940142(NSF)
+            DTC: 141096010(NSF)
+            HSQ: 130296319(NSF)
+            PCOB: 135055417(NSF)
+            PWL: 138299588(NSF)
+            MUO: 115481562(NSF)
+            GSH: 117347340(NSF)
+            DRE: 368483(nsfa) 554200(nsfb)
+            DAES: 130221365(nsfa) 130238446(nsfb)
+            SRX: 107709994 107723637 107733448 107753041
+            SANH: 107657277 107665886 107688085 107689618
+            SGH: 107584403 107590408 107601245
+            CCAR: 109059813 109099175 122137200 122147000
+            CAUA: 113044966 113056085 113079639 113100003
+            CGIB: 127950846 127952914 127969296 128025223
+            PTET: 122329430(nsfa) 122355246(nsfb)
+            LROH: 127174279(nsfb)
+            GRF: 141297678(nsfb) 141334501(nsfa)
+            OMC: 131533987(nsfa) 131551281(nsfb)
+            PPRM: 120471520(nsfb) 120490062(nsfa)
+            RKG: 130075858(nsfa) 130088646(nsfb)
+            SCEP: 307147270(nsfb) 307166919(nsfa)
+            PPHX: 306989747(nsfb) 307001873(nsfa)
+            MAMB: 125255327(nsfb) 125271137(nsfa)
+            CIDE: 127509128 127523739
+            CERY: 137007684(nsfb) 137012324(nsfa)
+            MASI: 127423110 127427489 127450926 127451565
+            TROS: 130561951(nsfa) 130569480(nsfb)
+            TDW: 130426976(nsfa) 130439218(nsfb)
+            MANU: 129421080(nsfb) 129434442(nsfa)
+            PDAB: 135720327(nsfb) 135737746(nsfa)
+            IPU: 108260232 108273757(nsfb)
+            IFU: 128616647(nsfb) 128622603
+            PHYP: 113527349 113528553(nsf)
+            SMEO: 124388609(nsfb) 124396792(nsfa)
+            TFD: 113655033(nsfb) 113659251(nsfa)
+            TVC: 132861420(nsfa) 132862439(nsfb)
+            CGAR: 128540858 128541121 128545034(nsfa)
+            NGRA: 132868416(nsfa) 132898622(nsfb)
+            TRN: 134321228(nsfb) 134335891(nsfa)
+            AMEX: 103030471(nsfb) 103037152(nsfa)
+            CMAO: 118809237(nsfb) 118821119(nsfa)
+            EEE: 113584168 113588777
+            CHAR: 105888798 105908951
+            SPIL: 134070489 134076482(nsfa)
+            ASAD: 121699678 121706058(nsfa)
+            TRU: 101068366 101069418
+            TFS: 130515207 130536284
+            TNG: GSTEN00011477G001 GSTEN00021065G001
+            NCC: 104961605(nsf)
+            TBEN: 117473722 117479713
+            CGOB: 115012653 115024801
+            PGEO: 117464829
+            GACU: 117547070
+            EMAC: 134870805 134878062
+            ELY: 117247724 117268831
+            EFO: 125879283 125881329
+            PLEP: 121956683 121958906
+            SLUC: 116052933 116061230
+            SVIT: 144530200 144536125
+            ECRA: 117937104 117957698(nsfa)
+            ESP: 116670824 116683397(nsf)
+            PFLV: 114548567 114570067
+            PFLT: 120551313 120574710
+            GAT: 120819380 120827465
+            PPUG: 119213121 119220358
+            AFB: 129091093 129098487(nsfa)
+            CLUM: 117734779 117748940
+            PSWI: 130190474 130203608
+            CANA: 137786612 137789573
+            TBU: 306732999(LOC306732999) 306749944(nsfa)
+            CVE: 137891949 137892110(nsfa)
+            AMIR: 142945256 142952105
+            MSAM: 119882401 119915953
+            SCHU: 122867595 122868409
+            EARM: 139300315(nsfa) 139303087
+            CUD: 121503430 121528091
+            SPUL: 138593939 138602758(nsfa)
+            LMIX: 132953948 132954994
+            HTC: 141784870 141809927
+            ALAT: 119010070 119013384
+            ASTR: 137588202 137609590
+            PKLU: 139216752(nsfa) 139219455 139225398
+            LCO: 104925164 104926831
+            AMMM: 307263227(nsfa) 307266874(LOC307266874)
+            MZE: 101470525 101477540(nsfa)
+            ONL: 100697603 100706831
+            OAU: 116319535 116335620
+            OLA: 101155094 101174468
+            OML: 112139337 112144862 112154076
+            CSAI: 133418802 133421969
+            XMA: 102217733 102222911(nsf)
+            XCO: 114148296(nsf) 114152039
+            XHE: 116727129 116735594(nsf)
+            PRET: 103468292 103481708
+            PFOR: 103149223(nsf) 103151978
+            PLAI: 106945113 106956271(nsf)
+            PMEI: 106913104 106931820(nsf)
+            GAF: 122821348 122822872
+            PPRL: 129363361 129367980
+            CVG: 107093238 107101841(nsf)
+            CTUL: 119791088 119797428(nsfa)
+            GMU: 124862244 124865053 124875284
+            NFU: 107376205(nsf) 107387615
+            KMR: 108245926 108247085
+            ALIM: 106521948 106525242(nsf)
+            NWH: 119421464(nsfa) 119423829
+            LTU: 140272808(nsfa) 140278153
+            TBT: 306765488(nsfa) 306771771(LOC306771771)
+            MCEP: 124997409 125022651
+            AOCE: 111566414(nsfa) 111567365
+            EJA: 138204697 138215230(nsfa)
+            BFRE: 138624405 138627503(nsfa)
+            LCF: 108892046 108898576
+            CSEM: 103381862 103393665
+            POV: 109641366
+            SSEN: 122759177 122785051
+            SSOE: 131448827 131475907
+            HHIP: 117753059 117766168
+            HSP: 118100840 118123596
+            PPLT: 128427070
+            SMAU: 118287300 118288420
+            SDU: 111220290 111223780
+            SLAL: 111655429 111662501
+            XGL: 120786476 120794586
+            HCQ: 109524779 109530164
+            SSCV: 125983034 125990987
+            SBIA: 133495769 133515032
+            PEE: 133414853 133417777
+            PTAO: 133465834 133469111
+            BPEC: 110154189 110171223(nsf)
+            ENY: 140358601(nsfa) 140369479
+            MALB: 109962797(nsf) 109972314
+            BSPL: 114846498 114860631(nsfa)
+            SJO: 128378782(nsfa)
+            SSCO: 134000100(nsfa)
+            TTY: 137168080 137171610
+            GMH: 115534396(nsf) 115538936
+            ZFA: 307236554(nsfa) 307245436(LOC307245436)
+            SASA: 100194814(nsf) 106579324 106583880 106589298
+            STRU: 115158457 115170863 115192093 115201052
+            OTW: 112223562 112224157 112252241 112258431
+            OMY: 110491491 110499115 110521932 110537965
+            OGO: 124000733 124037918 124039882 124048251
+            ONE: 115106461 115110065 115143887 115145210
+            OKI: 109865404 109870120 109893154 109898251
+            OKE: 118357644 118358972 118367095 118384329
+            OMM: 135505031 135523993 135555912 135556065
+            OCLA: 139368057 139376414 139406900 139421013
+            SALP: 111967675 111981726
+            SNH: 120029523 120043958 120046192 120052157
+            SFON: 129823825 129829225 129843332 129855732
+            CCLU: 121547285 121547409 121550436 121569763
+            ELS: 105007401 105028430
+            OEP: 134008826(nsfa) 134031020
+            SFM: 108918791 108937311
+            PKI: 111845149 111859762
+            AANG: 118217258 118220129
+            AROT: 135243306 135247651
+            CCOG: 133115305 133121798
+            LOC: 102690759(nsf)
+            PSPA: 121301844
+            ARUT: 117433404
+            PSEX: 120518209
+            LCM: 102355580(NSF)
+            CMK: 103187748
+            RTP: 109934347
+            CPLA: 122540015
+            CPUN: 140465908
+            HOC: 132830782
+            SCAU: 119953848(nsfa)
+            STOZ: 140398375
+            CAMB: 145359175(nsfa)
+            CMAM: 144668058(nsfa)
+            LERI: 129710026
+            RBRA: 145383046(nsfa)
+            HAKA: 140741048
+            PMRN: 116943761(NSF)
+            LRJ: 133357234(NSF)
+            MGLT: 137412191(NSF)
+            BFO: 118405552
+            BBEL: 109465253
+            CIN: 100180685
+            AMEN: 145914725(LOC145914725)
+            SCLV: 120328127 120332581
+            CLEP: 143469417
+            SPU: 373397(NSF)
+            LPIC: 129259085
+            LVG: 121426032
+            AJJ: 139964606
+            APLC: 110983764
+            ARUN: 117291391
+            AAMU: 139939476
+            AFIL: 140152741
+            AJC: 117100719
+            SKO: 100378822
+            PFLL: 139143611
+            DME: Dmel_CG1618(comt) Dmel_CG31495(CG31495) Dmel_CG33101(Nsf2)
+            DER: 6551073 6553372
+            DSE: 6606472 6618650
+            DSI: Dsimw501_GD17110(Dsim_GD17110) Dsimw501_GD20472(Dsim_GD20472) Dsimw501_GD20473(Dsim_GD20473)
+            DYA: Dyak_GE17054 Dyak_GE24412 Dyak_GE24413
+            DAN: 6499194 6504094
+            DSR: 110176629 110176631 110180379
+            DPO: 4801877 6901871
+            DPE: 6587883 6600127
+            DMN: 108154583 108156738
+            DWI: 6650284 6652921
+            DGR: 6565635 6569728
+            DMO: Dmoj_GI21685 Dmoj_GI24416
+            DAZ: 108609012 108619439
+            DNV: 108657392 108658923
+            DHE: 111594580 111598183
+            DVI: 6634750(comt) 6634946
+            CCAT: 101461151
+            BOD: 106620420(comt)
+            BDR: 105226961
+            RZE: 108370534(comt)
+            AOQ: 129238711
+            ALUD: 128857204
+            TDA: 119670730
+            MDE: 101899739
+            SCAC: 106096063
+            LCQ: 111681484
+            LSQ: 119609277
+            CVJ: 135959004(comt)
+            GFS: 119637569
+            ECOE: 129944080
+            CLON: 129618705
+            HIS: 119656887
+            AGA: 1268587
+            ACOZ: 120952637
+            AARA: 120901073
+            AMER: 121588102
+            ASTE: 118517713
+            AMAP: 126557192
+            AFUN: 125767761
+            AMOU: 128310360
+            AMRS: 128710145
+            ANIL: 128730677
+            AALI: 118465454
+            ADAR: 125954550
+            ACOS: 131261272
+            AAG: 5571511
+            AALB: 109431384
+            ASUA: 134202276 134205476
+            CQU: CpipJ_CPIJ003150
+            CPII: 120418081 120419864
+            CBRI: 134834003
+            CNS: 116346490
+            BCOO: 119067235
+            LLL: 129790174
+            PPAP: 129807442
+            CFEL: 113375826 113376029
+            BMOR: 692733
+            BMAN: 114250128(LOC114250128)
+            MSEX: 115452408
+            DPL: KGM_203261
+            BANY: 112058152
+            MJU: 123867021
+            NIQ: 126768634
+            VCD: 124530272(LOC124530272)
+            MCIX: 123654598
+            PMAC: 106716533
+            PPOT: 106101560
+            PXU: 106125349
+            BPHI: 137931021
+            PRAP: 110998211
+            PBX: 123708115
+            PNAP: 125051428
+            ZCE: 119831122
+            CCRC: 123692213
+            LSIN: 126968262
+            AAGE: 121731430
+            ECLR: 140750810
+            HAW: 110374809
+            HZE: 124630226
+            TNL: 113502528 113502529
+            SLIU: 111349214(LOC111349214)
+            OFU: 114352039
+            ONU: 135071195
+            ATRA: 106133649
+            GMW: 113509199
+            PXY: 105391201(LOC105391201)
+            PGW: 126367024
+            LGLY: 125226066
+            CSTB: 134743152
+            CFUM: 141433490
+            TCA: 660439
+            TMOL: 138126701
+            DPA: 109535171
+            ESIM: 136409802
+            EFOR: 136343271
+            ITY: 145727972
+            SOY: 115886501
+            RFG: 143199963
+            AGRG: 126746274
+            ATD: 109607524
+            CSET: 123313610
+            HAXR: 123680246
+            AGB: 108917695
+            LDC: 111501965
+            DVV: 114327237
+            NVL: 108559154
+            DCOR: 135803914
+            APLN: 108741171
+            PPYR: 116175425
+            OTU: 111418465
+            CCRN: 123300935
+            AME: 725680
+            ACER: 108001257
+            ALAB: 122719566
+            ADR: 102674880
+            AFLR: 100864953(LOC100864953)
+            BIM: 100743418 100744922
+            BBIF: 117210120 117217052
+            BVK: 117241698 117242489
+            BVAN: 117154517 117156986
+            BHUN: 126871428 126874649
+            BTER: 100647002 100648372
+            BAFF: 126921239 126925441
+            BFER: 139995324(LOC139995324) 139995393(LOC139995393)
+            BPYO: 122573673 122576158
+            BPAS: 132913012 132914977
+            FVI: 122527397
+            CCAL: 108629006
+            OBB: 114874782
+            OLG: 117607513
+            MGEN: 117223934
+            APUR: 144476708
+            NMEA: 116430928
+            CGIG: 122395513
+            SOC: 105204561
+            MPHA: 105836005
+            AEC: 105154464
+            ACEP: 105621067
+            ACOC: 108688424
+            MZT: 108722083
+            CCOA: 108771414 108771828
+            TCZ: 108770908
+            TSEP: 108749857
+            PBAR: 105430758
+            VEM: 105557591
+            COBS: 139108851
+            TLN: 139815707
+            TNY: 139776838
+            HST: 105188960
+            DQU: 106741850
+            CFO: 105257970
+            FEX: 115235785
+            PMEC: 138936239
+            LHU: 105674580
+            PGC: 109853969
+            OBO: 105275382
+            PCF: 106791958
+            PFUC: 122521319
+            VPS: 122627022
+            VCRB: 124433055
+            VVE: 124946685
+            NVI: 100119103(Nsf)
+            CSOL: 105365005
+            TPRE: 106654967
+            LHT: 122499247 122510767
+            LBD: 127282633 127288639
+            MDL: 103577888
+            CGLO: 123273546
+            CTYP: 141525848 141526258
+            FAS: 105263199
+            DAM: 107039949
+            AGIF: 122858795
+            CINS: 118074266
+            VCAN: 122405594 122405595
+            CCIN: 107270675 107274413
+            DSM: 124409143
+            NPT: 124216313
+            NFB: 124179713
+            NLO: 107221781
+            NVG: 124302275
+            AROA: 105686014
+            API: 100169274
+            DNX: 107168753
+            AGS: 114123284
+            RMD: 113560288
+            ACOO: 126838526
+            DVT: 126900810
+            BTAB: 109035021
+            DCI: 103508425
+            CLEC: 106667423
+            HHAL: 106680674
+            NLU: 111056379
+            LDA: 142333503
+            HVI: 124359993
+            MQU: 128993776 128993895
+            PHU: Phum_PHUM047300 Phum_PHUM047310
+            FOC: 113210166
+            TPAL: 117645555
+            ZNE: 110832521 110838887
+            CSEC: 111868442 111874348
+            PAME: 138694553(comt)
+            SGRE: 126298003 126318636
+            BROR: 134528425
+            IEL: 124172219(LOC124172219)
+            HAMR: 139690867
+            FCD: 110860717
+            DPX: DAPPUDRAFT_118650 DAPPUDRAFT_240520 DAPPUDRAFT_240595 DAPPUDRAFT_240599 DAPPUDRAFT_48480 DAPPUDRAFT_60285
+            DMK: 116928288
+            DPZ: 124310982 124314719 124314729 124318558
+            DCAR: 130699612
+            AFRA: 136034996 136038496
+            EAF: 111697036 111700637
+            LSM: 121125888
+            TCF: 131888342
+            PVM: 113821213
+            PJA: 122247901(LOC122247901)
+            PCHN: 125038900
+            PMOO: 119599067 119599450
+            HAME: 121868299 121868309
+            PCLA: 123764259 123764292
+            CQD: 128688066 138852266
+            PTRU: 123499538 123499751
+            SPRM: 135103687 135103688
+            ESN: 126990896 127004515 127004516
+            MNZ: 135196887
+            MRJ: 136841850
+            PORN: 139761999
+            CBRM: 145400101 145400102
+            OOT: 143035081
+            HAZT: 108666708
+            ISC: 8031676
+            DSV: 119463250
+            DALB: 139054284
+            RSAN: 119378905
+            RMP: 119176107
+            HLG: 144155736
+            OTI: 135377610
+            VDE: 111251424
+            VJA: 111269186
+            GOE: 100899365
+            TUT: 107371705
+            BOBO: 141856364
+            DPTE: 113791499 113796740
+            DFR: 124496747
+            CSCU: 111634503
+            CVS: 136969315
+            PTEP: 107438353
+            ABRU: 129984373 129985205
+            UDV: 129226545
+            SDM: 118189079(LOC118189079)
+            LPOL: 106467486
+            PMEO: 129591854
+            CEL: CELE_H15N14.2(nsf-1)
+            CBR: CBG_19441(Cbr-nsf-1)
+            CRQ: GCK72_000014
+            NAI: NECAME_12151
+            BMY: BM_BM13759(Bma-nsf-1)
+            LOA: LOAG_18613
+            TSP: Tsp_11763
+            HRO: HELRODRAFT_189514
+            LGI: LOTGIDRAFT_207527
+            PVUL: 126832126
+            PCAN: 112567771
+            LSAX: 138959571
+            BARL: 143292613
+            BGT: 106057270
+            HRF: 124149543
+            HRJ: 124273660
+            HASI: 137297767
+            HCRA: 139463742
+            CRG: 109619426
+            CANU: 128192127
+            CVN: 111126815
+            OED: 130051756
+            MYI: 110442889
+            PMAX: 117317303
+            AIRR: 138309991
+            YBA: 132544740
+            MCAF: 127718110
+            MMER: 123537947
+            RPHI: 132722560
+            MAEA: 128240692
+            OBI: 106877959
+            OSN: 115221374
+            LJP: 135464655
+            LAK: 106179612(LOC106179612)
+            SMM: Smp_057320
+            SHX: MS3_00009545(NSF2_1)
+            OVI: T265_02769
+            LLON: 135499539
+            WSB: 137388712 137388809
+            NVE: 5507652
+            EPA: 110239477
+            ATEN: 116292580 116306047
+            ADF: 107343147
+            AMIL: 114957026
+            AMUA: 136896289
+            MCAZ: 138056350
+            MFOO: 138010577 138011247
+            PDAM: 113682967
+            SPIS: 111324881
+            OPG: 144628412(LOC144628412)
+            DGT: 114521797
+            XEN: 124434876
+            HMG: 100203653(LOC100203653)
+            HSY: 130656286
+            RES: 135696702
+            TAD: TRIADDRAFT_22168
+            AQU: 100638291 109580865 109585831
+            CCLM: 134194392
+            ATH: AT4G04910(NSF)
+            ALY: 9304755 9305915 9310886
+            CRB: 17883649
+            CSAT: 104707647 104716346 104722879 104733422 104737346
+            EUS: EUTSA_v10028462mg
+            BRP: 103839802(LOC103839802) 103858677(LOC103858677) 103870057(LOC103870057)
+            BNA: 106362943 106366874 106376378 106404873 106407019 106438745
+            BOE: 106319486 106328335 106330061 106344373
+            RSZ: 108828444 108841767
+            THJ: 104806293 104812936
+            CPAP: 110817824 110818850
+            CIT: 102616948
+            CIC: CICLE_v10011146mg
+            PVY: 116121286 116121288
+            MINC: 123209530 123221362
+            TCC: 18596846(NSF)
+            GRA: 105773260 105773414
+            GHI: 107895350 107901816 107960208 121202878
+            GAB: 108483534 108486490
+            HSYR: 120147363 120151667 120202943 120202946
+            DZI: 111278180 111280830
+            EGR: 104445275 104445277
+            RARG: 115750363 115750381 115750382 115750410
+            GMX: 100779259 100791847
+            GSJ: 114376713 114419537
+            PVU: 137812035
+            VRA: 106769219
+            VAR: 108323342
+            VUN: 114178901
+            VUM: 124849001(NSF) 148193122(LOC148193122)
+            CCAJ: 109807601
+            APRC: 113857510 113857514
+            MTR: 25493173
+            TPRA: 123915735
+            CAM: 101504834
+            PSAT: 127100734
+            VVO: 131602688 131626608
+            LJA: 130711223
+            ADU: 107480806 107489897
+            AIP: 107631234
+            AHF: 112733486 112791464
+            LANG: 109331690 109349358
+            PCIN: 129306494
+            QSA: O6P43_031841
+            FVE: 101293960 101294098 101301725 101302830 101303994
+            AANS: 126788227 126797714
+            RCN: 112166237
+            PPER: 18779341
+            PMUM: 103324770(NSF)
+            PAVI: 110766784
+            PDUL: 117624957
+            MDM: 103408928 103446406
+            MSYL: 126587191(LOC126587191) 126622345(LOC126622345)
+            PXB: 103931891 103944206
+            PCOX: 137725299 137727430
+            ZJU: 107424747
+            MNT: 21397645
+            CSAV: 115697322
+            HLP: 133781500 133801937
+            CSV: 101217734
+            CMO: 103501723
+            BHJ: 120083671
+            MCHA: 111012583
+            CMAX: 111466302 111495493
+            CMOS: 111432603 111434206
+            CPEP: 111782851 111801908
+            RCU: 8279510
+            MEAN: 126655077
+            JCU: 105628980 105628982 105628984 105628986 105649544
+            HBR: 110635135 110635136 110636373 110648003
+            MESC: 110603743 110604472
+            POP: 18103026 7456793
+            PEU: 105128031 105138869
+            PALZ: 118031345 118047301
+            PNZ: 133699330 133703503
+            JRE: 109021786
+            CILL: 122291354
+            CAVE: 132168893 132169838 132170867
+            AGLU: 133867637 133868291
+            QSU: 111987692 112035641 112039166
+            QLO: 115963230 115983859 115989713 115991868
+            CSAA: 142636156
+            TWL: 119988394
+            VVI: 100243494
+            VRI: 117909078
+            SLY: 101264864
+            SPEN: 107008021
+            SOT: 102590007
+            SSTN: 125867553
+            SDUL: 129885768
+            SVER: 125816512
+            CANN: 107872783
+            LBB: 132623086 132623125 132628812
+            NTA: 107774494 107795805 107797742 107817451
+            NSY: 104212421
+            NTO: 104093939 104097183 104097184 104117416
+            NAU: 109230737
+            INI: 109151383 109181744
+            ITR: 116007023 116021090
+            SIND: 105177003(NSF)
+            OEU: 111375918
+            EGT: 105970372
+            SSPL: 121787596 121804954 121810037
+            SMIL: 131013319
+            SHIS: 125196157 125209543
+            APAN: 127250502 127254783
+            HPUM: 140881174
+            PHUA: 140959164
+            PEBU: 140823215
+            PTAB: 142539251
+            CARB: 113688025 113690453
+            HAN: 110889642 110912858
+            BHW: 143541268 143549232 143553074 143594183 143614889 143620114
+            ECAD: 122593040
+            LSV: 111907117(NSF)
+            CCAV: 112506937(LOC112506937) 112513741(LOC112513741)
+            DCR: 108216429 108223278
+            AGRV: 141706763
+            CSIN: 114261624 114275712 114293943 114300018 114301466 114316529
+            RVL: 131323350 131328828
+            AEW: 130755301 130762871 130790018
+            DLT: 127792138
+            CFLO: 132307700 132308550
+            BVG: 104907721(LOC104907721)
+            SOE: 110805496
+            CQI: 110693277 110714213 110720169 110725182
+            CALB: 145576765(LOC145576765) 145586838(LOC145586838) 145603689(LOC145603689) 145613213(LOC145613213) 145629274(LOC145629274) 145639631(LOC145639631)
+            ATRI: 130809428 130817457
+            SLAF: 141652614 141656399
+            MOF: 131144685 131152145 131153871 131153873
+            NNU: 104599597 104608226
+            MING: 122071779 122084510
+            TSS: 122639541
+            PSOM: 113318184 113348821
+            MCOR: BVC80_8951g25 BVC80_8961g28
+            OSA: 4339340(NSF)
+            DOSA: Os05g0519400
+            OBR: 102703038
+            OGL: 127772844
+            BDI: 100826539
+            ATS: 109741064
+            TDC: 119287305 119349027
+            TAES: 123063420 123140444 123182658
+            TUA: 125525210(NSF)
+            HVG: 123447006
+            LPER: 127326821
+            LRD: 124706831 124707293
+            SBI: 8062246
+            ZMA: 100193565 100382060
+            MFLO: 136513849 136516870 136517116
+            SITA: 101764358 101775636
+            SVS: 117849459 117857385
+            PVIR: 120664896 120675682 120698097
+            PHAI: 112886334 112893776
+            PAUA: 133884677 133908719
+            TANG: 140760962
+            CROT: 144565651(NSF)
+            ACSS: 109722413(LOC109722413) 109722465(LOC109722465)
+            PDA: 103695578 103708933
+            EGU: 105040856 105047427
+            MUS: 135620012 135622586
+            ZOF: 122019825 122023529
+            DCT: 110097816
+            PEQ: 110036769 110037813
+            AOF: 109834042 109840902
+            WAU: 144700093(NSF)
+            MSIN: 131240890
+            ACAK: 137956080
+            NCOL: 116260334
+            ATR: 18448924
+            CJF: 131027987
+            SMO: SELMODRAFT_137147 SELMODRAFT_236078 SELMODRAFT_407213 SELMODRAFT_91155
+            PPP: 112278922 112287771
+            CRE: CHLRE_10g461250v5
+            VCN: VOLCADRAFT_80882
+            CSL: COCSUDRAFT_13602
+            CVR: CHLNCDRAFT_29882
+            APRO: F751_1293
+            OLU: OSTLU_30476 OSTLU_41487
+            OTA: OT_ostta03g01510 OT_ostta06g04170
+            BPG: Bathy05g04610 Bathy12g02880
+            MIS: MICPUN_106780 MICPUN_113384(NSFA)
+            MPP: MICPUCDRAFT_1003 MICPUCDRAFT_31131
+            CME: CYME_CMQ243C
+            GSL: Gasu_52270
+            CCP: CHC_T00006591001
+            SCE: YBR080C(SEC18)
+            SEUB: DI49_1111
+            SPAO: SPAR_B01820
+            AGO: AGOS_AER169C
+            ERC: Ecym_7426
+            KLA: KLLA0_C14520g
+            KMX: KLMA_30551(SEC18)
+            LTH: KLTH0E14190g
+            VPO: Kpol_1052p6
+            ZRO: ZYRO0G12738g
+            CGR: 2887450(GVI51_E04367) 2891192(GVI51_M01683)
+            NCS: NCAS_0I01400(NCAS0I01400)
+            NDI: NDAI_0A07600(NDAI0A07600)
+            TPF: TPHA_0A03890(TPHA0A03890)
+            TBL: TBLA_0G03290(TBLA0G03290) TBLA_0I02090(TBLA0I02090)
+            TGB: HG536_0C03730
+            TDL: TDEL_0D03210(TDEL0D03210)
+            KAF: KAFR_0C00290(KAFR0C00290)
+            KNG: KNAG_0J02320(KNAG0J02320)
+            ZMK: HG535_0A03320
+            SLUD: SCDLUD_000740
+            DHA: DEHA2G10252g
+            PIC: PICST_86905(SEC18)
+            PGU: PGUG_02778
+            SPAA: SPAPADRAFT_71938
+            LEL: PVL30_002903(SEC18)
+            LBG: 92206706(LODBEIA_P15100)
+            COT: CORT_0D02860
+            CAL: CAALFM_C113580WA(SEC18)
+            CTP: CTRG_03639
+            CDU: CD36_12570
+            CTEN: 18250717(SEC18)
+            CLU: CLUG_03594
+            CLUS: A9F13_01g05676
+            CAUR: CJI96_0003453
+            ASAU: 88173461(PUMCH_002396)
+            PPA: PAS_chr3_0342
+            PKZ: C5L36_0A09890
+            BNN: FOA43_004742
+            BBRX: BRETT_001661
+            OPA: HPODL_04246
+            YLI: 2912727(YALI2_E00585g)
+            SLB: AWJ20_2686(SEC18)
+            NCR: NCU03387
+            NTE: NEUTE1DRAFT123357(NEUTE1DRAFT_123357)
+            SMP: 10802591(SMAC4_08261)
+            PAN: PODANSg7055
+            PBEL: QC761_605220(SEC18)
+            PPSD: 87912120(SEC18)
+            PPSP: QC763_605220(SEC18)
+            PPSA: QC764_605220(SEC18)
+            TTT: THITE_2123254
+            MTM: MYCTH_2311587
+            CTHR: CTHT_0006660
+            RTHE: 98127697(VTJ83DRAFT_6351)
+            MGR: MGG_02418
+            PPEI: PpBr36_06997
+            PGRI: PgNI_05559
+            TMN: UCRPA7_814
+            SSCK: SPSK_10361
+            FGR: FGSG_10903
+            FPU: FPSE_09801
+            FPOA: FPOAC1_009637
+            FVN: FVRRES_10279
+            FVR: FVEG_11582
+            FOX: FOXG_12838
+            NHE: NECHADRAFT_104315
+            FFC: NCS54_00649800
+            FKR: NCS57_00689800
+            FMU: J7337_009983
+            TRE: TRIREDRAFT_62040(nsf1)
+            TRR: M419DRAFT_80503
+            TATV: 25778644(TrAtP1_004794)
+            TASP: 36607332(TrAFT101_004219)
+            MAW: 19247913(SEC18_1)
+            MAJ: MAA_02584
+            MBRN: 26241918(sec18)
+            PCHM: VFPPC_01003
+            UVI: 66061538(UV8b_00760)
+            CMT: CCM_08519
+            AMUS: LMH87_000243
+            PLJ: 28888916(PLICBS_008599)
+            PTKZ: JDV02_006030(SEC18)
+            DCON: 63719931(DCS_07288)
+            VAL: VDBG_05437
+            VDA: VDAG_07086
+            CFJ: CFIO01_08436
+            CLUP: CLUP02_02208
+            CHIG: CH63R_10903
+            CDET: 87943983(CDEST_07480)
+            SAPO: SAPIO_CDS0972
+            ELA: UCREL1_10804
+            PFY: PFICI_09233
+            SSL: SS1G_12225
+            BFU: BCIN_05g05700
+            MBE: MBM_07741
+            PSCO: LY89DRAFT_783470
+            GLZ: GLAREA_00476
+            ANI: ANIA_03098
+            AFM: AFUA_3G12510
+            ACT: ACLA_040350
+            NFI: NFIA_064790
+            AOR: AO090005000718
+            ANG: An02g08450(nsfA)
+            AFV: AFLA_003531
+            ALUC: AKAW2_10712S(SEC18)
+            ACHE: ACHE_20278A(SEC18)
+            APUU: APUU_30422A(SEC18)
+            PCS: N7525_003183
+            PDP: PDIP_29380
+            POU: POX_b03079
+            PPSF: 300790448(PFLUO_LOCUS4596)
+            TMF: EYB26_004141
+            CIM: CIMG_03419
+            CPW: 9694255(SEC18)
+            URE: UREG_07243
+            ABE: ARB_07749
+            TVE: TRV_02911
+            PBL: PAAG_07133
+            PBN: PADG_00898
+            AJE: HCAG_06678
+            BGH: BDBG_02964
+            PNO: SNOG_03196(SNOG_03195)
+            PTE: PTT_18726
+            PTRR: 6339291(PtrM4_028470)
+            BZE: COCCADRAFT_110603
+            BSC: COCSADRAFT_35103
+            BOR: COCMIDRAFT_85
+            AALT: CC77DRAFT_970863
+            ADAC: 96088039(ACET3X_007717)
+            ARAB: EKO05_0000197
+            ZTR: MYCGRDRAFT_86671
+            PFJ: MYCFIDRAFT_49254
+            FFU: CLAFUR5_09054
+            CBET: CB0940_10846
+            BCOM: BAUCODRAFT_34311
+            NPA: UCRNP2_8828
+            TML: GSTUM_00009174001
+            SPO: 2542410(sec18)
+            SOM: SOMG_03891(sec18)
+            CNE: CNF04190
+            CNB: CNBF0670
+            CNG: CNAG_06600
+            CGI: CGB_F1040W
+            CDEU: CNBG_1963
+            CDEC: 89990915(IAS62_004143)
+            CTEG: 91990446(I308_103590)
+            CBAS: 91984141(I312_104096)
+            CDEP: 91088270(L203_104060)
+            KMG: 30161256(I203_105629)
+            KNE: 92183765(IAR55_006507)
+            KDJ: 28963932(I303_100231)
+            KBI: 30206472(I302_103372)
+            KPIN: 30168575(I206_101120)
+            KSH: 87952353(IL334_000222)
+            KER: 91103116(V865_004315)
+            KSN: 43587871(CI109_107287)
+            KBO: 90013567(L199_002580)
+            KEP: 91090963(L201_000291)
+            TMS: TREMEDRAFT_42251
+            TASA: A1Q1_00230
+            CCAC: CcaHIS019_0304550(SEC18)
+            TVS: TRAVEDRAFT_115541
+            DSQ: DICSQDRAFT_104646
+            PCO: PHACADRAFT_250496
+            SHS: STEHIDRAFT_71855
+            HIR: HETIRDRAFT_62292
+            PSQ: PUNSTDRAFT_85483
+            ADL: AURDEDRAFT_183434
+            FME: FOMMEDRAFT_88907
+            PNX: PNOK_0387000
+            GTR: GLOTRDRAFT_113953
+            RSX: RhiXN_03897
+            LBC: LACBIDRAFT_399620
+            CCI: CC1G_01432
+            ABP: AGABI1DRAFT72628(AGABI1DRAFT_72628)
+            ABV: AGABI2DRAFT188589(AGABI2DRAFT_188589)
+            PCUB: JR316_0005040
+            MPR: MPER_07585
+            MRR: Moror_13841
+            SCM: SCHCO_02498766(SCHCODRAFT_02498766)
+            CPUT: CONPUDRAFT_130827
+            SLA: SERLADRAFT_461671
+            WSE: WALSEDRAFT_51351
+            WIC: J056_003102
+            UMA: UMAG_01284
+            PFP: PFL1_04054
+            SGRA: EX895_001746
+            MGL: MGL_2556
+            MRT: MRET_0534
+            MSYM: MSY001_0267
+            MJP: 85224534(SEC18)
+            MVES: 80901156(SEC18)
+            PGR: PGTG_00084
+            PTRC: PtA15_1A104
+            PSTR: Pst134EA_001063
+            MLR: MELLADRAFT_47546
+            ECU: ECU03_1410
+            EIN: Eint_031320
+            EHE: EHEL_031340
+            ERO: EROM_031290
+            NCE: NCER_100455
+            VNX: VNE69_01394
+            RIE: OCT59_013110
+            MBR: MONBRDRAFT_21577 MONBRDRAFT_22669
+            SRE: PTSG_09791 PTSG_11682
+            DDI: DDB_G0276153(nsfA)
+            DPP: DICPUDRAFT_46059
+            DFA: DFA_03785 DFA_03786(nsfA)
+            EHI: EHI_004640(8.t00066)
+            EDI: EDI_144580
+            EIV: EIN_176430
+            ACAN: ACA1_251570
+            PFA: PF3D7_0303000
+            PFD: PFDG_02346
+            PFH: PFHG_02382
+            PREI: PRSY57_0302300
+            PGAB: PGSY75_0303000
+            PLAG: 39739877(PADL01_0301800)
+            PYO: PY17X_0403800
+            PCB: PCHAS_0402500
+            PBE: 55148127
+            PVV: PVVCY_0400220
+            PKN: 7320362
+            PVX: PVX_119275
+            PCY: PCYB_084620
+            PMAL: PMUG01_08053200(NSF)
+            PBRS: 92370650(MKS88_002562)
+            PREL: PRELSG_0832700(NSF)
+            PCOT: PCOAH_00019570
+            TAN: TA11700
+            TPV: 3502040(sec18)
+            TOT: TOT_020000158
+            BEQ: BEWA_018910
+            BBO: BBOV_II007200
+            BMIC: BMR1_01G03495
+            BBIG: BBBOND_0103040
+            CPV: cgd2_3010
+            CHO: Chro.20314
+            TGO: 7901210
+            BBES: BESB_044800
+            TET: TTHERM_00039210
+            PTM: GSPATT00006065001 GSPATT00010950001 GSPATT00014432001
+            PTI: PHATRDRAFT_12620 PHATR_13383
+            FCY: FRACYDRAFT_156624 FRACYDRAFT_184938 FRACYDRAFT_185338
+            TPS: THAPSDRAFT_11221 THAPSDRAFT_3575
+            NGD: NGA_0429800 NGA_0430301(NSF)
+            AAF: AURANDRAFT_53460
+            PIF: PITG_08600
+            PSOJ: PHYSODRAFT_488608
+            BLAC: 94345145(CCR75_001370)
+            SPAR: SPRG_09631 SPRG_21859
+            TBR: TB927.1.1560
+            TBG: TbgDal_I790
+            TCR: 506477.20 508995.40
+            LMA: LMJF_20_0810
+            LIF: LINJ_20_0820
+            LDO: LDBPK_200820
+            LMI: LMXM_20_0810
+            LMAT: 92516363(LSCM1_06422)
+            LBZ: LBRM_20_4990
+            LPAN: LPMP_204990
+            LOI: 92362014(LSCM4_06155)
+            LEIS: 94181336(GH5_05990)
+            LENR: 94173041(CUR178_05852)
+            LEIN: 94189324(JIQ42_05702)
+            PHET: 94291978(JKF63_05948)
+            NGR: NAEGRDRAFT_34168 NAEGRDRAFT_59102
+            TVA: 5468232(TVAGG3_0266000)
+            SSAO: 94300456(SS50377_26433) 94300460(SS50377_26437)
+            EHX: EMIHUDRAFT_452918 EMIHUDRAFT_456468
+            GTT: GUITHDRAFT_148248(NSFA) GUITHDRAFT_84263(NSFB)
+            CTHU: HUR95_10175
+            BHUI: LOK74_09675
+            BREP: M655_015055
+            BGEL: AAFJ72_10315
+            PCEL: HUB94_14255
+            PALR: HGI30_10340
+            PTHI: NDS46_17585
+            PDY: QJQ58_04425
+            PAUN: MJA45_16560
+            PKP: SK3146_01032(ftsH_1)
+            PHEX: L0M14_14425
+            PROO: MJB10_14800
+            PELG: ACJ7K1_12785
+            PAYG: LDO05_08685
+            PTUN: V6W81_18330
+            PRUD: CIC07_02810
+            PTAC: ACJYJG_20210
+            PASZ: KAI36_03055(ftsH_2)
+            PACU: B9D94_17790
+            PLIG: NAG76_20005
+            AACO: K1I37_11405
+            ADAU: NZD86_12585
+            AFAS: NZD89_14820
+            ALIC: GI364_12120
+            ACYC: JI721_16690
+            FFE: LSG31_17610
+            CMIC: caldi_16230
+            AACX: DEACI_3172
+            PHOS: ABFY19_06905
+            TCP: Q5761_05215
+            HFV: R50_1370
+            GEK: kuro4_17780
+            MTA: Moth_1077
+            MTHO: MOTHE_c10370(ftsH2)
+            MTHZ: MOTHA_c11260(ftsH4)
+            NCJ: MCACP_12490(ftsH_2)
+            DBC: MFMK1_002167
+            BACG: D2962_07740
+            NCD: ACONDI_01028(ftsH_1)
+            SACV: SPACI_032740(ftsH_5)
+            SCAO: SCACP_23470(ftsH_4)
+            CALK: HUE98_07000
+            FCZ: IMF26_00790
+DBLINKS     ExplorEnz - The Enzyme Database: 3.6.4.6
+            IUBMB Enzyme Nomenclature: 3.6.4.6
+            ExPASy - ENZYME nomenclature database: 3.6.4.6
+            BRENDA, the Enzyme Database: 3.6.4.6
+///
+
+ENTRY       EC 4.1.1.3        Obsolete  Enzyme
+NAME        Transferred to 7.2.4.2 and 4.1.1.112
+CLASS       Lyases;
+            Carbon-carbon lyases;
+            Carboxy-lyases
+COMMENT     Transferred entry: oxaloacetate decarboxylase. Now recognized to be two enzymes EC 7.2.4.2 [oxaloacetate decarboxylase (Na+ extruding)] and EC 4.1.1.112 (oxaloacetate decarboxylase).
+HISTORY     EC 4.1.1.3 created 1961 as EC 4.1.1.3, modified 1986, modified 2000, deleted 2018
+///
+
+ENTRY       EC 4.1.1.41       Obsolete  Enzyme
+NAME        Transferred to 7.2.4.3
+CLASS       Lyases;
+            Carbon-carbon lyases;
+            Carboxy-lyases
+COMMENT     Transferred entry: (S)-methylmalonyl-CoA decarboxylase. Now EC 7.2.4.3, (S)-methylmalonyl-CoA decarboxylase
+HISTORY     EC 4.1.1.41 created 1972, modified 1983, modified 1986, deleted 2018
+///

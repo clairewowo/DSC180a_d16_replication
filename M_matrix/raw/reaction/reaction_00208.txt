@@ -1,0 +1,193 @@
+ENTRY       R05789                      Reaction
+NAME        (R)-2-phospho-3-sulfolactate phosphohydrolase
+DEFINITION  (2R)-O-Phospho-3-sulfolactate + H2O <=> (2R)-3-Sulfolactate + Orthophosphate
+EQUATION    C11536 + C00001 <=> C11537 + C00009
+RCLASS      RC00428  C11536_C11537
+ENZYME      3.1.3.71
+PATHWAY     rn00680  Methane metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01240  Biosynthesis of cofactors
+MODULE      M00358  Coenzyme M biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.3  Phosphoric-monoester hydrolases
+                3.1.3.71
+                 R05789  (2R)-O-Phospho-3-sulfolactate + H2O <=> (2R)-3-Sulfolactate + Orthophosphate
+ORTHOLOGY   K05979  2-phosphosulfolactate phosphatase [EC:3.1.3.71]
+DBLINKS     RHEA: 23419
+///
+
+ENTRY       R05790                      Reaction
+NAME        alpha-D-mannosyl-3-phosphoglycerate phosphohydrolase
+DEFINITION  2-(alpha-D-Mannosyl)-3-phosphoglycerate + H2O <=> 2-O-(alpha-D-Mannosyl)-D-glycerate + Orthophosphate
+EQUATION    C11516 + C00001 <=> C11544 + C00009
+RCLASS      RC00017  C11516_C11544
+ENZYME      3.1.3.70
+PATHWAY     rn00051  Fructose and mannose metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.3  Phosphoric-monoester hydrolases
+                3.1.3.70
+                 R05790  2-(alpha-D-Mannosyl)-3-phosphoglycerate + H2O <=> 2-O-(alpha-D-Mannosyl)-D-glycerate + Orthophosphate
+ORTHOLOGY   K07026  mannosyl-3-phosphoglycerate phosphatase [EC:3.1.3.70]
+DBLINKS     RHEA: 19312
+///
+
+ENTRY       R05791                      Reaction
+NAME        2-O-(alpha-D-glucopyranosyl)-sn-glycerol-3-phosphate phosphohydrolase
+DEFINITION  2-(alpha-D-Glucosyl)-sn-glycerol 3-phosphate + H2O <=> 2-O-(alpha-D-Glucopyranosyl)glycerol + Orthophosphate
+EQUATION    C10517 + C00001 <=> C11546 + C00009
+RCLASS      RC00017  C10517_C11546
+ENZYME      3.1.3.69
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.3  Phosphoric-monoester hydrolases
+                3.1.3.69
+                 R05791  2-(alpha-D-Glucosyl)-sn-glycerol 3-phosphate + H2O <=> 2-O-(alpha-D-Glucopyranosyl)glycerol + Orthophosphate
+DBLINKS     RHEA: 22655
+///
+
+ENTRY       R05793                      Reaction
+NAME        cutin hydrolase
+DEFINITION  Cutin + H2O <=> Cutin monomer
+EQUATION    C07299 + C00001 <=> C07300
+ENZYME      3.1.1.74
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.1  Carboxylic-ester hydrolases
+                3.1.1.74
+                 R05793  Cutin + H2O <=> Cutin monomer
+///
+
+ENTRY       R05794                      Reaction
+NAME        CDP-diacylglycerol:choline O-phosphatidyltransferase
+DEFINITION  CDP-diacylglycerol + Choline <=> CMP + Phosphatidylcholine
+EQUATION    C00269 + C00114 <=> C00055 + C00157
+RCLASS      RC00002  C00055_C00269
+            RC00017  C00114_C00157
+            RC02795  C00157_C00269
+ENZYME      2.7.8.24
+PATHWAY     rn00564  Glycerophospholipid metabolism
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.8  Transferases for other substituted phosphate groups
+                2.7.8.24
+                 R05794  CDP-diacylglycerol + Choline <=> CMP + Phosphatidylcholine
+ORTHOLOGY   K01004  phosphatidylcholine synthase [EC:2.7.8.24]
+DBLINKS     RHEA: 14600
+///
+
+ENTRY       R05797                      Reaction
+NAME        poly[(R)-3-hydroxybutyrate] hydrolase
+DEFINITION  Poly[(R)-3-hydroxybutanoate]n-x + H2O <=> Poly[(R)-3-hydroxybutanoate]n-x + Poly[(R)-3-hydroxybutanoate]x
+EQUATION    C11551 + C00001 <=> C11551 + C11552
+ENZYME      3.1.1.75
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.1  Carboxylic-ester hydrolases
+                3.1.1.75
+                 R05797  Poly[(R)-3-hydroxybutanoate]n-x + H2O <=> Poly[(R)-3-hydroxybutanoate]n-x + Poly[(R)-3-hydroxybutanoate]x
+DBLINKS     RHEA: 11251 56399 56403 56407
+///
+
+ENTRY       R05804                      Reaction
+NAME        ADP:D-glucose 6-phosphotransferase
+DEFINITION  ADP + D-Glucose <=> AMP + D-Glucose 6-phosphate
+EQUATION    C00008 + C00031 <=> C00020 + C00092
+RCLASS      RC00002  C00008_C00020
+            RC00017  C00031_C00092
+ENZYME      2.7.1.147
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.147
+                 R05804  ADP + D-Glucose <=> AMP + D-Glucose 6-phosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.7.1.147
+               R05804  D-Glucose <=> D-Glucose 6-phosphate
+ORTHOLOGY   K08074  ADP-dependent glucokinase [EC:2.7.1.147]
+DBLINKS     RHEA: 11463
+///
+
+ENTRY       R05805                      Reaction
+NAME        ADP:D-fructose-6-phosphate 1-phosphotransferase
+DEFINITION  ADP + D-Fructose 6-phosphate <=> AMP + D-Fructose 1,6-bisphosphate
+EQUATION    C00008 + C00085 <=> C00020 + C00354
+RCLASS      RC00002  C00008_C00020
+            RC00017  C00085_C00354
+ENZYME      2.7.1.146
+PATHWAY     rn00010  Glycolysis / Gluconeogenesis
+            rn00030  Pentose phosphate pathway
+            rn00680  Methane metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+            rn01230  Biosynthesis of amino acids
+MODULE      M00001  Glycolysis (Embden-Meyerhof pathway), glucose => pyruvate
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.146
+                 R05805  ADP + D-Fructose 6-phosphate <=> AMP + D-Fructose 1,6-bisphosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.7.1.146
+               R05805  D-Fructose 6-phosphate <=> D-Fructose 1,6-bisphosphate
+ORTHOLOGY   K00918  ADP-dependent phosphofructokinase/glucokinase [EC:2.7.1.146 2.7.1.147]
+DBLINKS     RHEA: 20108
+///
+
+ENTRY       R05806                      Reaction
+NAME        ATP:deoxynucleoside 5'-phosphotransferase
+DEFINITION  ATP + Deoxynucleoside <=> ADP + Deoxynucleoside 5'-phosphate
+EQUATION    C00002 + C02269 <=> C00008 + C00676
+RCLASS      RC00002  C00002_C00008
+            RC00017  C00676_C02269
+ENZYME      2.7.1.145
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.145
+                 R05806  ATP + Deoxynucleoside <=> ADP + Deoxynucleoside 5'-phosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.7.1.145
+               R05806  Deoxynucleoside <=> Deoxynucleoside 5'-phosphate
+DBLINKS     RHEA: 12143
+///
+
+ENTRY       R05807                      Reaction
+NAME        sirohydrochlorin cobalt-lyase
+DEFINITION  Sirohydrochlorin + Cobalt ion <=> Cobalt-sirohydrochlorin + 2 H+
+EQUATION    C05778 + C00175 <=> C11538 + 2 C00080
+RCLASS      RC01012  C05778_C11538
+ENZYME      4.99.1.3
+PATHWAY     rn00860  Porphyrin metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00924  Cobalamin biosynthesis, anaerobic, uroporphyrinogen III => sirohydrochlorin => cobyrinate a,c-diamide
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.99  Other lyases
+               4.99.1  Sole sub-subclass for lyases that do not belong in the other subclasses
+                4.99.1.3
+                 R05807  Sirohydrochlorin + Cobalt ion <=> Cobalt-sirohydrochlorin + 2 H+
+ORTHOLOGY   K02190  sirohydrochlorin cobaltochelatase [EC:4.99.1.3]
+            K03795  sirohydrochlorin cobaltochelatase [EC:4.99.1.3]
+            K22011  sirohydrochlorin cobalto/nickelchelatase [EC:4.99.1.3 4.99.1.11]
+DBLINKS     RHEA: 15896
+///

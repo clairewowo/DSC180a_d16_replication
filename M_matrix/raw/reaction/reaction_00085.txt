@@ -1,0 +1,253 @@
+ENTRY       R01837                      Reaction
+NAME        3beta-hydroxyandrost-5-en-17-one:NAD+ 3-oxidoreductase/delta5-delta-4 isomerase
+DEFINITION  Dehydroepiandrosterone + NAD+ <=> Androstenedione + NADH + H+
+EQUATION    C01227 + C00003 <=> C00280 + C00004 + C00080
+COMMENT     NADP+ (see R01839)
+RCLASS      RC00001  C00003_C00004
+            RC00146  C00280_C01227
+ENZYME      1.1.1.145       5.3.3.1
+PATHWAY     rn00140  Steroid hormone biosynthesis
+            rn01100  Metabolic pathways
+MODULE      M00110  C19/C18-Steroid hormone biosynthesis, pregnenolone => androstenedione => estrone
+            M00976  C19-Steroid hormone biosynthesis, pregnenolone => testosterone => dihydrotestosterone
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.145
+                 R01837  Dehydroepiandrosterone + NAD+ <=> Androstenedione + NADH + H+
+             5. Isomerase reactions
+              5.3  Intramolecular oxidoreductases
+               5.3.3  Transposing C=C bonds
+                5.3.3.1
+                 R01837  Dehydroepiandrosterone + NAD+ <=> Androstenedione + NADH + H+
+ORTHOLOGY   K00070  3beta-hydroxy-Delta5-steroid dehydrogenase / steroid Delta-isomerase [EC:1.1.1.145 5.3.3.1]
+DBLINKS     RHEA: 43935
+///
+
+ENTRY       R01838                      Reaction
+NAME        testosterone:NADP+ 17-oxidoreductase
+DEFINITION  Testosterone + NADP+ <=> Androstenedione + NADPH + H+
+EQUATION    C00535 + C00006 <=> C00280 + C00005 + C00080
+COMMENT     NAD+ (see R01836)
+RCLASS      RC00001  C00005_C00006
+            RC00127  C00280_C00535
+ENZYME      1.1.1.51        1.1.1.64
+PATHWAY     rn00140  Steroid hormone biosynthesis
+            rn00984  Steroid degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+MODULE      M00976  C19-Steroid hormone biosynthesis, pregnenolone => testosterone => dihydrotestosterone
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.51
+                 R01838  Testosterone + NADP+ <=> Androstenedione + NADPH + H+
+                1.1.1.64
+                 R01838  Testosterone + NADP+ <=> Androstenedione + NADPH + H+
+ORTHOLOGY   K04119  aldo-keto reductase family 1 member C3 [EC:1.1.1.51 1.1.1.188 1.1.1.213 1.1.1.357]
+            K05296  3(or 17)beta-hydroxysteroid dehydrogenase [EC:1.1.1.51]
+            K10207  testosterone 17beta-dehydrogenase (NADP+) [EC:1.1.1.64]
+DBLINKS     RHEA: 14984
+///
+
+ENTRY       R01842                      Reaction
+NAME        androstenedione,NADPH---hemoprotein reductase:oxygen oxidoreductase (7alpha-hydroxylating)
+DEFINITION  Androstenedione + [Reduced NADPH---hemoprotein reductase] + Oxygen <=> 7alpha-Hydroxyandrost-4-ene-3,17-dione + [Oxidized NADPH---hemoprotein reductase] + H2O
+EQUATION    C00280 + C03024 + C00007 <=> C05296 + C03161 + C00001
+COMMENT     CYP2A1
+RCLASS      RC00661  C00280_C05296
+ENZYME      1.14.14.1
+PATHWAY     rn00140  Steroid hormone biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.1
+                 R01842  Androstenedione + [Reduced NADPH---hemoprotein reductase] + Oxygen <=> 7alpha-Hydroxyandrost-4-ene-3,17-dione + [Oxidized NADPH---hemoprotein reductase] + H2O
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.14.14.1
+               R04122  Alkane <=> ROH
+                R01842  Androstenedione <=> 7alpha-Hydroxyandrost-4-ene-3,17-dione
+///
+
+ENTRY       R01843                      Reaction
+NAME        ATP:sedoheptulose 7-phosphate 1-phosphotransferase
+DEFINITION  ATP + Sedoheptulose 7-phosphate <=> ADP + Sedoheptulose 1,7-bisphosphate
+EQUATION    C00002 + C05382 <=> C00008 + C00447
+RCLASS      RC00002  C00002_C00008
+            RC00017  C00447_C05382
+ENZYME      2.7.1.11
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.11
+                 R01843  ATP + Sedoheptulose 7-phosphate <=> ADP + Sedoheptulose 1,7-bisphosphate
+DBLINKS     RHEA: 31446
+///
+
+ENTRY       R01845                      Reaction
+NAME        sedoheptulose 1,7-bisphosphate 1-phosphohydrolase
+DEFINITION  Sedoheptulose 1,7-bisphosphate + H2O <=> Sedoheptulose 7-phosphate + Orthophosphate
+EQUATION    C00447 + C00001 <=> C05382 + C00009
+RCLASS      RC00017  C00447_C05382
+ENZYME      3.1.3.11        3.1.3.37
+PATHWAY     rn00710  Carbon fixation by Calvin cycle
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+MODULE      M00165  Reductive pentose phosphate cycle (Calvin cycle)
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.3  Phosphoric-monoester hydrolases
+                3.1.3.11
+                 R01845  Sedoheptulose 1,7-bisphosphate + H2O <=> Sedoheptulose 7-phosphate + Orthophosphate
+                3.1.3.37
+                 R01845  Sedoheptulose 1,7-bisphosphate + H2O <=> Sedoheptulose 7-phosphate + Orthophosphate
+            Overall reaction [br08210.html]
+             Oxygenic photosynthesis
+              R01845
+             Carbon fixation
+              R01845
+ORTHOLOGY   K01086  fructose-1,6-bisphosphatase I / sedoheptulose-1,7-bisphosphatase [EC:3.1.3.11 3.1.3.37]
+            K01100  sedoheptulose-bisphosphatase [EC:3.1.3.37]
+            K11532  fructose-1,6-bisphosphatase II / sedoheptulose-1,7-bisphosphatase [EC:3.1.3.11 3.1.3.37]
+DBLINKS     RHEA: 17464
+///
+
+ENTRY       R01853                      Reaction
+NAME        RCH2NH2:oxygen oxidoreductase (deaminating) (copper-containing)
+DEFINITION  RCH2NH2 + H2O + Oxygen <=> Aldehyde + Ammonia + Hydrogen peroxide
+EQUATION    C00375 + C00001 + C00007 <=> C00071 + C00014 + C00027
+COMMENT     general reaction
+RCLASS      RC01708  C00071_C00375
+            RC02755  C00007_C00027
+ENZYME      1.4.3.21
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.3  With oxygen as acceptor
+                1.4.3.21
+                 R01853  RCH2NH2 + H2O + Oxygen <=> Aldehyde + Ammonia + Hydrogen peroxide
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.4.3.21
+               R01853  RCH2NH2 <=> Aldehyde
+DBLINKS     RHEA: 16156 26417
+///
+
+ENTRY       R01856                      Reaction
+NAME        dGTP triphosphohydrolase
+DEFINITION  dGTP + H2O <=> Deoxyguanosine + Triphosphate
+EQUATION    C00286 + C00001 <=> C00330 + C00536
+RCLASS      RC00017  C00286_C00330
+ENZYME      3.1.5.1
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.5  Triphosphoric-monoester hydrolases
+                3.1.5.1
+                 R01856  dGTP + H2O <=> Deoxyguanosine + Triphosphate
+ORTHOLOGY   K01129  dGTPase [EC:3.1.5.1]
+DBLINKS     RHEA: 15196
+///
+
+ENTRY       R01857                      Reaction
+NAME        ATP:dGDP phosphotransferase
+DEFINITION  ATP + dGDP <=> ADP + dGTP
+EQUATION    C00002 + C00361 <=> C00008 + C00286
+RCLASS      RC00002  C00002_C00008  C00286_C00361
+ENZYME      2.7.4.6
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+MODULE      M00053  Deoxyribonucleotide biosynthesis, ADP/GDP/CDP/UDP => dATP/dGTP/dCTP/dUTP
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.4  Phosphotransferases with a phosphate group as acceptor
+                2.7.4.6
+                 R01857  ATP + dGDP <=> ADP + dGTP
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.7.4.6
+               R00331  NDP <=> Nucleoside triphosphate
+                R01857  dGDP <=> dGTP
+ORTHOLOGY   K00940  nucleoside-diphosphate kinase [EC:2.7.4.6]
+            K18533  adenylate/nucleoside-diphosphate kinase [EC:2.7.4.3 2.7.4.6]
+DBLINKS     RHEA: 27693
+///
+
+ENTRY       R01858                      Reaction
+NAME        dGTP:pyruvate 2-O-phosphotransferase
+DEFINITION  dGTP + Pyruvate <=> dGDP + Phosphoenolpyruvate
+EQUATION    C00286 + C00022 <=> C00361 + C00074
+RCLASS      RC00002  C00286_C00361
+            RC00015  C00022_C00074
+ENZYME      2.7.1.40
+PATHWAY     rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.40
+                 R01858  dGTP + Pyruvate <=> dGDP + Phosphoenolpyruvate
+ORTHOLOGY   K00873  pyruvate kinase [EC:2.7.1.40]
+            K12406  pyruvate kinase isozymes R/L [EC:2.7.1.40]
+DBLINKS     RHEA: 30794
+///
+
+ENTRY       R01859                      Reaction
+NAME        propanoyl-CoA:carbon-dioxide ligase (ADP-forming)
+DEFINITION  ATP + Propanoyl-CoA + HCO3- <=> ADP + Orthophosphate + (S)-Methylmalonyl-CoA
+EQUATION    C00002 + C00100 + C00288 <=> C00008 + C00009 + C00683
+COMMENT     possibly two-step reaction (similar to R00742 or R04385+R04386)
+RCLASS      RC00002  C00002_C00008
+            RC00097  C00100_C00683
+            RC00609  C00288_C00683
+ENZYME      6.4.1.3
+PATHWAY     rn00280  Valine, leucine and isoleucine degradation
+            rn00630  Glyoxylate and dicarboxylate metabolism
+            rn00640  Propanoate metabolism
+            rn00720  Other carbon fixation pathways
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+MODULE      M00373  Ethylmalonyl pathway
+            M00375  Hydroxypropionate-hydroxybutylate cycle
+            M00376  3-Hydroxypropionate bi-cycle
+            M00741  Propanoyl-CoA metabolism, propanoyl-CoA => succinyl-CoA
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.4  Forming carbon-carbon bonds
+               6.4.1  Ligases that form carbon-carbon bonds (only sub-subclass identified to date)
+                6.4.1.3
+                 R01859  ATP + Propanoyl-CoA + HCO3- <=> ADP + Orthophosphate + (S)-Methylmalonyl-CoA
+            Overall reaction [br08210.html]
+             Carbon fixation
+              R01859
+ORTHOLOGY   K01964  acetyl-CoA/propionyl-CoA carboxylase [EC:6.4.1.2 6.4.1.3]
+            K01965  propionyl-CoA carboxylase alpha subunit [EC:6.4.1.3]
+            K01966  propionyl-CoA carboxylase beta subunit [EC:6.4.1.3 2.1.3.15]
+            K11263  acetyl-CoA/propionyl-CoA/long-chain acyl-CoA carboxylase, biotin carboxylase, biotin carboxyl carrier protein [EC:6.4.1.2 6.4.1.3 6.4.1.- 6.3.4.14]
+            K15036  acetyl-CoA/propionyl-CoA carboxylase [EC:6.4.1.2 6.4.1.3 2.1.3.15]
+            K15037  biotin carboxyl carrier protein
+            K15052  propionyl-CoA carboxylase [EC:6.4.1.3 2.1.3.15]
+            K18472  acetyl-CoA/propionyl-CoA carboxylase carboxyl transferase subunit [EC:6.4.1.2 6.4.1.3 2.1.3.15]
+            K18603  acetyl-CoA/propionyl-CoA carboxylase [EC:6.4.1.2 6.4.1.3]
+            K18604  acetyl-CoA/propionyl-CoA carboxylase [EC:6.4.1.2 6.4.1.3 2.1.3.15]
+            K18605  biotin carboxyl carrier protein
+            K19312  acetyl-CoA/propionyl-CoA carboxylase carboxyl transferase subunit [EC:6.4.1.2 6.4.1.3 2.1.3.15]
+            K22568  acetyl-CoA/propionyl-CoA carboxylase, PccX subunit [EC:6.4.1.2 6.4.1.3]
+            K27094  propionyl-CoA/long-chain acyl-CoA carboxylase carboxyl transferase subunit [EC:6.4.1.3 6.4.1.- 2.1.3.15]
+            K27095  acyl-CoA carboxylase epsilon subunit
+DBLINKS     RHEA: 23723
+///

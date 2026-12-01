@@ -1,0 +1,213 @@
+ENTRY       R01799                      Reaction
+NAME        CTP:phosphatidate cytidyltransferase
+DEFINITION  CTP + Phosphatidate <=> Diphosphate + CDP-diacylglycerol
+EQUATION    C00063 + C00416 <=> C00013 + C00269
+RCLASS      RC00002  C00269_C00416
+ENZYME      2.7.7.41
+PATHWAY     rn00564  Glycerophospholipid metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00093  Phosphatidylethanolamine (PE) biosynthesis, PA => PS => PE
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.7  Nucleotidyltransferases
+                2.7.7.41
+                 R01799  CTP + Phosphatidate <=> Diphosphate + CDP-diacylglycerol
+ORTHOLOGY   K00981  phosphatidate cytidylyltransferase [EC:2.7.7.41]
+DBLINKS     RHEA: 16232
+///
+
+ENTRY       R01800                      Reaction
+NAME        CDP-diacylglycerol:L-serine 3-phosphatidyltransferase
+DEFINITION  CDP-diacylglycerol + L-Serine <=> CMP + Phosphatidylserine
+EQUATION    C00269 + C00065 <=> C00055 + C02737
+RCLASS      RC00002  C00055_C00269
+            RC00017  C00065_C02737
+            RC02795  C00269_C02737
+ENZYME      2.7.8.8
+PATHWAY     rn00260  Glycine, serine and threonine metabolism
+            rn00564  Glycerophospholipid metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00093  Phosphatidylethanolamine (PE) biosynthesis, PA => PS => PE
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.8  Transferases for other substituted phosphate groups
+                2.7.8.8
+                 R01800  CDP-diacylglycerol + L-Serine <=> CMP + Phosphatidylserine
+ORTHOLOGY   K00998  CDP-diacylglycerol---serine O-phosphatidyltransferase [EC:2.7.8.8]
+            K17103  CDP-diacylglycerol---serine O-phosphatidyltransferase [EC:2.7.8.8]
+DBLINKS     RHEA: 16916
+///
+
+ENTRY       R01801                      Reaction
+NAME        CDP-diacylglycerol:sn-glycerol-3-phosphate 3-phosphatidyltransferase
+DEFINITION  CDP-diacylglycerol + sn-Glycerol 3-phosphate <=> CMP + Phosphatidylglycerophosphate
+EQUATION    C00269 + C00093 <=> C00055 + C03892
+RCLASS      RC00002  C00055_C00269
+            RC00017  C00093_C03892
+            RC02795  C00269_C03892
+ENZYME      2.7.8.5
+PATHWAY     rn00564  Glycerophospholipid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.8  Transferases for other substituted phosphate groups
+                2.7.8.5
+                 R01801  CDP-diacylglycerol + sn-Glycerol 3-phosphate <=> CMP + Phosphatidylglycerophosphate
+ORTHOLOGY   K00995  CDP-diacylglycerol---glycerol-3-phosphate 3-phosphatidyltransferase [EC:2.7.8.5]
+DBLINKS     RHEA: 12596
+///
+
+ENTRY       R01802                      Reaction
+NAME        CDP-diacylglycerol:myo-inositol 3-phosphatidyltransferase
+DEFINITION  CDP-diacylglycerol + myo-Inositol <=> CMP + 1-Phosphatidyl-D-myo-inositol
+EQUATION    C00269 + C00137 <=> C00055 + C01194
+RCLASS      RC00002  C00055_C00269
+            RC00078  C00137_C01194
+            RC02795  C00269_C01194
+ENZYME      2.7.8.11
+PATHWAY     rn00562  Inositol phosphate metabolism
+            rn00564  Glycerophospholipid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.8  Transferases for other substituted phosphate groups
+                2.7.8.11
+                 R01802  CDP-diacylglycerol + myo-Inositol <=> CMP + 1-Phosphatidyl-D-myo-inositol
+ORTHOLOGY   K00999  CDP-diacylglycerol--inositol 3-phosphatidyltransferase [EC:2.7.8.11]
+DBLINKS     RHEA: 11583
+///
+
+ENTRY       R01804                      Reaction
+NAME        phosphoenolpyruvate:N-acetyl-D-mannosamine C-(1-carboxyvinyl)transferase (phosphate-hydrolysing, 2-carboxy-2-oxoethyl-forming)
+DEFINITION  N-Acetylneuraminate + Orthophosphate <=> N-Acetyl-D-mannosamine + Phosphoenolpyruvate + H2O
+EQUATION    C00270 + C00009 <=> C00645 + C00074 + C00001
+RCLASS      RC00159  C00270_C00645
+ENZYME      2.5.1.56
+PATHWAY     rn00541  Biosynthesis of various nucleotide sugars
+            rn01100  Metabolic pathways
+            rn01250  Biosynthesis of nucleotide sugars
+MODULE      M00922  CMP-Neu5Ac biosynthesis, bacteria, UDP-GlcNAc => CMP-Neu5Ac
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.56
+                 R01804  N-Acetylneuraminate + Orthophosphate <=> N-Acetyl-D-mannosamine + Phosphoenolpyruvate + H2O
+ORTHOLOGY   K01654  N-acetylneuraminate synthase [EC:2.5.1.56]
+DBLINKS     RHEA: 19276
+///
+
+ENTRY       R01810                      Reaction
+NAME        N-acyl-O-acetylneuraminate O-acetylesterase
+DEFINITION  N-Acetyl-O-acetylneuraminate + H2O <=> N-Acetylneuraminate + Acetate
+EQUATION    C03708 + C00001 <=> C00270 + C00033
+COMMENT     general reaction (see R08600 and R08601)
+ENZYME      3.1.1.53
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.1  Carboxylic-ester hydrolases
+                3.1.1.53
+                 R01810  N-Acetyl-O-acetylneuraminate + H2O <=> N-Acetylneuraminate + Acetate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.1.1.53
+               R01810  N-Acetyl-O-acetylneuraminate
+///
+
+ENTRY       R01811                      Reaction
+NAME        N-acetylneuraminate pyruvate-lyase (N-acetyl-D-mannosamine-forming)
+DEFINITION  N-Acetylneuraminate <=> N-Acetyl-D-mannosamine + Pyruvate
+EQUATION    C00270 <=> C00645 + C00022
+RCLASS      RC00159  C00270_C00645
+            RC00600  C00022_C00270
+ENZYME      4.1.3.3
+PATHWAY     rn00541  Biosynthesis of various nucleotide sugars
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.3  Oxo-acid-lyases
+                4.1.3.3
+                 R01811  N-Acetylneuraminate <=> N-Acetyl-D-mannosamine + Pyruvate
+ORTHOLOGY   K01639  N-acetylneuraminate lyase [EC:4.1.3.3]
+DBLINKS     RHEA: 23299
+///
+
+ENTRY       R01812                      Reaction
+NAME        5,6,7,8-tetrahydrobiopterin:NADP+ oxidoreductase
+DEFINITION  Tetrahydrobiopterin + 2 NADP+ <=> Biopterin + 2 NADPH + 2 H+
+EQUATION    C00272 + 2 C00006 <=> C06313 + 2 C00005 + 2 C00080
+RCLASS      RC00001  C00005_C00006
+            RC00601  C00272_C06313
+ENZYME      1.5.1.33
+PATHWAY     rn00790  Folate biosynthesis
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.5  Acting on the CH-NH group of donors
+               1.5.1  With NAD+ or NADP+ as acceptor
+                1.5.1.33
+                 R01812  Tetrahydrobiopterin + 2 NADP+ <=> Biopterin + 2 NADPH + 2 H+
+ORTHOLOGY   K03793  pteridine reductase [EC:1.5.1.33]
+DBLINKS     RHEA: 19512
+///
+
+ENTRY       R01818                      Reaction
+NAME        D-mannose 6-phosphate 1,6-phosphomutase
+DEFINITION  D-Mannose 6-phosphate <=> D-Mannose 1-phosphate
+EQUATION    C00275 <=> C00636
+COMMENT     intermediate (see [CPD:C03693])
+RCLASS      RC00408  C00275_C00636
+ENZYME      5.4.2.8
+PATHWAY     rn00051  Fructose and mannose metabolism
+            rn00520  Amino sugar and nucleotide sugar metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01240  Biosynthesis of cofactors
+            rn01250  Biosynthesis of nucleotide sugars
+MODULE      M00114  Ascorbate biosynthesis, plants, fructose-6P => ascorbate
+            M01000  GDP-Man biosynthesis, Fru-6P => GDP-Man
+            M01006  GDP-D-Rha4N biosynthesis, Fru-6P => GDP-D-Rha4N
+            M01015  GDP-Man biosynthesis, Man => GDP-Man
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.4  Intramolecular transferases
+               5.4.2  Phosphotransferases (phosphomutases)
+                5.4.2.8
+                 R01818  D-Mannose 6-phosphate <=> D-Mannose 1-phosphate
+ORTHOLOGY   K01840  phosphomannomutase [EC:5.4.2.8]
+            K15778  phosphomannomutase / phosphoglucomutase [EC:5.4.2.8 5.4.2.2]
+            K16881  mannose-1-phosphate guanylyltransferase / phosphomannomutase [EC:2.7.7.13 5.4.2.8]
+            K17497  phosphomannomutase [EC:5.4.2.8]
+DBLINKS     RHEA: 11143
+///
+
+ENTRY       R01819                      Reaction
+NAME        D-mannose-6-phosphate aldose-ketose-isomerase
+DEFINITION  D-Mannose 6-phosphate <=> beta-D-Fructose 6-phosphate
+EQUATION    C00275 <=> C05345
+RCLASS      RC00376  C00275_C05345
+ENZYME      5.3.1.8
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.3  Intramolecular oxidoreductases
+               5.3.1  Interconverting aldoses and ketoses, and related compounds
+                5.3.1.8
+                 R01819  D-Mannose 6-phosphate <=> beta-D-Fructose 6-phosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             5. Isomerase reactions
+              5.3.1.8
+               R00772  D-Fructose 6-phosphate
+                R01819  beta-D-Fructose 6-phosphate
+ORTHOLOGY   K01809  mannose-6-phosphate isomerase [EC:5.3.1.8]
+            K15916  glucose/mannose-6-phosphate isomerase [EC:5.3.1.9 5.3.1.8]
+            K16011  mannose-1-phosphate guanylyltransferase / mannose-6-phosphate isomerase [EC:2.7.7.13 5.3.1.8]
+///

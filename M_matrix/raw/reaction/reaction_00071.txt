@@ -1,0 +1,234 @@
+ENTRY       R01513                      Reaction
+NAME        3-phospho-D-glycerate:NAD+ 2-oxidoreductase
+DEFINITION  3-Phospho-D-glycerate + NAD+ <=> 3-Phosphonooxypyruvate + NADH + H+
+EQUATION    C00197 + C00003 <=> C03232 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00031  C00197_C03232
+ENZYME      1.1.1.95
+PATHWAY     rn00260  Glycine, serine and threonine metabolism
+            rn00270  Cysteine and methionine metabolism
+            rn00680  Methane metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+            rn01230  Biosynthesis of amino acids
+MODULE      M00020  Serine biosynthesis, glycerate-3P => serine
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.95
+                 R01513  3-Phospho-D-glycerate + NAD+ <=> 3-Phosphonooxypyruvate + NADH + H+
+ORTHOLOGY   K00058  D-3-phosphoglycerate dehydrogenase / 2-oxoglutarate reductase [EC:1.1.1.95 1.1.1.399]
+DBLINKS     RHEA: 12644
+///
+
+ENTRY       R01514                      Reaction
+NAME        ATP:(R)-glycerate 3-phosphotransferase
+DEFINITION  ATP + D-Glycerate <=> ADP + 3-Phospho-D-glycerate
+EQUATION    C00002 + C00258 <=> C00008 + C00197
+RCLASS      RC00002  C00002_C00008
+            RC00017  C00197_C00258
+ENZYME      2.7.1.31
+PATHWAY     rn00260  Glycine, serine and threonine metabolism
+            rn00561  Glycerolipid metabolism
+            rn00630  Glyoxylate and dicarboxylate metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01200  Carbon metabolism
+MODULE      M00532  Photorespiration
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.31
+                 R01514  ATP + D-Glycerate <=> ADP + 3-Phospho-D-glycerate
+ORTHOLOGY   K15918  D-glycerate 3-kinase [EC:2.7.1.31]
+DBLINKS     RHEA: 23519
+///
+
+ENTRY       R01515                      Reaction
+NAME        3-phospho-D-glyceroyl phosphate phosphohydrolase
+DEFINITION  3-Phospho-D-glyceroyl phosphate + H2O <=> 3-Phospho-D-glycerate + Orthophosphate
+EQUATION    C00236 + C00001 <=> C00197 + C00009
+RCLASS      RC00043  C00197_C00236
+ENZYME      3.6.1.7
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.6  Acting on acid anhydrides
+               3.6.1  In phosphorus-containing anhydrides
+                3.6.1.7
+                 R01515  3-Phospho-D-glyceroyl phosphate + H2O <=> 3-Phospho-D-glycerate + Orthophosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.6.1.7
+               R00539  Acyl phosphate <=> Carboxylate
+                R01515  3-Phospho-D-glyceroyl phosphate <=> 3-Phospho-D-glycerate
+ORTHOLOGY   K01512  acylphosphatase [EC:3.6.1.7]
+///
+
+ENTRY       R01516                      Reaction
+NAME        2,3-bisphospho-D-glycerate 2-phosphohydrolase
+DEFINITION  2,3-Bisphospho-D-glycerate + Protein histidine <=> 3-Phospho-D-glycerate + Protein N(tau)-phospho-L-histidine
+EQUATION    C01159 + C00615 <=> C00197 + C04262
+RCLASS      RC00428  C00197_C01159
+ENZYME      5.4.2.11
+PATHWAY     rn00010  Glycolysis / Gluconeogenesis
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.4  Intramolecular transferases
+               5.4.2  Phosphotransferases (phosphomutases)
+                5.4.2.11
+                 R01516  2,3-Bisphospho-D-glycerate + Protein histidine <=> 3-Phospho-D-glycerate + Protein N(tau)-phospho-L-histidine
+ORTHOLOGY   K01837  bisphosphoglycerate/phosphoglycerate mutase [EC:5.4.2.4 5.4.2.11]
+///
+
+ENTRY       R01518                      Reaction
+NAME        D-phosphoglycerate 2,3-phosphomutase
+DEFINITION  2-Phospho-D-glycerate <=> 3-Phospho-D-glycerate
+EQUATION    C00631 <=> C00197
+RCLASS      RC00536  C00197_C00631
+ENZYME      5.4.2.11        5.4.2.12
+PATHWAY     rn00010  Glycolysis / Gluconeogenesis
+            rn00260  Glycine, serine and threonine metabolism
+            rn00680  Methane metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+            rn01230  Biosynthesis of amino acids
+MODULE      M00001  Glycolysis (Embden-Meyerhof pathway), glucose => pyruvate
+            M00002  Glycolysis, core module involving three-carbon compounds
+            M00003  Gluconeogenesis, oxaloacetate => fructose-6P
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.4  Intramolecular transferases
+               5.4.2  Phosphotransferases (phosphomutases)
+                5.4.2.11
+                 R01518  2-Phospho-D-glycerate <=> 3-Phospho-D-glycerate
+                5.4.2.12
+                 R01518  2-Phospho-D-glycerate <=> 3-Phospho-D-glycerate
+ORTHOLOGY   K01834  2,3-bisphosphoglycerate-dependent phosphoglycerate mutase [EC:5.4.2.11]
+            K01837  bisphosphoglycerate/phosphoglycerate mutase [EC:5.4.2.4 5.4.2.11]
+            K15633  2,3-bisphosphoglycerate-independent phosphoglycerate mutase [EC:5.4.2.12]
+            K15634  2,3-bisphosphoglycerate-dependent phosphoglycerate mutase [EC:5.4.2.11]
+            K15635  2,3-bisphosphoglycerate-independent phosphoglycerate mutase [EC:5.4.2.12]
+DBLINKS     RHEA: 15904
+///
+
+ENTRY       R01519                      Reaction
+NAME        D-glucono-1,5-lactone lactonohydrolase
+DEFINITION  D-Glucono-1,5-lactone + H2O <=> D-Gluconic acid
+EQUATION    C00198 + C00001 <=> C00257
+RCLASS      RC00537  C00198_C00257
+ENZYME      3.1.1.17
+PATHWAY     rn00030  Pentose phosphate pathway
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.1  Carboxylic-ester hydrolases
+                3.1.1.17
+                 R01519  D-Glucono-1,5-lactone + H2O <=> D-Gluconic acid
+ORTHOLOGY   K01053  gluconolactonase [EC:3.1.1.17]
+DBLINKS     RHEA: 10443
+///
+
+ENTRY       R01520                      Reaction
+NAME        beta-D-glucose:NAD+ 1-oxoreductase
+DEFINITION  beta-D-Glucose + NAD+ <=> D-Glucono-1,5-lactone + NADH + H+
+EQUATION    C00221 + C00003 <=> C00198 + C00004 + C00080
+COMMENT     NADP+ (see R01521)
+RCLASS      RC00001  C00003_C00004
+            RC00066  C00198_C00221
+ENZYME      1.1.1.47
+PATHWAY     rn00030  Pentose phosphate pathway
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.47
+                 R01520  beta-D-Glucose + NAD+ <=> D-Glucono-1,5-lactone + NADH + H+
+ORTHOLOGY   K00034  glucose 1-dehydrogenase [EC:1.1.1.47]
+///
+
+ENTRY       R01521                      Reaction
+NAME        beta-D-glucose:NADP+ 1-oxoreductase
+DEFINITION  beta-D-Glucose + NADP+ <=> D-Glucono-1,5-lactone + NADPH + H+
+EQUATION    C00221 + C00006 <=> C00198 + C00005 + C00080
+COMMENT     NAD+ (see R01520)
+RCLASS      RC00001  C00005_C00006
+            RC00066  C00198_C00221
+ENZYME      1.1.1.47
+PATHWAY     rn00030  Pentose phosphate pathway
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.47
+                 R01521  beta-D-Glucose + NADP+ <=> D-Glucono-1,5-lactone + NADPH + H+
+ORTHOLOGY   K00034  glucose 1-dehydrogenase [EC:1.1.1.47]
+///
+
+ENTRY       R01523                      Reaction
+NAME        ATP:D-ribulose-5-phosphate 1-phosphotransferase
+DEFINITION  ATP + D-Ribulose 5-phosphate <=> ADP + D-Ribulose 1,5-bisphosphate
+EQUATION    C00002 + C00199 <=> C00008 + C01182
+RCLASS      RC00002  C00002_C00008
+            RC00017  C00199_C01182
+ENZYME      2.7.1.19
+PATHWAY     rn00710  Carbon fixation by Calvin cycle
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+MODULE      M00165  Reductive pentose phosphate cycle (Calvin cycle)
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.19
+                 R01523  ATP + D-Ribulose 5-phosphate <=> ADP + D-Ribulose 1,5-bisphosphate
+            Overall reaction [br08210.html]
+             Oxygenic photosynthesis
+              R01523
+             Carbon fixation
+              R01523
+ORTHOLOGY   K00855  phosphoribulokinase [EC:2.7.1.19]
+            K28462  phosphoribulokinase [EC:2.7.1.19]
+DBLINKS     RHEA: 19368
+///
+
+ENTRY       R01526                      Reaction
+NAME        ATP:D-ribulose 5-phosphotransferase
+DEFINITION  ATP + D-Ribulose <=> ADP + D-Ribulose 5-phosphate
+EQUATION    C00002 + C00309 <=> C00008 + C00199
+RCLASS      RC00002  C00002_C00008
+            RC00538  C00199_C00309
+ENZYME      2.7.1.16        2.7.1.47
+PATHWAY     rn00040  Pentose and glucuronate interconversions
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.16
+                 R01526  ATP + D-Ribulose <=> ADP + D-Ribulose 5-phosphate
+                2.7.1.47
+                 R01526  ATP + D-Ribulose <=> ADP + D-Ribulose 5-phosphate
+ORTHOLOGY   K00853  L-ribulokinase [EC:2.7.1.16]
+            K00875  D-ribulokinase [EC:2.7.1.47]
+            K22935  D-ribulokinase [EC:2.7.1.47]
+            K24707  ribulokinase [EC:2.7.1.16]
+DBLINKS     RHEA: 17604
+///

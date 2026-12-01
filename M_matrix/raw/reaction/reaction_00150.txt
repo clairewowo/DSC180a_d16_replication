@@ -1,0 +1,186 @@
+ENTRY       R03652                      Reaction
+NAME        L-glutamine:tRNA(Gln) ligase (AMP-forming)
+DEFINITION  ATP + L-Glutamine + tRNA(Gln) <=> AMP + Diphosphate + Glutaminyl-tRNA
+EQUATION    C00002 + C00064 + C01640 <=> C00020 + C00013 + C02282
+RCLASS      RC00055  C01640_C02282
+            RC00523  C00064_C02282
+ENZYME      6.1.1.18
+PATHWAY     rn00970  Aminoacyl-tRNA biosynthesis
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.1  Forming carbon-oxygen bonds
+               6.1.1  Ligases forming aminoacyl-tRNA and related compounds
+                6.1.1.18
+                 R03652  ATP + L-Glutamine + tRNA(Gln) <=> AMP + Diphosphate + Glutaminyl-tRNA
+ORTHOLOGY   K01886  glutaminyl-tRNA synthetase [EC:6.1.1.18]
+DBLINKS     RHEA: 20124
+///
+
+ENTRY       R03654                      Reaction
+NAME        glycine:tRNA(Gly) ligase (AMP-forming)
+DEFINITION  ATP + Glycine + tRNA(Gly) <=> AMP + Diphosphate + Glycyl-tRNA(Gly)
+EQUATION    C00002 + C00037 + C01642 <=> C00020 + C00013 + C02412
+RCLASS      RC00055  C01642_C02412
+            RC00523  C00037_C02412
+ENZYME      6.1.1.14
+PATHWAY     rn00970  Aminoacyl-tRNA biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.1  Forming carbon-oxygen bonds
+               6.1.1  Ligases forming aminoacyl-tRNA and related compounds
+                6.1.1.14
+                 R03654  ATP + Glycine + tRNA(Gly) <=> AMP + Diphosphate + Glycyl-tRNA(Gly)
+ORTHOLOGY   K01878  glycyl-tRNA synthetase alpha chain [EC:6.1.1.14]
+            K01879  glycyl-tRNA synthetase beta chain [EC:6.1.1.14]
+            K01880  glycyl-tRNA synthetase [EC:6.1.1.14]
+            K14164  glycyl-tRNA synthetase [EC:6.1.1.14]
+DBLINKS     RHEA: 16016
+///
+
+ENTRY       R03655                      Reaction
+NAME        L-histidine:tRNA(His) ligase (AMP-forming)
+DEFINITION  ATP + L-Histidine + tRNA(His) <=> AMP + Diphosphate + L-Histidyl-tRNA(His)
+EQUATION    C00002 + C00135 + C01643 <=> C00020 + C00013 + C02988
+RCLASS      RC00055  C01643_C02988
+            RC00523  C00135_C02988
+ENZYME      6.1.1.21
+PATHWAY     rn00970  Aminoacyl-tRNA biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.1  Forming carbon-oxygen bonds
+               6.1.1  Ligases forming aminoacyl-tRNA and related compounds
+                6.1.1.21
+                 R03655  ATP + L-Histidine + tRNA(His) <=> AMP + Diphosphate + L-Histidyl-tRNA(His)
+ORTHOLOGY   K01892  histidyl-tRNA synthetase [EC:6.1.1.21]
+DBLINKS     RHEA: 17316
+///
+
+ENTRY       R03656                      Reaction
+NAME        L-isoleucine:tRNA(Ile) ligase (AMP-forming)
+DEFINITION  ATP + L-Isoleucine + tRNA(Ile) <=> AMP + Diphosphate + L-Isoleucyl-tRNA(Ile)
+EQUATION    C00002 + C00407 + C01644 <=> C00020 + C00013 + C03127
+RCLASS      RC00055  C01644_C03127
+            RC00523  C00407_C03127
+ENZYME      6.1.1.5
+PATHWAY     rn00970  Aminoacyl-tRNA biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.1  Forming carbon-oxygen bonds
+               6.1.1  Ligases forming aminoacyl-tRNA and related compounds
+                6.1.1.5
+                 R03656  ATP + L-Isoleucine + tRNA(Ile) <=> AMP + Diphosphate + L-Isoleucyl-tRNA(Ile)
+ORTHOLOGY   K01870  isoleucyl-tRNA synthetase [EC:6.1.1.5]
+DBLINKS     RHEA: 11063
+///
+
+ENTRY       R03657                      Reaction
+NAME        L-leucine:tRNA(Leu) ligase (AMP-forming)
+DEFINITION  ATP + L-Leucine + tRNA(Leu) <=> AMP + Diphosphate + L-Leucyl-tRNA
+EQUATION    C00002 + C00123 + C01645 <=> C00020 + C00013 + C02047
+RCLASS      RC00055  C01645_C02047
+            RC00523  C00123_C02047
+ENZYME      6.1.1.4
+PATHWAY     rn00970  Aminoacyl-tRNA biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.1  Forming carbon-oxygen bonds
+               6.1.1  Ligases forming aminoacyl-tRNA and related compounds
+                6.1.1.4
+                 R03657  ATP + L-Leucine + tRNA(Leu) <=> AMP + Diphosphate + L-Leucyl-tRNA
+ORTHOLOGY   K01869  leucyl-tRNA synthetase [EC:6.1.1.4]
+DBLINKS     RHEA: 11691
+///
+
+ENTRY       R03658                      Reaction
+NAME        L-lysine:tRNALys ligase (AMP-forming)
+DEFINITION  ATP + L-Lysine + tRNA(Lys) <=> AMP + Diphosphate + L-Lysyl-tRNA
+EQUATION    C00002 + C00047 + C01646 <=> C00020 + C00013 + C01931
+RCLASS      RC00055  C01646_C01931
+            RC00523  C00047_C01931
+ENZYME      6.1.1.6
+PATHWAY     rn00970  Aminoacyl-tRNA biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.1  Forming carbon-oxygen bonds
+               6.1.1  Ligases forming aminoacyl-tRNA and related compounds
+                6.1.1.6
+                 R03658  ATP + L-Lysine + tRNA(Lys) <=> AMP + Diphosphate + L-Lysyl-tRNA
+ORTHOLOGY   K04566  lysyl-tRNA synthetase, class I [EC:6.1.1.6]
+            K04567  lysyl-tRNA synthetase, class II [EC:6.1.1.6]
+DBLINKS     RHEA: 20795
+///
+
+ENTRY       R03659                      Reaction
+NAME        L-methionine:tRNAMet ligase (AMP-forming)
+DEFINITION  ATP + L-Methionine + tRNA(Met) <=> AMP + Diphosphate + L-Methionyl-tRNA
+EQUATION    C00002 + C00073 + C01647 <=> C00020 + C00013 + C02430
+RCLASS      RC00055  C01647_C02430
+            RC00523  C00073_C02430
+ENZYME      6.1.1.10
+PATHWAY     rn00970  Aminoacyl-tRNA biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.1  Forming carbon-oxygen bonds
+               6.1.1  Ligases forming aminoacyl-tRNA and related compounds
+                6.1.1.10
+                 R03659  ATP + L-Methionine + tRNA(Met) <=> AMP + Diphosphate + L-Methionyl-tRNA
+ORTHOLOGY   K01874  methionyl-tRNA synthetase [EC:6.1.1.10]
+DBLINKS     RHEA: 13484
+///
+
+ENTRY       R03660                      Reaction
+NAME        L-phenylalanine:tRNA(Ala) ligase (AMP-forming)
+DEFINITION  ATP + L-Phenylalanine + tRNA(Phe) <=> AMP + Diphosphate + L-Phenylalanyl-tRNA(Phe)
+EQUATION    C00002 + C00079 + C01648 <=> C00020 + C00013 + C03511
+RCLASS      RC00055  C01648_C03511
+            RC00523  C00079_C03511
+ENZYME      6.1.1.20
+PATHWAY     rn00970  Aminoacyl-tRNA biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.1  Forming carbon-oxygen bonds
+               6.1.1  Ligases forming aminoacyl-tRNA and related compounds
+                6.1.1.20
+                 R03660  ATP + L-Phenylalanine + tRNA(Phe) <=> AMP + Diphosphate + L-Phenylalanyl-tRNA(Phe)
+ORTHOLOGY   K01889  phenylalanyl-tRNA synthetase alpha chain [EC:6.1.1.20]
+            K01890  phenylalanyl-tRNA synthetase beta chain [EC:6.1.1.20]
+DBLINKS     RHEA: 19416
+///
+
+ENTRY       R03661                      Reaction
+NAME        L-proline:tRNA(Pro) ligase (AMP-forming)
+DEFINITION  ATP + L-Proline + tRNA(Pro) <=> AMP + Diphosphate + L-Prolyl-tRNA(Pro)
+EQUATION    C00002 + C00148 + C01649 <=> C00020 + C00013 + C02702
+RCLASS      RC00055  C01649_C02702
+            RC00523  C00148_C02702
+ENZYME      6.1.1.15
+PATHWAY     rn00970  Aminoacyl-tRNA biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.1  Forming carbon-oxygen bonds
+               6.1.1  Ligases forming aminoacyl-tRNA and related compounds
+                6.1.1.15
+                 R03661  ATP + L-Proline + tRNA(Pro) <=> AMP + Diphosphate + L-Prolyl-tRNA(Pro)
+ORTHOLOGY   K01881  prolyl-tRNA synthetase [EC:6.1.1.15]
+            K14163  bifunctional glutamyl/prolyl-tRNA synthetase [EC:6.1.1.17 6.1.1.15]
+DBLINKS     RHEA: 14308
+///
+
+ENTRY       R03662                      Reaction
+NAME        L-serine:tRNA(Ser) ligase (AMP-forming)
+DEFINITION  ATP + L-Serine + tRNA(Ser) <=> AMP + Diphosphate + L-Seryl-tRNA(Ser)
+EQUATION    C00002 + C00065 + C01650 <=> C00020 + C00013 + C02553
+RCLASS      RC00055  C01650_C02553
+            RC00523  C00065_C02553
+ENZYME      6.1.1.11
+PATHWAY     rn00970  Aminoacyl-tRNA biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.1  Forming carbon-oxygen bonds
+               6.1.1  Ligases forming aminoacyl-tRNA and related compounds
+                6.1.1.11
+                 R03662  ATP + L-Serine + tRNA(Ser) <=> AMP + Diphosphate + L-Seryl-tRNA(Ser)
+ORTHOLOGY   K01875  seryl-tRNA synthetase [EC:6.1.1.11]
+DBLINKS     RHEA: 12295
+///

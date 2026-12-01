@@ -1,0 +1,246 @@
+ENTRY       R00257                      Reaction
+NAME        deamido-NAD+:L-glutamine amido-ligase (AMP-forming)
+DEFINITION  ATP + Deamino-NAD+ + L-Glutamine + H2O <=> AMP + Diphosphate + NAD+ + L-Glutamate
+EQUATION    C00002 + C00857 + C00064 + C00001 <=> C00020 + C00013 + C00003 + C00025
+RCLASS      RC00010  C00025_C00064
+            RC00100  C00003_C00857
+ENZYME      6.3.5.1
+PATHWAY     rn00760  Nicotinate and nicotinamide metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00115  NAD biosynthesis, aspartate => quinolinate => NAD
+            M00912  NAD biosynthesis, tryptophan => quinolinate => NAD
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.3  Forming carbon-nitrogen bonds
+               6.3.5  Carbon-nitrogen ligases with glutamine as amido-N-donor
+                6.3.5.1
+                 R00257  ATP + Deamino-NAD+ + L-Glutamine + H2O <=> AMP + Diphosphate + NAD+ + L-Glutamate
+ORTHOLOGY   K01950  NAD+ synthase (glutamine-hydrolysing) [EC:6.3.5.1]
+DBLINKS     RHEA: 24387
+///
+
+ENTRY       R00259                      Reaction
+NAME        acetyl-CoA:L-glutamate N-acetyltransferase
+DEFINITION  Acetyl-CoA + L-Glutamate <=> CoA + N-Acetyl-L-glutamate
+EQUATION    C00024 + C00025 <=> C00010 + C00624
+RCLASS      RC00004  C00010_C00024
+            RC00064  C00025_C00624
+ENZYME      2.3.1.1
+PATHWAY     rn00220  Arginine biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01210  2-Oxocarboxylic acid metabolism
+            rn01230  Biosynthesis of amino acids
+MODULE      M00028  Ornithine biosynthesis, glutamate => ornithine
+            M00845  Arginine biosynthesis, glutamate => acetylcitrulline => arginine
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.1
+                 R00259  Acetyl-CoA + L-Glutamate <=> CoA + N-Acetyl-L-glutamate
+ORTHOLOGY   K00618  amino-acid N-acetyltransferase [EC:2.3.1.1]
+            K00619  amino-acid N-acetyltransferase [EC:2.3.1.1]
+            K00620  glutamate N-acetyltransferase / amino-acid N-acetyltransferase [EC:2.3.1.35 2.3.1.1]
+            K11067  N-acetylglutamate synthase [EC:2.3.1.1]
+            K14681  argininosuccinate lyase / amino-acid N-acetyltransferase [EC:4.3.2.1 2.3.1.1]
+            K14682  amino-acid N-acetyltransferase [EC:2.3.1.1]
+            K22476  N-acetylglutamate synthase [EC:2.3.1.1]
+            K22477  N-acetylglutamate synthase [EC:2.3.1.1]
+            K22478  bifunctional N-acetylglutamate synthase/kinase [EC:2.3.1.1 2.7.2.8]
+DBLINKS     RHEA: 24295
+///
+
+ENTRY       R00260                      Reaction
+NAME        glutamate racemase
+DEFINITION  L-Glutamate <=> D-Glutamate
+EQUATION    C00025 <=> C00217
+RCLASS      RC00302  C00025_C00217
+ENZYME      5.1.1.3
+PATHWAY     rn00470  D-Amino acid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.1  Racemases and epimerases
+               5.1.1  Acting on amino acids and derivatives
+                5.1.1.3
+                 R00260  L-Glutamate <=> D-Glutamate
+ORTHOLOGY   K01776  glutamate racemase [EC:5.1.1.3]
+            K29026  alanine/glutamate racemase [EC:5.1.1.1 5.1.1.3]
+DBLINKS     RHEA: 12816
+///
+
+ENTRY       R00261                      Reaction
+NAME        L-glutamate 1-carboxy-lyase (4-aminobutanoate-forming)
+DEFINITION  L-Glutamate <=> 4-Aminobutanoate + CO2
+EQUATION    C00025 <=> C00334 + C00011
+RCLASS      RC00299  C00025_C00334
+ENZYME      4.1.1.15
+PATHWAY     rn00250  Alanine, aspartate and glutamate metabolism
+            rn00650  Butanoate metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+MODULE      M00027  GABA (gamma-Aminobutyrate) shunt
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.1  Carboxy-lyases
+                4.1.1.15
+                 R00261  L-Glutamate <=> 4-Aminobutanoate + CO2
+ORTHOLOGY   K01580  glutamate decarboxylase [EC:4.1.1.15]
+DBLINKS     RHEA: 17788
+///
+
+ENTRY       R00262                      Reaction
+NAME        L-threo-3-methylaspartate carboxy-aminomethylmutase
+DEFINITION  L-threo-3-Methylaspartate <=> L-Glutamate
+EQUATION    C03618 <=> C00025
+RCLASS      RC01221  C00025_C03618
+ENZYME      5.4.99.1
+PATHWAY     rn00630  Glyoxylate and dicarboxylate metabolism
+            rn00660  C5-Branched dibasic acid metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+MODULE      M00740  Methylaspartate cycle
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.4  Intramolecular transferases
+               5.4.99  Transferring other groups
+                5.4.99.1
+                 R00262  L-threo-3-Methylaspartate <=> L-Glutamate
+ORTHOLOGY   K01846  methylaspartate mutase sigma subunit [EC:5.4.99.1]
+            K19268  methylaspartate mutase epsilon subunit [EC:5.4.99.1]
+DBLINKS     RHEA: 12860
+///
+
+ENTRY       R00264                      Reaction
+NAME        2,5-dioxopentanoate:NADP+ 5-oxidoreductase
+DEFINITION  2,5-Dioxopentanoate + NADP+ + H2O <=> 2-Oxoglutarate + NADPH + H+
+EQUATION    C00433 + C00006 + C00001 <=> C00026 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00080  C00026_C00433
+ENZYME      1.2.1.3         1.2.1.26
+PATHWAY     rn00040  Pentose and glucuronate interconversions
+            rn00053  Ascorbate and aldarate metabolism
+            rn00470  D-Amino acid metabolism
+            rn01100  Metabolic pathways
+MODULE      M00948  Hydroxyproline degradation, trans-4-hydroxy-L-proline => 2-oxoglutarate
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.3
+                 R00264  2,5-Dioxopentanoate + NADP+ + H2O <=> 2-Oxoglutarate + NADPH + H+
+                1.2.1.26
+                 R00264  2,5-Dioxopentanoate + NADP+ + H2O <=> 2-Oxoglutarate + NADPH + H+
+ORTHOLOGY   K00128  aldehyde dehydrogenase (NAD+) [EC:1.2.1.3]
+            K13877  2,5-dioxopentanoate dehydrogenase [EC:1.2.1.26]
+            K19588  2,5-dioxopentanoate dehydrogenase [EC:1.2.1.26]
+DBLINKS     RHEA: 11299
+///
+
+ENTRY       R00267                      Reaction
+NAME        isocitrate:NADP+ oxidoreductase (decarboxylating)
+DEFINITION  Isocitrate + NADP+ <=> 2-Oxoglutarate + CO2 + NADPH + H+
+EQUATION    C00311 + C00006 <=> C00026 + C00011 + C00005 + C00080
+COMMENT     two-step reaction (see R01899+R00268)
+RCLASS      RC00001  C00005_C00006
+            RC00114  C00026_C00311
+            RC02801  C00011_C00311
+ENZYME      1.1.1.42
+PATHWAY     rn00480  Glutathione metabolism
+            rn00720  Other carbon fixation pathways
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+            rn01210  2-Oxocarboxylic acid metabolism
+            rn01230  Biosynthesis of amino acids
+MODULE      M00009  Citrate cycle (TCA cycle, Krebs cycle)
+            M00010  Citrate cycle, first carbon oxidation, oxaloacetate => 2-oxoglutarate
+            M00173  Reductive citrate cycle (Arnon-Buchanan cycle)
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.42
+                 R00267  Isocitrate + NADP+ <=> 2-Oxoglutarate + CO2 + NADPH + H+
+            Overall reaction [br08210.html]
+             Carbon fixation
+              R00267
+ORTHOLOGY   K00031  isocitrate dehydrogenase [EC:1.1.1.42]
+DBLINKS     RHEA: 19632
+///
+
+ENTRY       R00268                      Reaction
+NAME        oxalosuccinate carboxy-lyase (2-oxoglutarate-forming)
+DEFINITION  Oxalosuccinate <=> 2-Oxoglutarate + CO2
+EQUATION    C05379 <=> C00026 + C00011
+COMMENT     the second step of two-step reaction (see R00267, R01899+R00268)
+            following after R01899
+RCLASS      RC00626  C00026_C05379
+ENZYME      1.1.1.42
+PATHWAY     rn00020  Citrate cycle (TCA cycle)
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01210  2-Oxocarboxylic acid metabolism
+MODULE      M00009  Citrate cycle (TCA cycle, Krebs cycle)
+            M00010  Citrate cycle, first carbon oxidation, oxaloacetate => 2-oxoglutarate
+            M00740  Methylaspartate cycle
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.42
+                 R00268  Oxalosuccinate <=> 2-Oxoglutarate + CO2
+ORTHOLOGY   K00031  isocitrate dehydrogenase [EC:1.1.1.42]
+DBLINKS     RHEA: 19384
+///
+
+ENTRY       R00271                      Reaction
+NAME        acetyl-CoA:2-oxoglutarate C-acetyltransferase (thioester-hydrolysing, carboxymethyl forming)
+DEFINITION  Acetyl-CoA + H2O + 2-Oxoglutarate <=> (R)-2-Hydroxybutane-1,2,4-tricarboxylate + CoA
+EQUATION    C00024 + C00001 + C00026 <=> C01251 + C00010
+RCLASS      RC00004  C00010_C00024
+            RC00067  C00026_C01251
+            RC02754  C00024_C01251
+ENZYME      2.3.3.14
+PATHWAY     rn00300  Lysine biosynthesis
+            rn00620  Pyruvate metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01210  2-Oxocarboxylic acid metabolism
+            rn01230  Biosynthesis of amino acids
+            rn01240  Biosynthesis of cofactors
+MODULE      M00030  Lysine biosynthesis, AAA pathway, 2-oxoglutarate => 2-aminoadipate => lysine
+            M00433  Lysine biosynthesis, 2-oxoglutarate => 2-oxoadipate
+            M00608  2-Oxocarboxylic acid chain extension, 2-oxoglutarate => 2-oxoadipate => 2-oxopimelate => 2-oxosuberate
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.3  Acyl groups converted into alkyl groups on transfer
+                2.3.3.14
+                 R00271  Acetyl-CoA + H2O + 2-Oxoglutarate <=> (R)-2-Hydroxybutane-1,2,4-tricarboxylate + CoA
+ORTHOLOGY   K01655  homocitrate synthase [EC:2.3.3.14]
+            K02594  homocitrate synthase NifV [EC:2.3.3.14]
+            K10977  methanogen homocitrate synthase [EC:2.3.3.14 2.3.3.-]
+DBLINKS     RHEA: 12932
+///
+
+ENTRY       R00272                      Reaction
+NAME        2-oxoglutarate carboxy-lyase
+DEFINITION  2-Oxoglutarate <=> Succinate semialdehyde + CO2
+EQUATION    C00026 <=> C00232 + C00011
+RCLASS      RC00506  C00026_C00232
+ENZYME      4.1.1.71
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.1  Carboxy-lyases
+                4.1.1.71
+                 R00272  2-Oxoglutarate <=> Succinate semialdehyde + CO2
+DBLINKS     RHEA: 10527
+///

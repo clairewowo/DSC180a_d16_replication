@@ -1,0 +1,280 @@
+ENTRY       R00897                      Reaction
+NAME        O3-acetyl-L-serine:hydrogen-sulfide 2-amino-2-carboxyethyltransferase;
+            O3-acetyl-L-serine acetate-lyase (adding hydrogen sulfide)
+DEFINITION  O-Acetyl-L-serine + Hydrogen sulfide <=> L-Cysteine + Acetate
+EQUATION    C00979 + C00283 <=> C00097 + C00033
+RCLASS      RC00020  C00033_C00979
+            RC02814  C00097_C00283
+            RC02821  C00097_C00979
+ENZYME      2.5.1.47        2.5.1.65
+PATHWAY     rn00270  Cysteine and methionine metabolism
+            rn00920  Sulfur metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+            rn01230  Biosynthesis of amino acids
+            rn01320  Sulfur cycle
+MODULE      M00021  Cysteine biosynthesis, serine => cysteine
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.47
+                 R00897  O-Acetyl-L-serine + Hydrogen sulfide <=> L-Cysteine + Acetate
+                2.5.1.65
+                 R00897  O-Acetyl-L-serine + Hydrogen sulfide <=> L-Cysteine + Acetate
+ORTHOLOGY   K01738  cysteine synthase [EC:2.5.1.47]
+            K10150  cysteine synthase / O-phosphoserine sulfhydrylase / cystathionine beta-synthase [EC:2.5.1.47 2.5.1.65 4.2.1.22]
+            K13034  L-3-cyanoalanine synthase/ cysteine synthase [EC:2.5.1.47 4.4.1.9]
+            K17069  O-acetylhomoserine/O-acetylserine sulfhydrylase [EC:2.5.1.49 2.5.1.47]
+DBLINKS     RHEA: 14832
+///
+
+ENTRY       R00899                      Reaction
+NAME        L-cysteinylglycine dipeptidase
+DEFINITION  Cys-Gly + H2O <=> L-Cysteine + Glycine
+EQUATION    C01419 + C00001 <=> C00097 + C00037
+COMMENT     Cys-Gly dipeptidase
+RCLASS      RC00096  C00037_C01419
+            RC00141  C00097_C01419
+ENZYME      3.4.11.1        3.4.11.2        3.4.11.23       3.4.13.-
+PATHWAY     rn00480  Glutathione metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.4  Acting on peptide bonds (peptidases)
+               3.4.11  Aminopeptidases
+                3.4.11.1
+                 R00899  Cys-Gly + H2O <=> L-Cysteine + Glycine
+                3.4.11.2
+                 R00899  Cys-Gly + H2O <=> L-Cysteine + Glycine
+                3.4.11.23
+                 R00899  Cys-Gly + H2O <=> L-Cysteine + Glycine
+               3.4.13  Dipeptidases
+                3.4.13.-
+                 R00899  Cys-Gly + H2O <=> L-Cysteine + Glycine
+ORTHOLOGY   K01255  leucyl aminopeptidase [EC:3.4.11.1]
+            K01256  aminopeptidase N [EC:3.4.11.2]
+            K01270  dipeptidase D [EC:3.4.13.-]
+            K07751  PepB aminopeptidase [EC:3.4.11.23]
+            K11140  aminopeptidase N [EC:3.4.11.2]
+            K11142  cytosol aminopeptidase [EC:3.4.11.1 3.4.11.5]
+            K15428  Cys-Gly metallodipeptidase DUG1 [EC:3.4.13.-]
+DBLINKS     RHEA: 28786
+///
+
+ENTRY       R00900                      Reaction
+NAME        L-cysteine,glutathione:NADP+ oxidoreductase (disulfide-forming);
+            NADPH:CoA-glutathione oxidoreductase
+DEFINITION  L-Cysteine + Glutathione + NADP+ <=> S-Glutathionyl-L-cysteine + NADPH
+EQUATION    C00097 + C00051 + C00006 <=> C05526 + C00005
+RCLASS      RC00001  C00005_C00006
+            RC00011  C00051_C05526  C00097_C05526
+ENZYME      1.8.1.9         1.8.1.10
+PATHWAY     rn00270  Cysteine and methionine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.8  Acting on a sulfur group of donors
+               1.8.1  With NAD+ or NADP+ as acceptor
+                1.8.1.9
+                 R00900  L-Cysteine + Glutathione + NADP+ <=> S-Glutathionyl-L-cysteine + NADPH
+                1.8.1.10
+                 R00900  L-Cysteine + Glutathione + NADP+ <=> S-Glutathionyl-L-cysteine + NADPH
+///
+
+ENTRY       R00904                      Reaction
+NAME        3-aminopropanal:NAD+ oxidoreductase
+DEFINITION  3-Aminopropanal + NAD+ + H2O <=> beta-Alanine + NADH + H+
+EQUATION    C05665 + C00003 + C00001 <=> C00099 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00080  C00099_C05665
+ENZYME      1.2.1.3         1.2.1.5         1.2.1.19
+PATHWAY     rn00410  beta-Alanine metabolism
+            rn00770  Pantothenate and CoA biosynthesis
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00913  Pantothenate biosynthesis, 2-oxoisovalerate/spermine => pantothenate
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.3
+                 R00904  3-Aminopropanal + NAD+ + H2O <=> beta-Alanine + NADH + H+
+                1.2.1.5
+                 R00904  3-Aminopropanal + NAD+ + H2O <=> beta-Alanine + NADH + H+
+                1.2.1.19
+                 R00904  3-Aminopropanal + NAD+ + H2O <=> beta-Alanine + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.2.1.3
+               R00538  Aldehyde <=> Carboxylate
+                R00904  3-Aminopropanal <=> beta-Alanine
+              1.2.1.5
+               R00538  Aldehyde <=> Carboxylate
+                R00904  3-Aminopropanal <=> beta-Alanine
+ORTHOLOGY   K00128  aldehyde dehydrogenase (NAD+) [EC:1.2.1.3]
+            K00129  aldehyde dehydrogenase (NAD(P)+) [EC:1.2.1.5]
+            K00149  aldehyde dehydrogenase family 9 member A1 [EC:1.2.1.47 1.2.1.3]
+            K14085  aldehyde dehydrogenase family 7 member A1 [EC:1.2.1.31 1.2.1.8 1.2.1.3]
+DBLINKS     RHEA: 30698
+///
+
+ENTRY       R00905                      Reaction
+NAME        3-ureidopropanoate amidohydrolase
+DEFINITION  3-Ureidopropionate + H2O <=> beta-Alanine + CO2 + Ammonia
+EQUATION    C02642 + C00001 <=> C00099 + C00011 + C00014
+RCLASS      RC00096  C00099_C02642
+ENZYME      3.5.1.6
+PATHWAY     rn00240  Pyrimidine metabolism
+            rn00410  beta-Alanine metabolism
+            rn00770  Pantothenate and CoA biosynthesis
+            rn01100  Metabolic pathways
+MODULE      M00046  Pyrimidine degradation, uracil => beta-alanine, thymine => 3-aminoisobutanoate
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.1  In linear amides
+                3.5.1.6
+                 R00905  3-Ureidopropionate + H2O <=> beta-Alanine + CO2 + Ammonia
+ORTHOLOGY   K01431  beta-ureidopropionase [EC:3.5.1.6]
+            K06016  beta-ureidopropionase / N-carbamoyl-L-amino-acid hydrolase [EC:3.5.1.6 3.5.1.87]
+DBLINKS     RHEA: 11187
+///
+
+ENTRY       R00907                      Reaction
+NAME        L-alanine:3-oxopropanoate aminotransferase
+DEFINITION  L-Alanine + 3-Oxopropanoate <=> Pyruvate + beta-Alanine
+EQUATION    C00041 + C00222 <=> C00022 + C00099
+RCLASS      RC00008  C00022_C00041
+            RC00062  C00099_C00222
+ENZYME      2.6.1.18
+PATHWAY     rn00410  beta-Alanine metabolism
+            rn00640  Propanoate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.6  Transferring nitrogenous groups
+               2.6.1  Transaminases
+                2.6.1.18
+                 R00907  L-Alanine + 3-Oxopropanoate <=> Pyruvate + beta-Alanine
+ORTHOLOGY   K00822  beta-alanine--pyruvate transaminase [EC:2.6.1.18]
+DBLINKS     RHEA: 14080
+///
+
+ENTRY       R00908                      Reaction
+NAME        beta-alanine:2-oxoglutarate aminotransferase
+DEFINITION  beta-Alanine + 2-Oxoglutarate <=> 3-Oxopropanoate + L-Glutamate
+EQUATION    C00099 + C00026 <=> C00222 + C00025
+RCLASS      RC00006  C00025_C00026
+            RC00062  C00099_C00222
+ENZYME      2.6.1.19        2.6.1.55        2.6.1.120
+PATHWAY     rn00410  beta-Alanine metabolism
+            rn00640  Propanoate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.6  Transferring nitrogenous groups
+               2.6.1  Transaminases
+                2.6.1.19
+                 R00908  beta-Alanine + 2-Oxoglutarate <=> 3-Oxopropanoate + L-Glutamate
+                2.6.1.55
+                 R00908  beta-Alanine + 2-Oxoglutarate <=> 3-Oxopropanoate + L-Glutamate
+                2.6.1.120
+                 R00908  beta-Alanine + 2-Oxoglutarate <=> 3-Oxopropanoate + L-Glutamate
+ORTHOLOGY   K00823  4-aminobutyrate aminotransferase [EC:2.6.1.19]
+            K07250  4-aminobutyrate aminotransferase / (S)-3-amino-2-methylpropionate transaminase / 5-aminovalerate transaminase [EC:2.6.1.19 2.6.1.22 2.6.1.48]
+            K13524  4-aminobutyrate aminotransferase / (S)-3-amino-2-methylpropionate transaminase [EC:2.6.1.19 2.6.1.22]
+            K15372  taurine---2-oxoglutarate transaminase [EC:2.6.1.55]
+            K25571  beta-alanine---2-oxoglutarate transaminase [EC:2.6.1.120]
+DBLINKS     RHEA: 30702
+///
+
+ENTRY       R00918                      Reaction
+NAME        propanoyl-CoA:(2S)-methylmalonyl-CoA malonyltransferase (cyclizing);
+            propanoyl-CoA:(2S)-methylmalonyl-CoA 2-C-acyltransferase (decarboxylating, oxoacyl-reducing and cyclizing)
+DEFINITION  Propanoyl-CoA + 6 (S)-Methylmalonyl-CoA + 6 NADPH + 6 H+ <=> 6-Deoxyerythronolide B + 7 CoA + 6 CO2 + H2O + 6 NADP+
+EQUATION    C00100 + 6 C00683 + 6 C00005 + 6 C00080 <=> C03240 + 7 C00010 + 6 C00011 + C00001 + 6 C00006
+COMMENT     EryA MegA
+            multi-step reaction
+RCLASS      RC00001  C00005_C00006
+            RC00004  C00010_C00100  C00010_C00683
+            RC02825  C00100_C03240
+            RC02826  C00683_C03240
+            RC02828  C00683_C03240
+            RC02829  C00683_C03240
+            RC02830  C00683_C03240
+            RC02831  C00683_C03240
+ENZYME      2.3.1.94
+PATHWAY     rn00522  Biosynthesis of 12-, 14- and 16-membered macrolides
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00774  Erythromycin biosynthesis, propanoyl-CoA + methylmalonyl-CoA => deoxyerythronolide B => erythromycin A/B
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.94
+                 R00918  Propanoyl-CoA + 6 (S)-Methylmalonyl-CoA + 6 NADPH + 6 H+ <=> 6-Deoxyerythronolide B + 7 CoA + 6 CO2 + H2O + 6 NADP+
+ORTHOLOGY   K10817  6-deoxyerythronolide-B synthase EryAI [EC:2.3.1.94]
+            K24563  6-deoxyerythronolide B synthase EryAII [EC:2.3.1.94]
+            K24564  6-deoxyerythronolide B synthase EryAIII [EC:2.3.1.94]
+REFERENCE   1  [PMID:11752428]
+  AUTHORS   Tsai SC, Miercke LJ, Krucinski J, Gokhale R, Chen JC, Foster PG, Cane DE, Khosla C, Stroud RM
+  TITLE     Crystal structure of the macrocycle-forming thioesterase domain of the erythromycin polyketide synthase: versatility from a unique substrate channel.
+  JOURNAL   Proc Natl Acad Sci U S A 98:14808-13 (2001)
+            DOI:10.1073/pnas.011399198
+DBLINKS     RHEA: 23071
+///
+
+ENTRY       R00920                      Reaction
+NAME        propanoate:CoA ligase (ADP-forming)
+DEFINITION  ATP + Propanoate + CoA <=> ADP + Orthophosphate + Propanoyl-CoA
+EQUATION    C00002 + C00163 + C00010 <=> C00008 + C00009 + C00100
+RCLASS      RC00002  C00002_C00008
+            RC00004  C00010_C00100
+            RC00014  C00100_C00163
+ENZYME      6.2.1.13
+PATHWAY     rn00640  Propanoate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.2  Forming carbon-sulfur bonds
+               6.2.1  Acid-thiol ligases
+                6.2.1.13
+                 R00920  ATP + Propanoate + CoA <=> ADP + Orthophosphate + Propanoyl-CoA
+ORTHOLOGY   K01905  acetate---CoA ligase (ADP-forming) subunit alpha [EC:6.2.1.13]
+            K22224  acetate---CoA ligase (ADP-forming) subunit beta [EC:6.2.1.13]
+            K24012  acetate---CoA ligase (ADP-forming) [EC:6.2.1.13]
+DBLINKS     RHEA: 29846
+///
+
+ENTRY       R00921                      Reaction
+NAME        propanoyl-CoA:phosphate propanoyltransferase
+DEFINITION  Propanoyl-CoA + Orthophosphate <=> Propanoyl phosphate + CoA
+EQUATION    C00100 + C00009 <=> C02876 + C00010
+RCLASS      RC00004  C00010_C00100
+            RC02816  C00100_C02876
+ENZYME      2.3.1.8         2.3.1.222
+PATHWAY     rn00640  Propanoate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.8
+                 R00921  Propanoyl-CoA + Orthophosphate <=> Propanoyl phosphate + CoA
+                2.3.1.222
+                 R00921  Propanoyl-CoA + Orthophosphate <=> Propanoyl phosphate + CoA
+ORTHOLOGY   K00625  phosphate acetyltransferase [EC:2.3.1.8]
+            K13788  phosphate acetyltransferase [EC:2.3.1.8]
+            K13923  phosphate propanoyltransferase [EC:2.3.1.222]
+            K15024  putative phosphotransacetylase [EC:2.3.1.8]
+REFERENCE   1  [PMID:9484901]
+  AUTHORS   Hesslinger C, Fairhurst SA, Sawers G
+  TITLE     Novel keto acid formate-lyase and propionate kinase enzymes are components of an anaerobic pathway in Escherichia coli that degrades L-threonine to propionate.
+  JOURNAL   Mol Microbiol 27:477-92 (1998)
+            DOI:10.1046/j.1365-2958.1998.00696.x
+DBLINKS     RHEA: 28049
+///

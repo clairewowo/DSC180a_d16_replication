@@ -1,0 +1,222 @@
+ENTRY       R10407                      Reaction
+DEFINITION  2-Amino-2-deoxy-D-gluconate + Protein N(pi)-phospho-L-histidine <=> D-Glucosaminate-6-phosphate + Protein histidine
+EQUATION    C03752 + C04261 <=> C20589 + C00615
+COMMENT     D-glucosaminate PTS permease
+RCLASS      RC00017  C03752_C20589
+            RC03206  C00615_C04261
+ENZYME      2.7.1.203
+PATHWAY     rn00030  Pentose phosphate pathway
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.203
+                 R10407  2-Amino-2-deoxy-D-gluconate + Protein N(pi)-phospho-L-histidine <=> D-Glucosaminate-6-phosphate + Protein histidine
+ORTHOLOGY   K17464  D-glucosaminate PTS system EIIA component [EC:2.7.1.203]
+            K17465  D-glucosaminate PTS system EIIB component [EC:2.7.1.203]
+            K17466  D-glucosaminate PTS system EIIC component
+            K17467  D-glucosaminate PTS system EIID component
+DBLINKS     RHEA: 49259
+///
+
+ENTRY       R10422                      Reaction
+NAME        3alpha-hydroxysteroid:NAD+ 3-oxidoreductase
+DEFINITION  3alpha-Hydroxysteroid + NAD+ <=> 3-Oxosteroid + NADH + H+
+EQUATION    C03072 + C00003 <=> C01876 + C00004 + C00080
+COMMENT     general reaction
+            Si-specific with respect to NAD+ (ec 1.1.1.50)
+            Re-specific with respect to NAD+ (ec 1.1.1.213)
+            stereo-specificity is not known (ec 1.1.1.357)
+            NADP+ (see R10423)
+RCLASS      RC00001  C00003_C00004
+            RC00144  C01876_C03072
+ENZYME      1.1.1.50        1.1.1.213       1.1.1.357
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.50
+                 R10422  3alpha-Hydroxysteroid + NAD+ <=> 3-Oxosteroid + NADH + H+
+                1.1.1.213
+                 R10422  3alpha-Hydroxysteroid + NAD+ <=> 3-Oxosteroid + NADH + H+
+                1.1.1.357
+                 R10422  3alpha-Hydroxysteroid + NAD+ <=> 3-Oxosteroid + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.50
+               R10422  3alpha-Hydroxysteroid <=> 3-Oxosteroid
+              1.1.1.213
+               R10422  3alpha-Hydroxysteroid <=> 3-Oxosteroid
+              1.1.1.357
+               R10422  3alpha-Hydroxysteroid <=> 3-Oxosteroid
+DBLINKS     RHEA: 34782
+///
+
+ENTRY       R10423                      Reaction
+NAME        3alpha-hydroxysteroid:NADP+ 3-oxidoreductase
+DEFINITION  3alpha-Hydroxysteroid + NADP+ <=> 3-Oxosteroid + NADPH + H+
+EQUATION    C03072 + C00006 <=> C01876 + C00005 + C00080
+COMMENT     general reaction
+            Si-specific with respect to NADP+ (ec 1.1.1.50)
+            Re-specific with respect to NADP+ (ec 1.1.1.213)
+            stereo-specificity is not known (ec 1.1.1.357)
+            NAD+ (see R10422)
+RCLASS      RC00001  C00005_C00006
+            RC00144  C01876_C03072
+ENZYME      1.1.1.50        1.1.1.213       1.1.1.357
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.50
+                 R10423  3alpha-Hydroxysteroid + NADP+ <=> 3-Oxosteroid + NADPH + H+
+                1.1.1.213
+                 R10423  3alpha-Hydroxysteroid + NADP+ <=> 3-Oxosteroid + NADPH + H+
+                1.1.1.357
+                 R10423  3alpha-Hydroxysteroid + NADP+ <=> 3-Oxosteroid + NADPH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.50
+               R10423  3alpha-Hydroxysteroid <=> 3-Oxosteroid
+              1.1.1.213
+               R10423  3alpha-Hydroxysteroid <=> 3-Oxosteroid
+              1.1.1.357
+               R10423  3alpha-Hydroxysteroid <=> 3-Oxosteroid
+DBLINKS     RHEA: 34786
+///
+
+ENTRY       R10442                      Reaction
+DEFINITION  NDP + H2O <=> Nucleoside 5'-phosphate + Orthophosphate
+EQUATION    C00454 + C00001 <=> C01117 + C00009
+COMMENT     the second step of two-step reaction (see R10443, R02319+R10442)
+RCLASS      RC00002  C00454_C01117
+ENZYME      3.6.1.5
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.6  Acting on acid anhydrides
+               3.6.1  In phosphorus-containing anhydrides
+                3.6.1.5
+                 R10442  NDP + H2O <=> Nucleoside 5'-phosphate + Orthophosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.6.1.5
+               R10442  NDP <=> Nucleoside 5'-phosphate
+DBLINKS     RHEA: 36802
+///
+
+ENTRY       R10443                      Reaction
+NAME        nucleoside triphosphate phosphohydrolase (nucleoside monophosphoate-forming)
+DEFINITION  Nucleoside triphosphate + 2 H2O <=> Nucleoside 5'-phosphate + 2 Orthophosphate
+EQUATION    C00201 + 2 C00001 <=> C01117 + 2 C00009
+COMMENT     two-step reaction (see R02319+R10442)
+RCLASS      RC00002  C00201_C01117
+ENZYME      3.6.1.5
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.6  Acting on acid anhydrides
+               3.6.1  In phosphorus-containing anhydrides
+                3.6.1.5
+                 R10443  Nucleoside triphosphate + 2 H2O <=> Nucleoside 5'-phosphate + 2 Orthophosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.6.1.5
+               R10443  Nucleoside triphosphate <=> Nucleoside 5'-phosphate
+DBLINKS     RHEA: 36798 64915
+///
+
+ENTRY       R10491                      Reaction
+NAME        S-adenosyl-L-methionine:gamma-tocotrienol 5-O-methyltransferase
+DEFINITION  S-Adenosyl-L-methionine + gamma-Tocotrienol <=> S-Adenosyl-L-homocysteine + alpha-Tocotrienol
+EQUATION    C00019 + C14155 <=> C00021 + C14153
+RCLASS      RC00003  C00019_C00021
+            RC01662  C14153_C14155
+ENZYME      2.1.1.95
+PATHWAY     rn00130  Ubiquinone and other terpenoid-quinone biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00112  Tocopherol/tocotorienol biosynthesis, homogentisate + phytyl/geranylgeranyl-PP => tocopherol/tocotorienol
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.95
+                 R10491  S-Adenosyl-L-methionine + gamma-Tocotrienol <=> S-Adenosyl-L-homocysteine + alpha-Tocotrienol
+ORTHOLOGY   K05928  tocopherol O-methyltransferase [EC:2.1.1.95]
+///
+
+ENTRY       R10492                      Reaction
+NAME        S-adenosyl-L-methionine:delta-tocotrienol 5-O-methyltransferase
+DEFINITION  S-Adenosyl-L-methionine + delta-Tocotrienol <=> S-Adenosyl-L-homocysteine + beta-Tocotrienol
+EQUATION    C00019 + C14156 <=> C00021 + C14154
+RCLASS      RC00003  C00019_C00021
+            RC01662  C14154_C14156
+ENZYME      2.1.1.95
+PATHWAY     rn00130  Ubiquinone and other terpenoid-quinone biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00112  Tocopherol/tocotorienol biosynthesis, homogentisate + phytyl/geranylgeranyl-PP => tocopherol/tocotorienol
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.95
+                 R10492  S-Adenosyl-L-methionine + delta-Tocotrienol <=> S-Adenosyl-L-homocysteine + beta-Tocotrienol
+ORTHOLOGY   K05928  tocopherol O-methyltransferase [EC:2.1.1.95]
+///
+
+ENTRY       R10525                      Reaction
+NAME        NDP-alpha-D-glucose:D-glucose 1-alpha-D-glucosyltransferase
+DEFINITION  NDP-glucose + D-Glucose <=> alpha,alpha-Trehalose + NDP
+EQUATION    C15541 + C00031 <=> C01083 + C00454
+RCLASS      RC00005  C00454_C15541
+            RC00049  C00031_C01083
+ENZYME      2.4.1.245
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.245
+                 R10525  NDP-glucose + D-Glucose <=> alpha,alpha-Trehalose + NDP
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.4.1.245
+               R10525  NDP-glucose <=> alpha,alpha-Trehalose
+ORTHOLOGY   K13057  trehalose synthase [EC:2.4.1.245]
+DBLINKS     RHEA: 47419
+///
+
+ENTRY       R10528                      Reaction
+NAME        (R)-2-hydroxycarboxylate:NADP+ oxidoreductase
+DEFINITION  (R)-2-Hydroxyacid + NADP+ <=> 2-Oxo acid + NADPH + H+
+EQUATION    C02489 + C00006 <=> C00161 + C00005 + C00080
+COMMENT     general reaction
+RCLASS      RC00001  C00005_C00006
+            RC00501  C00161_C02489
+ENZYME      1.1.1.272
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.272
+                 R10528  (R)-2-Hydroxyacid + NADP+ <=> 2-Oxo acid + NADPH + H+
+ORTHOLOGY   K17064  D-2-hydroxyacid dehydrogenase (NADP+) [EC:1.1.1.272]
+DBLINKS     RHEA: 35738
+///
+
+ENTRY       R10549                      Reaction
+NAME        long-chain-aldehyde:NADP+ oxidoreductase (protein thioester-forming)
+DEFINITION  Long-chain aldehyde + [Protein]-L-cysteine + NADP+ <=> [Protein]-S-(long-chain-acyl)-L-cysteine + NADPH + H+
+EQUATION    C00609 + C02743 + C00006 <=> C03371 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00004  C02743_C03371
+            RC00184  C00609_C03371
+ENZYME      1.2.1.50
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.50
+                 R10549  Long-chain aldehyde + [Protein]-L-cysteine + NADP+ <=> [Protein]-S-(long-chain-acyl)-L-cysteine + NADPH + H+
+ORTHOLOGY   K03400  long-chain-fatty-acyl-CoA reductase [EC:1.2.1.50]
+///

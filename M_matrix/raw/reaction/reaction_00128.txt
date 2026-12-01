@@ -1,0 +1,224 @@
+ENTRY       R02964                      Reaction
+NAME        NADH:menaquinone oxidoreductase
+DEFINITION  Menaquinone + H+ + NADH <=> Menaquinol + NAD+
+EQUATION    C00828 + C00080 + C00004 <=> C05819 + C00003
+RCLASS      RC00001  C00003_C00004
+            RC00819  C00828_C05819
+ENZYME      1.6.5.2
+PATHWAY     rn00130  Ubiquinone and other terpenoid-quinone biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01240  Biosynthesis of cofactors
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.6  Acting on NADH or NADPH
+               1.6.5  With a quinone or similar compound as acceptor
+                1.6.5.2
+                 R02964  Menaquinone + H+ + NADH <=> Menaquinol + NAD+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.6.5.2
+               R07358  Quinone <=> Hydroquinone
+                R02964  Menaquinone <=> Menaquinol
+ORTHOLOGY   K00355  NAD(P)H dehydrogenase (quinone) [EC:1.6.5.2]
+            K03809  NAD(P)H dehydrogenase (quinone) [EC:1.6.5.2]
+            K19267  NAD(P)H dehydrogenase (quinone) [EC:1.6.5.2]
+///
+
+ENTRY       R02965                      Reaction
+NAME        hydrogen:quinone oxidoreductase
+DEFINITION  Menaquinone + Hydrogen <=> Menaquinol
+EQUATION    C00828 + C00282 <=> C05819
+RCLASS      RC00819  C00828_C05819
+ENZYME      1.12.5.1
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.12  Acting on hydrogen as donor
+               1.12.5  With a quinone or similar compound as acceptor
+                1.12.5.1
+                 R02965  Menaquinone + Hydrogen <=> Menaquinol
+DBLINKS     RHEA: 18644 29050
+///
+
+ENTRY       R02971                      Reaction
+NAME        ATP:pantothenate 4'-phosphotransferase
+DEFINITION  ATP + Pantetheine <=> ADP + Pantetheine 4'-phosphate
+EQUATION    C00002 + C00831 <=> C00008 + C01134
+RCLASS      RC00002  C00002_C00008
+            RC00017  C00831_C01134
+ENZYME      2.7.1.33        2.7.1.34
+PATHWAY     rn00770  Pantothenate and CoA biosynthesis
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.33
+                 R02971  ATP + Pantetheine <=> ADP + Pantetheine 4'-phosphate
+                2.7.1.34
+                 R02971  ATP + Pantetheine <=> ADP + Pantetheine 4'-phosphate
+ORTHOLOGY   K00867  type I pantothenate kinase [EC:2.7.1.33]
+            K01947  biotin---[acetyl-CoA-carboxylase] ligase / type III pantothenate kinase [EC:6.3.4.15 2.7.1.33]
+            K03525  type III pantothenate kinase [EC:2.7.1.33]
+            K09680  type II pantothenate kinase [EC:2.7.1.33]
+DBLINKS     RHEA: 22475
+///
+
+ENTRY       R02975                      Reaction
+NAME        7,8-dihydrobiopterin:NADP+ oxidoreductase
+DEFINITION  7,8-Dihydrobiopterin + NADP+ <=> Sepiapterin + NADPH + H+
+EQUATION    C02953 + C00006 <=> C00835 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00823  C00835_C02953
+ENZYME      1.1.1.153       1.1.1.184
+PATHWAY     rn00790  Folate biosynthesis
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.153
+                 R02975  7,8-Dihydrobiopterin + NADP+ <=> Sepiapterin + NADPH + H+
+                1.1.1.184
+                 R02975  7,8-Dihydrobiopterin + NADP+ <=> Sepiapterin + NADPH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.184
+               R03557  Secondary alcohol <=> Ketone
+                R02975  7,8-Dihydrobiopterin <=> Sepiapterin
+ORTHOLOGY   K00072  sepiapterin reductase [EC:1.1.1.153]
+            K00079  carbonyl reductase 1 [EC:1.1.1.184 1.1.1.189 1.1.1.197]
+REFERENCE   1  [PMID:1902669]
+  AUTHORS   Park YS, Heizmann CW, Wermuth B, Levine RA, Steinerstauch P, Guzman J, Blau N
+  TITLE     Human carbonyl and aldose reductases: new catalytic functions in tetrahydrobiopterin biosynthesis.
+  JOURNAL   Biochem Biophys Res Commun 175:738-44 (1991)
+            DOI:10.1016/0006-291X(91)91628-P
+REFERENCE   2  [PMID:12893295]
+  AUTHORS   Iino T, Tabata M, Takikawa S, Sawada H, Shintaku H, Ishikura S, Hara A
+  TITLE     Tetrahydrobiopterin is synthesized from 6-pyruvoyl-tetrahydropterin by the human aldo-keto reductase AKR1 family members.
+  JOURNAL   Arch Biochem Biophys 416:180-7 (2003)
+            DOI:10.1016/S0003-9861(03)00295-9
+DBLINKS     RHEA: 18956
+///
+
+ENTRY       R02976                      Reaction
+NAME        ATP:sphinganine 1-phosphotransferase
+DEFINITION  ATP + Sphinganine <=> ADP + Sphinganine 1-phosphate
+EQUATION    C00002 + C00836 <=> C00008 + C01120
+RCLASS      RC00002  C00002_C00008
+            RC00017  C00836_C01120
+ENZYME      2.7.1.91
+PATHWAY     rn00600  Sphingolipid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.91
+                 R02976  ATP + Sphinganine <=> ADP + Sphinganine 1-phosphate
+ORTHOLOGY   K04718  sphingosine kinase [EC:2.7.1.91]
+DBLINKS     RHEA: 15468
+///
+
+ENTRY       R02978                      Reaction
+NAME        sphinganine:NADP+ 3-oxidoreductase
+DEFINITION  Sphinganine + NADP+ <=> 3-Dehydrosphinganine + NADPH + H+
+EQUATION    C00836 + C00006 <=> C02934 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00089  C00836_C02934
+ENZYME      1.1.1.102
+PATHWAY     rn00600  Sphingolipid metabolism
+            rn01100  Metabolic pathways
+MODULE      M00094  Ceramide biosynthesis
+            M00099  Sphingosine biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.102
+                 R02978  Sphinganine + NADP+ <=> 3-Dehydrosphinganine + NADPH + H+
+ORTHOLOGY   K04708  3-dehydrosphinganine reductase [EC:1.1.1.102]
+DBLINKS     RHEA: 22643
+///
+
+ENTRY       R02984                      Reaction
+NAME        dTDPglucose 4-epimerase
+DEFINITION  dTDP-glucose <=> dTDP-galactose
+EQUATION    C00842 <=> C02097
+RCLASS      RC00289  C00842_C02097
+ENZYME      5.1.3.2
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.1  Racemases and epimerases
+               5.1.3  Acting on carbohydrates and derivatives
+                5.1.3.2
+                 R02984  dTDP-glucose <=> dTDP-galactose
+ORTHOLOGY   K01784  UDP-glucose 4-epimerase [EC:5.1.3.2]
+///
+
+ENTRY       R02985                      Reaction
+NAME        amygdalin beta-glucosidase
+DEFINITION  Prunasin + D-Glucose <=> Amygdalin + H2O
+EQUATION    C00844 + C00031 <=> C08325 + C00001
+RCLASS      RC00059  C00844_C08325
+            RC00451  C00031_C08325
+ENZYME      3.2.1.21        3.2.1.117
+PATHWAY     rn00460  Cyanoamino acid metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.21
+                 R02985  Prunasin + D-Glucose <=> Amygdalin + H2O
+                3.2.1.117
+                 R02985  Prunasin + D-Glucose <=> Amygdalin + H2O
+ORTHOLOGY   K01188  beta-glucosidase [EC:3.2.1.21]
+            K05349  beta-glucosidase [EC:3.2.1.21]
+            K05350  beta-glucosidase [EC:3.2.1.21]
+            K13031  amygdalin beta-glucosidase [EC:3.2.1.117]
+DBLINKS     RHEA: 14180
+///
+
+ENTRY       R02988                      Reaction
+NAME        3-oxoadipate:NAD+ oxidoreductase
+DEFINITION  3-Oxoadipate + NAD+ <=> 2-Maleylacetate + NADH + H+
+EQUATION    C00846 + C00003 <=> C02222 + C00004 + C00080
+COMMENT     NADP+ (see R02989)
+RCLASS      RC00001  C00003_C00004
+            RC00107  C00846_C02222
+ENZYME      1.3.1.32
+PATHWAY     rn00362  Benzoate degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.1  With NAD+ or NADP+ as acceptor
+                1.3.1.32
+                 R02988  3-Oxoadipate + NAD+ <=> 2-Maleylacetate + NADH + H+
+ORTHOLOGY   K00217  maleylacetate reductase [EC:1.3.1.32]
+DBLINKS     RHEA: 16984
+///
+
+ENTRY       R02989                      Reaction
+NAME        3-oxoadipate:NADP+ oxidoreductase
+DEFINITION  3-Oxoadipate + NADP+ <=> 2-Maleylacetate + NADPH + H+
+EQUATION    C00846 + C00006 <=> C02222 + C00005 + C00080
+COMMENT     NAD+ (see R02988)
+RCLASS      RC00001  C00005_C00006
+            RC00107  C00846_C02222
+ENZYME      1.3.1.32
+PATHWAY     rn00362  Benzoate degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.1  With NAD+ or NADP+ as acceptor
+                1.3.1.32
+                 R02989  3-Oxoadipate + NADP+ <=> 2-Maleylacetate + NADPH + H+
+ORTHOLOGY   K00217  maleylacetate reductase [EC:1.3.1.32]
+DBLINKS     RHEA: 16988
+///

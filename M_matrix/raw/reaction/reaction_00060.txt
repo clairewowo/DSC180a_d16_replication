@@ -1,0 +1,226 @@
+ENTRY       R01228                      Reaction
+NAME        ATP:guanosine 5'-phosphotransferase
+DEFINITION  ATP + Guanosine <=> ADP + GMP
+EQUATION    C00002 + C00387 <=> C00008 + C00144
+RCLASS      RC00002  C00002_C00008
+            RC00017  C00144_C00387
+ENZYME      2.7.1.73
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.73
+                 R01228  ATP + Guanosine <=> ADP + GMP
+ORTHOLOGY   K00892  inosine kinase [EC:2.7.1.73]
+            K22026  nucleoside kinase [EC:2.7.1.73 2.7.1.213 2.7.1.-]
+DBLINKS     RHEA: 27713
+///
+
+ENTRY       R01229                      Reaction
+NAME        GMP:diphosphate 5-phospho-alpha-D-ribosyltransferase
+DEFINITION  GMP + Diphosphate <=> Guanine + 5-Phospho-alpha-D-ribose 1-diphosphate
+EQUATION    C00144 + C00013 <=> C00242 + C00119
+RCLASS      RC00063  C00144_C00242
+ENZYME      2.4.2.8         2.4.2.22
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.2  Pentosyltransferases
+                2.4.2.8
+                 R01229  GMP + Diphosphate <=> Guanine + 5-Phospho-alpha-D-ribose 1-diphosphate
+                2.4.2.22
+                 R01229  GMP + Diphosphate <=> Guanine + 5-Phospho-alpha-D-ribose 1-diphosphate
+ORTHOLOGY   K00760  hypoxanthine phosphoribosyltransferase [EC:2.4.2.8]
+            K00769  xanthine phosphoribosyltransferase [EC:2.4.2.22]
+            K03816  xanthine phosphoribosyltransferase [EC:2.4.2.22]
+            K15780  bifunctional protein TilS/HprT [EC:6.3.4.19 2.4.2.8]
+            K19836  hypoxanthine phosphoribosyltransferase [EC:2.4.2.8]
+DBLINKS     RHEA: 25427
+///
+
+ENTRY       R01230                      Reaction
+NAME        xanthosine-5'-phosphate:ammonia ligase (AMP-forming)
+DEFINITION  ATP + Xanthosine 5'-phosphate + Ammonia <=> AMP + Diphosphate + GMP
+EQUATION    C00002 + C00655 + C00014 <=> C00020 + C00013 + C00144
+RCLASS      RC00204  C00144_C00655
+ENZYME      6.3.5.2
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+MODULE      M00050  Guanine ribonucleotide biosynthesis, IMP => GDP,GTP
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.3  Forming carbon-nitrogen bonds
+               6.3.5  Carbon-nitrogen ligases with glutamine as amido-N-donor
+                6.3.5.2
+                 R01230  ATP + Xanthosine 5'-phosphate + Ammonia <=> AMP + Diphosphate + GMP
+ORTHOLOGY   K01951  GMP synthase (glutamine-hydrolysing) [EC:6.3.5.2]
+DBLINKS     RHEA: 18304
+///
+
+ENTRY       R01231                      Reaction
+NAME        xanthosine-5'-phosphate:L-glutamine amido-ligase (AMP-forming)
+DEFINITION  ATP + Xanthosine 5'-phosphate + L-Glutamine + H2O <=> AMP + Diphosphate + GMP + L-Glutamate
+EQUATION    C00002 + C00655 + C00064 + C00001 <=> C00020 + C00013 + C00144 + C00025
+RCLASS      RC00010  C00025_C00064
+            RC00204  C00144_C00655
+ENZYME      6.3.5.2
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+MODULE      M00050  Guanine ribonucleotide biosynthesis, IMP => GDP,GTP
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.3  Forming carbon-nitrogen bonds
+               6.3.5  Carbon-nitrogen ligases with glutamine as amido-N-donor
+                6.3.5.2
+                 R01231  ATP + Xanthosine 5'-phosphate + L-Glutamine + H2O <=> AMP + Diphosphate + GMP + L-Glutamate
+ORTHOLOGY   K01951  GMP synthase (glutamine-hydrolysing) [EC:6.3.5.2]
+DBLINKS     RHEA: 11683
+///
+
+ENTRY       R01232                      Reaction
+NAME        P1,P4-bis(5'-guanosyl)-tetraphosphate guanylylhydrolase
+DEFINITION  P1,P4-Bis(5'-guanosyl) tetraphosphate + H2O <=> GTP + GMP
+EQUATION    C01261 + C00001 <=> C00044 + C00144
+RCLASS      RC00002  C00044_C01261  C00144_C01261
+ENZYME      3.6.1.17
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.6  Acting on acid anhydrides
+               3.6.1  In phosphorus-containing anhydrides
+                3.6.1.17
+                 R01232  P1,P4-Bis(5'-guanosyl) tetraphosphate + H2O <=> GTP + GMP
+ORTHOLOGY   K01518  bis(5'-nucleosidyl)-tetraphosphatase [EC:3.6.1.17]
+            K26955  bis(5'-nucleosidyl)-tetraphosphatase [EC:3.6.1.17]
+DBLINKS     RHEA: 22487
+///
+
+ENTRY       R01234                      Reaction
+NAME        guanosine 3',5'-cyclic phosphate 5'-nucleotidohydrolase
+DEFINITION  3',5'-Cyclic GMP + H2O <=> GMP
+EQUATION    C00942 + C00001 <=> C00144
+RCLASS      RC00296  C00144_C00942
+ENZYME      3.1.4.17        3.1.4.35
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.4  Phosphoric-diester hydrolases
+                3.1.4.17
+                 R01234  3',5'-Cyclic GMP + H2O <=> GMP
+                3.1.4.35
+                 R01234  3',5'-Cyclic GMP + H2O <=> GMP
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.1.4.17
+               R03259  3',5'-Cyclic nucleotide <=> Nucleoside 5'-phosphate
+                R01234  3',5'-Cyclic GMP <=> GMP
+ORTHOLOGY   K01120  3',5'-cyclic-nucleotide phosphodiesterase [EC:3.1.4.17]
+            K07097  3',5'-cyclic-nucleotide phosphodiesterase [EC:3.1.4.17]
+            K08718  rod cGMP-specific 3',5'-cyclic phosphodiesterase subunit alpha [EC:3.1.4.35]
+            K13296  cGMP-inhibited 3',5'-cyclic phosphodiesterase B [EC:3.1.4.17]
+            K13298  dual 3',5'-cyclic-AMP and -GMP phosphodiesterase 11 [EC:3.1.4.17 3.1.4.35]
+            K13755  calcium/calmodulin-dependent 3',5'-cyclic nucleotide phosphodiesterase [EC:3.1.4.17]
+            K13756  rod cGMP-specific 3',5'-cyclic phosphodiesterase subunit beta [EC:3.1.4.35]
+            K13757  cone cGMP-specific 3',5'-cyclic phosphodiesterase subunit alpha' [EC:3.1.4.35]
+            K13758  retinal rod rhodopsin-sensitive cGMP 3',5'-cyclic phosphodiesterase subunit delta
+            K13759  retinal rod rhodopsin-sensitive cGMP 3',5'-cyclic phosphodiesterase subunit gamma
+            K13760  retinal cone rhodopsin-sensitive cGMP 3',5'-cyclic phosphodiesterase subunit gamma
+            K13761  high affinity cGMP-specific 3',5'-cyclic phosphodiesterase 9 [EC:3.1.4.35]
+            K13762  cGMP-specific 3',5'-cyclic phosphodiesterase [EC:3.1.4.35]
+            K13763  cGMP-specific 3',5'-cyclic phosphodiesterase, invertebrate [EC:3.1.4.35]
+            K18283  cGMP-dependent 3',5'-cyclic phosphodiesterase [EC:3.1.4.17]
+            K18438  cAMP and cAMP-inhibited cGMP 3',5'-cyclic phosphodiesterase 10 [EC:3.1.4.17 3.1.4.35]
+            K19021  cGMP-inhibited 3',5'-cyclic phosphodiesterase A [EC:3.1.4.17]
+DBLINKS     RHEA: 16960
+///
+
+ENTRY       R01238                      Reaction
+NAME        4-hydroxybenzoate carboxy-lyase (phenol-forming)
+DEFINITION  4-Hydroxybenzoate <=> Phenol + CO2
+EQUATION    C00156 <=> C00146 + C00011
+RCLASS      RC00391  C00146_C00156
+ENZYME      4.1.1.61
+PATHWAY     rn00627  Aminobenzoate degradation
+            rn01120  Microbial metabolism in diverse environments
+            rn01220  Degradation of aromatic compounds
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.1  Carboxy-lyases
+                4.1.1.61
+                 R01238  4-Hydroxybenzoate <=> Phenol + CO2
+ORTHOLOGY   K01612  vanillate/4-hydroxybenzoate decarboxylase subunit C [EC:4.1.1.- 4.1.1.61]
+            K03186  flavin prenyltransferase [EC:2.5.1.129]
+            K16239  4-hydroxybenzoate decarboxylase subunit C [EC:4.1.1.61]
+            K21759  vanillate/4-hydroxybenzoate decarboxylase subunit D [EC:4.1.1.- 4.1.1.61]
+DBLINKS     RHEA: 10879
+///
+
+ENTRY       R01242                      Reaction
+NAME        3'-phosphoadenylylsulfate:phenol sulfotransferase
+DEFINITION  3'-Phosphoadenylyl sulfate + Phenol <=> Adenosine 3',5'-bisphosphate + Aryl sulfate
+EQUATION    C00053 + C15584 <=> C00054 + C00850
+COMMENT     general reaction
+RCLASS      RC00007  C00053_C00054
+            RC00128  C00850_C15584
+ENZYME      2.8.2.1
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.8  Transferring sulfur-containing groups
+               2.8.2  Sulfotransferases
+                2.8.2.1
+                 R01242  3'-Phosphoadenylyl sulfate + Phenol <=> Adenosine 3',5'-bisphosphate + Aryl sulfate
+ORTHOLOGY   K01014  aryl sulfotransferase [EC:2.8.2.1]
+DBLINKS     RHEA: 12167
+///
+
+ENTRY       R01243                      Reaction
+NAME        aryl-sulfate sulfohydrolase
+DEFINITION  Aryl sulfate + H2O <=> Phenol + Sulfate
+EQUATION    C00850 + C00001 <=> C15584 + C00059
+COMMENT     general reaction (see R03980)
+RCLASS      RC00128  C00850_C15584
+ENZYME      3.1.6.1
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.6  Sulfuric-ester hydrolases
+                3.1.6.1
+                 R01243  Aryl sulfate + H2O <=> Phenol + Sulfate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.1.6.1
+               R01243  Aryl sulfate <=> Phenol
+DBLINKS     RHEA: 17264
+///
+
+ENTRY       R01244                      Reaction
+NAME        adenine aminohydrolase
+DEFINITION  Adenine + H2O <=> Hypoxanthine + Ammonia
+EQUATION    C00147 + C00001 <=> C00262 + C00014
+RCLASS      RC00477  C00147_C00262
+ENZYME      3.5.4.2
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.4  In cyclic amidines
+                3.5.4.2
+                 R01244  Adenine + H2O <=> Hypoxanthine + Ammonia
+ORTHOLOGY   K01486  adenine deaminase [EC:3.5.4.2]
+            K21053  adenine deaminase [EC:3.5.4.2]
+DBLINKS     RHEA: 23691
+///

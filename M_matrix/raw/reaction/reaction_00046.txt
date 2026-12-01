@@ -1,0 +1,254 @@
+ENTRY       R00940                      Reaction
+NAME        5,6,7,8-tetrahydrofolate:NADP+ oxidoreductase
+DEFINITION  Tetrahydrofolate + 2 NADP+ <=> Folate + 2 NADPH + 2 H+
+EQUATION    C00101 + 2 C00006 <=> C00504 + 2 C00005 + 2 C00080
+COMMENT     two-step reaction (see R00939+R02236)
+            NAD+ (see R00937)
+RCLASS      RC00001  C00005_C00006
+            RC00110  C00101_C00504
+ENZYME      1.5.1.3
+PATHWAY     rn00670  One carbon pool by folate
+            rn00790  Folate biosynthesis
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.5  Acting on the CH-NH group of donors
+               1.5.1  With NAD+ or NADP+ as acceptor
+                1.5.1.3
+                 R00940  Tetrahydrofolate + 2 NADP+ <=> Folate + 2 NADPH + 2 H+
+ORTHOLOGY   K00287  dihydrofolate reductase [EC:1.5.1.3]
+            K13998  dihydrofolate reductase / thymidylate synthase [EC:1.5.1.3 2.1.1.45]
+            K18589  dihydrofolate reductase (trimethoprim resistance protein) [EC:1.5.1.3]
+            K18590  dihydrofolate reductase (trimethoprim resistance protein) [EC:1.5.1.3]
+            K18591  dihydrofolate reductase (trimethoprim resistance protein) [EC:1.5.1.3]
+            K19643  dihydrofolate reductase (trimethoprim resistance protein) [EC:1.5.1.3]
+            K19644  dihydrofolate reductase (trimethoprim resistance protein) [EC:1.5.1.3]
+///
+
+ENTRY       R00942                      Reaction
+NAME        tetrahydrofolate:L-glutamate gamma-ligase (ADP-forming)
+DEFINITION  ATP + Tetrahydrofolate + L-Glutamate <=> ADP + Orthophosphate + THF-L-glutamate
+EQUATION    C00002 + C00101 + C00025 <=> C00008 + C00009 + C09332
+RCLASS      RC00002  C00002_C00008
+            RC00064  C00025_C09332
+            RC00090  C00101_C09332
+ENZYME      6.3.2.17
+PATHWAY     rn00790  Folate biosynthesis
+            rn01240  Biosynthesis of cofactors
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.3  Forming carbon-nitrogen bonds
+               6.3.2  Acid-D-amino-acid ligases (peptide synthases)
+                6.3.2.17
+                 R00942  ATP + Tetrahydrofolate + L-Glutamate <=> ADP + Orthophosphate + THF-L-glutamate
+            IUBMB reaction hierarchy [BR:br08202]
+             6. Ligase reactions
+              6.3.2.17
+               R04241  THF-polyglutamate <=> THF-polyglutamate
+                R00942  Tetrahydrofolate <=> THF-L-glutamate
+ORTHOLOGY   K01930  folylpolyglutamate synthase [EC:6.3.2.17]
+            K11754  dihydrofolate synthase / folylpolyglutamate synthase [EC:6.3.2.12 6.3.2.17]
+            K22099  dihydrofolate synthase / folylpolyglutamate synthase [EC:6.3.2.12 6.3.2.17]
+///
+
+ENTRY       R00943                      Reaction
+NAME        formate:tetrahydrofolate ligase (ADP-forming)
+DEFINITION  Tetrahydrofolate + Formate + ATP <=> ADP + Orthophosphate + 10-Formyltetrahydrofolate
+EQUATION    C00101 + C00058 + C00002 <=> C00008 + C00009 + C00234
+RCLASS      RC00002  C00002_C00008
+            RC00026  C00101_C00234
+            RC00111  C00058_C00234
+ENZYME      6.3.4.3
+PATHWAY     rn00670  One carbon pool by folate
+            rn00720  Other carbon fixation pathways
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+            rn01240  Biosynthesis of cofactors
+MODULE      M00140  C1-unit interconversion, prokaryotes
+            M00141  C1-unit interconversion, eukaryotes
+            M00377  Reductive acetyl-CoA pathway (Wood-Ljungdahl pathway)
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.3  Forming carbon-nitrogen bonds
+               6.3.4  Other carbon-nitrogen ligases
+                6.3.4.3
+                 R00943  Tetrahydrofolate + Formate + ATP <=> ADP + Orthophosphate + 10-Formyltetrahydrofolate
+            Overall reaction [br08210.html]
+             Carbon fixation
+              R00943
+ORTHOLOGY   K00288  methylenetetrahydrofolate dehydrogenase (NADP+) / methenyltetrahydrofolate cyclohydrolase / formyltetrahydrofolate synthetase [EC:1.5.1.5 3.5.4.9 6.3.4.3]
+            K01938  formate--tetrahydrofolate ligase [EC:6.3.4.3]
+            K13402  monofunctional C1-tetrahydrofolate synthase, mitochondrial [EC:6.3.4.3]
+DBLINKS     RHEA: 20224
+///
+
+ENTRY       R00944                      Reaction
+NAME        10-formyltetrahydrofolate amidohydrolase
+DEFINITION  10-Formyltetrahydrofolate + H2O <=> Formate + Tetrahydrofolate
+EQUATION    C00234 + C00001 <=> C00058 + C00101
+RCLASS      RC00026  C00101_C00234
+            RC00111  C00058_C00234
+ENZYME      3.5.1.10
+PATHWAY     rn00630  Glyoxylate and dicarboxylate metabolism
+            rn00670  One carbon pool by folate
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.1  In linear amides
+                3.5.1.10
+                 R00944  10-Formyltetrahydrofolate + H2O <=> Formate + Tetrahydrofolate
+ORTHOLOGY   K01433  formyltetrahydrofolate deformylase [EC:3.5.1.10]
+DBLINKS     RHEA: 19836
+///
+
+ENTRY       R00945                      Reaction
+NAME        5,10-methylenetetrahydrofolate:glycine hydroxymethyltransferase
+DEFINITION  5,10-Methylenetetrahydrofolate + Glycine + H2O <=> Tetrahydrofolate + L-Serine
+EQUATION    C00143 + C00037 + C00001 <=> C00101 + C00065
+RCLASS      RC00022  C00101_C00143
+            RC00112  C00037_C00065
+ENZYME      2.1.2.1
+PATHWAY     rn00260  Glycine, serine and threonine metabolism
+            rn00460  Cyanoamino acid metabolism
+            rn00630  Glyoxylate and dicarboxylate metabolism
+            rn00670  One carbon pool by folate
+            rn00680  Methane metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+            rn01230  Biosynthesis of amino acids
+            rn01240  Biosynthesis of cofactors
+MODULE      M00140  C1-unit interconversion, prokaryotes
+            M00141  C1-unit interconversion, eukaryotes
+            M00346  Formaldehyde assimilation, serine pathway
+            M00532  Photorespiration
+            M00975  Betaine degradation, bacteria, betaine => pyruvate
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.2  Hydroxymethyl-, formyl- and related transferases
+                2.1.2.1
+                 R00945  5,10-Methylenetetrahydrofolate + Glycine + H2O <=> Tetrahydrofolate + L-Serine
+ORTHOLOGY   K00600  glycine hydroxymethyltransferase [EC:2.1.2.1]
+DBLINKS     RHEA: 15484
+///
+
+ENTRY       R00946                      Reaction
+NAME        5-methyltetrahydrofolate:L-homocysteine S-methyltransferase
+DEFINITION  5-Methyltetrahydrofolate + L-Homocysteine <=> Tetrahydrofolate + L-Methionine
+EQUATION    C00440 + C00155 <=> C00101 + C00073
+RCLASS      RC00035  C00073_C00155
+            RC00113  C00101_C00440
+ENZYME      2.1.1.13
+PATHWAY     rn00270  Cysteine and methionine metabolism
+            rn00670  One carbon pool by folate
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01230  Biosynthesis of amino acids
+MODULE      M00017  Methionine biosynthesis, aspartate => homoserine => methionine
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.13
+                 R00946  5-Methyltetrahydrofolate + L-Homocysteine <=> Tetrahydrofolate + L-Methionine
+ORTHOLOGY   K00548  5-methyltetrahydrofolate--homocysteine methyltransferase [EC:2.1.1.13]
+            K24042  methionine synthase / methylenetetrahydrofolate reductase (NADH) [EC:2.1.1.13 1.5.1.54]
+DBLINKS     RHEA: 11175
+///
+
+ENTRY       R00947                      Reaction
+NAME        alpha-D-glucose-1-phosphate phosphohydrolase
+DEFINITION  D-Glucose 1-phosphate + H2O <=> alpha-D-Glucose + Orthophosphate
+EQUATION    C00103 + C00001 <=> C00267 + C00009
+RCLASS      RC00078  C00103_C00267
+ENZYME      3.1.3.10
+PATHWAY     rn00010  Glycolysis / Gluconeogenesis
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.3  Phosphoric-monoester hydrolases
+                3.1.3.10
+                 R00947  D-Glucose 1-phosphate + H2O <=> alpha-D-Glucose + Orthophosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.1.3.10
+               R00304  D-Glucose
+                R00947  alpha-D-Glucose
+ORTHOLOGY   K01085  glucose-1-phosphatase [EC:3.1.3.10]
+            K20866  glucose-1-phosphatase [EC:3.1.3.10]
+///
+
+ENTRY       R00948                      Reaction
+NAME        ATP:alpha-D-glucose-1-phosphate adenylyltransferase
+DEFINITION  ATP + D-Glucose 1-phosphate <=> Diphosphate + ADP-glucose
+EQUATION    C00002 + C00103 <=> C00013 + C00498
+RCLASS      RC00002  C00103_C00498
+ENZYME      2.7.7.27
+PATHWAY     rn00500  Starch and sucrose metabolism
+            rn00520  Amino sugar and nucleotide sugar metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01250  Biosynthesis of nucleotide sugars
+MODULE      M00565  Trehalose biosynthesis, D-glucose-1P => trehalose
+            M00854  Glycogen biosynthesis, glucose-1P => glycogen/starch
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.7  Nucleotidyltransferases
+                2.7.7.27
+                 R00948  ATP + D-Glucose 1-phosphate <=> Diphosphate + ADP-glucose
+ORTHOLOGY   K00975  glucose-1-phosphate adenylyltransferase [EC:2.7.7.27]
+DBLINKS     RHEA: 12123
+///
+
+ENTRY       R00955                      Reaction
+NAME        UDP-glucose:alpha-D-galactose-1-phosphate uridylyltransferase
+DEFINITION  UDP-glucose + alpha-D-Galactose 1-phosphate <=> D-Glucose 1-phosphate + UDP-alpha-D-galactose
+EQUATION    C00029 + C00446 <=> C00103 + C00052
+RCLASS      RC00002  C00029_C00103  C00052_C00446
+ENZYME      2.7.7.12
+PATHWAY     rn00052  Galactose metabolism
+            rn00520  Amino sugar and nucleotide sugar metabolism
+            rn01100  Metabolic pathways
+            rn01250  Biosynthesis of nucleotide sugars
+MODULE      M00554  UDP-Gal biosynthesis, Gal => UDP-Gal
+            M00632  Galactose degradation, Leloir pathway, galactose => alpha-D-glucose-1P
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.7  Nucleotidyltransferases
+                2.7.7.12
+                 R00955  UDP-glucose + alpha-D-Galactose 1-phosphate <=> D-Glucose 1-phosphate + UDP-alpha-D-galactose
+ORTHOLOGY   K00965  UDPglucose--hexose-1-phosphate uridylyltransferase [EC:2.7.7.12]
+DBLINKS     RHEA: 13992
+///
+
+ENTRY       R00956                      Reaction
+NAME        CTP:alpha-D-glucose-1-phosphate cytidylyltransferase
+DEFINITION  CTP + D-Glucose 1-phosphate <=> Diphosphate + CDP-glucose
+EQUATION    C00063 + C00103 <=> C00013 + C00501
+RCLASS      RC00002  C00103_C00501
+ENZYME      2.7.7.33
+PATHWAY     rn00500  Starch and sucrose metabolism
+            rn00520  Amino sugar and nucleotide sugar metabolism
+            rn00541  Biosynthesis of various nucleotide sugars
+            rn01100  Metabolic pathways
+            rn01250  Biosynthesis of nucleotide sugars
+MODULE      M01029  CDP-Tyv biosynthesis, Glc-1P => CDP-Par => CDP-Tyv
+            M01030  CDP-Abe biosynthesis, Glc-1P => CDP-Abe
+            M01031  CDP-Asc biosynthesis, Glc-1P => CDP-Asc
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.7  Nucleotidyltransferases
+                2.7.7.33
+                 R00956  CTP + D-Glucose 1-phosphate <=> Diphosphate + CDP-glucose
+ORTHOLOGY   K00978  glucose-1-phosphate cytidylyltransferase [EC:2.7.7.33]
+DBLINKS     RHEA: 18216
+///

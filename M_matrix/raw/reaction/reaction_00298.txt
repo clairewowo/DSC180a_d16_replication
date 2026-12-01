@@ -1,0 +1,174 @@
+ENTRY       R12853                      Reaction
+NAME        nucleoside-diphosphate kinase
+DEFINITION  dZDP + ATP <=> dZTP + ADP
+EQUATION    C22442 + C00002 <=> C22443 + C00008
+RCLASS      RC00002  C22442_C22443
+ENZYME      2.7.4.6
+PATHWAY     rn00230  Purine metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.4  Phosphotransferases with a phosphate group as acceptor
+                2.7.4.6
+                 R12853  dZDP + ATP <=> dZTP + ADP
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.7.4.6
+               R00331  NDP <=> Nucleoside triphosphate
+                R12853  dZDP <=> dZTP
+ORTHOLOGY   K00940  nucleoside-diphosphate kinase [EC:2.7.4.6]
+///
+
+ENTRY       R12861                      Reaction
+DEFINITION  n CDP-glycerol + 4-O-[(2R)-1-Glycerophospho]-N-acetyl-beta-D-mannosaminyl-(1->4)-N-acetyl-alpha-D-glucosaminyl-diphospho-ditrans,octacis-undecaprenol <=> n CMP + PolyGroP-WTA
+EQUATION    n C00513 + G13165 <=> n C00055 + G13166
+REMARK      Same as: R12806
+ENZYME      2.7.8.12
+PATHWAY     rn00552  Teichoic acid biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.8  Transferases for other substituted phosphate groups
+                2.7.8.12
+                 R12861  n CDP-glycerol + 4-O-[(2R)-1-Glycerophospho]-N-acetyl-beta-D-mannosaminyl-(1->4)-N-acetyl-alpha-D-glucosaminyl-diphospho-ditrans,octacis-undecaprenol <=> n CMP + PolyGroP-WTA
+ORTHOLOGY   K09809  CDP-glycerol glycerophosphotransferase [EC:2.7.8.12]
+///
+
+ENTRY       R12862                      Reaction
+DEFINITION  n UDP-D-glucose + PolyGroP-WTA <=> n UDP + alpha-Glycosylated WTA
+EQUATION    n G10608 + G13166 <=> n G10619 + G13167
+REMARK      Same as: R12807
+ENZYME      2.4.1.52
+PATHWAY     rn00552  Teichoic acid biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.52
+                 R12862  n UDP-D-glucose + PolyGroP-WTA <=> n UDP + alpha-Glycosylated WTA
+            Glycosyltransferase reactions [br08203.html]
+             Glucosyltransferase reactions
+              R12862
+ORTHOLOGY   K00712  poly(glycerol-phosphate) alpha-glucosyltransferase [EC:2.4.1.52]
+///
+
+ENTRY       R12863                      Reaction
+DEFINITION  ATP + D-Alanine + alpha-Glycosylated WTA <=> AMP + Diphosphate + G13180
+EQUATION    C00002 + C00133 + G13167 <=> C00020 + C00013 + G13180
+ENZYME      6.1.1.13
+PATHWAY     rn00552  Teichoic acid biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.1  Forming carbon-oxygen bonds
+               6.1.1  Ligases forming aminoacyl-tRNA and related compounds
+                6.1.1.13
+                 R12863  ATP + D-Alanine + alpha-Glycosylated WTA <=> AMP + Diphosphate + G13180
+ORTHOLOGY   K03367  D-alanine--poly(phosphoribitol) ligase subunit 1 [EC:6.1.1.13]
+            K03739  membrane protein involved in D-alanine export
+            K03740  D-alanine transfer protein
+            K14188  D-alanine--poly(phosphoribitol) ligase subunit 2 [EC:6.1.1.13]
+///
+
+ENTRY       R12867                      Reaction
+DEFINITION  ATP + D-Alanine + beta-Glycosylated WTA <=> AMP + Diphosphate + G13171
+EQUATION    C00002 + C00133 + G13170 <=> C00020 + C00013 + G13171
+ENZYME      6.1.1.13
+PATHWAY     rn00552  Teichoic acid biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.1  Forming carbon-oxygen bonds
+               6.1.1  Ligases forming aminoacyl-tRNA and related compounds
+                6.1.1.13
+                 R12867  ATP + D-Alanine + beta-Glycosylated WTA <=> AMP + Diphosphate + G13171
+ORTHOLOGY   K03367  D-alanine--poly(phosphoribitol) ligase subunit 1 [EC:6.1.1.13]
+            K03739  membrane protein involved in D-alanine export
+            K03740  D-alanine transfer protein
+            K14188  D-alanine--poly(phosphoribitol) ligase subunit 2 [EC:6.1.1.13]
+///
+
+ENTRY       R12871                      Reaction
+DEFINITION  ATP + D-Alanine + alpha-O-GlcNAcylated WTA <=> AMP + Diphosphate + G13175
+EQUATION    C00002 + C00133 + G13174 <=> C00020 + C00013 + G13175
+ENZYME      6.1.1.13
+PATHWAY     rn00552  Teichoic acid biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.1  Forming carbon-oxygen bonds
+               6.1.1  Ligases forming aminoacyl-tRNA and related compounds
+                6.1.1.13
+                 R12871  ATP + D-Alanine + alpha-O-GlcNAcylated WTA <=> AMP + Diphosphate + G13175
+ORTHOLOGY   K03367  D-alanine--poly(phosphoribitol) ligase subunit 1 [EC:6.1.1.13]
+            K03739  membrane protein involved in D-alanine export
+            K03740  D-alanine transfer protein
+            K14188  D-alanine--poly(phosphoribitol) ligase subunit 2 [EC:6.1.1.13]
+///
+
+ENTRY       R12873                      Reaction
+DEFINITION  ATP + D-Alanine + beta-O-GlcNAcylated WTA <=> AMP + Diphosphate + G13177
+EQUATION    C00002 + C00133 + G13176 <=> C00020 + C00013 + G13177
+ENZYME      6.1.1.13
+PATHWAY     rn00552  Teichoic acid biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.1  Forming carbon-oxygen bonds
+               6.1.1  Ligases forming aminoacyl-tRNA and related compounds
+                6.1.1.13
+                 R12873  ATP + D-Alanine + beta-O-GlcNAcylated WTA <=> AMP + Diphosphate + G13177
+ORTHOLOGY   K03367  D-alanine--poly(phosphoribitol) ligase subunit 1 [EC:6.1.1.13]
+            K03739  membrane protein involved in D-alanine export
+            K03740  D-alanine transfer protein
+            K14188  D-alanine--poly(phosphoribitol) ligase subunit 2 [EC:6.1.1.13]
+///
+
+ENTRY       R12875                      Reaction
+DEFINITION  ATP + D-Alanine + G13178 <=> AMP + Diphosphate + G13179
+EQUATION    C00002 + C00133 + G13178 <=> C00020 + C00013 + G13179
+ENZYME      6.1.1.13
+PATHWAY     rn00552  Teichoic acid biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.1  Forming carbon-oxygen bonds
+               6.1.1  Ligases forming aminoacyl-tRNA and related compounds
+                6.1.1.13
+                 R12875  ATP + D-Alanine + G13178 <=> AMP + Diphosphate + G13179
+ORTHOLOGY   K03367  D-alanine--poly(phosphoribitol) ligase subunit 1 [EC:6.1.1.13]
+            K03739  membrane protein involved in D-alanine export
+            K03740  D-alanine transfer protein
+            K14188  D-alanine--poly(phosphoribitol) ligase subunit 2 [EC:6.1.1.13]
+///
+
+ENTRY       R12885                      Reaction
+DEFINITION  3-Dehydroshikimate + NADP+ <=> 3,5-Dehydroshikimate + NADPH + H+
+EQUATION    C02637 + C00006 <=> C22438 + C00005 + C00080
+ENZYME      1.1.1.25
+PATHWAY     rn00999  Biosynthesis of various plant secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.25
+                 R12885  3-Dehydroshikimate + NADP+ <=> 3,5-Dehydroshikimate + NADPH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.25
+               R02413  Shikimate <=> 3-Dehydroshikimate
+                R12885  3-Dehydroshikimate <=> 3,5-Dehydroshikimate
+ORTHOLOGY   K00014  shikimate dehydrogenase [EC:1.1.1.25]
+            K13830  pentafunctional AROM polypeptide [EC:4.2.3.4 4.2.1.10 1.1.1.25 2.7.1.71 2.5.1.19]
+            K13832  3-dehydroquinate dehydratase / shikimate dehydrogenase [EC:4.2.1.10 1.1.1.25]
+///
+
+ENTRY       R12900                      Reaction
+DEFINITION  Phosphatidylglycerol + Glc2-DAG <=> 1,2-Diacyl-sn-glycerol + GroP-Glc2DAG
+EQUATION    C00344 + G13182 <=> C00641 + G13183
+REMARK      Same as: R05081
+ENZYME      2.7.8.20
+PATHWAY     rn00552  Teichoic acid biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.8  Transferases for other substituted phosphate groups
+                2.7.8.20
+                 R12900  Phosphatidylglycerol + Glc2-DAG <=> 1,2-Diacyl-sn-glycerol + GroP-Glc2DAG
+ORTHOLOGY   K19005  lipoteichoic acid synthase [EC:2.7.8.20]
+///

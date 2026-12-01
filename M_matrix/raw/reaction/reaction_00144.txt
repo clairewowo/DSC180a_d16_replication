@@ -1,0 +1,194 @@
+ENTRY       R03459                      Reaction
+NAME        2,5-diamino-6-hydroxy-4-(5-phosphoribosylamino)-pyrimidine 2-aminohydrolase
+DEFINITION  2,5-Diamino-6-(5-phospho-D-ribosylamino)pyrimidin-4(3H)-one + H2O <=> 5-Amino-6-(5'-phosphoribosylamino)uracil + Ammonia
+EQUATION    C01304 + C00001 <=> C01268 + C00014
+RCLASS      RC00204  C01268_C01304
+ENZYME      3.5.4.26
+PATHWAY     rn00740  Riboflavin metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01240  Biosynthesis of cofactors
+MODULE      M00125  Riboflavin biosynthesis, plants and bacteria, GTP => riboflavin/FMN/FAD
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.4  In cyclic amidines
+                3.5.4.26
+                 R03459  2,5-Diamino-6-(5-phospho-D-ribosylamino)pyrimidin-4(3H)-one + H2O <=> 5-Amino-6-(5'-phosphoribosylamino)uracil + Ammonia
+ORTHOLOGY   K01498  diaminohydroxyphosphoribosylaminopyrimidine deaminase [EC:3.5.4.26]
+            K11752  diaminohydroxyphosphoribosylaminopyrimidine deaminase / 5-amino-6-(5-phosphoribosylamino)uracil reductase [EC:3.5.4.26 1.1.1.193]
+DBLINKS     RHEA: 21871
+///
+
+ENTRY       R03460                      Reaction
+NAME        phosphoenolpyruvate:3-phosphoshikimate 5-O-(1-carboxyvinyl)-transferase
+DEFINITION  Phosphoenolpyruvate + Shikimate 3-phosphate <=> Orthophosphate + 5-O-(1-Carboxyvinyl)-3-phosphoshikimate
+EQUATION    C00074 + C03175 <=> C00009 + C01269
+RCLASS      RC00350  C01269_C03175
+ENZYME      2.5.1.19
+PATHWAY     rn00400  Phenylalanine, tyrosine and tryptophan biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01230  Biosynthesis of amino acids
+MODULE      M00022  Shikimate pathway, phosphoenolpyruvate + erythrose-4P => chorismate
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.19
+                 R03460  Phosphoenolpyruvate + Shikimate 3-phosphate <=> Orthophosphate + 5-O-(1-Carboxyvinyl)-3-phosphoshikimate
+ORTHOLOGY   K00800  3-phosphoshikimate 1-carboxyvinyltransferase [EC:2.5.1.19]
+            K13830  pentafunctional AROM polypeptide [EC:4.2.3.4 4.2.1.10 1.1.1.25 2.7.1.71 2.5.1.19]
+            K24018  cyclohexadieny/prephenate dehydrogenase / 3-phosphoshikimate 1-carboxyvinyltransferase [EC:1.3.1.43 1.3.1.12 2.5.1.19]
+DBLINKS     RHEA: 21259
+///
+
+ENTRY       R03462                      Reaction
+NAME        biphenyl-2,3-diol:oxygen 1,2-oxidoreductase (decyclizing)
+DEFINITION  Biphenyl-2,3-diol + Oxygen <=> 2-Hydroxy-6-oxo-6-phenylhexa-2,4-dienoate
+EQUATION    C02526 + C00007 <=> C01273
+RCLASS      RC01306  C01273_C02526
+ENZYME      1.13.11.39
+PATHWAY     rn00621  Dioxin degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01220  Degradation of aromatic compounds
+MODULE      M00543  Biphenyl degradation, biphenyl => 2-oxopent-4-enoate + benzoate
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.13  Acting on single donors with incorporation of molecular oxygen (oxygenases)
+               1.13.11  With incorporation of two atoms of oxygen
+                1.13.11.39
+                 R03462  Biphenyl-2,3-diol + Oxygen <=> 2-Hydroxy-6-oxo-6-phenylhexa-2,4-dienoate
+ORTHOLOGY   K00462  biphenyl-2,3-diol 1,2-dioxygenase [EC:1.13.11.39]
+DBLINKS     RHEA: 14416
+///
+
+ENTRY       R03464                      Reaction
+NAME        5,10-methenyltetrahydromethanopterin 10-hydrolase (decyclizing)
+DEFINITION  5,10-Methenyltetrahydromethanopterin + H2O <=> 5-Formyl-5,6,7,8-tetrahydromethanopterin + H+
+EQUATION    C04330 + C00001 <=> C01274 + C00080
+RCLASS      RC01870  C01274_C04330
+ENZYME      3.5.4.27
+PATHWAY     rn00680  Methane metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+MODULE      M00567  Methanogenesis, CO2 => methane
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.4  In cyclic amidines
+                3.5.4.27
+                 R03464  5,10-Methenyltetrahydromethanopterin + H2O <=> 5-Formyl-5,6,7,8-tetrahydromethanopterin + H+
+ORTHOLOGY   K01499  methenyltetrahydromethanopterin cyclohydrolase [EC:3.5.4.27]
+DBLINKS     RHEA: 19056
+///
+
+ENTRY       R03465                      Reaction
+NAME        (3E)-4-(2-carboxyphenyl)-2-oxobut-3-enoate 2-carboxybenzaldehyde-lyase
+DEFINITION  (3E)-4-(2-Carboxyphenyl)-2-oxobut-3-enoate + H2O <=> 2-Carboxybenzaldehyde + Pyruvate
+EQUATION    C01275 + C00001 <=> C03057 + C00022
+RCLASS      RC00924  C01275_C03057
+            RC00936  C00022_C01275
+ENZYME      4.1.2.34
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.2  Aldehyde-lyases
+                4.1.2.34
+                 R03465  (3E)-4-(2-Carboxyphenyl)-2-oxobut-3-enoate + H2O <=> 2-Carboxybenzaldehyde + Pyruvate
+///
+
+ENTRY       R03466                      Reaction
+NAME        1-hydroxy-2-naphthoate:oxygen 1,2-oxidoreductase (decyclizing)
+DEFINITION  1-Hydroxy-2-naphthoate + Oxygen <=> (3E)-4-(2-Carboxyphenyl)-2-oxobut-3-enoate
+EQUATION    C03203 + C00007 <=> C01275
+RCLASS      RC00937  C01275_C03203
+ENZYME      1.13.11.38
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.13  Acting on single donors with incorporation of molecular oxygen (oxygenases)
+               1.13.11  With incorporation of two atoms of oxygen
+                1.13.11.38
+                 R03466  1-Hydroxy-2-naphthoate + Oxygen <=> (3E)-4-(2-Carboxyphenyl)-2-oxobut-3-enoate
+///
+
+ENTRY       R03470                      Reaction
+NAME        4-carboxymuconolactone carboxy-lyase
+DEFINITION  2-Carboxy-2,5-dihydro-5-oxofuran-2-acetate <=> 2-Oxo-2,3-dihydrofuran-5-acetate + CO2
+EQUATION    C01278 <=> C03586 + C00011
+RCLASS      RC00938  C01278_C03586
+ENZYME      4.1.1.44
+PATHWAY     rn00362  Benzoate degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01220  Degradation of aromatic compounds
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.1  Carboxy-lyases
+                4.1.1.44
+                 R03470  2-Carboxy-2,5-dihydro-5-oxofuran-2-acetate <=> 2-Oxo-2,3-dihydrofuran-5-acetate + CO2
+ORTHOLOGY   K01607  4-carboxymuconolactone decarboxylase [EC:4.1.1.44]
+            K14727  3-oxoadipate enol-lactonase / 4-carboxymuconolactone decarboxylase [EC:3.1.1.24 4.1.1.44]
+DBLINKS     RHEA: 23351
+///
+
+ENTRY       R03471                      Reaction
+NAME        ATP:4-amino-5-hydroxymethyl-2-methylpyrimidine 5-phosphotransferase
+DEFINITION  ATP + 4-Amino-5-hydroxymethyl-2-methylpyrimidine <=> ADP + 4-Amino-2-methyl-5-(phosphooxymethyl)pyrimidine
+EQUATION    C00002 + C01279 <=> C00008 + C04556
+RCLASS      RC00002  C00002_C00008
+            RC00017  C01279_C04556
+ENZYME      2.7.1.49
+PATHWAY     rn00730  Thiamine metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00899  Thiamine salvage pathway, HMP/HET => TMP
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.49
+                 R03471  ATP + 4-Amino-5-hydroxymethyl-2-methylpyrimidine <=> ADP + 4-Amino-2-methyl-5-(phosphooxymethyl)pyrimidine
+ORTHOLOGY   K00877  hydroxymethylpyrimidine/phosphomethylpyrimidine kinase / thiaminase [EC:2.7.1.49 2.7.4.7 3.5.99.2]
+            K00941  hydroxymethylpyrimidine/phosphomethylpyrimidine kinase [EC:2.7.1.49 2.7.4.7]
+            K14153  hydroxymethylpyrimidine kinase / phosphomethylpyrimidine kinase / thiamine-phosphate diphosphorylase [EC:2.7.1.49 2.7.4.7 2.5.1.3]
+            K21219  hydroxymethylpyrimidine kinase / phosphomethylpyrimidine kinase / thiamine-phosphate diphosphorylase [EC:2.7.1.49 2.7.4.7 2.5.1.3]
+DBLINKS     RHEA: 23099
+///
+
+ENTRY       R03473                      Reaction
+NAME        ATP:[L-glutamate:ammonia ligase (ADP-forming)] adenylyltransferase
+DEFINITION  ATP + [L-Glutamate:ammonia ligase (ADP-forming)] <=> Diphosphate + Adenylyl-[L-glutamate:ammonia ligase (ADP-forming)]
+EQUATION    C00002 + C01281 <=> C00013 + C01299
+RCLASS      RC00151  C01281_C01299
+ENZYME      2.7.7.42
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.7  Nucleotidyltransferases
+                2.7.7.42
+                 R03473  ATP + [L-Glutamate:ammonia ligase (ADP-forming)] <=> Diphosphate + Adenylyl-[L-glutamate:ammonia ligase (ADP-forming)]
+DBLINKS     RHEA: 18592
+///
+
+ENTRY       R03477                      Reaction
+NAME        L-arginine:1-amino-1-deoxy-scyllo-inositol-4-phosphate amindinotransferase
+DEFINITION  L-Arginine + 1-Amino-1-deoxy-scyllo-inositol 4-phosphate <=> L-Ornithine + 1-Guanidino-1-deoxy-scyllo-inositol 4-phosphate
+EQUATION    C00062 + C01283 <=> C00077 + C01294
+RCLASS      RC00024  C00062_C00077
+            RC00939  C01283_C01294
+ENZYME      2.1.4.2
+PATHWAY     rn00521  Streptomycin biosynthesis
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.4  Amidinotransferases
+                2.1.4.2
+                 R03477  L-Arginine + 1-Amino-1-deoxy-scyllo-inositol 4-phosphate <=> L-Ornithine + 1-Guanidino-1-deoxy-scyllo-inositol 4-phosphate
+ORTHOLOGY   K04340  scyllo-inosamine-4-phosphate amidinotransferase 1 [EC:2.1.4.2]
+DBLINKS     RHEA: 13268
+///

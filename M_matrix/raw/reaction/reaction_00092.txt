@@ -1,0 +1,241 @@
+ENTRY       R02019                      Reaction
+NAME        2'-deoxyguanosine 5'-diphosphate:oxidized-thioredoxin 2'-oxidoreductase
+DEFINITION  dGDP + Thioredoxin disulfide + H2O <=> GDP + Thioredoxin
+EQUATION    C00361 + C00343 + C00001 <=> C00035 + C00342
+RCLASS      RC00013  C00342_C00343
+            RC00613  C00035_C00361
+ENZYME      1.17.4.1
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+MODULE      M00053  Deoxyribonucleotide biosynthesis, ADP/GDP/CDP/UDP => dATP/dGTP/dCTP/dUTP
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.17  Acting on CH or CH2 groups
+               1.17.4  With a disulfide as acceptor
+                1.17.4.1
+                 R02019  dGDP + Thioredoxin disulfide + H2O <=> GDP + Thioredoxin
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.17.4.1
+               R04294  2'-Deoxyribonucleoside diphosphate <=> Ribonucleoside diphosphate
+                R02019  dGDP <=> GDP
+ORTHOLOGY   K00525  ribonucleoside-diphosphate reductase alpha chain [EC:1.17.4.1]
+            K00526  ribonucleoside-diphosphate reductase beta chain [EC:1.17.4.1]
+            K10807  ribonucleoside-diphosphate reductase subunit M1 [EC:1.17.4.1]
+            K10808  ribonucleoside-diphosphate reductase subunit M2 [EC:1.17.4.1]
+DBLINKS     RHEA: 28033
+///
+
+ENTRY       R02020                      Reaction
+NAME        2'-deoxyguanosine 5'-triphosphate:oxydized-thioredoxin 2'-oxidoreductase
+DEFINITION  dGTP + Thioredoxin disulfide + H2O <=> GTP + Thioredoxin
+EQUATION    C00286 + C00343 + C00001 <=> C00044 + C00342
+RCLASS      RC00013  C00342_C00343
+            RC00613  C00044_C00286
+ENZYME      1.17.4.2
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.17  Acting on CH or CH2 groups
+               1.17.4  With a disulfide as acceptor
+                1.17.4.2
+                 R02020  dGTP + Thioredoxin disulfide + H2O <=> GTP + Thioredoxin
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.17.4.2
+               R04315  Ribonucleoside triphosphate
+                R02020  dGTP <=> GTP
+ORTHOLOGY   K00524  ribonucleotide reductase, class II [EC:1.17.4.2]
+            K00527  ribonucleoside-triphosphate reductase (thioredoxin) [EC:1.17.4.2]
+///
+
+ENTRY       R02021                      Reaction
+NAME        adenosine 3',5'-bisphosphate,sulfite:oxidized-thioredoxin oxidoreductase (3'-phosphoadenosine-5'-phosphosulfate -forming)
+DEFINITION  Thioredoxin + 3'-Phosphoadenylyl sulfate <=> Thioredoxin disulfide + Sulfite + Adenosine 3',5'-bisphosphate
+EQUATION    C00342 + C00053 <=> C00343 + C00094 + C00054
+RCLASS      RC00007  C00053_C00054
+            RC00013  C00342_C00343
+            RC02862  C00053_C00094
+ENZYME      1.8.4.8
+PATHWAY     rn00920  Sulfur metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01320  Sulfur cycle
+MODULE      M00176  Assimilatory sulfate reduction, sulfate => H2S
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.8  Acting on a sulfur group of donors
+               1.8.4  With a disulfide as acceptor
+                1.8.4.8
+                 R02021  Thioredoxin + 3'-Phosphoadenylyl sulfate <=> Thioredoxin disulfide + Sulfite + Adenosine 3',5'-bisphosphate
+ORTHOLOGY   K00390  phosphoadenosine phosphosulfate reductase [EC:1.8.4.8 1.8.4.10]
+DBLINKS     RHEA: 11727
+///
+
+ENTRY       R02022                      Reaction
+NAME        2'-deoxyuridine 5'-triphosphate:oxydized-thioredoxin 2'-oxidoreductase
+DEFINITION  dCTP + Thioredoxin disulfide + H2O <=> CTP + Thioredoxin
+EQUATION    C00458 + C00343 + C00001 <=> C00063 + C00342
+RCLASS      RC00013  C00342_C00343
+            RC00613  C00063_C00458
+ENZYME      1.17.4.2
+PATHWAY     rn00240  Pyrimidine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.17  Acting on CH or CH2 groups
+               1.17.4  With a disulfide as acceptor
+                1.17.4.2
+                 R02022  dCTP + Thioredoxin disulfide + H2O <=> CTP + Thioredoxin
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.17.4.2
+               R04315  Ribonucleoside triphosphate
+                R02022  dCTP <=> CTP
+ORTHOLOGY   K00524  ribonucleotide reductase, class II [EC:1.17.4.2]
+            K00527  ribonucleoside-triphosphate reductase (thioredoxin) [EC:1.17.4.2]
+///
+
+ENTRY       R02023                      Reaction
+NAME        2'-deoxyuridine 5'-triphosphate:oxydized-thioredoxin 2'-oxidoreductase
+DEFINITION  dUTP + Thioredoxin disulfide + H2O <=> UTP + Thioredoxin
+EQUATION    C00460 + C00343 + C00001 <=> C00075 + C00342
+RCLASS      RC00013  C00342_C00343
+            RC00613  C00075_C00460
+ENZYME      1.17.4.2
+PATHWAY     rn00240  Pyrimidine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.17  Acting on CH or CH2 groups
+               1.17.4  With a disulfide as acceptor
+                1.17.4.2
+                 R02023  dUTP + Thioredoxin disulfide + H2O <=> UTP + Thioredoxin
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.17.4.2
+               R04315  Ribonucleoside triphosphate
+                R02023  dUTP <=> UTP
+ORTHOLOGY   K00524  ribonucleotide reductase, class II [EC:1.17.4.2]
+            K00527  ribonucleoside-triphosphate reductase (thioredoxin) [EC:1.17.4.2]
+///
+
+ENTRY       R02024                      Reaction
+NAME        2'-deoxycytidine diphosphate:oxidized-thioredoxin 2'-oxidoreductase
+DEFINITION  dCDP + Thioredoxin disulfide + H2O <=> Thioredoxin + CDP
+EQUATION    C00705 + C00343 + C00001 <=> C00342 + C00112
+RCLASS      RC00013  C00342_C00343
+            RC00613  C00112_C00705
+ENZYME      1.17.4.1
+PATHWAY     rn00240  Pyrimidine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+MODULE      M00053  Deoxyribonucleotide biosynthesis, ADP/GDP/CDP/UDP => dATP/dGTP/dCTP/dUTP
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.17  Acting on CH or CH2 groups
+               1.17.4  With a disulfide as acceptor
+                1.17.4.1
+                 R02024  dCDP + Thioredoxin disulfide + H2O <=> Thioredoxin + CDP
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.17.4.1
+               R04294  2'-Deoxyribonucleoside diphosphate <=> Ribonucleoside diphosphate
+                R02024  dCDP <=> CDP
+ORTHOLOGY   K00525  ribonucleoside-diphosphate reductase alpha chain [EC:1.17.4.1]
+            K00526  ribonucleoside-diphosphate reductase beta chain [EC:1.17.4.1]
+            K10807  ribonucleoside-diphosphate reductase subunit M1 [EC:1.17.4.1]
+            K10808  ribonucleoside-diphosphate reductase subunit M2 [EC:1.17.4.1]
+DBLINKS     RHEA: 28041
+///
+
+ENTRY       R02027                      Reaction
+NAME        phosphatidylglycerol cholinephosphohydrolase
+DEFINITION  Phosphatidylglycerol + H2O <=> 1,2-Diacyl-sn-glycerol + sn-Glycerol 3-phosphate
+EQUATION    C00344 + C00001 <=> C00641 + C00093
+RCLASS      RC00017  C00344_C00641
+            RC00425  C00093_C00344
+ENZYME      3.1.4.3         3.1.4.-
+PATHWAY     rn00564  Glycerophospholipid metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.4  Phosphoric-diester hydrolases
+                3.1.4.3
+                 R02027  Phosphatidylglycerol + H2O <=> 1,2-Diacyl-sn-glycerol + sn-Glycerol 3-phosphate
+                3.1.4.-
+                 R02027  Phosphatidylglycerol + H2O <=> 1,2-Diacyl-sn-glycerol + sn-Glycerol 3-phosphate
+ORTHOLOGY   K01114  phospholipase C [EC:3.1.4.3]
+            K16619  phospholipase C / alpha-toxin [EC:3.1.4.3]
+            K18694  phosphatidylglycerol phospholipase C [EC:3.1.4.-]
+DBLINKS     RHEA: 78970
+///
+
+ENTRY       R02029                      Reaction
+NAME        phosphatidylglycerophosphate phosphohydrolase
+DEFINITION  Phosphatidylglycerophosphate + H2O <=> Phosphatidylglycerol + Orthophosphate
+EQUATION    C03892 + C00001 <=> C00344 + C00009
+RCLASS      RC00017  C00344_C03892
+ENZYME      3.1.3.27
+PATHWAY     rn00564  Glycerophospholipid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.3  Phosphoric-monoester hydrolases
+                3.1.3.27
+                 R02029  Phosphatidylglycerophosphate + H2O <=> Phosphatidylglycerol + Orthophosphate
+ORTHOLOGY   K01094  phosphatidylglycerophosphatase [EC:3.1.3.27]
+            K01095  phosphatidylglycerophosphatase A [EC:3.1.3.27]
+            K01096  phosphatidylglycerophosphatase B [EC:3.1.3.27 3.6.1.75 3.1.3.4 3.6.1.27]
+            K18697  phosphatidylglycerophosphatase C [EC:3.1.3.27]
+DBLINKS     RHEA: 33754
+///
+
+ENTRY       R02032                      Reaction
+NAME        6-phospho-2-dehydro-D-gluconate:NAD+ 2-oxidoreductase
+DEFINITION  6-Phospho-D-gluconate + NAD+ <=> 6-Phospho-2-dehydro-D-gluconate + NADH + H+
+EQUATION    C00345 + C00003 <=> C01218 + C00004 + C00080
+COMMENT     NADP+ (see R02034)
+RCLASS      RC00001  C00003_C00004
+            RC00084  C00345_C01218
+ENZYME      1.1.1.43
+PATHWAY     rn00030  Pentose phosphate pathway
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.43
+                 R02032  6-Phospho-D-gluconate + NAD+ <=> 6-Phospho-2-dehydro-D-gluconate + NADH + H+
+ORTHOLOGY   K00032  phosphogluconate 2-dehydrogenase [EC:1.1.1.43]
+DBLINKS     RHEA: 16824
+///
+
+ENTRY       R02034                      Reaction
+NAME        6-phospho-D-gluconate:NADP+ 2-oxidoreductase
+DEFINITION  6-Phospho-D-gluconate + NADP+ <=> 6-Phospho-2-dehydro-D-gluconate + NADPH + H+
+EQUATION    C00345 + C00006 <=> C01218 + C00005 + C00080
+COMMENT     NAD+ (see R02032)
+RCLASS      RC00001  C00005_C00006
+            RC00084  C00345_C01218
+ENZYME      1.1.1.43
+PATHWAY     rn00030  Pentose phosphate pathway
+            rn00480  Glutathione metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.43
+                 R02034  6-Phospho-D-gluconate + NADP+ <=> 6-Phospho-2-dehydro-D-gluconate + NADPH + H+
+ORTHOLOGY   K00032  phosphogluconate 2-dehydrogenase [EC:1.1.1.43]
+DBLINKS     RHEA: 16820
+///

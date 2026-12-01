@@ -1,0 +1,200 @@
+ENTRY       R07060                      Reaction
+DEFINITION  GDP-4-keto-6-L-deoxygalactose + NADPH + H+ <=> GDP-L-fucose + NADP+
+EQUATION    C14830 + C00005 + C00080 <=> C00325 + C00006
+COMMENT     NADPH-dependent reduction by GDP-L-fucose synthase (see R05692), following after R07059
+            Ref.: 1. J Bacteriol 180:998-1001 (1998)
+RCLASS      RC00001  C00005_C00006
+            RC00182  C00325_C14830
+ENZYME      1.1.1.271
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.271
+                 R07060  GDP-4-keto-6-L-deoxygalactose + NADPH + H+ <=> GDP-L-fucose + NADP+
+REFERENCE   1  [PMID:9473059]
+  AUTHORS   Andrianopoulos K, Wang L, Reeves PR
+  TITLE     Identification of the fucose synthetase gene in the colanic acid gene cluster of Escherichia coli K-12.
+  JOURNAL   J Bacteriol 180:998-1001 (1998)
+            DOI:10.1128/JB.180.4.998-1001.1998
+///
+
+ENTRY       R07069                      Reaction
+NAME        3,4-dihydro-3-hydroxy-4-S-glutathionyl bromobenzene glutathione-lyase (epoxide-forming)
+DEFINITION  Bromobenzene-3,4-oxide + Glutathione <=> 3,4-Dihydro-3-hydroxy-4-S-glutathionyl bromobenzene
+EQUATION    C14839 + C00051 <=> C14847
+COMMENT     glutathione S-transferase
+RCLASS      RC01704  C00051_C14847
+            RC01758  C14839_C14847
+ENZYME      2.5.1.18
+PATHWAY     rn00980  Metabolism of xenobiotics by cytochrome P450
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.18
+                 R07069  Bromobenzene-3,4-oxide + Glutathione <=> 3,4-Dihydro-3-hydroxy-4-S-glutathionyl bromobenzene
+ORTHOLOGY   K00799  glutathione S-transferase [EC:2.5.1.18]
+            K04097  prostaglandin-H2 D-isomerase / glutathione transferase [EC:5.3.99.2 2.5.1.18]
+            K13299  glutathione S-transferase kappa 1 [EC:2.5.1.18]
+            K23790  glutathione S-transferase P [EC:2.5.1.18]
+///
+
+ENTRY       R07070                      Reaction
+NAME        2,3-dihydro-2-S-glutathionyl-3-hydroxy bromobenzene glutathione-lyase (epoxide-forming)
+DEFINITION  Bromobenzene-2,3-oxide + Glutathione <=> 2,3-Dihydro-2-S-glutathionyl-3-hydroxy bromobenzene
+EQUATION    C14840 + C00051 <=> C14848
+COMMENT     glutathione S-transferase
+RCLASS      RC01704  C00051_C14848
+            RC01765  C14840_C14848
+ENZYME      2.5.1.18
+PATHWAY     rn00980  Metabolism of xenobiotics by cytochrome P450
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.18
+                 R07070  Bromobenzene-2,3-oxide + Glutathione <=> 2,3-Dihydro-2-S-glutathionyl-3-hydroxy bromobenzene
+ORTHOLOGY   K00799  glutathione S-transferase [EC:2.5.1.18]
+            K04097  prostaglandin-H2 D-isomerase / glutathione transferase [EC:5.3.99.2 2.5.1.18]
+            K13299  glutathione S-transferase kappa 1 [EC:2.5.1.18]
+            K23790  glutathione S-transferase P [EC:2.5.1.18]
+///
+
+ENTRY       R07071                      Reaction
+NAME        bromobenzene-3,4-oxide hydrolase
+DEFINITION  Bromobenzene-3,4-oxide + H2O <=> Bromobenzene-3,4-dihydrodiol
+EQUATION    C14839 + C00001 <=> C14844
+RCLASS      RC01728  C14839_C14844
+ENZYME      3.3.2.9
+PATHWAY     rn00980  Metabolism of xenobiotics by cytochrome P450
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.3  Acting on ether bonds
+               3.3.2  Ether hydrolases
+                3.3.2.9
+                 R07071  Bromobenzene-3,4-oxide + H2O <=> Bromobenzene-3,4-dihydrodiol
+ORTHOLOGY   K01253  microsomal epoxide hydrolase [EC:3.3.2.9]
+///
+
+ENTRY       R07072                      Reaction
+NAME        bromobenzene-2,3-oxide hydrolase
+DEFINITION  Bromobenzene-2,3-oxide + H2O <=> Bromobenzene-2,3-dihydrodiol
+EQUATION    C14840 + C00001 <=> C14842
+RCLASS      RC01764  C14840_C14842
+ENZYME      3.3.2.9
+PATHWAY     rn00980  Metabolism of xenobiotics by cytochrome P450
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.3  Acting on ether bonds
+               3.3.2  Ether hydrolases
+                3.3.2.9
+                 R07072  Bromobenzene-2,3-oxide + H2O <=> Bromobenzene-2,3-dihydrodiol
+ORTHOLOGY   K01253  microsomal epoxide hydrolase [EC:3.3.2.9]
+///
+
+ENTRY       R07079                      Reaction
+NAME        benzpyrene,NADPH:oxygen oxidoreductase (RH-hydroxylating or -epoxidizing)
+DEFINITION  Benzo[a]pyrene + NADPH + Oxygen + H+ <=> Benzo[a]pyrene-9,10-oxide + NADP+ + H2O
+EQUATION    C07535 + C00005 + C00007 + C00080 <=> C14849 + C00006 + C00001
+COMMENT     CYP1A1, CYP1B1, CYP2C9, CYP3A4
+RCLASS      RC00001  C00005_C00006
+            RC01445  C07535_C14849
+ENZYME      1.14.14.1       1.14.14.-
+PATHWAY     rn00980  Metabolism of xenobiotics by cytochrome P450
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.1
+                 R07079  Benzo[a]pyrene + NADPH + Oxygen + H+ <=> Benzo[a]pyrene-9,10-oxide + NADP+ + H2O
+                1.14.14.-
+                 R07079  Benzo[a]pyrene + NADPH + Oxygen + H+ <=> Benzo[a]pyrene-9,10-oxide + NADP+ + H2O
+ORTHOLOGY   K07408  cytochrome P450 family 1 subfamily A1 [EC:1.14.14.1]
+            K07410  cytochrome P450 family 1 subfamily B1 [EC:1.14.14.1]
+            K17689  cytochrome P450 family 3 subfamily A4 [EC:1.14.13.32 1.14.14.55 1.14.14.56 1.14.14.57 1.14.14.73 1.14.14.-]
+            K17719  cytochrome P450 family 2 subfamily C9 [EC:1.14.14.51 1.14.14.52 1.14.14.53 1.14.14.-]
+///
+
+ENTRY       R07080                      Reaction
+NAME        benzpyrene,NADPH:oxygen oxidoreductase (RH-hydroxylating or -epoxidizing)
+DEFINITION  Benzo[a]pyrene + NADPH + Oxygen + H+ <=> Benzo[a]pyrene-7,8-oxide + NADP+ + H2O
+EQUATION    C07535 + C00005 + C00007 + C00080 <=> C14850 + C00006 + C00001
+COMMENT     CYP1A1, CYP1B1, CYP2C9, CYP3A4
+RCLASS      RC00001  C00005_C00006
+            RC01445  C07535_C14850
+ENZYME      1.14.14.1       1.14.14.-
+PATHWAY     rn00980  Metabolism of xenobiotics by cytochrome P450
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.1
+                 R07080  Benzo[a]pyrene + NADPH + Oxygen + H+ <=> Benzo[a]pyrene-7,8-oxide + NADP+ + H2O
+                1.14.14.-
+                 R07080  Benzo[a]pyrene + NADPH + Oxygen + H+ <=> Benzo[a]pyrene-7,8-oxide + NADP+ + H2O
+ORTHOLOGY   K07408  cytochrome P450 family 1 subfamily A1 [EC:1.14.14.1]
+            K07410  cytochrome P450 family 1 subfamily B1 [EC:1.14.14.1]
+            K17689  cytochrome P450 family 3 subfamily A4 [EC:1.14.13.32 1.14.14.55 1.14.14.56 1.14.14.57 1.14.14.73 1.14.14.-]
+            K17719  cytochrome P450 family 2 subfamily C9 [EC:1.14.14.51 1.14.14.52 1.14.14.53 1.14.14.-]
+///
+
+ENTRY       R07081                      Reaction
+NAME        benzpyrene,NADPH:oxygen oxidoreductase (RH-hydroxylating or -epoxidizing)
+DEFINITION  Benzo[a]pyrene + NADPH + Oxygen + H+ <=> Benzo[a]pyrene-4,5-oxide + NADP+ + H2O
+EQUATION    C07535 + C00005 + C00007 + C00080 <=> C14851 + C00006 + C00001
+COMMENT     CYP1A1, CYP1B1, CYP2C9, CYP3A4
+RCLASS      RC00001  C00005_C00006
+            RC01444  C07535_C14851
+ENZYME      1.14.14.1       1.14.14.-
+PATHWAY     rn00980  Metabolism of xenobiotics by cytochrome P450
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.1
+                 R07081  Benzo[a]pyrene + NADPH + Oxygen + H+ <=> Benzo[a]pyrene-4,5-oxide + NADP+ + H2O
+                1.14.14.-
+                 R07081  Benzo[a]pyrene + NADPH + Oxygen + H+ <=> Benzo[a]pyrene-4,5-oxide + NADP+ + H2O
+ORTHOLOGY   K07408  cytochrome P450 family 1 subfamily A1 [EC:1.14.14.1]
+            K07410  cytochrome P450 family 1 subfamily B1 [EC:1.14.14.1]
+            K17689  cytochrome P450 family 3 subfamily A4 [EC:1.14.13.32 1.14.14.55 1.14.14.56 1.14.14.57 1.14.14.73 1.14.14.-]
+            K17719  cytochrome P450 family 2 subfamily C9 [EC:1.14.14.51 1.14.14.52 1.14.14.53 1.14.14.-]
+///
+
+ENTRY       R07082                      Reaction
+NAME        benzo[a]pyrene-7,8-oxide hydrolase
+DEFINITION  Benzo[a]pyrene-7,8-oxide + H2O <=> Benzo[a]pyrene-7,8-dihydrodiol
+EQUATION    C14850 + C00001 <=> C14852
+RCLASS      RC01728  C14850_C14852
+ENZYME      3.3.2.9
+PATHWAY     rn00980  Metabolism of xenobiotics by cytochrome P450
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.3  Acting on ether bonds
+               3.3.2  Ether hydrolases
+                3.3.2.9
+                 R07082  Benzo[a]pyrene-7,8-oxide + H2O <=> Benzo[a]pyrene-7,8-dihydrodiol
+ORTHOLOGY   K01253  microsomal epoxide hydrolase [EC:3.3.2.9]
+///
+
+ENTRY       R07083                      Reaction
+NAME        4,5-dihydro-4-hydroxy-5-S-glutathionyl-benzo[a]pyrene glutathione-lyase (epoxide-forming)
+DEFINITION  Benzo[a]pyrene-4,5-oxide + Glutathione <=> 4,5-Dihydro-4-hydroxy-5-S-glutathionyl-benzo[a]pyrene
+EQUATION    C14851 + C00051 <=> C14855
+COMMENT     glutathione S-transferase
+RCLASS      RC01704  C00051_C14855
+            RC01759  C14851_C14855
+ENZYME      2.5.1.18
+PATHWAY     rn00980  Metabolism of xenobiotics by cytochrome P450
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.18
+                 R07083  Benzo[a]pyrene-4,5-oxide + Glutathione <=> 4,5-Dihydro-4-hydroxy-5-S-glutathionyl-benzo[a]pyrene
+ORTHOLOGY   K00799  glutathione S-transferase [EC:2.5.1.18]
+            K04097  prostaglandin-H2 D-isomerase / glutathione transferase [EC:5.3.99.2 2.5.1.18]
+            K13299  glutathione S-transferase kappa 1 [EC:2.5.1.18]
+            K23790  glutathione S-transferase P [EC:2.5.1.18]
+///

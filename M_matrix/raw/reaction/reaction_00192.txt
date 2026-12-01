@@ -1,0 +1,204 @@
+ENTRY       R05150                      Reaction
+NAME        precorrin-6Y:NADP+ oxidoreductase
+DEFINITION  Precorrin 6Y + NADP+ <=> Precorrin 6X + NADPH + H+
+EQUATION    C06319 + C00006 <=> C06320 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC01280  C06319_C06320
+ENZYME      1.3.1.54
+PATHWAY     rn00860  Porphyrin metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00925  Cobalamin biosynthesis, aerobic, uroporphyrinogen III => precorrin 2 => cobyrinate a,c-diamide
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.1  With NAD+ or NADP+ as acceptor
+                1.3.1.54
+                 R05150  Precorrin 6Y + NADP+ <=> Precorrin 6X + NADPH + H+
+ORTHOLOGY   K05895  precorrin-6A/cobalt-precorrin-6A reductase [EC:1.3.1.54 1.3.1.106]
+DBLINKS     RHEA: 23411
+///
+
+ENTRY       R05151                      Reaction
+NAME        isoquinoline:acceptor 1-oxidoreductase (hydroxylating)
+DEFINITION  Isoquinoline + Acceptor + H2O <=> Isocarbostyril + Reduced acceptor
+EQUATION    C06323 + C00028 + C00001 <=> C06324 + C00030
+RCLASS      RC01281  C06323_C06324
+ENZYME      1.3.99.16
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.99  With unknown physiological acceptors
+                1.3.99.16
+                 R05151  Isoquinoline + Acceptor + H2O <=> Isocarbostyril + Reduced acceptor
+DBLINKS     RHEA: 11591
+///
+
+ENTRY       R05165                      Reaction
+NAME        1-carboxyvinyl carboxyphosphonate phosphorylmutase (decarboxylating)
+DEFINITION  1-Carboxyvinyl carboxyphosphonate <=> 3-(Hydrohydroxyphosphoryl)pyruvate + CO2
+EQUATION    C06367 <=> C06368 + C00011
+COMMENT     two-step reaction (see R08868+R08869)
+RCLASS      RC02775  C06367_C06368
+ENZYME      2.7.8.23
+PATHWAY     rn00440  Phosphonate and phosphinate metabolism
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.8  Transferases for other substituted phosphate groups
+                2.7.8.23
+                 R05165  1-Carboxyvinyl carboxyphosphonate <=> 3-(Hydrohydroxyphosphoryl)pyruvate + CO2
+ORTHOLOGY   K12909  carboxyvinyl-carboxyphosphonate phosphorylmutase [EC:2.7.8.23]
+DBLINKS     RHEA: 14048
+///
+
+ENTRY       R05176                      Reaction
+NAME        ADP-D-glycero-D-manno-heptose 6-epimerase
+DEFINITION  ADP-D-glycero-beta-D-manno-heptose <=> ADP-L-glycero-beta-D-manno-heptose
+EQUATION    C06397 <=> C06398
+RCLASS      RC01291  C06397_C06398
+ENZYME      5.1.3.20
+PATHWAY     rn00541  Biosynthesis of various nucleotide sugars
+            rn01100  Metabolic pathways
+            rn01250  Biosynthesis of nucleotide sugars
+MODULE      M00064  ADP-LDmanHep biosynthesis, sedoheptulose-7P => ADP-LDmanHep
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.1  Racemases and epimerases
+               5.1.3  Acting on carbohydrates and derivatives
+                5.1.3.20
+                 R05176  ADP-D-glycero-beta-D-manno-heptose <=> ADP-L-glycero-beta-D-manno-heptose
+ORTHOLOGY   K03274  ADP-L-glycero-D-manno-heptose 6-epimerase [EC:5.1.3.20]
+DBLINKS     RHEA: 17580
+///
+
+ENTRY       R05177                      Reaction
+NAME        precorrin 8X 11,12-methylmutase
+DEFINITION  Precorrin 8X <=> Hydrogenobyrinate
+EQUATION    C06408 <=> C06399
+RCLASS      RC01292  C06399_C06408
+ENZYME      5.4.99.61
+PATHWAY     rn00860  Porphyrin metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00925  Cobalamin biosynthesis, aerobic, uroporphyrinogen III => precorrin 2 => cobyrinate a,c-diamide
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.4  Intramolecular transferases
+               5.4.99  Transferring other groups
+                5.4.99.61
+                 R05177  Precorrin 8X <=> Hydrogenobyrinate
+ORTHOLOGY   K06042  precorrin-8X/cobalt-precorrin-8 methylmutase [EC:5.4.99.61 5.4.99.60]
+DBLINKS     RHEA: 22515
+///
+
+ENTRY       R05180                      Reaction
+NAME        S-adenosyl-L-methionine:precorrin-3B C17-methyltransferase
+DEFINITION  S-Adenosyl-L-methionine + Precorrin 3B <=> S-Adenosyl-L-homocysteine + Precorrin 4
+EQUATION    C00019 + C06406 <=> C00021 + C06407
+RCLASS      RC00003  C00019_C00021
+            RC01293  C06406_C06407
+ENZYME      2.1.1.131
+PATHWAY     rn00860  Porphyrin metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00925  Cobalamin biosynthesis, aerobic, uroporphyrinogen III => precorrin 2 => cobyrinate a,c-diamide
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.131
+                 R05180  S-Adenosyl-L-methionine + Precorrin 3B <=> S-Adenosyl-L-homocysteine + Precorrin 4
+ORTHOLOGY   K05934  precorrin-3B C17-methyltransferase / cobalt-factor III methyltransferase [EC:2.1.1.131 2.1.1.272]
+            K13540  precorrin-2 C20-methyltransferase / precorrin-3B C17-methyltransferase [EC:2.1.1.130 2.1.1.131]
+            K13541  cobalt-precorrin 5A hydrolase / cobalt-factor III methyltransferase / precorrin-3B C17-methyltransferase [EC:3.7.1.12 2.1.1.272 2.1.1.131]
+DBLINKS     RHEA: 12764
+///
+
+ENTRY       R05181                      Reaction
+NAME        S-adenosyl-L-methionine:precorrin-4 C11 methyltransferase
+DEFINITION  S-Adenosyl-L-methionine + Precorrin 4 <=> S-Adenosyl-L-homocysteine + Precorrin 5
+EQUATION    C00019 + C06407 <=> C00021 + C06416
+RCLASS      RC00003  C00019_C00021
+            RC01294  C06407_C06416
+ENZYME      2.1.1.133
+PATHWAY     rn00860  Porphyrin metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00925  Cobalamin biosynthesis, aerobic, uroporphyrinogen III => precorrin 2 => cobyrinate a,c-diamide
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.133
+                 R05181  S-Adenosyl-L-methionine + Precorrin 4 <=> S-Adenosyl-L-homocysteine + Precorrin 5
+ORTHOLOGY   K05936  precorrin-4/cobalt-precorrin-4 C11-methyltransferase [EC:2.1.1.133 2.1.1.271]
+DBLINKS     RHEA: 22015
+///
+
+ENTRY       R05185                      Reaction
+NAME        reduced ferredoxin:dinitrogen oxidoreductase (ATP-hydrolysing)
+DEFINITION  16 ATP + Nitrogen + 8 Reduced ferredoxin + 8 H+ + 16 H2O <=> 16 Orthophosphate + 16 ADP + 8 Oxidized ferredoxin + 2 Ammonia + Hydrogen
+EQUATION    16 C00002 + C00697 + 8 C00138 + 8 C00080 + 16 C00001 <=> 16 C00009 + 16 C00008 + 8 C00139 + 2 C00014 + C00282
+COMMENT     multi-step reaction (see R00002+R00067+R00153+R02802+R04782)
+RCLASS      RC00002  C00002_C00008
+            RC02891  C00014_C00697
+ENZYME      1.18.6.1
+PATHWAY     rn00910  Nitrogen metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01310  Nitrogen cycle
+MODULE      M00175  Nitrogen fixation, nitrogen => ammonia
+            M01069  Nitrogen cycle
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.18  Acting on iron-sulfur proteins as donors
+               1.18.6  With dinitrogen as acceptor
+                1.18.6.1
+                 R05185  16 ATP + Nitrogen + 8 Reduced ferredoxin + 8 H+ + 16 H2O <=> 16 Orthophosphate + 16 ADP + 8 Oxidized ferredoxin + 2 Ammonia + Hydrogen
+ORTHOLOGY   K00531  nitrogenase delta subunit [EC:1.18.6.1]
+            K02586  nitrogenase molybdenum-iron protein alpha chain [EC:1.18.6.1]
+            K02588  nitrogenase iron protein NifH
+            K02591  nitrogenase molybdenum-iron protein beta chain [EC:1.18.6.1]
+DBLINKS     RHEA: 21451
+///
+
+ENTRY       R05189                      Reaction
+NAME        acyl-CoA:methylmalonyl-CoA C-acyltransferase (decarboxylating, oxoacyl- and enoyl-reducing)
+DEFINITION  Acyl-CoA + n Methylmalonyl-CoA + 2n NADPH + 2n H+ + Acyl-carrier protein <=> Multi-methyl-branched acyl-[acp] + (n+1) CoA + n CO2 + 2n NADP+ + n H2O
+EQUATION    C00040 + n C02557 + 2n C00005 + 2n C00080 + C00229 <=> C21392 + (n+1) C00010 + n C00011 + 2n C00006 + n C00001
+COMMENT     Acy-carrier protein is acp domain of the enzyme itself.
+            mycocerosyl-[acp]-forming (ec 2.3.1.111, see R11450)
+            mycolipanoyl-[acp]-forming (ec 2.3.1.252, see R11451)
+ENZYME      2.3.1.111       2.3.1.252
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.111
+                 R05189  Acyl-CoA + n Methylmalonyl-CoA + 2n NADPH + 2n H+ + Acyl-carrier protein <=> Multi-methyl-branched acyl-[acp] + (n+1) CoA + n CO2 + 2n NADP+ + n H2O
+                2.3.1.252
+                 R05189  Acyl-CoA + n Methylmalonyl-CoA + 2n NADPH + 2n H+ + Acyl-carrier protein <=> Multi-methyl-branched acyl-[acp] + (n+1) CoA + n CO2 + 2n NADP+ + n H2O
+ORTHOLOGY   K11628  mycocerosic acid synthase [EC:2.3.1.111]
+            K12432  mycolipanoate synthase [EC:2.3.1.252]
+///
+
+ENTRY       R05196                      Reaction
+NAME        1,4-alpha-D-glucan:1,4-alpha-D-glucan 4-alpha-D-glycosyltransferase
+DEFINITION  Amylose + n D-Glucose <=> n Maltose
+EQUATION    C00718 + n C00031 <=> n C00208
+REMARK      Same as: R06069
+RCLASS      RC00049  C00031_C00208
+ENZYME      2.4.1.25
+PATHWAY     rn00500  Starch and sucrose metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.25
+                 R05196  Amylose + n D-Glucose <=> n Maltose
+ORTHOLOGY   K00705  4-alpha-glucanotransferase [EC:2.4.1.25]
+            K22451  4-alpha-glucanotransferase [EC:2.4.1.25]
+///

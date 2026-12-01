@@ -1,0 +1,239 @@
+ENTRY       R00221                      Reaction
+NAME        D-serine ammonia-lyase
+DEFINITION  D-Serine <=> Pyruvate + Ammonia
+EQUATION    C00740 <=> C00022 + C00014
+RCLASS      RC02600  C00022_C00740
+ENZYME      4.3.1.18
+PATHWAY     rn00260  Glycine, serine and threonine metabolism
+            rn00470  D-Amino acid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.3  Carbon-nitrogen lyases
+               4.3.1  Ammonia-lyases
+                4.3.1.18
+                 R00221  D-Serine <=> Pyruvate + Ammonia
+ORTHOLOGY   K01753  D-serine dehydratase [EC:4.3.1.18]
+            K20498  D-serine ammonia-lyase [EC:4.3.1.18]
+DBLINKS     RHEA: 13980
+///
+
+ENTRY       R00223                      Reaction
+NAME        serine ammonia-lyase (pyruvate-forming)
+DEFINITION  Serine <=> Pyruvate + Ammonia
+EQUATION    C00716 <=> C00022 + C00014
+RCLASS      RC02600  C00022_C00716
+ENZYME      4.3.1.15
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.3  Carbon-nitrogen lyases
+               4.3.1  Ammonia-lyases
+                4.3.1.15
+                 R00223  Serine <=> Pyruvate + Ammonia
+///
+
+ENTRY       R00224                      Reaction
+NAME        pyruvate carboxy-lyase (acetaldehyde-forming)
+DEFINITION  Pyruvate <=> Acetaldehyde + CO2
+EQUATION    C00022 <=> C00084 + C00011
+COMMENT     TPP-dependent enzymatic reaction (see R00014+R00755)
+RCLASS      RC01194  C00022_C00084
+ENZYME      4.1.1.1
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.1  Carboxy-lyases
+                4.1.1.1
+                 R00224  Pyruvate <=> Acetaldehyde + CO2
+            IUBMB reaction hierarchy [BR:br08202]
+             4. Lyase reactions
+              4.1.1.1
+               R00636  2-Oxo acid <=> Aldehyde
+                R00224  Pyruvate <=> Acetaldehyde
+DBLINKS     RHEA: 45487
+///
+
+ENTRY       R00226                      Reaction
+NAME        pyruvate:pyruvate acetaldehydetransferase (decarboxylating);
+            (S)-2-acetolactate pyruvate-lyase (carboxylating)
+DEFINITION  (S)-2-Acetolactate + CO2 <=> 2 Pyruvate
+EQUATION    C06010 + C00011 <=> 2 C00022
+COMMENT     TPP-dependent enzymatic reaction (R00014+R04672)
+RCLASS      RC00106  C00022_C06010
+ENZYME      2.2.1.6
+PATHWAY     rn00290  Valine, leucine and isoleucine biosynthesis
+            rn00650  Butanoate metabolism
+            rn00660  C5-Branched dibasic acid metabolism
+            rn00770  Pantothenate and CoA biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01210  2-Oxocarboxylic acid metabolism
+            rn01230  Biosynthesis of amino acids
+MODULE      M00019  Valine/isoleucine biosynthesis, pyruvate => valine / 2-oxobutanoate => isoleucine
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.2  Transferring aldehyde or ketonic groups
+               2.2.1  Transketolases and transaldolases
+                2.2.1.6
+                 R00226  (S)-2-Acetolactate + CO2 <=> 2 Pyruvate
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.2.1.6
+               R00006  2-Acetolactate
+                R00226  (S)-2-Acetolactate
+ORTHOLOGY   K01652  acetolactate synthase I/II/III large subunit [EC:2.2.1.6]
+            K01653  acetolactate synthase I/III small subunit [EC:2.2.1.6]
+            K11258  acetolactate synthase II small subunit [EC:2.2.1.6]
+DBLINKS     RHEA: 25252
+///
+
+ENTRY       R00227                      Reaction
+NAME        acetyl-CoA hydrolase
+DEFINITION  Acetyl-CoA + H2O <=> CoA + Acetate
+EQUATION    C00024 + C00001 <=> C00010 + C00033
+RCLASS      RC00004  C00010_C00024
+            RC00012  C00024_C00033
+ENZYME      3.1.2.1
+PATHWAY     rn00620  Pyruvate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.2  Thioester hydrolases
+                3.1.2.1
+                 R00227  Acetyl-CoA + H2O <=> CoA + Acetate
+ORTHOLOGY   K01067  acetyl-CoA hydrolase [EC:3.1.2.1]
+DBLINKS     RHEA: 20292
+///
+
+ENTRY       R00228                      Reaction
+NAME        acetaldehyde:NAD+ oxidoreductase (CoA-acetylating)
+DEFINITION  Acetaldehyde + CoA + NAD+ <=> Acetyl-CoA + NADH + H+
+EQUATION    C00084 + C00010 + C00003 <=> C00024 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00004  C00010_C00024
+            RC01195  C00024_C00084
+ENZYME      1.2.1.10
+PATHWAY     rn00360  Phenylalanine metabolism
+            rn00362  Benzoate degradation
+            rn00620  Pyruvate metabolism
+            rn00621  Dioxin degradation
+            rn00622  Xylene degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01220  Degradation of aromatic compounds
+MODULE      M00545  Trans-cinnamate degradation, trans-cinnamate => acetyl-CoA
+            M00569  Catechol meta-cleavage, catechol => acetyl-CoA / 4-methylcatechol => propanoyl-CoA
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.10
+                 R00228  Acetaldehyde + CoA + NAD+ <=> Acetyl-CoA + NADH + H+
+ORTHOLOGY   K00132  acetaldehyde dehydrogenase (acetylating) [EC:1.2.1.10]
+            K04021  aldehyde dehydrogenase
+            K04072  acetaldehyde dehydrogenase / alcohol dehydrogenase [EC:1.2.1.10 1.1.1.1]
+            K04073  acetaldehyde dehydrogenase [EC:1.2.1.10]
+            K18366  acetaldehyde/propanal dehydrogenase [EC:1.2.1.10 1.2.1.87]
+DBLINKS     RHEA: 23291
+///
+
+ENTRY       R00229                      Reaction
+NAME        acetate:CoA ligase (ADP-forming)
+DEFINITION  ATP + Acetate + CoA <=> ADP + Acetyl-CoA + Orthophosphate
+EQUATION    C00002 + C00033 + C00010 <=> C00008 + C00024 + C00009
+RCLASS      RC00002  C00002_C00008
+            RC00004  C00010_C00024
+            RC00012  C00024_C00033
+ENZYME      6.2.1.13
+PATHWAY     rn00010  Glycolysis / Gluconeogenesis
+            rn00620  Pyruvate metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.2  Forming carbon-sulfur bonds
+               6.2.1  Acid-thiol ligases
+                6.2.1.13
+                 R00229  ATP + Acetate + CoA <=> ADP + Acetyl-CoA + Orthophosphate
+ORTHOLOGY   K01905  acetate---CoA ligase (ADP-forming) subunit alpha [EC:6.2.1.13]
+            K22224  acetate---CoA ligase (ADP-forming) subunit beta [EC:6.2.1.13]
+            K24012  acetate---CoA ligase (ADP-forming) [EC:6.2.1.13]
+DBLINKS     RHEA: 15084
+///
+
+ENTRY       R00230                      Reaction
+NAME        acetyl-CoA:phosphate acetyltransferase
+DEFINITION  Acetyl-CoA + Orthophosphate <=> CoA + Acetyl phosphate
+EQUATION    C00024 + C00009 <=> C00010 + C00227
+RCLASS      RC00004  C00010_C00024
+            RC02746  C00024_C00227
+ENZYME      2.3.1.8
+PATHWAY     rn00430  Taurine and hypotaurine metabolism
+            rn00620  Pyruvate metabolism
+            rn00680  Methane metabolism
+            rn00720  Other carbon fixation pathways
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+MODULE      M00357  Methanogenesis, acetate => methane
+            M00579  Phosphate acetyltransferase-acetate kinase pathway, acetyl-CoA => acetate
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.8
+                 R00230  Acetyl-CoA + Orthophosphate <=> CoA + Acetyl phosphate
+ORTHOLOGY   K00625  phosphate acetyltransferase [EC:2.3.1.8]
+            K04020  phosphotransacetylase
+            K13788  phosphate acetyltransferase [EC:2.3.1.8]
+            K15024  putative phosphotransacetylase [EC:2.3.1.8]
+DBLINKS     RHEA: 19524
+///
+
+ENTRY       R00233                      Reaction
+NAME        malonyl-CoA carboxy-lyase (acetyl-CoA-forming)
+DEFINITION  Malonyl-CoA <=> Acetyl-CoA + CO2
+EQUATION    C00083 <=> C00024 + C00011
+RCLASS      RC00040  C00024_C00083
+ENZYME      4.1.1.9
+PATHWAY     rn00410  beta-Alanine metabolism
+            rn00640  Propanoate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.1  Carboxy-lyases
+                4.1.1.9
+                 R00233  Malonyl-CoA <=> Acetyl-CoA + CO2
+ORTHOLOGY   K01578  malonyl-CoA decarboxylase [EC:4.1.1.9]
+DBLINKS     RHEA: 18784
+///
+
+ENTRY       R00235                      Reaction
+NAME        acetate:CoA ligase (AMP-forming)
+DEFINITION  ATP + Acetate + CoA <=> AMP + Diphosphate + Acetyl-CoA
+EQUATION    C00002 + C00033 + C00010 <=> C00020 + C00013 + C00024
+COMMENT     two-step reaction (see R00316+R00236)
+RCLASS      RC00004  C00010_C00024
+            RC00012  C00024_C00033
+ENZYME      6.2.1.1
+PATHWAY     rn00010  Glycolysis / Gluconeogenesis
+            rn00630  Glyoxylate and dicarboxylate metabolism
+            rn00680  Methane metabolism
+            rn00720  Other carbon fixation pathways
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+MODULE      M00357  Methanogenesis, acetate => methane
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.2  Forming carbon-sulfur bonds
+               6.2.1  Acid-thiol ligases
+                6.2.1.1
+                 R00235  ATP + Acetate + CoA <=> AMP + Diphosphate + Acetyl-CoA
+ORTHOLOGY   K01895  acetyl-CoA synthetase [EC:6.2.1.1]
+            K01913  acetate/butyrate---CoA ligase [EC:6.2.1.1 6.2.1.2]
+DBLINKS     RHEA: 23179
+///

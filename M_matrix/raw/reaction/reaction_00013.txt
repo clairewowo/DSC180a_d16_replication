@@ -1,0 +1,221 @@
+ENTRY       R00274                      Reaction
+NAME        glutathione:hydrogen-peroxide oxidoreductase
+DEFINITION  Hydrogen peroxide + 2 Glutathione <=> Glutathione disulfide + 2 H2O
+EQUATION    C00027 + 2 C00051 <=> C00127 + 2 C00001
+RCLASS      RC00011  C00051_C00127
+ENZYME      1.11.1.9
+PATHWAY     rn00480  Glutathione metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.11  Acting on a peroxide as acceptor
+               1.11.1  Peroxidases
+                1.11.1.9
+                 R00274  Hydrogen peroxide + 2 Glutathione <=> Glutathione disulfide + 2 H2O
+ORTHOLOGY   K00432  glutathione peroxidase [EC:1.11.1.9]
+DBLINKS     RHEA: 16836
+///
+
+ENTRY       R00275                      Reaction
+NAME        superoxide:superoxide oxidoreductase
+DEFINITION  2 Superoxide + 2 H+ <=> Hydrogen peroxide + Oxygen
+EQUATION    2 C00704 + 2 C00080 <=> C00027 + C00007
+ENZYME      1.15.1.1
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.15  Acting on superoxide as acceptor
+               1.15.1  Acting on superoxide as acceptor (only sub-subclass identified to date)
+                1.15.1.1
+                 R00275  2 Superoxide + 2 H+ <=> Hydrogen peroxide + Oxygen
+DBLINKS     RHEA: 20699
+///
+
+ENTRY       R00277                      Reaction
+NAME        pyridoxamine-5'-phosphate:oxygen oxidoreductase (deaminating)
+DEFINITION  Pyridoxamine phosphate + H2O + Oxygen <=> Pyridoxal phosphate + Ammonia + Hydrogen peroxide
+EQUATION    C00647 + C00001 + C00007 <=> C00018 + C00014 + C00027
+RCLASS      RC00048  C00018_C00647
+            RC02755  C00007_C00027
+ENZYME      1.4.3.5
+PATHWAY     rn00750  Vitamin B6 metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.3  With oxygen as acceptor
+                1.4.3.5
+                 R00277  Pyridoxamine phosphate + H2O + Oxygen <=> Pyridoxal phosphate + Ammonia + Hydrogen peroxide
+ORTHOLOGY   K00275  pyridoxamine 5'-phosphate oxidase [EC:1.4.3.5]
+            K23998  pyridoxal 5'-phosphate synthase / NAD(P)H-hydrate epimerase [EC:1.4.3.5 5.1.99.6]
+DBLINKS     RHEA: 15820
+///
+
+ENTRY       R00278                      Reaction
+NAME        pyridoxine 5'-phosphate:oxygen oxidoreductase
+DEFINITION  Pyridoxine phosphate + Oxygen <=> Hydrogen peroxide + Pyridoxal phosphate
+EQUATION    C00627 + C00007 <=> C00027 + C00018
+RCLASS      RC00116  C00018_C00627
+            RC02755  C00007_C00027
+ENZYME      1.4.3.5
+PATHWAY     rn00750  Vitamin B6 metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00124  Pyridoxal phosphate biosynthesis, erythrose-4P => pyridoxal-P
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.3  With oxygen as acceptor
+                1.4.3.5
+                 R00278  Pyridoxine phosphate + Oxygen <=> Hydrogen peroxide + Pyridoxal phosphate
+ORTHOLOGY   K00275  pyridoxamine 5'-phosphate oxidase [EC:1.4.3.5]
+            K23998  pyridoxal 5'-phosphate synthase / NAD(P)H-hydrate epimerase [EC:1.4.3.5 5.1.99.6]
+DBLINKS     RHEA: 15152
+///
+
+ENTRY       R00280                      Reaction
+NAME        nitric-oxide:acceptor oxidoreductase
+DEFINITION  Acceptor + 2 Nitric oxide + 2 H2O <=> Reduced acceptor + 2 Nitrite
+EQUATION    C00028 + 2 C00533 + 2 C00001 <=> C00030 + 2 C00088
+COMMENT     cytochrome c serves as the acceptor (see R00783)
+RCLASS      RC00086  C00088_C00533
+ENZYME      1.7.2.1
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.7  Acting on other nitrogenous compounds as donors
+               1.7.2  With a cytochrome as acceptor
+                1.7.2.1
+                 R00280  Acceptor + 2 Nitric oxide + 2 H2O <=> Reduced acceptor + 2 Nitrite
+///
+
+ENTRY       R00282                      Reaction
+NAME        NADPH:acceptor oxidoreductase
+DEFINITION  Acceptor + NADPH + H+ <=> Reduced acceptor + NADP+
+EQUATION    C00028 + C00005 + C00080 <=> C00030 + C00006
+RCLASS      RC00001  C00005_C00006
+ENZYME      1.6.99.1
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.6  Acting on NADH or NADPH
+               1.6.99  With unknown physiological acceptors
+                1.6.99.1
+                 R00282  Acceptor + NADPH + H+ <=> Reduced acceptor + NADP+
+ORTHOLOGY   K00354  NADPH2 dehydrogenase [EC:1.6.99.1]
+DBLINKS     RHEA: 13152
+///
+
+ENTRY       R00284                      Reaction
+NAME        ammonia:acceptor oxidoreductase
+DEFINITION  Acceptor + Ammonia + H2O <=> Hydroxylamine + Reduced acceptor
+EQUATION    C00028 + C00014 + C00001 <=> C00192 + C00030
+RCLASS      RC02797  C00014_C00192
+ENZYME      1.7.99.1
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.7  Acting on other nitrogenous compounds as donors
+               1.7.99  With unknown physiological acceptors
+                1.7.99.1
+                 R00284  Acceptor + Ammonia + H2O <=> Hydroxylamine + Reduced acceptor
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.7.99.1
+               R00284  Acceptor <=> Reduced acceptor
+DBLINKS     RHEA: 22055
+///
+
+ENTRY       R00286                      Reaction
+NAME        UDP-glucose:NAD+ 6-oxidoreductase
+DEFINITION  UDP-glucose + H2O + 2 NAD+ <=> UDP-glucuronate + 2 NADH + 2 H+
+EQUATION    C00029 + C00001 + 2 C00003 <=> C00167 + 2 C00004 + 2 C00080
+RCLASS      RC00001  C00003_C00004
+            RC00291  C00029_C00167
+ENZYME      1.1.1.22
+PATHWAY     rn00040  Pentose and glucuronate interconversions
+            rn00053  Ascorbate and aldarate metabolism
+            rn00520  Amino sugar and nucleotide sugar metabolism
+            rn00541  Biosynthesis of various nucleotide sugars
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01240  Biosynthesis of cofactors
+            rn01250  Biosynthesis of nucleotide sugars
+MODULE      M00014  Glucuronate pathway (uronate pathway)
+            M00129  Ascorbate biosynthesis, animals, glucose-1P => ascorbate
+            M00761  Und-P-alpha-L-Ara4N biosynthesis, UDP-Glc => UDP-L-Ara4FN => Und-P-alpha-L-Ara4N
+            M00997  UDP-Xyl/L-Ara biosynthesis, UDP-Glc => UDP-Xyl => UDP-L-Ala
+            M00999  UDP-GlcA/GalA biosynthesis, UDP-Glc => UDP-GlcA => UDP-GalA
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.22
+                 R00286  UDP-glucose + H2O + 2 NAD+ <=> UDP-glucuronate + 2 NADH + 2 H+
+ORTHOLOGY   K00012  UDPglucose 6-dehydrogenase [EC:1.1.1.22]
+DBLINKS     RHEA: 23599
+///
+
+ENTRY       R00287                      Reaction
+NAME        UDP-glucose glucophosphohydrolase
+DEFINITION  UDP-glucose + H2O <=> UMP + D-Glucose 1-phosphate
+EQUATION    C00029 + C00001 <=> C00105 + C00103
+RCLASS      RC00002  C00029_C00103  C00029_C00105
+ENZYME      3.6.1.9         3.6.1.45
+PATHWAY     rn00500  Starch and sucrose metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.6  Acting on acid anhydrides
+               3.6.1  In phosphorus-containing anhydrides
+                3.6.1.9
+                 R00287  UDP-glucose + H2O <=> UMP + D-Glucose 1-phosphate
+                3.6.1.45
+                 R00287  UDP-glucose + H2O <=> UMP + D-Glucose 1-phosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.6.1.45
+               R03986  UDP-sugar <=> alpha-D-Aldose 1-phosphate
+                R00287  UDP-glucose <=> D-Glucose 1-phosphate
+ORTHOLOGY   K01513  ectonucleotide pyrophosphatase/phosphodiesterase family member 1/3 [EC:3.1.4.1 3.6.1.9]
+            K04765  nucleoside triphosphate diphosphatase [EC:3.6.1.9]
+///
+
+ENTRY       R00289                      Reaction
+NAME        UTP:alpha-D-glucose-1-phosphate uridylyltransferase
+DEFINITION  UTP + D-Glucose 1-phosphate <=> Diphosphate + UDP-glucose
+EQUATION    C00075 + C00103 <=> C00013 + C00029
+RCLASS      RC00002  C00029_C00103
+ENZYME      2.7.7.9         2.7.7.64
+PATHWAY     rn00040  Pentose and glucuronate interconversions
+            rn00052  Galactose metabolism
+            rn00500  Starch and sucrose metabolism
+            rn00520  Amino sugar and nucleotide sugar metabolism
+            rn00541  Biosynthesis of various nucleotide sugars
+            rn00561  Glycerolipid metabolism
+            rn00566  Sulfoquinovose metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01240  Biosynthesis of cofactors
+            rn01250  Biosynthesis of nucleotide sugars
+MODULE      M00129  Ascorbate biosynthesis, animals, glucose-1P => ascorbate
+            M00549  UDP-Glc biosynthesis, Glc => UDP-Glc
+            M00854  Glycogen biosynthesis, glucose-1P => glycogen/starch
+            M01048  Sulfoquinovosyldiacylglycerol (SQDG) biosynthesis, glucose-1P => SQDG
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.7  Nucleotidyltransferases
+                2.7.7.9
+                 R00289  UTP + D-Glucose 1-phosphate <=> Diphosphate + UDP-glucose
+                2.7.7.64
+                 R00289  UTP + D-Glucose 1-phosphate <=> Diphosphate + UDP-glucose
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.7.7.64
+               R08845  alpha-D-Aldose 1-phosphate <=> UDP-sugar
+                R00289  D-Glucose 1-phosphate <=> UDP-glucose
+ORTHOLOGY   K00963  UTP--glucose-1-phosphate uridylyltransferase [EC:2.7.7.9]
+            K12447  UDP-sugar pyrophosphorylase [EC:2.7.7.64]
+            K22920  UTP---glucose-1-phosphate uridylyltransferase [EC:2.7.7.9]
+            K28660  UTP---glucose-1-phosphate uridylyltransferase [EC:2.7.7.9]
+DBLINKS     RHEA: 19892
+///

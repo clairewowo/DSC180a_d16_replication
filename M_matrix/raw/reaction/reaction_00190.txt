@@ -1,0 +1,219 @@
+ENTRY       R05064                      Reaction
+NAME        (S)-3-hydroxyisobutyryl-CoA hydrolase
+DEFINITION  (S)-3-Hydroxyisobutyryl-CoA + H2O <=> CoA + (S)-3-Hydroxyisobutyrate
+EQUATION    C06000 + C00001 <=> C00010 + C06001
+RCLASS      RC00004  C00010_C06000
+            RC00137  C06000_C06001
+ENZYME      3.1.2.4
+PATHWAY     rn00280  Valine, leucine and isoleucine degradation
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.2  Thioester hydrolases
+                3.1.2.4
+                 R05064  (S)-3-Hydroxyisobutyryl-CoA + H2O <=> CoA + (S)-3-Hydroxyisobutyrate
+ORTHOLOGY   K05605  3-hydroxyisobutyryl-CoA hydrolase [EC:3.1.2.4]
+DBLINKS     RHEA: 31254
+///
+
+ENTRY       R05066                      Reaction
+NAME        3-hydroxy-2-methylpropanoate:NAD+ oxidoreductase
+DEFINITION  (S)-3-Hydroxyisobutyrate + NAD+ <=> (S)-Methylmalonate semialdehyde + NADH + H+
+EQUATION    C06001 + C00003 <=> C06002 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00099  C06001_C06002
+ENZYME      1.1.1.31
+PATHWAY     rn00280  Valine, leucine and isoleucine degradation
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.31
+                 R05066  (S)-3-Hydroxyisobutyrate + NAD+ <=> (S)-Methylmalonate semialdehyde + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.31
+               R02047  3-Hydroxy-2-methylpropanoate <=> 2-Methyl-3-oxopropanoate
+                R05066  (S)-3-Hydroxyisobutyrate <=> (S)-Methylmalonate semialdehyde
+ORTHOLOGY   K00020  3-hydroxyisobutyrate dehydrogenase [EC:1.1.1.31]
+            K23146  3-hydroxyisobutyrate/3-hydroxypropionate dehydrogenase [EC:1.1.1.31 1.1.1.59]
+DBLINKS     RHEA: 31278
+///
+
+ENTRY       R05068                      Reaction
+NAME        (R)-2,3-dihydroxy-3-methylpentanoate:NADP+ oxidoreductase (isomerizing)
+DEFINITION  (R)-2,3-Dihydroxy-3-methylpentanoate + NADP+ <=> (R)-3-Hydroxy-3-methyl-2-oxopentanoate + NADPH + H+
+EQUATION    C06007 + C00006 <=> C14463 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00726  C06007_C14463
+ENZYME      1.1.1.86
+PATHWAY     rn00290  Valine, leucine and isoleucine biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01210  2-Oxocarboxylic acid metabolism
+            rn01230  Biosynthesis of amino acids
+MODULE      M00019  Valine/isoleucine biosynthesis, pyruvate => valine / 2-oxobutanoate => isoleucine
+            M00570  Isoleucine biosynthesis, threonine => 2-oxobutanoate => isoleucine
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.86
+                 R05068  (R)-2,3-Dihydroxy-3-methylpentanoate + NADP+ <=> (R)-3-Hydroxy-3-methyl-2-oxopentanoate + NADPH + H+
+ORTHOLOGY   K00053  ketol-acid reductoisomerase [EC:1.1.1.86]
+///
+
+ENTRY       R05069                      Reaction
+NAME        (S)-2-aceto-2-hydroxybutanoate:NADP+ oxidoreductase (isomerizing)
+DEFINITION  (S)-2-Aceto-2-hydroxybutanoate <=> (R)-3-Hydroxy-3-methyl-2-oxopentanoate
+EQUATION    C06006 <=> C14463
+RCLASS      RC01726  C06006_C14463
+ENZYME      1.1.1.86        5.4.99.3
+PATHWAY     rn00290  Valine, leucine and isoleucine biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01210  2-Oxocarboxylic acid metabolism
+            rn01230  Biosynthesis of amino acids
+MODULE      M00019  Valine/isoleucine biosynthesis, pyruvate => valine / 2-oxobutanoate => isoleucine
+            M00570  Isoleucine biosynthesis, threonine => 2-oxobutanoate => isoleucine
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.86
+                 R05069  (S)-2-Aceto-2-hydroxybutanoate <=> (R)-3-Hydroxy-3-methyl-2-oxopentanoate
+             5. Isomerase reactions
+              5.4  Intramolecular transferases
+               5.4.99  Transferring other groups
+                5.4.99.3
+                 R05069  (S)-2-Aceto-2-hydroxybutanoate <=> (R)-3-Hydroxy-3-methyl-2-oxopentanoate
+ORTHOLOGY   K00053  ketol-acid reductoisomerase [EC:1.1.1.86]
+DBLINKS     RHEA: 25407
+///
+
+ENTRY       R05070                      Reaction
+NAME        (R)-2,3-dihydroxy-3-methylpentanoate hydro-lyase
+DEFINITION  (R)-2,3-Dihydroxy-3-methylpentanoate <=> (S)-3-Methyl-2-oxopentanoic acid + H2O
+EQUATION    C06007 <=> C00671 + C00001
+RCLASS      RC01714  C00671_C06007
+ENZYME      4.2.1.9
+PATHWAY     rn00290  Valine, leucine and isoleucine biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01210  2-Oxocarboxylic acid metabolism
+            rn01230  Biosynthesis of amino acids
+MODULE      M00019  Valine/isoleucine biosynthesis, pyruvate => valine / 2-oxobutanoate => isoleucine
+            M00570  Isoleucine biosynthesis, threonine => 2-oxobutanoate => isoleucine
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.9
+                 R05070  (R)-2,3-Dihydroxy-3-methylpentanoate <=> (S)-3-Methyl-2-oxopentanoic acid + H2O
+ORTHOLOGY   K01687  dihydroxy-acid dehydratase [EC:4.2.1.9]
+DBLINKS     RHEA: 27697
+///
+
+ENTRY       R05071                      Reaction
+NAME        (S)-2-acetolactate methylmutase
+DEFINITION  (S)-2-Acetolactate <=> 3-Hydroxy-3-methyl-2-oxobutanoic acid
+EQUATION    C06010 <=> C04181
+RCLASS      RC00837  C04181_C06010
+ENZYME      1.1.1.86        5.4.99.3
+PATHWAY     rn00290  Valine, leucine and isoleucine biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01210  2-Oxocarboxylic acid metabolism
+            rn01230  Biosynthesis of amino acids
+MODULE      M00019  Valine/isoleucine biosynthesis, pyruvate => valine / 2-oxobutanoate => isoleucine
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.86
+                 R05071  (S)-2-Acetolactate <=> 3-Hydroxy-3-methyl-2-oxobutanoic acid
+             5. Isomerase reactions
+              5.4  Intramolecular transferases
+               5.4.99  Transferring other groups
+                5.4.99.3
+                 R05071  (S)-2-Acetolactate <=> 3-Hydroxy-3-methyl-2-oxobutanoic acid
+            IUBMB reaction hierarchy [BR:br08202]
+             5. Isomerase reactions
+              5.4.99.3
+               R03052  2-Acetolactate
+                R05071  (S)-2-Acetolactate
+ORTHOLOGY   K00053  ketol-acid reductoisomerase [EC:1.1.1.86]
+DBLINKS     RHEA: 31258
+///
+
+ENTRY       R05081                      Reaction
+NAME        phosphatidylglycerol:membrane-derived-oligosaccharide-D-glucose glycerophosphotransferase
+DEFINITION  Phosphatidylglycerol + Diglucosyldiacylglycerol <=> 1,2-Diacyl-sn-glycerol + Glycerophosphoglycoglycerolipid
+EQUATION    C00344 + C06040 <=> C00641 + C06041
+REMARK      Same as: R12900
+RCLASS      RC00017  C00344_C00641  C06040_C06041
+ENZYME      2.7.8.20
+PATHWAY     rn00561  Glycerolipid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.8  Transferases for other substituted phosphate groups
+                2.7.8.20
+                 R05081  Phosphatidylglycerol + Diglucosyldiacylglycerol <=> 1,2-Diacyl-sn-glycerol + Glycerophosphoglycoglycerolipid
+ORTHOLOGY   K19005  lipoteichoic acid synthase [EC:2.7.8.20]
+///
+
+ENTRY       R05085                      Reaction
+NAME        O-phospho-4-hydroxy-L-threonine:2-oxoglutarate aminotransferase
+DEFINITION  O-Phospho-4-hydroxy-L-threonine + 2-Oxoglutarate <=> 2-Oxo-3-hydroxy-4-phosphobutanoate + L-Glutamate
+EQUATION    C06055 + C00026 <=> C06054 + C00025
+RCLASS      RC00006  C00025_C00026
+            RC00036  C06054_C06055
+ENZYME      2.6.1.52
+PATHWAY     rn00750  Vitamin B6 metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00124  Pyridoxal phosphate biosynthesis, erythrose-4P => pyridoxal-P
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.6  Transferring nitrogenous groups
+               2.6.1  Transaminases
+                2.6.1.52
+                 R05085  O-Phospho-4-hydroxy-L-threonine + 2-Oxoglutarate <=> 2-Oxo-3-hydroxy-4-phosphobutanoate + L-Glutamate
+ORTHOLOGY   K00831  phosphoserine aminotransferase [EC:2.6.1.52]
+DBLINKS     RHEA: 16576
+///
+
+ENTRY       R05086                      Reaction
+NAME        O-phospho-4-hydroxy-L-threonine phospho-lyase (adding water)
+DEFINITION  O-Phospho-4-hydroxy-L-threonine + H2O <=> 4-Hydroxy-L-threonine + Orthophosphate
+EQUATION    C06055 + C00001 <=> C06056 + C00009
+RCLASS      RC00017  C06055_C06056
+ENZYME      4.2.3.1
+PATHWAY     rn00750  Vitamin B6 metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.3  Acting on phosphates
+                4.2.3.1
+                 R05086  O-Phospho-4-hydroxy-L-threonine + H2O <=> 4-Hydroxy-L-threonine + Orthophosphate
+ORTHOLOGY   K01733  threonine synthase [EC:4.2.3.1]
+DBLINKS     RHEA: 30662
+///
+
+ENTRY       R05102                      Reaction
+NAME        NADPH:cytochrome-P-450 oxidoreductase
+DEFINITION  Cytochrome P-450 oxidized form + NADPH <=> Cytochrome P-450 reduced form + NADP+ + H+
+EQUATION    C06109 + C00005 <=> C06110 + C00006 + C00080
+RCLASS      RC00001  C00005_C00006
+ENZYME      1.6.2.4
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.6  Acting on NADH or NADPH
+               1.6.2  With a heme protein as acceptor
+                1.6.2.4
+                 R05102  Cytochrome P-450 oxidized form + NADPH <=> Cytochrome P-450 reduced form + NADP+ + H+
+///

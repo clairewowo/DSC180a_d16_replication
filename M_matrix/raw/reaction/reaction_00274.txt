@@ -1,0 +1,191 @@
+ENTRY       R09221                      Reaction
+NAME        chloromuconate cycloisomerase
+DEFINITION  3,5-Dichloro-2-methylmuconate <=> 2-Chloro-5-methyl-cis-dienelactone + Hydrochloric acid
+EQUATION    C18303 <=> C18304 + C01327
+RCLASS      RC01687  C18303_C18304
+ENZYME      5.5.1.7
+PATHWAY     rn00623  Toluene degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.5  Intramolecular lyases
+               5.5.1  Intramolecular lyases (only sub-subclass identified to date)
+                5.5.1.7
+                 R09221  3,5-Dichloro-2-methylmuconate <=> 2-Chloro-5-methyl-cis-dienelactone + Hydrochloric acid
+ORTHOLOGY   K01860  chloromuconate cycloisomerase [EC:5.5.1.7]
+///
+
+ENTRY       R09222                      Reaction
+NAME        dienelactone hydrolase
+DEFINITION  2-Chloro-5-methyl-cis-dienelactone + H2O <=> 2-Chloro-5-methylmaleylacetate
+EQUATION    C18304 + C00001 <=> C18305
+RCLASS      RC02468  C18304_C18305
+ENZYME      3.1.1.45
+PATHWAY     rn00623  Toluene degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.1  Carboxylic-ester hydrolases
+                3.1.1.45
+                 R09222  2-Chloro-5-methyl-cis-dienelactone + H2O <=> 2-Chloro-5-methylmaleylacetate
+ORTHOLOGY   K01061  carboxymethylenebutenolidase [EC:3.1.1.45]
+///
+
+ENTRY       R09223                      Reaction
+NAME        maleylacetate reductase
+DEFINITION  2-Chloro-5-methylmaleylacetate + NADH + H+ <=> 5-Methylmaleylacetate + NAD+ + Hydrochloric acid
+EQUATION    C18305 + C00004 + C00080 <=> C18306 + C00003 + C01327
+RCLASS      RC00001  C00003_C00004
+            RC01335  C18305_C18306
+ENZYME      1.3.1.32
+PATHWAY     rn00623  Toluene degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.1  With NAD+ or NADP+ as acceptor
+                1.3.1.32
+                 R09223  2-Chloro-5-methylmaleylacetate + NADH + H+ <=> 5-Methylmaleylacetate + NAD+ + Hydrochloric acid
+ORTHOLOGY   K00217  maleylacetate reductase [EC:1.3.1.32]
+///
+
+ENTRY       R09224                      Reaction
+NAME        maleylacetate reductase
+DEFINITION  5-Methylmaleylacetate + NADH + H+ <=> 2-Methyl-3-oxoadipate + NAD+
+EQUATION    C18306 + C00004 + C00080 <=> C18307 + C00003
+RCLASS      RC00001  C00003_C00004
+            RC00107  C18306_C18307
+ENZYME      1.3.1.32
+PATHWAY     rn00623  Toluene degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.1  With NAD+ or NADP+ as acceptor
+                1.3.1.32
+                 R09224  5-Methylmaleylacetate + NADH + H+ <=> 2-Methyl-3-oxoadipate + NAD+
+ORTHOLOGY   K00217  maleylacetate reductase [EC:1.3.1.32]
+///
+
+ENTRY       R09229                      Reaction
+NAME        muconate cycloisomerase
+DEFINITION  3-Methyl-cis,cis-hexadienedioate <=> 3-Methylmuconolactone
+EQUATION    C04112 <=> C04558
+RCLASS      RC00903  C04112_C04558
+ENZYME      5.5.1.1
+PATHWAY     rn00623  Toluene degradation
+            rn01120  Microbial metabolism in diverse environments
+            rn01220  Degradation of aromatic compounds
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.5  Intramolecular lyases
+               5.5.1  Intramolecular lyases (only sub-subclass identified to date)
+                5.5.1.1
+                 R09229  3-Methyl-cis,cis-hexadienedioate <=> 3-Methylmuconolactone
+ORTHOLOGY   K01856  muconate cycloisomerase [EC:5.5.1.1]
+///
+
+ENTRY       R09247                      Reaction
+NAME        (2E,6E)-farnesyl-diphosphate:isopentenyl-diphosphate farnesyltranstransferase (adding 4 isopentenyl units)
+DEFINITION  trans,trans-Farnesyl diphosphate + 4 Isopentenyl diphosphate <=> all-trans-Heptaprenyl diphosphate + 4 Diphosphate
+EQUATION    C00448 + 4 C00129 <=> C04216 + 4 C00013
+COMMENT     4-step reaction (see R02061+R07475+R05613+R05612)
+RCLASS      RC00279  C00129_C04216
+ENZYME      2.5.1.30
+PATHWAY     rn00900  Terpenoid backbone biosynthesis
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.30
+                 R09247  trans,trans-Farnesyl diphosphate + 4 Isopentenyl diphosphate <=> all-trans-Heptaprenyl diphosphate + 4 Diphosphate
+ORTHOLOGY   K00805  heptaprenyl diphosphate synthase component 1 [EC:2.5.1.30]
+            K24873  heptaprenyl diphosphate synthase component 2 [EC:2.5.1.30]
+DBLINKS     RHEA: 27797
+///
+
+ENTRY       R09272                      Reaction
+NAME        3-O-methylgallate:oxygen 3,4-oxidoreductase (decyclizing)
+DEFINITION  3-O-Methylgallate + Oxygen <=> 4-Carboxy-2-hydroxy-6-methoxy-6-oxohexa-2,4-dienoate
+EQUATION    C05616 + C00007 <=> C18345
+COMMENT     3-O-methylgallate 3,4-dioxygenase, desZ
+RCLASS      RC01369  C05616_C18345
+ENZYME      1.13.11.8       1.13.11.-
+PATHWAY     rn00627  Aminobenzoate degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.13  Acting on single donors with incorporation of molecular oxygen (oxygenases)
+               1.13.11  With incorporation of two atoms of oxygen
+                1.13.11.8
+                 R09272  3-O-Methylgallate + Oxygen <=> 4-Carboxy-2-hydroxy-6-methoxy-6-oxohexa-2,4-dienoate
+                1.13.11.-
+                 R09272  3-O-Methylgallate + Oxygen <=> 4-Carboxy-2-hydroxy-6-methoxy-6-oxohexa-2,4-dienoate
+ORTHOLOGY   K04100  protocatechuate 4,5-dioxygenase, alpha chain [EC:1.13.11.8]
+            K04101  protocatechuate 4,5-dioxygenase, beta chain [EC:1.13.11.8]
+            K15065  3-O-methylgallate 3,4-dioxygenase [EC:1.13.11.-]
+///
+
+ENTRY       R09298                      Reaction
+NAME        CMP-N-acetylneuraminate:beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosamine alpha-(2->6)-N-acetylneuraminyltransferase
+DEFINITION  CMP-N-acetylneuraminate + G13054 <=> CMP + G10982
+EQUATION    G10616 + G13054 <=> G10621 + G10982
+ENZYME      2.4.3.1
+PATHWAY     rn00514  Other types of O-glycan biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.3  Sialyltransferases
+                2.4.3.1
+                 R09298  CMP-N-acetylneuraminate + G13054 <=> CMP + G10982
+            Glycosyltransferase reactions [br08203.html]
+             Sialyltransferase reactions
+              R09298
+ORTHOLOGY   K00778  beta-galactoside alpha-2,6-sialyltransferase (sialyltransferase 1) [EC:2.4.3.1]
+            K00779  beta-galactoside alpha-2,6-sialyltransferase (sialyltransferase 2) [EC:2.4.3.1]
+///
+
+ENTRY       R09317                      Reaction
+DEFINITION  Methyl-Co(III) corrinoid protein + CoA + CO2 + Reduced ferredoxin <=> Acetyl-CoA + Co(I) corrinoid protein + H2O + Oxidized ferredoxin
+EQUATION    C06020 + C00010 + C00011 + C00138 <=> C00024 + C06021 + C00001 + C00139
+COMMENT     carbon monoxide dehydrogenase/acetyl-CoA synthase
+            multi-step reaction (see R07157+R08433)
+RCLASS      RC00004  C00010_C00024
+            RC01144  C06020_C06021
+            RC02964  C00024_C06020
+ENZYME      1.2.7.4         2.3.1.169
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.7  With an iron-sulfur protein as acceptor
+                1.2.7.4
+                 R09317  Methyl-Co(III) corrinoid protein + CoA + CO2 + Reduced ferredoxin <=> Acetyl-CoA + Co(I) corrinoid protein + H2O + Oxidized ferredoxin
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.169
+                 R09317  Methyl-Co(III) corrinoid protein + CoA + CO2 + Reduced ferredoxin <=> Acetyl-CoA + Co(I) corrinoid protein + H2O + Oxidized ferredoxin
+///
+
+ENTRY       R09323                      Reaction
+DEFINITION  G13057 + H2O <=> N-Acetyl-D-glucosamine + G13058
+EQUATION    G13057 + C00001 <=> C00140 + G13058
+COMMENT     HEX-2
+ENZYME      3.2.1.52
+PATHWAY     rn00513  Various types of N-glycan biosynthesis
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.52
+                 R09323  G13057 + H2O <=> N-Acetyl-D-glucosamine + G13058
+ORTHOLOGY   K14459  hexosaminidase [EC:3.2.1.52]
+REFERENCE   1  [PMID:20062796]
+  AUTHORS   Butschi A, Titz A, Walti MA, Olieric V, Paschinger K, Nobauer K, Guo X, Seeberger PH, Wilson IB, Aebi M, Hengartner MO, Kunzler M
+  TITLE     Caenorhabditis elegans N-glycan core beta-galactoside confers sensitivity towards nematotoxic fungal galectin CGL2.
+  JOURNAL   PLoS Pathog 6:e1000717 (2010)
+            DOI:10.1371/journal.ppat.1000717
+///

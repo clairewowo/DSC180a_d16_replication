@@ -1,0 +1,214 @@
+ENTRY       R04301                      Reaction
+NAME        S-adenosyl-L-methionine:catechol O-methyltransferase
+DEFINITION  S-Adenosyl-L-methionine + Dopamine <=> S-Adenosyl-L-homocysteine + 3-Methoxytyramine
+EQUATION    C00019 + C03758 <=> C00021 + C05587
+RCLASS      RC00003  C00019_C00021
+            RC00392  C03758_C05587
+ENZYME      2.1.1.6         2.1.1.-
+PATHWAY     rn00350  Tyrosine metabolism
+            rn00965  Betalain biosynthesis
+            rn00996  Biosynthesis of various alkaloids
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M01072  Mescaline biosynthesis, tyrosine => mescaline
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.6
+                 R04301  S-Adenosyl-L-methionine + Dopamine <=> S-Adenosyl-L-homocysteine + 3-Methoxytyramine
+                2.1.1.-
+                 R04301  S-Adenosyl-L-methionine + Dopamine <=> S-Adenosyl-L-homocysteine + 3-Methoxytyramine
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.1.1.6
+               R07330  Catechol <=> Guaiacol
+                R04301  Dopamine <=> 3-Methoxytyramine
+ORTHOLOGY   K00545  catechol O-methyltransferase [EC:2.1.1.6]
+            K29215  dopamine/3-methoxy-4,5-dihydroxyphenethylamine O-methyltransferase [EC:2.1.1.-]
+REFERENCE   1  [PMID:37675639]
+  AUTHORS   Watkins JL, Li Q, Yeaman S, Facchini PJ
+  TITLE     Elucidation of the mescaline biosynthetic pathway in peyote (Lophophora williamsii).
+  JOURNAL   Plant J 116:635-649 (2023)
+            DOI:10.1111/tpj.16447
+DBLINKS     RHEA: 72258
+///
+
+ENTRY       R04304                      Reaction
+NAME        4-hydroxyphenylethanol:NAD+ oxidoreductase
+DEFINITION  4-Hydroxyphenylethanol + NAD+ <=> 4-Hydroxyphenylacetaldehyde + NADH + H+
+EQUATION    C06044 + C00003 <=> C03765 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00087  C03765_C06044
+ENZYME      1.1.1.90
+PATHWAY     rn00350  Tyrosine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.90
+                 R04304  4-Hydroxyphenylethanol + NAD+ <=> 4-Hydroxyphenylacetaldehyde + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.90
+               R01487  Aromatic primary alcohol <=> Aromatic aldehyde
+                R04304  4-Hydroxyphenylethanol <=> 4-Hydroxyphenylacetaldehyde
+ORTHOLOGY   K00055  aryl-alcohol dehydrogenase [EC:1.1.1.90]
+///
+
+ENTRY       R04309                      Reaction
+NAME        3alpha-hydroxy-5beta-androstan-17-one:NAD+ oxidoreductase (B-specific)
+DEFINITION  Etiocholanolone + NAD+ <=> 5beta-Androstane-3,17-dione + NADH + H+
+EQUATION    C04373 + C00003 <=> C03772 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00144  C03772_C04373
+ENZYME      1.1.1.50        1.1.1.152
+PATHWAY     rn00140  Steroid hormone biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.50
+                 R04309  Etiocholanolone + NAD+ <=> 5beta-Androstane-3,17-dione + NADH + H+
+                1.1.1.152
+                 R04309  Etiocholanolone + NAD+ <=> 5beta-Androstane-3,17-dione + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.50
+               R10422  3alpha-Hydroxysteroid <=> 3-Oxosteroid
+                R04309  Etiocholanolone <=> 5beta-Androstane-3,17-dione
+ORTHOLOGY   K00037  3alpha-hydroxysteroid 3-dehydrogenase / chlordecone reductase [EC:1.1.1.50 1.1.1.357 1.1.1.225]
+DBLINKS     RHEA: 10359
+///
+
+ENTRY       R04310                      Reaction
+NAME        3alpha-hydroxy-5beta-androstan-17-one:NADP+ oxidoreductase (B-specific)
+DEFINITION  Etiocholanolone + NADP+ <=> 5beta-Androstane-3,17-dione + NADPH + H+
+EQUATION    C04373 + C00006 <=> C03772 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00144  C03772_C04373
+ENZYME      1.1.1.50
+PATHWAY     rn00140  Steroid hormone biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.50
+                 R04310  Etiocholanolone + NADP+ <=> 5beta-Androstane-3,17-dione + NADPH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.50
+               R10423  3alpha-Hydroxysteroid <=> 3-Oxosteroid
+                R04310  Etiocholanolone <=> 5beta-Androstane-3,17-dione
+ORTHOLOGY   K00037  3alpha-hydroxysteroid 3-dehydrogenase / chlordecone reductase [EC:1.1.1.50 1.1.1.357 1.1.1.225]
+///
+
+ENTRY       R04311                      Reaction
+NAME        1-acyl-glycerone-3-phosphate:long-chain-alcohol O-3-phospho-2-oxopropanyltransferase
+DEFINITION  Acylglycerone phosphate + Long-chain alcohol <=> O-Alkylglycerone phosphate + Long-chain acid anion
+EQUATION    C03372 + C00339 <=> C03715 + C03129
+RCLASS      RC00020  C03129_C03372
+            RC02886  C03372_C03715
+ENZYME      2.5.1.26
+PATHWAY     rn00565  Ether lipid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.26
+                 R04311  Acylglycerone phosphate + Long-chain alcohol <=> O-Alkylglycerone phosphate + Long-chain acid anion
+ORTHOLOGY   K00803  alkyldihydroxyacetonephosphate synthase [EC:2.5.1.26]
+DBLINKS     RHEA: 36174
+///
+
+ENTRY       R04314                      Reaction
+NAME        DNA-6-O-methylguanine:protein-L-cysteine S-methyltransferase
+DEFINITION  DNA containing 6-O-methylguanine + [Protein]-L-cysteine <=> Protein S-methyl-L-cysteine + DNA containing guanine
+EQUATION    C04250 + C02743 <=> C03800 + C11475
+RCLASS      RC00035  C02743_C03800
+            RC03122  C04250_C11475
+ENZYME      2.1.1.63
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.63
+                 R04314  DNA containing 6-O-methylguanine + [Protein]-L-cysteine <=> Protein S-methyl-L-cysteine + DNA containing guanine
+DBLINKS     RHEA: 24003
+///
+
+ENTRY       R04315                      Reaction
+NAME        2'-deoxyribonucleoside triphosphate:oxydized-thioredoxin 2'-oxidoreductase
+DEFINITION  Deoxynucleoside triphosphate + Thioredoxin disulfide + H2O <=> Ribonucleoside triphosphate + Thioredoxin
+EQUATION    C00677 + C00343 + C00001 <=> C03802 + C00342
+COMMENT     general reaction (see R02014, R02020, R02022 and R02023)
+RCLASS      RC00013  C00342_C00343
+            RC00613  C00677_C03802
+ENZYME      1.17.4.2
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.17  Acting on CH or CH2 groups
+               1.17.4  With a disulfide as acceptor
+                1.17.4.2
+                 R04315  Deoxynucleoside triphosphate + Thioredoxin disulfide + H2O <=> Ribonucleoside triphosphate + Thioredoxin
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.17.4.2
+               R04315  Ribonucleoside triphosphate
+ORTHOLOGY   K00527  ribonucleoside-triphosphate reductase (thioredoxin) [EC:1.17.4.2]
+DBLINKS     RHEA: 12704
+///
+
+ENTRY       R04316                      Reaction
+NAME        acetyl-CoA:ribosomal-protein-L-alanine N-acetyltransferase
+DEFINITION  Acetyl-CoA + Ribosomal-protein L-alanine <=> CoA + Ribosomal-protein N-acetyl-L-alanine
+EQUATION    C00024 + C03803 <=> C00010 + C04341
+RCLASS      RC00004  C00010_C00024
+            RC00064  C03803_C04341
+ENZYME      2.3.1.266       2.3.1.267
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.266
+                 R04316  Acetyl-CoA + Ribosomal-protein L-alanine <=> CoA + Ribosomal-protein N-acetyl-L-alanine
+                2.3.1.267
+                 R04316  Acetyl-CoA + Ribosomal-protein L-alanine <=> CoA + Ribosomal-protein N-acetyl-L-alanine
+DBLINKS     RHEA: 43755 43759
+///
+
+ENTRY       R04318                      Reaction
+NAME        penicillin-G hydrolase
+DEFINITION  Penicillin G + H2O <=> Benzylpenicilloic acid
+EQUATION    C05551 + C00001 <=> C16672
+RCLASS      RC01499  C05551_C16672
+ENZYME      3.5.2.6
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.2  In cyclic amides
+                3.5.2.6
+                 R04318  Penicillin G + H2O <=> Benzylpenicilloic acid
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.5.2.6
+               R03743  beta-Lactam <=> Substituted beta-amino acid
+                R04318  Penicillin G <=> Benzylpenicilloic acid
+///
+
+ENTRY       R04319                      Reaction
+NAME        trans-2,3-didehydroacyl-CoA:NADP+ 4-oxidoreductase
+DEFINITION  trans-2,3-Dehydroacyl-CoA + NADP+ <=> (2E,4E)-2,4-Dienoyl-CoA + NADPH + H+
+EQUATION    C00658 + C00006 <=> C04512 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+ENZYME      1.3.1.34
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.1  With NAD+ or NADP+ as acceptor
+                1.3.1.34
+                 R04319  trans-2,3-Dehydroacyl-CoA + NADP+ <=> (2E,4E)-2,4-Dienoyl-CoA + NADPH + H+
+DBLINKS     RHEA: 12139
+///

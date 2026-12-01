@@ -1,0 +1,150 @@
+ENTRY       R06069                      Reaction
+NAME        1,4-alpha-D-glucan:1,4-alpha-D-glucan 4-alpha-D-glycosyltransferase
+DEFINITION  1,4-alpha-D-Glucan + n D-Glucose <=> n Maltose
+EQUATION    G10495 + n C00031 <=> n G00275
+REMARK      Same as: R05196
+ENZYME      2.4.1.25
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.25
+                 R06069  1,4-alpha-D-Glucan + n D-Glucose <=> n Maltose
+            Glycosyltransferase reactions [br08203.html]
+             Glucosyltransferase reactions
+              R06069
+///
+
+ENTRY       R06070                      Reaction
+DEFINITION  Raffinose + H2O <=> D-Galactose + Sucrose
+EQUATION    G00249 + C00001 <=> C00124 + G00370
+REMARK      Same as: R01103
+ENZYME      3.2.1.22
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.22
+                 R06070  Raffinose + H2O <=> D-Galactose + Sucrose
+DBLINKS     RHEA: 70278
+///
+
+ENTRY       R06073                      Reaction
+NAME        UDP-glucose:D-fructose-6-phosphate 2-alpha-D-glucosyltransferase
+DEFINITION  UDP-D-glucose + D-Fructose 6-phosphate <=> UDP + Sucrose 6'-phosphate
+EQUATION    G10608 + C00085 <=> G10619 + G10508
+REMARK      Same as: R00766
+ENZYME      2.4.1.14
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.14
+                 R06073  UDP-D-glucose + D-Fructose 6-phosphate <=> UDP + Sucrose 6'-phosphate
+///
+
+ENTRY       R06077                      Reaction
+DEFINITION  1,4-beta-D-Glucan(n+1) + H2O <=> 1,4-beta-D-Glucan(n) + beta-D-Glucose
+EQUATION    G10481(n+1) + C00001 <=> G10481(n) + C00221
+REMARK      Same as: R02887
+ENZYME      3.2.1.21
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.21
+                 R06077  1,4-beta-D-Glucan(n+1) + H2O <=> 1,4-beta-D-Glucan(n) + beta-D-Glucose
+///
+
+ENTRY       R06079                      Reaction
+DEFINITION  D-Glucose + G10499(n+1) <=> Sucrose + G10499(n)
+EQUATION    C00031 + G10499(n+1) <=> G00370 + G10499(n)
+REMARK      Same as: R05140
+ENZYME      2.4.1.10
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.10
+                 R06079  D-Glucose + G10499(n+1) <=> Sucrose + G10499(n)
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.4.1.10
+               R05140  D-Glucose
+                R06079  D-Glucose
+            Glycosyltransferase reactions [br08203.html]
+             Other reactions
+              R06079
+///
+
+ENTRY       R06080                      Reaction
+DEFINITION  Isomaltose + H2O <=> alpha-D-Glucose + D-Glucose
+EQUATION    G01318 + C00001 <=> C00267 + C00031
+REMARK      Same as: R01718
+ENZYME      3.2.1.10
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.10
+                 R06080  Isomaltose + H2O <=> alpha-D-Glucose + D-Glucose
+///
+
+ENTRY       R06081                      Reaction
+DEFINITION  beta-1,4-Poly-N-acetyl-D-glucosamine(n+1) + H2O <=> N-Acetyl-D-glucosamine + beta-1,4-Poly-N-acetyl-D-glucosamine(n)
+EQUATION    G10483(n+1) + C00001 <=> C00140 + G10483(n)
+REMARK      Same as: R01206
+ENZYME      3.2.1.14        3.2.1.231
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.14
+                 R06081  beta-1,4-Poly-N-acetyl-D-glucosamine(n+1) + H2O <=> N-Acetyl-D-glucosamine + beta-1,4-Poly-N-acetyl-D-glucosamine(n)
+                3.2.1.231
+                 R06081  beta-1,4-Poly-N-acetyl-D-glucosamine(n+1) + H2O <=> N-Acetyl-D-glucosamine + beta-1,4-Poly-N-acetyl-D-glucosamine(n)
+///
+
+ENTRY       R06082                      Reaction
+DEFINITION  beta-1,4-Poly-N-acetyl-D-glucosamine(n+2) + H2O <=> Chitobiose + beta-1,4-Poly-N-acetyl-D-glucosamine(n)
+EQUATION    G10483(n+2) + C00001 <=> C01674 + G10483(n)
+REMARK      Same as: R02334
+ENZYME      3.2.1.14
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.14
+                 R06082  beta-1,4-Poly-N-acetyl-D-glucosamine(n+2) + H2O <=> Chitobiose + beta-1,4-Poly-N-acetyl-D-glucosamine(n)
+///
+
+ENTRY       R06084                      Reaction
+DEFINITION  Maltose + H2O <=> 2 alpha-D-Glucose
+EQUATION    G00275 + C00001 <=> 2 C00267
+REMARK      Same as: R00028
+ENZYME      3.2.1.20
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.20
+                 R06084  Maltose + H2O <=> 2 alpha-D-Glucose
+///
+
+ENTRY       R06087                      Reaction
+DEFINITION  Sucrose + H2O <=> D-Fructose + D-Glucose
+EQUATION    G00370 + C00001 <=> C00095 + C00031
+REMARK      Same as: R00801
+ENZYME      3.2.1.20        3.2.1.48
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.20
+                 R06087  Sucrose + H2O <=> D-Fructose + D-Glucose
+                3.2.1.48
+                 R06087  Sucrose + H2O <=> D-Fructose + D-Glucose
+ORTHOLOGY   K01187  alpha-glucosidase [EC:3.2.1.20]
+            K01203  sucrase-isomaltase [EC:3.2.1.48 3.2.1.10]
+            K12047  maltase-glucoamylase [EC:3.2.1.20 3.2.1.3]
+///

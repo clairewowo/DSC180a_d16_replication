@@ -1,0 +1,13 @@
+reaction	Biochemical reactions
+rn	12,560 entries
+	Last update 2026/11/30
+	Kanehisa Laboratories
+
+linked db	pathway
+	brite
+	module
+	ko
+	compound
+	glycan
+	rclass
+	enzyme

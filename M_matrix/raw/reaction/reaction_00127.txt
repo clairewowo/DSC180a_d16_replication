@@ -1,0 +1,205 @@
+ENTRY       R02935                      Reaction
+NAME        (S)-ureidoglycolate:NAD+ oxidoreductase
+DEFINITION  (S)-Ureidoglycolate + NAD+ <=> Oxalureate + NADH + H+
+EQUATION    C00603 + C00003 <=> C00802 + C00004 + C00080
+COMMENT     NADP+ (see R02936)
+RCLASS      RC00001  C00003_C00004
+            RC00169  C00603_C00802
+ENZYME      1.1.1.154       1.1.1.350
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.154
+                 R02935  (S)-Ureidoglycolate + NAD+ <=> Oxalureate + NADH + H+
+                1.1.1.350
+                 R02935  (S)-Ureidoglycolate + NAD+ <=> Oxalureate + NADH + H+
+ORTHOLOGY   K00073  ureidoglycolate dehydrogenase (NAD+) [EC:1.1.1.350]
+DBLINKS     RHEA: 15332
+///
+
+ENTRY       R02936                      Reaction
+NAME        (S)-ureidoglycolate:NADP+ oxidoreductase
+DEFINITION  (S)-Ureidoglycolate + NADP+ <=> Oxalureate + NADPH + H+
+EQUATION    C00603 + C00006 <=> C00802 + C00005 + C00080
+COMMENT     NAD+ (see R02935)
+RCLASS      RC00001  C00005_C00006
+            RC00169  C00603_C00802
+ENZYME      1.1.1.154
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.154
+                 R02936  (S)-Ureidoglycolate + NADP+ <=> Oxalureate + NADPH + H+
+ORTHOLOGY   K00073  ureidoglycolate dehydrogenase (NAD+) [EC:1.1.1.350]
+DBLINKS     RHEA: 15336
+///
+
+ENTRY       R02940                      Reaction
+NAME        2-propyn-1-al:NAD+ oxidoreductase
+DEFINITION  2-Propynal + NAD+ + H2O <=> Propynoate + NADH + H+
+EQUATION    C05985 + C00003 + C00001 <=> C00804 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00186  C00804_C05985
+ENZYME      1.2.1.3
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.3
+                 R02940  2-Propynal + NAD+ + H2O <=> Propynoate + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.2.1.3
+               R00538  Aldehyde <=> Carboxylate
+                R02940  2-Propynal <=> Propynoate
+ORTHOLOGY   K00128  aldehyde dehydrogenase (NAD+) [EC:1.2.1.3]
+            K00149  aldehyde dehydrogenase family 9 member A1 [EC:1.2.1.47 1.2.1.3]
+            K14085  aldehyde dehydrogenase family 7 member A1 [EC:1.2.1.31 1.2.1.8 1.2.1.3]
+DBLINKS     RHEA: 30882
+///
+
+ENTRY       R02941                      Reaction
+NAME        salicylaldehyde:NAD+ oxidoreductase
+DEFINITION  Salicylaldehyde + NAD+ + H2O <=> Salicylate + NADH + H+
+EQUATION    C06202 + C00003 + C00001 <=> C00805 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00075  C00805_C06202
+ENZYME      1.2.1.65        1.2.1.-
+PATHWAY     rn00626  Naphthalene degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01220  Degradation of aromatic compounds
+MODULE      M00534  Naphthalene degradation, naphthalene => salicylate
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.65
+                 R02941  Salicylaldehyde + NAD+ + H2O <=> Salicylate + NADH + H+
+                1.2.1.-
+                 R02941  Salicylaldehyde + NAD+ + H2O <=> Salicylate + NADH + H+
+ORTHOLOGY   K00152  salicylaldehyde dehydrogenase [EC:1.2.1.65]
+DBLINKS     RHEA: 18540
+///
+
+ENTRY       R02946                      Reaction
+NAME        (R,R)-butane-2,3-diol:NAD+ oxidoreductase
+DEFINITION  (R,R)-Butane-2,3-diol + NAD+ <=> (R)-Acetoin + NADH + H+
+EQUATION    C03044 + C00003 <=> C00810 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00525  C00810_C03044
+ENZYME      1.1.1.4
+PATHWAY     rn00650  Butanoate metabolism
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.4
+                 R02946  (R,R)-Butane-2,3-diol + NAD+ <=> (R)-Acetoin + NADH + H+
+ORTHOLOGY   K00004  (R,R)-butanediol dehydrogenase / meso-butanediol dehydrogenase / diacetyl reductase [EC:1.1.1.4 1.1.1.- 1.1.1.303]
+            K03366  meso-butanediol dehydrogenase / (S,S)-butanediol dehydrogenase / diacetyl reductase [EC:1.1.1.- 1.1.1.76 1.1.1.304]
+            K28615  alcohol / (R,R)-butanediol / aldehyde dehydrogenase [EC:1.1.1.1 1.1.1.4 1.2.1.3]
+DBLINKS     RHEA: 24343
+///
+
+ENTRY       R02948                      Reaction
+NAME        (S)-2-hydroxy-2-methyl-3-oxobutanoate carboxy-lyase
+DEFINITION  (S)-2-Acetolactate <=> (R)-Acetoin + CO2
+EQUATION    C06010 <=> C00810 + C00011
+RCLASS      RC00812  C00810_C06010
+ENZYME      4.1.1.5
+PATHWAY     rn00650  Butanoate metabolism
+            rn00660  C5-Branched dibasic acid metabolism
+            rn01110  Biosynthesis of secondary metabolites
+            rn01210  2-Oxocarboxylic acid metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.1  Carboxy-lyases
+                4.1.1.5
+                 R02948  (S)-2-Acetolactate <=> (R)-Acetoin + CO2
+ORTHOLOGY   K01575  acetolactate decarboxylase [EC:4.1.1.5]
+DBLINKS     RHEA: 21583
+///
+
+ENTRY       R02950                      Reaction
+NAME        4-coumarate:oxygen oxidoreductase
+DEFINITION  4-Coumarate + Oxygen + Caffeate <=> Caffeate + H2O + Caffeoquinone
+EQUATION    C00811 + C00007 + C01197 <=> C01197 + C00001 + C16828
+RCLASS      RC00046  C00811_C01197
+ENZYME      1.14.18.1
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.18  With another compound as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.18.1
+                 R02950  4-Coumarate + Oxygen + Caffeate <=> Caffeate + H2O + Caffeoquinone
+///
+
+ENTRY       R02953                      Reaction
+NAME        S-alkyl-L-cysteine alkylthiol-lyase (deaminating)
+DEFINITION  S-Alkyl-L-cysteine + H2O <=> Alkyl thiol + Ammonia + Pyruvate
+EQUATION    C02749 + C00001 <=> C00812 + C00014 + C00022
+RCLASS      RC00488  C00022_C02749
+            RC00815  C00812_C02749
+ENZYME      4.4.1.13
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.4  Carbon-sulfur lyases
+               4.4.1  Carbon-sulfur lyases (only sub-subclass identified to date)
+                4.4.1.13
+                 R02953  S-Alkyl-L-cysteine + H2O <=> Alkyl thiol + Ammonia + Pyruvate
+            IUBMB reaction hierarchy [BR:br08202]
+             4. Lyase reactions
+              4.4.1.13
+               R12188  L-Cysteine-S-conjugate <=> Thiol
+                R02953  S-Alkyl-L-cysteine <=> Alkyl thiol
+DBLINKS     RHEA: 22427
+///
+
+ENTRY       R02957                      Reaction
+NAME        D-glucuronolactone:NAD+ oxidoreductase
+DEFINITION  D-Glucuronolactone + NAD+ + 2 H2O <=> D-Glucarate + NADH + H+
+EQUATION    C02670 + C00003 + 2 C00001 <=> C00818 + C00004 + C00080
+COMMENT     multi-step reaction
+RCLASS      RC00001  C00003_C00004
+            RC00816  C00818_C02670
+ENZYME      1.2.1.3
+PATHWAY     rn00053  Ascorbate and aldarate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.3
+                 R02957  D-Glucuronolactone + NAD+ + 2 H2O <=> D-Glucarate + NADH + H+
+ORTHOLOGY   K00128  aldehyde dehydrogenase (NAD+) [EC:1.2.1.3]
+            K00149  aldehyde dehydrogenase family 9 member A1 [EC:1.2.1.47 1.2.1.3]
+            K14085  aldehyde dehydrogenase family 7 member A1 [EC:1.2.1.31 1.2.1.8 1.2.1.3]
+DBLINKS     RHEA: 30886
+///
+
+ENTRY       R02961                      Reaction
+DEFINITION  S-Adenosyl-L-methionine + DNA adenine <=> S-Adenosyl-L-homocysteine + DNA 6-methylaminopurine
+EQUATION    C00019 + C00821 <=> C00021 + C03391
+COMMENT     restriction-modification system
+RCLASS      RC00003  C00019_C00021
+            RC00335  C00821_C03391
+ENZYME      2.1.1.72
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.72
+                 R02961  S-Adenosyl-L-methionine + DNA adenine <=> S-Adenosyl-L-homocysteine + DNA 6-methylaminopurine
+DBLINKS     RHEA: 15200
+///

@@ -1,0 +1,227 @@
+ENTRY       R03244                      Reaction
+NAME        L-ribulose-5-phosphate 3-epimerase;
+            L-xylulose 5-phosphate 3-epimerase
+DEFINITION  L-Ribulose 5-phosphate <=> L-Xylulose 5-phosphate
+EQUATION    C01101 <=> C03291
+RCLASS      RC00540  C01101_C03291
+ENZYME      5.1.3.22
+PATHWAY     rn00040  Pentose and glucuronate interconversions
+            rn00053  Ascorbate and aldarate metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+MODULE      M00550  Ascorbate degradation, ascorbate => D-xylulose-5P
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.1  Racemases and epimerases
+               5.1.3  Acting on carbohydrates and derivatives
+                5.1.3.22
+                 R03244  L-Ribulose 5-phosphate <=> L-Xylulose 5-phosphate
+ORTHOLOGY   K03079  L-ribulose-5-phosphate 3-epimerase [EC:5.1.3.22]
+REFERENCE   1  [PMID:11741871]
+  AUTHORS   Yew WS, Gerlt JA.
+  TITLE     Utilization of L-ascorbate by Escherichia coli K-12: assignments of functions to products of the yjf-sga and yia-sgb operons.
+  JOURNAL   J Bacteriol 184:302-6 (2002)
+            DOI:10.1128/JB.184.1.302-306.2002
+REFERENCE   2  [PMID:10913097]
+  AUTHORS   Ibanez E, Gimenez R, Pedraza T, Baldoma L, Aguilar J, Badia J
+  TITLE     Role of the yiaR and yiaS genes of Escherichia coli in metabolism of endogenously formed L-xylulose.
+  JOURNAL   J Bacteriol 182:4625-7 (2000)
+            DOI:10.1128/JB.182.16.4625-4627.2000
+DBLINKS     RHEA: 18500
+///
+
+ENTRY       R03245                      Reaction
+NAME        ATP:(R)-5-phosphomevalonate phosphotransferase
+DEFINITION  ATP + (R)-5-Phosphomevalonate <=> ADP + (R)-5-Diphosphomevalonate
+EQUATION    C00002 + C01107 <=> C00008 + C01143
+RCLASS      RC00002  C00002_C00008  C01107_C01143
+ENZYME      2.7.4.2
+PATHWAY     rn00900  Terpenoid backbone biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00095  C5 isoprenoid biosynthesis, mevalonate pathway
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.4  Phosphotransferases with a phosphate group as acceptor
+                2.7.4.2
+                 R03245  ATP + (R)-5-Phosphomevalonate <=> ADP + (R)-5-Diphosphomevalonate
+ORTHOLOGY   K00938  phosphomevalonate kinase [EC:2.7.4.2]
+            K13273  phosphomevalonate kinase [EC:2.7.4.2]
+DBLINKS     RHEA: 16344
+///
+
+ENTRY       R03254                      Reaction
+NAME        phosphoenolpyruvate:D-arabinose-5-phosphate C-(1-carboxyvinyl)transferase (phosphate-hydrolysing, 2-carboxy-2-oxoethyl-forming);
+            2-dehydro-3-deoxy-D-octonate-8-phosphate D-arabinose-5-phosphate-lyase (pyruvate-phosphorylating)
+DEFINITION  3-Deoxy-D-manno-octulosonate 8-phosphate + Orthophosphate <=> Phosphoenolpyruvate + D-Arabinose 5-phosphate + H2O
+EQUATION    C04478 + C00009 <=> C00074 + C01112 + C00001
+COMMENT     KdsA
+RCLASS      RC00435  C01112_C04478
+ENZYME      2.5.1.55
+PATHWAY     rn00541  Biosynthesis of various nucleotide sugars
+            rn01100  Metabolic pathways
+            rn01250  Biosynthesis of nucleotide sugars
+MODULE      M00063  CMP-KDO biosynthesis, ribulose-5P => CMP-KDO
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.55
+                 R03254  3-Deoxy-D-manno-octulosonate 8-phosphate + Orthophosphate <=> Phosphoenolpyruvate + D-Arabinose 5-phosphate + H2O
+ORTHOLOGY   K01627  2-dehydro-3-deoxyphosphooctonate aldolase (KDO 8-P synthase) [EC:2.5.1.55]
+DBLINKS     RHEA: 14056
+///
+
+ENTRY       R03255                      Reaction
+NAME        6-phospho-beta-D-galactoside 6-phosphogalactohydrolase
+DEFINITION  6-Phospho-beta-D-galactoside + H2O <=> Alcohol + D-Galactose 6-phosphate
+EQUATION    C03847 + C00001 <=> C00069 + C01113
+RCLASS      RC00529  C00069_C03847
+            RC00530  C01113_C03847
+ENZYME      3.2.1.85
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.85
+                 R03255  6-Phospho-beta-D-galactoside + H2O <=> Alcohol + D-Galactose 6-phosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.2.1.85
+               R03255  6-Phospho-beta-D-galactoside <=> Alcohol
+DBLINKS     RHEA: 24571
+///
+
+ENTRY       R03256                      Reaction
+NAME        lactose 6-phosphate 6-phosphogalactohydrolase
+DEFINITION  Lactose 6'-phosphate + H2O <=> beta-D-Glucose + D-Galactose 6-phosphate
+EQUATION    C05396 + C00001 <=> C00221 + C01113
+REMARK      Same as: R06110
+RCLASS      RC00049  C00221_C05396  C01113_C05396
+ENZYME      3.2.1.85
+PATHWAY     rn00052  Galactose metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.85
+                 R03256  Lactose 6'-phosphate + H2O <=> beta-D-Glucose + D-Galactose 6-phosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.2.1.85
+               R03255  6-Phospho-beta-D-galactoside <=> Alcohol
+                R03256  Lactose 6'-phosphate <=> beta-D-Glucose
+ORTHOLOGY   K01220  6-phospho-beta-galactosidase [EC:3.2.1.85]
+DBLINKS     RHEA: 42407
+///
+
+ENTRY       R03259                      Reaction
+NAME        3',5'-cyclic-nucleotide 5'-nucleotidohydrolase
+DEFINITION  3',5'-Cyclic nucleotide + H2O <=> Nucleoside 5'-phosphate
+EQUATION    C04212 + C00001 <=> C01117
+RCLASS      RC00296  C01117_C04212
+ENZYME      3.1.4.17
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.4  Phosphoric-diester hydrolases
+                3.1.4.17
+                 R03259  3',5'-Cyclic nucleotide + H2O <=> Nucleoside 5'-phosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.1.4.17
+               R03259  3',5'-Cyclic nucleotide <=> Nucleoside 5'-phosphate
+DBLINKS     RHEA: 14656
+///
+
+ENTRY       R03260                      Reaction
+NAME        O-succinyl-L-homoserine succinate-lyase (adding cysteine)
+DEFINITION  O-Succinyl-L-homoserine + L-Cysteine <=> L-Cystathionine + Succinate
+EQUATION    C01118 + C00097 <=> C02291 + C00042
+RCLASS      RC00020  C00042_C01118
+            RC00069  C00097_C02291
+            RC02866  C01118_C02291
+ENZYME      2.5.1.48
+PATHWAY     rn00270  Cysteine and methionine metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01230  Biosynthesis of amino acids
+MODULE      M00017  Methionine biosynthesis, aspartate => homoserine => methionine
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.48
+                 R03260  O-Succinyl-L-homoserine + L-Cysteine <=> L-Cystathionine + Succinate
+ORTHOLOGY   K01739  cystathionine gamma-synthase [EC:2.5.1.48]
+DBLINKS     RHEA: 20400
+///
+
+ENTRY       R03269                      Reaction
+NAME        N-[(R)-4'-phosphopantothenoyl]-L-cysteine carboxy-lyase
+DEFINITION  (R)-4'-Phosphopantothenoyl-L-cysteine <=> Pantetheine 4'-phosphate + CO2
+EQUATION    C04352 <=> C01134 + C00011
+RCLASS      RC00822  C01134_C04352
+ENZYME      4.1.1.36
+PATHWAY     rn00770  Pantothenate and CoA biosynthesis
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00120  Coenzyme A biosynthesis, pantothenate => CoA
+            M00914  Coenzyme A biosynthesis, archaea, 2-oxoisovalerate => 4-phosphopantoate => CoA
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.1  Carboxy-lyases
+                4.1.1.36
+                 R03269  (R)-4'-Phosphopantothenoyl-L-cysteine <=> Pantetheine 4'-phosphate + CO2
+ORTHOLOGY   K01598  phosphopantothenoylcysteine decarboxylase [EC:4.1.1.36]
+            K13038  phosphopantothenoylcysteine decarboxylase / phosphopantothenate---cysteine ligase [EC:4.1.1.36 6.3.2.5]
+DBLINKS     RHEA: 16796
+///
+
+ENTRY       R03270                      Reaction
+DEFINITION  2-(alpha-Hydroxyethyl)thiamine diphosphate + Enzyme N6-(lipoyl)lysine <=> [Dihydrolipoyllysine-residue acetyltransferase] S-acetyldihydrolipoyllysine + Thiamin diphosphate
+EQUATION    C05125 + C15972 <=> C16255 + C00068
+COMMENT     2-oxoglutarate dehydrogenase complex: pyruvate dehydrogenase (see R01699)
+            the second step of two-step reaction (R01699 or R00014+R03270)
+            following after R00014
+RCLASS      RC00027  C00068_C05125
+            RC00627  C15972_C16255
+            RC02882  C05125_C16255
+ENZYME      1.2.4.1
+PATHWAY     rn00010  Glycolysis / Gluconeogenesis
+            rn00020  Citrate cycle (TCA cycle)
+            rn00620  Pyruvate metabolism
+            rn00785  Lipoic acid metabolism
+MODULE      M00307  Pyruvate oxidation, pyruvate => acetyl-CoA
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.4  With a disulfide as acceptor
+                1.2.4.1
+                 R03270  2-(alpha-Hydroxyethyl)thiamine diphosphate + Enzyme N6-(lipoyl)lysine <=> [Dihydrolipoyllysine-residue acetyltransferase] S-acetyldihydrolipoyllysine + Thiamin diphosphate
+ORTHOLOGY   K00161  pyruvate dehydrogenase E1 component subunit alpha [EC:1.2.4.1]
+            K00162  pyruvate dehydrogenase E1 component subunit beta [EC:1.2.4.1]
+            K00163  pyruvate dehydrogenase E1 component [EC:1.2.4.1]
+///
+
+ENTRY       R03275                      Reaction
+NAME        (3S)-3,6-diaminohexanoate 5,6-aminomutase
+DEFINITION  (3S)-3,6-Diaminohexanoate <=> (3S,5S)-3,5-Diaminohexanoate
+EQUATION    C01142 <=> C01186
+RCLASS      RC00719  C01142_C01186
+ENZYME      5.4.3.3
+PATHWAY     rn00310  Lysine degradation
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.4  Intramolecular transferases
+               5.4.3  Transferring amino groups
+                5.4.3.3
+                 R03275  (3S)-3,6-Diaminohexanoate <=> (3S,5S)-3,5-Diaminohexanoate
+ORTHOLOGY   K01844  beta-lysine 5,6-aminomutase alpha subunit [EC:5.4.3.3]
+            K18011  beta-lysine 5,6-aminomutase beta subunit [EC:5.4.3.3]
+DBLINKS     RHEA: 21739
+///

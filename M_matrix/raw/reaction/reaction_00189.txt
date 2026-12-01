@@ -1,0 +1,225 @@
+ENTRY       R05032                      Reaction
+NAME        UDP-N-acetyl-D-glucosamine:undecaprenyl-diphospho-N-acetylmuramoyl-L-alanyl-gamma-D-glutamyl-meso-2,6-diaminopimeloyl-D-alanyl-D-alanine 4-beta-N-acetylglucosaminlytransferase
+DEFINITION  Undecaprenyl-diphospho-N-acetylmuramoyl-L-alanyl-D-glutamyl-meso-2,6-diaminopimeloyl-D-alanyl-D-alanine + UDP-N-acetyl-alpha-D-glucosamine <=> Undecaprenyl-diphospho-N-acetylmuramoyl-(N-acetylglucosamine)-L-alanyl-D-glutamyl-meso-2,6-diaminopimeloyl-D-alanyl-D-alanine + UDP
+EQUATION    C05897 + C00043 <=> C05898 + C00015
+REMARK      Same as: R06174
+RCLASS      RC00005  C00015_C00043
+            RC00049  C05897_C05898
+ENZYME      2.4.1.227
+PATHWAY     rn00550  Peptidoglycan biosynthesis
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.227
+                 R05032  Undecaprenyl-diphospho-N-acetylmuramoyl-L-alanyl-D-glutamyl-meso-2,6-diaminopimeloyl-D-alanyl-D-alanine + UDP-N-acetyl-alpha-D-glucosamine <=> Undecaprenyl-diphospho-N-acetylmuramoyl-(N-acetylglucosamine)-L-alanyl-D-glutamyl-meso-2,6-diaminopimeloyl-D-alanyl-D-alanine + UDP
+ORTHOLOGY   K02563  UDP-N-acetylglucosamine--N-acetylmuramyl-(pentapeptide) pyrophosphoryl-undecaprenol N-acetylglucosamine transferase [EC:2.4.1.227]
+DBLINKS     RHEA: 31230
+///
+
+ENTRY       R05038                      Reaction
+NAME        leucodelphinidin:NADP+ 4-oxidoreductase
+DEFINITION  Leucodelphinidin + NADP+ <=> Dihydromyricetin + NADPH + H+
+EQUATION    C05909 + C00006 <=> C02906 + C00005 + C00080
+COMMENT     dihydrokaempferol 4-reductase
+RCLASS      RC00001  C00005_C00006
+            RC00235  C02906_C05909
+ENZYME      1.1.1.219
+PATHWAY     rn00941  Flavonoid biosynthesis
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.219
+                 R05038  Leucodelphinidin + NADP+ <=> Dihydromyricetin + NADPH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.219
+               R11500  (2R,3S,4S)-Leucoanthocyanidin <=> (2R,3R)-Dihydroflavonol
+                R05038  Leucodelphinidin <=> Dihydromyricetin
+ORTHOLOGY   K13082  bifunctional dihydroflavonol 4-reductase/flavanone 4-reductase [EC:1.1.1.219 1.1.1.234]
+///
+
+ENTRY       R05046                      Reaction
+NAME        formamidopyrimidine nucleoside triphosphate amidohydrolase
+DEFINITION  Formamidopyrimidine nucleoside triphosphate + H2O <=> 2,5-Diaminopyrimidine nucleoside triphosphate + Formate
+EQUATION    C05922 + C00001 <=> C05923 + C00058
+COMMENT     the second step of four-step reaction (see R00424, R00428+R05046+R05048+R04639)
+            following after R00428
+            subsequently R05048
+RCLASS      RC00263  C05922_C05923
+            RC00323  C00058_C05922
+ENZYME      3.5.4.16
+PATHWAY     rn00790  Folate biosynthesis
+            rn01100  Metabolic pathways
+MODULE      M00126  Tetrahydrofolate biosynthesis, GTP => THF
+            M00841  Tetrahydrofolate biosynthesis, mediated by PTPS, GTP => THF
+            M00842  Tetrahydrobiopterin biosynthesis, GTP => BH4
+            M00843  L-threo-Tetrahydrobiopterin biosynthesis, GTP => L-threo-BH4
+            M00988  PreQ1 biosynthesis, GTP => 7-Aminomethyl-7-deazaguanine
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.4  In cyclic amidines
+                3.5.4.16
+                 R05046  Formamidopyrimidine nucleoside triphosphate + H2O <=> 2,5-Diaminopyrimidine nucleoside triphosphate + Formate
+ORTHOLOGY   K01495  GTP cyclohydrolase IA [EC:3.5.4.16]
+            K09007  GTP cyclohydrolase IB [EC:3.5.4.16]
+            K22391  GTP cyclohydrolase I [EC:3.5.4.16]
+///
+
+ENTRY       R05048                      Reaction
+NAME        2,5-diaminopyrimidine nucleoside triphosphate mutase
+DEFINITION  2,5-Diaminopyrimidine nucleoside triphosphate <=> 2,5-Diamino-6-(5'-triphosphoryl-3',4'-trihydroxy-2'-oxopentyl)-amino-4-oxopyrimidine
+EQUATION    C05923 <=> C06148
+COMMENT     the third step of four-step reaction (see R00424, R00428+R05046+R05048+R04639)
+            maybe spontaneous (Amadori rearrangement)
+            following after R05046
+            subsequently R04639
+RCLASS      RC00945  C05923_C06148
+ENZYME      3.5.4.16
+PATHWAY     rn00790  Folate biosynthesis
+            rn01100  Metabolic pathways
+MODULE      M00126  Tetrahydrofolate biosynthesis, GTP => THF
+            M00841  Tetrahydrofolate biosynthesis, mediated by PTPS, GTP => THF
+            M00842  Tetrahydrobiopterin biosynthesis, GTP => BH4
+            M00843  L-threo-Tetrahydrobiopterin biosynthesis, GTP => L-threo-BH4
+            M00988  PreQ1 biosynthesis, GTP => 7-Aminomethyl-7-deazaguanine
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.4  In cyclic amidines
+                3.5.4.16
+                 R05048  2,5-Diaminopyrimidine nucleoside triphosphate <=> 2,5-Diamino-6-(5'-triphosphoryl-3',4'-trihydroxy-2'-oxopentyl)-amino-4-oxopyrimidine
+ORTHOLOGY   K01495  GTP cyclohydrolase IA [EC:3.5.4.16]
+            K09007  GTP cyclohydrolase IB [EC:3.5.4.16]
+            K22391  GTP cyclohydrolase I [EC:3.5.4.16]
+///
+
+ENTRY       R05049                      Reaction
+NAME        N-succinyl-L-glutamate 5-semialdehyde:NAD+ oxidoreductase
+DEFINITION  N-Succinyl-L-glutamate 5-semialdehyde + NAD+ + H2O <=> N-Succinyl-L-glutamate + NADH + H+
+EQUATION    C05932 + C00003 + C00001 <=> C05931 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00080  C05931_C05932
+ENZYME      1.2.1.71
+PATHWAY     rn00330  Arginine and proline metabolism
+            rn01100  Metabolic pathways
+MODULE      M00879  Arginine succinyltransferase pathway, arginine => glutamate
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.71
+                 R05049  N-Succinyl-L-glutamate 5-semialdehyde + NAD+ + H2O <=> N-Succinyl-L-glutamate + NADH + H+
+ORTHOLOGY   K06447  succinylglutamic semialdehyde dehydrogenase [EC:1.2.1.71]
+DBLINKS     RHEA: 10815
+///
+
+ENTRY       R05050                      Reaction
+NAME        N4-acetylaminobutanal:NAD+ oxidoreductase
+DEFINITION  N4-Acetylaminobutanal + NAD+ + H2O <=> 4-Acetamidobutanoate + NADH + H+
+EQUATION    C05936 + C00003 + C00001 <=> C02946 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00080  C02946_C05936
+ENZYME      1.2.1.3
+PATHWAY     rn00330  Arginine and proline metabolism
+            rn01100  Metabolic pathways
+MODULE      M00135  GABA biosynthesis, eukaryotes, putrescine => GABA
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.3
+                 R05050  N4-Acetylaminobutanal + NAD+ + H2O <=> 4-Acetamidobutanoate + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.2.1.3
+               R00538  Aldehyde <=> Carboxylate
+                R05050  N4-Acetylaminobutanal <=> 4-Acetamidobutanoate
+ORTHOLOGY   K00128  aldehyde dehydrogenase (NAD+) [EC:1.2.1.3]
+            K00149  aldehyde dehydrogenase family 9 member A1 [EC:1.2.1.47 1.2.1.3]
+            K14085  aldehyde dehydrogenase family 7 member A1 [EC:1.2.1.31 1.2.1.8 1.2.1.3]
+DBLINKS     RHEA: 31234
+///
+
+ENTRY       R05051                      Reaction
+NAME        L-erythro-4-hydroxyglutamate:NAD+ oxidoreductase
+DEFINITION  L-erythro-4-Hydroxyglutamate + NADH + H+ <=> L-4-Hydroxyglutamate semialdehyde + NAD+ + H2O
+EQUATION    C05947 + C00004 + C00080 <=> C05938 + C00003 + C00001
+RCLASS      RC00001  C00003_C00004
+            RC00242  C05938_C05947
+ENZYME      1.2.1.88
+PATHWAY     rn00330  Arginine and proline metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.88
+                 R05051  L-erythro-4-Hydroxyglutamate + NADH + H+ <=> L-4-Hydroxyglutamate semialdehyde + NAD+ + H2O
+ORTHOLOGY   K00294  1-pyrroline-5-carboxylate dehydrogenase [EC:1.2.1.88]
+            K13821  RHH-type transcriptional regulator, proline utilization regulon repressor / proline dehydrogenase / delta 1-pyrroline-5-carboxylate dehydrogenase [EC:1.5.5.2 1.2.1.88]
+DBLINKS     RHEA: 31246
+///
+
+ENTRY       R05052                      Reaction
+NAME        L-erythro-4-hydroxyglutamate:2-oxoglutarate aminotransferase
+DEFINITION  L-erythro-4-Hydroxyglutamate + 2-Oxoglutarate <=> (4R)-4-Hydroxy-2-oxoglutarate + L-Glutamate
+EQUATION    C05947 + C00026 <=> C05946 + C00025
+RCLASS      RC00006  C00025_C00026  C05946_C05947
+ENZYME      2.6.1.1         2.6.1.23
+PATHWAY     rn00330  Arginine and proline metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.6  Transferring nitrogenous groups
+               2.6.1  Transaminases
+                2.6.1.1
+                 R05052  L-erythro-4-Hydroxyglutamate + 2-Oxoglutarate <=> (4R)-4-Hydroxy-2-oxoglutarate + L-Glutamate
+                2.6.1.23
+                 R05052  L-erythro-4-Hydroxyglutamate + 2-Oxoglutarate <=> (4R)-4-Hydroxy-2-oxoglutarate + L-Glutamate
+ORTHOLOGY   K00811  aspartate aminotransferase, chloroplastic [EC:2.6.1.1]
+            K00812  aspartate aminotransferase [EC:2.6.1.1]
+            K00813  aspartate aminotransferase [EC:2.6.1.1]
+            K11358  aspartate aminotransferase [EC:2.6.1.1]
+            K14454  aspartate aminotransferase, cytoplasmic [EC:2.6.1.1]
+            K14455  aspartate aminotransferase, mitochondrial [EC:2.6.1.1]
+DBLINKS     RHEA: 31238
+///
+
+ENTRY       R05053                      Reaction
+NAME        D-aspartate:2-oxoglutarate aminotransferase
+DEFINITION  D-Aspartate + (4R)-4-Hydroxy-2-oxoglutarate <=> Oxaloacetate + L-erythro-4-Hydroxyglutamate
+EQUATION    C00402 + C05946 <=> C00036 + C05947
+RCLASS      RC00006  C00036_C00402  C05946_C05947
+ENZYME      2.6.1.21
+PATHWAY     rn00330  Arginine and proline metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.6  Transferring nitrogenous groups
+               2.6.1  Transaminases
+                2.6.1.21
+                 R05053  D-Aspartate + (4R)-4-Hydroxy-2-oxoglutarate <=> Oxaloacetate + L-erythro-4-Hydroxyglutamate
+ORTHOLOGY   K00824  D-alanine transaminase [EC:2.6.1.21]
+///
+
+ENTRY       R05062                      Reaction
+NAME        2-propyn-1-ol:cytochrome-c oxidoreductase
+DEFINITION  2-Propyn-1-ol + 2 Ferricytochrome c <=> 2-Propynal + 2 Ferrocytochrome c + 2 H+
+EQUATION    C05986 + 2 C00125 <=> C05985 + 2 C00126 + 2 C00080
+RCLASS      RC00016  C00125_C00126
+            RC01039  C05985_C05986
+ENZYME      1.1.2.8
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.2  With a cytochrome as acceptor
+                1.1.2.8
+                 R05062  2-Propyn-1-ol + 2 Ferricytochrome c <=> 2-Propynal + 2 Ferrocytochrome c + 2 H+
+ORTHOLOGY   K00114  alcohol dehydrogenase (cytochrome c) [EC:1.1.2.8]
+DBLINKS     RHEA: 31250
+///

@@ -1,0 +1,216 @@
+ENTRY       R04930                      Reaction
+NAME        selenocystathionine lysteine-lyase (deaminating)
+DEFINITION  L-Selenocystathionine + H2O <=> L-Selenocysteine + Ammonia + 2-Oxobutanoate
+EQUATION    C05699 + C00001 <=> C05688 + C00014 + C00109
+RCLASS      RC00056  C05688_C05699
+            RC01209  C00109_C05699
+ENZYME      4.4.1.1
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.4  Carbon-sulfur lyases
+               4.4.1  Carbon-sulfur lyases (only sub-subclass identified to date)
+                4.4.1.1
+                 R04930  L-Selenocystathionine + H2O <=> L-Selenocysteine + Ammonia + 2-Oxobutanoate
+ORTHOLOGY   K01758  cystathionine gamma-lyase [EC:4.4.1.1]
+DBLINKS     RHEA: 31154
+///
+
+ENTRY       R04935                      Reaction
+NAME        (5-L-glutamyl)-peptide:Se-methylselenocysteine 5-glutamyltransferase
+DEFINITION  (5-L-Glutamyl)-peptide + Se-Methyl-L-selenocysteine <=> Peptide + gamma-Glutamyl-Se-methylselenocysteine
+EQUATION    C03193 + C05689 <=> C00012 + C05695
+RCLASS      RC00064  C00012_C03193  C05689_C05695
+ENZYME      2.3.2.2
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.2  Aminoacyltransferases
+                2.3.2.2
+                 R04935  (5-L-Glutamyl)-peptide + Se-Methyl-L-selenocysteine <=> Peptide + gamma-Glutamyl-Se-methylselenocysteine
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.3.2.2
+               R04159  (5-L-Glutamyl)-peptide <=> Peptide
+                R04935  Se-Methyl-L-selenocysteine <=> gamma-Glutamyl-Se-methylselenocysteine
+ORTHOLOGY   K00681  gamma-glutamyltranspeptidase / glutathione hydrolase [EC:2.3.2.2 3.4.19.13]
+///
+
+ENTRY       R04941                      Reaction
+NAME        selenocystathionine L-homocysteine-lyase (deaminating)
+DEFINITION  L-Selenocystathionine + H2O <=> Selenohomocysteine + Ammonia + Pyruvate
+EQUATION    C05699 + C00001 <=> C05698 + C00014 + C00022
+COMMENT     multi-step reaction
+RCLASS      RC00056  C05698_C05699
+            RC01245  C00022_C05699
+ENZYME      4.4.1.13
+PATHWAY     rn00450  Selenocompound metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.4  Carbon-sulfur lyases
+               4.4.1  Carbon-sulfur lyases (only sub-subclass identified to date)
+                4.4.1.13
+                 R04941  L-Selenocystathionine + H2O <=> Selenohomocysteine + Ammonia + Pyruvate
+ORTHOLOGY   K00816  kynurenine---oxoglutarate transaminase / cysteine-S-conjugate beta-lyase / glutamine---phenylpyruvate transaminase [EC:2.6.1.7 4.4.1.13 2.6.1.64]
+            K01760  cysteine-S-conjugate beta-lyase [EC:4.4.1.13]
+            K14155  cysteine-S-conjugate beta-lyase [EC:4.4.1.13]
+///
+
+ENTRY       R04942                      Reaction
+NAME        L-serine hydro-lyase (adding homocysteine)
+DEFINITION  L-Serine + Selenohomocysteine <=> L-Selenocystathionine + H2O
+EQUATION    C00065 + C05698 <=> C05699 + C00001
+COMMENT     multi-step reaction
+RCLASS      RC00056  C05698_C05699
+            RC01246  C00065_C05699
+ENZYME      4.2.1.22
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.22
+                 R04942  L-Serine + Selenohomocysteine <=> L-Selenocystathionine + H2O
+ORTHOLOGY   K01697  cystathionine beta-synthase [EC:4.2.1.22]
+            K10150  cysteine synthase / O-phosphoserine sulfhydrylase / cystathionine beta-synthase [EC:2.5.1.47 2.5.1.65 4.2.1.22]
+///
+
+ENTRY       R04944                      Reaction
+NAME        O-phosphorylhomoserine:selenocysteine Se-(3-amino-3-carboxypropyl)transferase;
+            O-phosphorylhomoserine phosphate-lyase (adding selenocysteine)
+DEFINITION  O-Phosphorylhomoserine + L-Selenocysteine <=> L-Selenocystathionine + Orthophosphate
+EQUATION    C05702 + C05688 <=> C05699 + C00009
+RCLASS      RC00056  C05688_C05699
+ENZYME      2.5.1.48
+PATHWAY     rn00450  Selenocompound metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.48
+                 R04944  O-Phosphorylhomoserine + L-Selenocysteine <=> L-Selenocystathionine + Orthophosphate
+ORTHOLOGY   K01739  cystathionine gamma-synthase [EC:2.5.1.48]
+///
+
+ENTRY       R04945                      Reaction
+NAME        O-acetylhomoserine succinate-lyase (adding cysteine)
+DEFINITION  O-Acetyl-L-homoserine + L-Selenocysteine <=> L-Selenocystathionine + Acetate
+EQUATION    C01077 + C05688 <=> C05699 + C00033
+RCLASS      RC00020  C00033_C01077
+            RC00056  C05688_C05699
+ENZYME      2.5.1.48
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.48
+                 R04945  O-Acetyl-L-homoserine + L-Selenocysteine <=> L-Selenocystathionine + Acetate
+ORTHOLOGY   K01739  cystathionine gamma-synthase [EC:2.5.1.48]
+///
+
+ENTRY       R04946                      Reaction
+NAME        O4-succinyl-L-homoserine:L-selenocysteine Se-(3-amino-3-carboxypropyl)transferase;
+            O-succinyl-L-homoserine succinate-lyase (adding selenocysteine)
+DEFINITION  O-Succinyl-L-homoserine + L-Selenocysteine <=> L-Selenocystathionine + Succinate
+EQUATION    C01118 + C05688 <=> C05699 + C00042
+RCLASS      RC00020  C00042_C01118
+            RC00056  C05688_C05699
+ENZYME      2.5.1.48
+PATHWAY     rn00450  Selenocompound metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.48
+                 R04946  O-Succinyl-L-homoserine + L-Selenocysteine <=> L-Selenocystathionine + Succinate
+ORTHOLOGY   K01739  cystathionine gamma-synthase [EC:2.5.1.48]
+///
+
+ENTRY       R04949                      Reaction
+NAME        cyanoglycoside glucohydrolase
+DEFINITION  Cyanoglycoside + H2O <=> Cyanohydrin + D-Glucose
+EQUATION    C05713 + C00001 <=> C05712 + C00031
+RCLASS      RC00262  C05712_C05713
+            RC01248  C00031_C05713
+ENZYME      3.2.1.21
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.21
+                 R04949  Cyanoglycoside + H2O <=> Cyanohydrin + D-Glucose
+ORTHOLOGY   K01188  beta-glucosidase [EC:3.2.1.21]
+            K05349  beta-glucosidase [EC:3.2.1.21]
+            K05350  beta-glucosidase [EC:3.2.1.21]
+///
+
+ENTRY       R04951                      Reaction
+DEFINITION  R-S-Cysteinylglycine + H2O <=> S-Substituted L-cysteine + Glycine
+EQUATION    C05729 + C00001 <=> C05726 + C00037
+RCLASS      RC00096  C00037_C05729
+            RC00141  C05726_C05729
+ENZYME      3.4.11.1        3.4.11.2        3.4.11.23       3.4.13.-
+PATHWAY     rn00480  Glutathione metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.4  Acting on peptide bonds (peptidases)
+               3.4.11  Aminopeptidases
+                3.4.11.1
+                 R04951  R-S-Cysteinylglycine + H2O <=> S-Substituted L-cysteine + Glycine
+                3.4.11.2
+                 R04951  R-S-Cysteinylglycine + H2O <=> S-Substituted L-cysteine + Glycine
+                3.4.11.23
+                 R04951  R-S-Cysteinylglycine + H2O <=> S-Substituted L-cysteine + Glycine
+               3.4.13  Dipeptidases
+                3.4.13.-
+                 R04951  R-S-Cysteinylglycine + H2O <=> S-Substituted L-cysteine + Glycine
+ORTHOLOGY   K01255  leucyl aminopeptidase [EC:3.4.11.1]
+            K01256  aminopeptidase N [EC:3.4.11.2]
+            K01270  dipeptidase D [EC:3.4.13.-]
+            K07751  PepB aminopeptidase [EC:3.4.11.23]
+            K11140  aminopeptidase N [EC:3.4.11.2]
+            K11142  cytosol aminopeptidase [EC:3.4.11.1 3.4.11.5]
+            K15428  Cys-Gly metallodipeptidase DUG1 [EC:3.4.13.-]
+///
+
+ENTRY       R04952                      Reaction
+NAME        butyryl-[acyl-carrier protein]:malonyl-[acyl-carrier-protein] C-acyltransferase (decarboxylating)
+DEFINITION  Butyryl-[acp] + Malonyl-[acyl-carrier protein] <=> 3-Oxohexanoyl-[acp] + CO2 + Acyl-carrier protein
+EQUATION    C05745 + C01209 <=> C05746 + C00011 + C00229
+RCLASS      RC00039  C00229_C05745
+            RC02728  C05745_C05746
+            RC02888  C01209_C05746
+ENZYME      2.3.1.41        2.3.1.85        2.3.1.86        2.3.1.179       
+            2.3.1.-
+PATHWAY     rn00061  Fatty acid biosynthesis
+            rn01100  Metabolic pathways
+            rn01212  Fatty acid metabolism
+MODULE      M00083  Fatty acid biosynthesis, elongation
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.41
+                 R04952  Butyryl-[acp] + Malonyl-[acyl-carrier protein] <=> 3-Oxohexanoyl-[acp] + CO2 + Acyl-carrier protein
+                2.3.1.85
+                 R04952  Butyryl-[acp] + Malonyl-[acyl-carrier protein] <=> 3-Oxohexanoyl-[acp] + CO2 + Acyl-carrier protein
+                2.3.1.86
+                 R04952  Butyryl-[acp] + Malonyl-[acyl-carrier protein] <=> 3-Oxohexanoyl-[acp] + CO2 + Acyl-carrier protein
+                2.3.1.179
+                 R04952  Butyryl-[acp] + Malonyl-[acyl-carrier protein] <=> 3-Oxohexanoyl-[acp] + CO2 + Acyl-carrier protein
+                2.3.1.-
+                 R04952  Butyryl-[acp] + Malonyl-[acyl-carrier protein] <=> 3-Oxohexanoyl-[acp] + CO2 + Acyl-carrier protein
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.3.1.41
+               R02768  Acyl-[acyl-carrier protein] <=> 3-Oxoacyl-[acyl-carrier protein]
+                R04952  Butyryl-[acp] <=> 3-Oxohexanoyl-[acp]
+ORTHOLOGY   K00647  3-oxoacyl-[acyl-carrier-protein] synthase I [EC:2.3.1.41]
+            K00665  fatty acid synthase, animal type [EC:2.3.1.85]
+            K00667  fatty acid synthase subunit alpha, fungi type [EC:2.3.1.86]
+            K09458  3-oxoacyl-[acyl-carrier-protein] synthase II [EC:2.3.1.179]
+            K11533  fatty acid synthase, bacteria type [EC:2.3.1.-]
+DBLINKS     RHEA: 41823 42251
+///

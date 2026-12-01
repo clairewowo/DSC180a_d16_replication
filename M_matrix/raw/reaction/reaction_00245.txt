@@ -1,0 +1,213 @@
+ENTRY       R07494                      Reaction
+DEFINITION  4alpha-Methylzymosterol-4-carboxylate + NADP+ <=> 3-Keto-4-methylzymosterol + NADPH + H+ + CO2
+EQUATION    C15808 + C00006 <=> C15816 + C00005 + C00080 + C00011
+RCLASS      RC00001  C00005_C00006
+            RC01163  C15808_C15816
+ENZYME      1.1.1.170
+PATHWAY     rn00100  Steroid biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00101  Cholesterol biosynthesis, FPP => cholesterol
+            M00102  Ergocalciferol biosynthesis, FPP => ergosterol/ergocalciferol
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.170
+                 R07494  4alpha-Methylzymosterol-4-carboxylate + NADP+ <=> 3-Keto-4-methylzymosterol + NADPH + H+ + CO2
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.170
+               R12406  3beta-Hydroxysteroid-4alpha-carboxylate <=> 3-Oxosteroid
+                R07494  4alpha-Methylzymosterol-4-carboxylate <=> 3-Keto-4-methylzymosterol
+ORTHOLOGY   K07748  sterol-4alpha-carboxylate 3-dehydrogenase (decarboxylating) [EC:1.1.1.170]
+DBLINKS     RHEA: 33450
+///
+
+ENTRY       R07504                      Reaction
+NAME        S-adenosyl-L-methionine:delta-tocopherol 5-O-methyltransferase
+DEFINITION  delta-Tocopherol + S-Adenosyl-L-methionine <=> beta-Tocopherol + S-Adenosyl-L-homocysteine
+EQUATION    C14151 + C00019 <=> C14152 + C00021
+RCLASS      RC00003  C00019_C00021
+            RC01662  C14151_C14152
+ENZYME      2.1.1.95
+PATHWAY     rn00130  Ubiquinone and other terpenoid-quinone biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01240  Biosynthesis of cofactors
+MODULE      M00112  Tocopherol/tocotorienol biosynthesis, homogentisate + phytyl/geranylgeranyl-PP => tocopherol/tocotorienol
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.95
+                 R07504  delta-Tocopherol + S-Adenosyl-L-methionine <=> beta-Tocopherol + S-Adenosyl-L-homocysteine
+ORTHOLOGY   K05928  tocopherol O-methyltransferase [EC:2.1.1.95]
+DBLINKS     RHEA: 37994
+///
+
+ENTRY       R07599                      Reaction
+DEFINITION  3-Methyl-2-oxobutanoic acid + Thiamin diphosphate <=> 2-Methyl-1-hydroxypropyl-ThPP + CO2
+EQUATION    C00141 + C00068 <=> C15976 + C00011
+COMMENT     Oxo-acid dehydrogenase complexes (see R01701), subsequently R07600
+RCLASS      RC00027  C00068_C15976
+            RC02949  C00141_C15976
+ENZYME      1.2.4.4
+PATHWAY     rn00280  Valine, leucine and isoleucine degradation
+            rn00785  Lipoic acid metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.4  With a disulfide as acceptor
+                1.2.4.4
+                 R07599  3-Methyl-2-oxobutanoic acid + Thiamin diphosphate <=> 2-Methyl-1-hydroxypropyl-ThPP + CO2
+ORTHOLOGY   K00166  2-oxoisovalerate dehydrogenase E1 component subunit alpha [EC:1.2.4.4]
+            K00167  2-oxoisovalerate dehydrogenase E1 component subunit beta [EC:1.2.4.4]
+            K11381  2-oxoisovalerate dehydrogenase E1 component [EC:1.2.4.4]
+///
+
+ENTRY       R07600                      Reaction
+DEFINITION  2-Methyl-1-hydroxypropyl-ThPP + Enzyme N6-(lipoyl)lysine <=> [Dihydrolipoyllysine-residue (2-methylpropanoyl)transferase] S-(2-methylpropanoyl)dihydrolipoyllysine + Thiamin diphosphate
+EQUATION    C15976 + C15972 <=> C15977 + C00068
+COMMENT     Oxo-acid dehydrogenase complexes (see R01701), following after R07599
+RCLASS      RC00027  C00068_C15976
+            RC00627  C15972_C15977
+            RC02953  C15976_C15977
+ENZYME      1.2.4.4
+PATHWAY     rn00280  Valine, leucine and isoleucine degradation
+            rn00785  Lipoic acid metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.4  With a disulfide as acceptor
+                1.2.4.4
+                 R07600  2-Methyl-1-hydroxypropyl-ThPP + Enzyme N6-(lipoyl)lysine <=> [Dihydrolipoyllysine-residue (2-methylpropanoyl)transferase] S-(2-methylpropanoyl)dihydrolipoyllysine + Thiamin diphosphate
+ORTHOLOGY   K00166  2-oxoisovalerate dehydrogenase E1 component subunit alpha [EC:1.2.4.4]
+            K00167  2-oxoisovalerate dehydrogenase E1 component subunit beta [EC:1.2.4.4]
+            K11381  2-oxoisovalerate dehydrogenase E1 component [EC:1.2.4.4]
+///
+
+ENTRY       R07601                      Reaction
+DEFINITION  4-Methyl-2-oxopentanoate + Thiamin diphosphate <=> 3-Methyl-1-hydroxybutyl-ThPP + CO2
+EQUATION    C00233 + C00068 <=> C15974 + C00011
+COMMENT     Oxo-acid dehydrogenase complexes (see R01702), subsequently R07602
+RCLASS      RC00027  C00068_C15974
+            RC02743  C00233_C15974
+ENZYME      1.2.4.4
+PATHWAY     rn00280  Valine, leucine and isoleucine degradation
+            rn00785  Lipoic acid metabolism
+            rn01100  Metabolic pathways
+MODULE      M00036  Leucine degradation, leucine => acetoacetate + acetyl-CoA
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.4  With a disulfide as acceptor
+                1.2.4.4
+                 R07601  4-Methyl-2-oxopentanoate + Thiamin diphosphate <=> 3-Methyl-1-hydroxybutyl-ThPP + CO2
+ORTHOLOGY   K00166  2-oxoisovalerate dehydrogenase E1 component subunit alpha [EC:1.2.4.4]
+            K00167  2-oxoisovalerate dehydrogenase E1 component subunit beta [EC:1.2.4.4]
+            K11381  2-oxoisovalerate dehydrogenase E1 component [EC:1.2.4.4]
+///
+
+ENTRY       R07602                      Reaction
+DEFINITION  3-Methyl-1-hydroxybutyl-ThPP + Enzyme N6-(lipoyl)lysine <=> [Dihydrolipoyllysine-residue (2-methylpropanoyl)transferase] S-(3-methylbutanoyl)dihydrolipoyllysine + Thiamin diphosphate
+EQUATION    C15974 + C15972 <=> C15975 + C00068
+COMMENT     Oxo-acid dehydrogenase complexes (see R01702), following after R07601
+RCLASS      RC00027  C00068_C15974
+            RC00627  C15972_C15975
+            RC02883  C15974_C15975
+ENZYME      1.2.4.4
+PATHWAY     rn00280  Valine, leucine and isoleucine degradation
+            rn00785  Lipoic acid metabolism
+            rn01100  Metabolic pathways
+MODULE      M00036  Leucine degradation, leucine => acetoacetate + acetyl-CoA
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.4  With a disulfide as acceptor
+                1.2.4.4
+                 R07602  3-Methyl-1-hydroxybutyl-ThPP + Enzyme N6-(lipoyl)lysine <=> [Dihydrolipoyllysine-residue (2-methylpropanoyl)transferase] S-(3-methylbutanoyl)dihydrolipoyllysine + Thiamin diphosphate
+ORTHOLOGY   K00166  2-oxoisovalerate dehydrogenase E1 component subunit alpha [EC:1.2.4.4]
+            K00167  2-oxoisovalerate dehydrogenase E1 component subunit beta [EC:1.2.4.4]
+            K11381  2-oxoisovalerate dehydrogenase E1 component [EC:1.2.4.4]
+///
+
+ENTRY       R07603                      Reaction
+DEFINITION  (S)-3-Methyl-2-oxopentanoic acid + Thiamin diphosphate <=> 2-Methyl-1-hydroxybutyl-ThPP + CO2
+EQUATION    C00671 + C00068 <=> C15978 + C00011
+COMMENT     Oxo-acid dehydrogenase complexes (see R04225), subsequently R07604
+RCLASS      RC00027  C00068_C15978
+            RC02949  C00671_C15978
+ENZYME      1.2.4.4
+PATHWAY     rn00280  Valine, leucine and isoleucine degradation
+            rn00785  Lipoic acid metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.4  With a disulfide as acceptor
+                1.2.4.4
+                 R07603  (S)-3-Methyl-2-oxopentanoic acid + Thiamin diphosphate <=> 2-Methyl-1-hydroxybutyl-ThPP + CO2
+ORTHOLOGY   K00166  2-oxoisovalerate dehydrogenase E1 component subunit alpha [EC:1.2.4.4]
+            K00167  2-oxoisovalerate dehydrogenase E1 component subunit beta [EC:1.2.4.4]
+            K11381  2-oxoisovalerate dehydrogenase E1 component [EC:1.2.4.4]
+///
+
+ENTRY       R07604                      Reaction
+DEFINITION  2-Methyl-1-hydroxybutyl-ThPP + Enzyme N6-(lipoyl)lysine <=> [Dihydrolipoyllysine-residue (2-methylpropanoyl)transferase] S-(2-methylbutanoyl)dihydrolipoyllysine + Thiamin diphosphate
+EQUATION    C15978 + C15972 <=> C15979 + C00068
+COMMENT     Oxo-acid dehydrogenase complexes (see R04225), following after R07603
+RCLASS      RC00027  C00068_C15978
+            RC00627  C15972_C15979
+            RC02953  C15978_C15979
+ENZYME      1.2.4.4
+PATHWAY     rn00280  Valine, leucine and isoleucine degradation
+            rn00785  Lipoic acid metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.4  With a disulfide as acceptor
+                1.2.4.4
+                 R07604  2-Methyl-1-hydroxybutyl-ThPP + Enzyme N6-(lipoyl)lysine <=> [Dihydrolipoyllysine-residue (2-methylpropanoyl)transferase] S-(2-methylbutanoyl)dihydrolipoyllysine + Thiamin diphosphate
+ORTHOLOGY   K00166  2-oxoisovalerate dehydrogenase E1 component subunit alpha [EC:1.2.4.4]
+            K00167  2-oxoisovalerate dehydrogenase E1 component subunit beta [EC:1.2.4.4]
+            K11381  2-oxoisovalerate dehydrogenase E1 component [EC:1.2.4.4]
+///
+
+ENTRY       R07605                      Reaction
+NAME        7-aminomethyl-7-carbaguanine:NADP+ oxidoreductase
+DEFINITION  7-Aminomethyl-7-carbaguanine + 2 NADP+ <=> 7-Cyano-7-carbaguanine + 2 NADPH + 2 H+
+EQUATION    C16675 + 2 C00006 <=> C15996 + 2 C00005 + 2 C00080
+RCLASS      RC00001  C00005_C00006
+            RC01875  C15996_C16675
+ENZYME      1.7.1.13
+PATHWAY     rn00790  Folate biosynthesis
+            rn01100  Metabolic pathways
+MODULE      M00988  PreQ1 biosynthesis, GTP => 7-Aminomethyl-7-deazaguanine
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.7  Acting on other nitrogenous compounds as donors
+               1.7.1  With NAD+ or NADP+ as acceptor
+                1.7.1.13
+                 R07605  7-Aminomethyl-7-carbaguanine + 2 NADP+ <=> 7-Cyano-7-carbaguanine + 2 NADPH + 2 H+
+ORTHOLOGY   K06879  7-cyano-7-deazaguanine reductase [EC:1.7.1.13]
+            K09457  7-cyano-7-deazaguanine reductase [EC:1.7.1.13]
+DBLINKS     RHEA: 13412
+///
+
+ENTRY       R07606                      Reaction
+NAME        L-methionine:thioredoxin-disulfide S-oxidoreductase
+DEFINITION  L-Methionine + Thioredoxin disulfide + H2O <=> L-Methionine (S)-S-oxide + Thioredoxin
+EQUATION    C00073 + C00343 + C00001 <=> C15999 + C00342
+RCLASS      RC00013  C00342_C00343
+            RC00639  C00073_C15999
+ENZYME      1.8.4.11        1.8.4.13
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.8  Acting on a sulfur group of donors
+               1.8.4  With a disulfide as acceptor
+                1.8.4.11
+                 R07606  L-Methionine + Thioredoxin disulfide + H2O <=> L-Methionine (S)-S-oxide + Thioredoxin
+                1.8.4.13
+                 R07606  L-Methionine + Thioredoxin disulfide + H2O <=> L-Methionine (S)-S-oxide + Thioredoxin
+DBLINKS     RHEA: 19996
+///

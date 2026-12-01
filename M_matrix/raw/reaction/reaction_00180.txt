@@ -1,0 +1,202 @@
+ENTRY       R04773                      Reaction
+NAME        selenomethionine:tRNAMet ligase (AMP-forming)
+DEFINITION  ATP + L-Selenomethionine + tRNA(Met) <=> AMP + Diphosphate + Selenomethionyl-tRNA(Met)
+EQUATION    C00002 + C05335 + C01647 <=> C00020 + C00013 + C05336
+RCLASS      RC00055  C01647_C05336
+            RC00523  C05335_C05336
+ENZYME      6.1.1.10
+PATHWAY     rn00450  Selenocompound metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.1  Forming carbon-oxygen bonds
+               6.1.1  Ligases forming aminoacyl-tRNA and related compounds
+                6.1.1.10
+                 R04773  ATP + L-Selenomethionine + tRNA(Met) <=> AMP + Diphosphate + Selenomethionyl-tRNA(Met)
+ORTHOLOGY   K01874  methionyl-tRNA synthetase [EC:6.1.1.10]
+///
+
+ENTRY       R04779                      Reaction
+NAME        ATP:D-fructose-6-phosphate 1-phosphotransferase
+DEFINITION  ATP + beta-D-Fructose 6-phosphate <=> ADP + beta-D-Fructose 1,6-bisphosphate
+EQUATION    C00002 + C05345 <=> C00008 + C05378
+RCLASS      RC00002  C00002_C00008
+            RC00017  C05345_C05378
+ENZYME      2.7.1.11
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.11
+                 R04779  ATP + beta-D-Fructose 6-phosphate <=> ADP + beta-D-Fructose 1,6-bisphosphate
+ORTHOLOGY   K00850  6-phosphofructokinase 1 [EC:2.7.1.11]
+            K16370  6-phosphofructokinase 2 [EC:2.7.1.11]
+            K21071  ATP-dependent phosphofructokinase / diphosphate-dependent phosphofructokinase [EC:2.7.1.11 2.7.1.90]
+            K24182  6-phosphofructokinase [EC:2.7.1.11]
+///
+
+ENTRY       R04780                      Reaction
+NAME        beta-D-fructose 1,6-bisphosphate 1-phosphohydrolase
+DEFINITION  beta-D-Fructose 1,6-bisphosphate + H2O <=> beta-D-Fructose 6-phosphate + Orthophosphate
+EQUATION    C05378 + C00001 <=> C05345 + C00009
+RCLASS      RC00017  C05345_C05378
+ENZYME      3.1.3.11
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.3  Phosphoric-monoester hydrolases
+                3.1.3.11
+                 R04780  beta-D-Fructose 1,6-bisphosphate + H2O <=> beta-D-Fructose 6-phosphate + Orthophosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.1.3.11
+               R00762  D-Fructose 1,6-bisphosphate <=> D-Fructose 6-phosphate
+                R04780  beta-D-Fructose 1,6-bisphosphate <=> beta-D-Fructose 6-phosphate
+ORTHOLOGY   K01086  fructose-1,6-bisphosphatase I / sedoheptulose-1,7-bisphosphatase [EC:3.1.3.11 3.1.3.37]
+            K01622  fructose 1,6-bisphosphate aldolase/phosphatase [EC:4.1.2.13 3.1.3.11]
+            K02446  fructose-1,6-bisphosphatase II [EC:3.1.3.11]
+            K03841  fructose-1,6-bisphosphatase I [EC:3.1.3.11]
+            K04041  fructose-1,6-bisphosphatase III [EC:3.1.3.11]
+            K11532  fructose-1,6-bisphosphatase II / sedoheptulose-1,7-bisphosphatase [EC:3.1.3.11 3.1.3.37]
+///
+
+ENTRY       R04781                      Reaction
+NAME        4-carboxy-4-hydroxy-2-oxoadipate hydro-lyase
+DEFINITION  4-Carboxy-4-hydroxy-2-oxoadipate <=> 4-Carboxy-2-oxo-3-hexenedioate + H2O
+EQUATION    C04115 <=> C05364 + C00001
+RCLASS      RC01213  C04115_C05364
+ENZYME      4.2.1.80
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.80
+                 R04781  4-Carboxy-4-hydroxy-2-oxoadipate <=> 4-Carboxy-2-oxo-3-hexenedioate + H2O
+ORTHOLOGY   K02554  2-keto-4-pentenoate hydratase [EC:4.2.1.80]
+///
+
+ENTRY       R04782                      Reaction
+NAME        reduced ferredoxin:dinitrogen oxidoreductase (ATP-hydrolysing)
+DEFINITION  Diimine + 2 e- + 2 H+ <=> Hydrazine
+EQUATION    C05360 + 2 C05359 + 2 C00080 <=> C05361
+COMMENT     a part of multi-step reaction (see R05185, R00002+R00067+R00153+R02802+R04782)
+ENZYME      1.18.6.1
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.18  Acting on iron-sulfur proteins as donors
+               1.18.6  With dinitrogen as acceptor
+                1.18.6.1
+                 R04782  Diimine + 2 e- + 2 H+ <=> Hydrazine
+///
+
+ENTRY       R04783                      Reaction
+NAME        3-ketolactose galactohydrolase
+DEFINITION  3-Ketolactose + H2O <=> 3-Keto-beta-D-galactose + beta-D-Glucose
+EQUATION    C05403 + C00001 <=> C05394 + C00221
+REMARK      Same as: R06144
+RCLASS      RC00049  C00221_C05403  C05394_C05403
+ENZYME      3.2.1.23
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.23
+                 R04783  3-Ketolactose + H2O <=> 3-Keto-beta-D-galactose + beta-D-Glucose
+ORTHOLOGY   K01190  beta-galactosidase [EC:3.2.1.23]
+///
+
+ENTRY       R04785                      Reaction
+NAME        L-dehydroascorbate lactonohydrolase
+DEFINITION  Dehydroascorbate + H2O <=> (4R,5S)-4,5,6-Trihydroxy-2,3-dioxohexanoate
+EQUATION    C05422 + C00001 <=> C04575
+RCLASS      RC00765  C04575_C05422
+ENZYME      3.1.1.17
+PATHWAY     rn00053  Ascorbate and aldarate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.1  Carboxylic-ester hydrolases
+                3.1.1.17
+                 R04785  Dehydroascorbate + H2O <=> (4R,5S)-4,5,6-Trihydroxy-2,3-dioxohexanoate
+DBLINKS     RHEA: 70302
+///
+
+ENTRY       R04805                      Reaction
+DEFINITION  3alpha,7alpha,26-Trihydroxy-5beta-cholestane + NAD+ <=> 3alpha,7alpha-Dihydroxy-5beta-cholestan-26-al + NADH + H+
+EQUATION    C05444 + C00003 <=> C05445 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00099  C05444_C05445
+ENZYME      1.1.1.1
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.1
+                 R04805  3alpha,7alpha,26-Trihydroxy-5beta-cholestane + NAD+ <=> 3alpha,7alpha-Dihydroxy-5beta-cholestan-26-al + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.1
+               R00623  Primary alcohol <=> Aldehyde
+                R04805  3alpha,7alpha,26-Trihydroxy-5beta-cholestane <=> 3alpha,7alpha-Dihydroxy-5beta-cholestan-26-al
+ORTHOLOGY   K00001  alcohol dehydrogenase [EC:1.1.1.1]
+///
+
+ENTRY       R04809                      Reaction
+NAME        (24R,25R)-3alpha,7alpha,24-trihydroxy-5beta-cholestanoyl-CoA hydro-lyase [(24E)-3alpha,7alpha-dihydroxy-5beta-cholest-24-enoyl-CoA-forming]
+DEFINITION  (24E)-3alpha,7alpha-Dihydroxy-5beta-cholest-24-enoyl-CoA + H2O <=> (24R,25R)-3alpha,7alpha,24-Trihydroxy-5beta-cholestanoyl-CoA
+EQUATION    C05447 + C00001 <=> C05448
+RCLASS      RC01217  C05447_C05448
+ENZYME      4.2.1.107
+PATHWAY     rn00120  Primary bile acid biosynthesis
+            rn01100  Metabolic pathways
+MODULE      M00104  Bile acid biosynthesis, cholesterol => cholate/chenodeoxycholate
+            M00862  beta-Oxidation, peroxisome, tri/dihydroxycholestanoyl-CoA => choloyl/chenodeoxycholoyl-CoA
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.107
+                 R04809  (24E)-3alpha,7alpha-Dihydroxy-5beta-cholest-24-enoyl-CoA + H2O <=> (24R,25R)-3alpha,7alpha,24-Trihydroxy-5beta-cholestanoyl-CoA
+ORTHOLOGY   K12405  (3R)-3-hydroxyacyl-CoA dehydrogenase / 3a,7a,12a-trihydroxy-5b-cholest-24-enoyl-CoA hydratase / enoyl-CoA hydratase 2 [EC:1.1.1.- 4.2.1.107 4.2.1.119]
+REFERENCE   1  [PMID:12543708]
+  AUTHORS   Russell DW
+  TITLE     The enzymes, regulation, and genetics of bile acid synthesis.
+  JOURNAL   Annu Rev Biochem 72:137-74 (2003)
+            DOI:10.1146/annurev.biochem.72.121801.161712
+REFERENCE   2  [PMID:11146090]
+  AUTHORS   Kurosawa T, Sato M, Nakano H, Fujiwara M, Murai T, Yoshimura T, Hashimoto T.
+  TITLE     Conjugation reactions catalyzed by bifunctional proteins related to beta-oxidation in bile acid biosynthesis.
+  JOURNAL   Steroids 66:107-14 (2001)
+            DOI:10.1016/S0039-128X(00)00217-8
+///
+
+ENTRY       R04813                      Reaction
+NAME        (24R,25R)-3alpha,7alpha,12alpha,24-tetrahydroxy-5beta-cholestanoyl-CoA hydro-lyase [(24E)-3alpha,7alpha,12alpha-trihydroxy-5beta-cholest-24-enoyl-CoA-forming]
+DEFINITION  (24R,25R)-3alpha,7alpha,12alpha,24-Tetrahydroxy-5beta-cholestanoyl-CoA <=> (24E)-3alpha,7alpha,12alpha-Trihydroxy-5beta-cholest-24-enoyl-CoA + H2O
+EQUATION    C15614 <=> C05460 + C00001
+RCLASS      RC01217  C05460_C15614
+ENZYME      4.2.1.107
+PATHWAY     rn00120  Primary bile acid biosynthesis
+            rn01100  Metabolic pathways
+MODULE      M00104  Bile acid biosynthesis, cholesterol => cholate/chenodeoxycholate
+            M00862  beta-Oxidation, peroxisome, tri/dihydroxycholestanoyl-CoA => choloyl/chenodeoxycholoyl-CoA
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.107
+                 R04813  (24R,25R)-3alpha,7alpha,12alpha,24-Tetrahydroxy-5beta-cholestanoyl-CoA <=> (24E)-3alpha,7alpha,12alpha-Trihydroxy-5beta-cholest-24-enoyl-CoA + H2O
+ORTHOLOGY   K12405  (3R)-3-hydroxyacyl-CoA dehydrogenase / 3a,7a,12a-trihydroxy-5b-cholest-24-enoyl-CoA hydratase / enoyl-CoA hydratase 2 [EC:1.1.1.- 4.2.1.107 4.2.1.119]
+REFERENCE   1  [PMID:12543708]
+  AUTHORS   Russell DW
+  TITLE     The enzymes, regulation, and genetics of bile acid synthesis.
+  JOURNAL   Annu Rev Biochem 72:137-74 (2003)
+            DOI:10.1146/annurev.biochem.72.121801.161712
+REFERENCE   2  [PMID:11146090]
+  AUTHORS   Kurosawa T, Sato M, Nakano H, Fujiwara M, Murai T, Yoshimura T, Hashimoto T.
+  TITLE     Conjugation reactions catalyzed by bifunctional proteins related to beta-oxidation in bile acid biosynthesis.
+  JOURNAL   Steroids 66:107-14 (2001)
+            DOI:10.1016/S0039-128X(00)00217-8
+DBLINKS     RHEA: 18936
+///

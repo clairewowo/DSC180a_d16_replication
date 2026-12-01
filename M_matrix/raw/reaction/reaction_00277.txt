@@ -1,0 +1,195 @@
+ENTRY       R09424                      Reaction
+DEFINITION  4-(Methylnitrosamino)-1-(3-pyridyl)-1-butanol + Oxygen + NADPH + H+ <=> 1-(Methylnitrosoamino)-4-(3-pyridinyl)-1,4-butanediol + H2O + NADP+
+EQUATION    C19574 + C00007 + C00005 + C00080 <=> C19577 + C00001 + C00006
+COMMENT     CYP2A6, CYP2A13
+RCLASS      RC00001  C00005_C00006
+            RC02531  C19574_C19577
+ENZYME      1.14.14.1       1.14.14.-
+PATHWAY     rn00980  Metabolism of xenobiotics by cytochrome P450
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.1
+                 R09424  4-(Methylnitrosamino)-1-(3-pyridyl)-1-butanol + Oxygen + NADPH + H+ <=> 1-(Methylnitrosoamino)-4-(3-pyridinyl)-1,4-butanediol + H2O + NADP+
+                1.14.14.-
+                 R09424  4-(Methylnitrosamino)-1-(3-pyridyl)-1-butanol + Oxygen + NADPH + H+ <=> 1-(Methylnitrosoamino)-4-(3-pyridinyl)-1,4-butanediol + H2O + NADP+
+ORTHOLOGY   K17683  cytochrome P450 family 2 subfamily A6 [EC:1.14.14.-]
+            K17685  cytochrome P450 family 2 subfamily A13 [EC:1.14.14.1]
+///
+
+ENTRY       R09425                      Reaction
+DEFINITION  4-(Methylnitrosamino)-1-(3-pyridyl)-1-butanol + Oxygen + NADPH + H+ <=> alpha-[3-[(Hydroxymethyl)nitrosoamino]propyl]-3-pyridinemethanol + H2O + NADP+
+EQUATION    C19574 + C00007 + C00005 + C00080 <=> C19580 + C00001 + C00006
+COMMENT     CYP2A6, CYP2A13
+RCLASS      RC00001  C00005_C00006
+            RC02530  C19574_C19580
+ENZYME      1.14.14.1       1.14.14.-
+PATHWAY     rn00980  Metabolism of xenobiotics by cytochrome P450
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.1
+                 R09425  4-(Methylnitrosamino)-1-(3-pyridyl)-1-butanol + Oxygen + NADPH + H+ <=> alpha-[3-[(Hydroxymethyl)nitrosoamino]propyl]-3-pyridinemethanol + H2O + NADP+
+                1.14.14.-
+                 R09425  4-(Methylnitrosamino)-1-(3-pyridyl)-1-butanol + Oxygen + NADPH + H+ <=> alpha-[3-[(Hydroxymethyl)nitrosoamino]propyl]-3-pyridinemethanol + H2O + NADP+
+ORTHOLOGY   K17683  cytochrome P450 family 2 subfamily A6 [EC:1.14.14.-]
+            K17685  cytochrome P450 family 2 subfamily A13 [EC:1.14.14.1]
+///
+
+ENTRY       R09442                      Reaction
+DEFINITION  7,12-Dimethylbenz[a]anthracene + Oxygen + NADPH + H+ <=> 7,12-Dimethylbenz[a]anthracene 5,6-oxide + H2O + NADP+
+EQUATION    C19488 + C00007 + C00005 + C00080 <=> C19604 + C00001 + C00006
+COMMENT     CYP1A1, CYP1B1
+RCLASS      RC00001  C00005_C00006
+            RC01444  C19488_C19604
+ENZYME      1.14.14.1
+PATHWAY     rn00980  Metabolism of xenobiotics by cytochrome P450
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.1
+                 R09442  7,12-Dimethylbenz[a]anthracene + Oxygen + NADPH + H+ <=> 7,12-Dimethylbenz[a]anthracene 5,6-oxide + H2O + NADP+
+ORTHOLOGY   K07408  cytochrome P450 family 1 subfamily A1 [EC:1.14.14.1]
+            K07410  cytochrome P450 family 1 subfamily B1 [EC:1.14.14.1]
+///
+
+ENTRY       R09443                      Reaction
+NAME        microsomal epoxide hydrolase
+DEFINITION  7,12-Dimethylbenz[a]anthracene 5,6-oxide + H2O <=> trans-5,6-Dihydro-5,6-dihydroxy-7,12-dimethylbenz[a]anthracene
+EQUATION    C19604 + C00001 <=> C19607
+RCLASS      RC01447  C19604_C19607
+ENZYME      3.3.2.9
+PATHWAY     rn00980  Metabolism of xenobiotics by cytochrome P450
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.3  Acting on ether bonds
+               3.3.2  Ether hydrolases
+                3.3.2.9
+                 R09443  7,12-Dimethylbenz[a]anthracene 5,6-oxide + H2O <=> trans-5,6-Dihydro-5,6-dihydroxy-7,12-dimethylbenz[a]anthracene
+ORTHOLOGY   K01253  microsomal epoxide hydrolase [EC:3.3.2.9]
+///
+
+ENTRY       R09450                      Reaction
+NAME        long-chain fatty-acyl-CoA hydrolase
+DEFINITION  Long-chain acyl-CoA + H2O <=> Long-chain fatty acid + CoA
+EQUATION    C02843 + C00001 <=> C00638 + C00010
+RCLASS      RC00004  C00010_C02843
+ENZYME      3.1.2.2
+PATHWAY     rn00062  Fatty acid elongation
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.2  Thioester hydrolases
+                3.1.2.2
+                 R09450  Long-chain acyl-CoA + H2O <=> Long-chain fatty acid + CoA
+ORTHOLOGY   K01068  acyl-coenzyme A thioesterase 1/2/4 [EC:3.1.2.2]
+            K16339  acyl-coenzyme A thioesterase THEM4 [EC:3.1.2.2]
+            K17360  acyl-coenzyme A thioesterase 7 [EC:3.1.2.2]
+            K22554  acyl-coenzyme A thioesterase THEM5 [EC:3.1.2.2]
+            K28199  acyl-coenzyme A thioesterase MBLAC2 [EC:3.1.2.2]
+DBLINKS     RHEA: 67683
+///
+
+ENTRY       R09474                      Reaction
+DEFINITION  Long-chain acyl-CoA <=> Wax ester
+EQUATION    C02843 <=> C01629
+ENZYME      2.3.1.20
+PATHWAY     rn00073  Cutin, suberine and wax biosynthesis
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.20
+                 R09474  Long-chain acyl-CoA <=> Wax ester
+ORTHOLOGY   K15406  wax-ester synthase / diacylglycerol O-acyltransferase [EC:2.3.1.75 2.3.1.20]
+            K27538  diacylglycerol/phytol O-acyltransferase [EC:2.3.1.20 2.3.1.314]
+///
+
+ENTRY       R09497                      Reaction
+NAME        nitrite:quinone oxidoreductase
+DEFINITION  Nitrate + Hydroquinone <=> Nitrite + Quinone + H2O
+EQUATION    C00244 + C15603 <=> C00088 + C15602 + C00001
+RCLASS      RC02812  C00088_C00244
+ENZYME      1.7.5.1
+PATHWAY     rn00910  Nitrogen metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01310  Nitrogen cycle
+MODULE      M00530  Dissimilatory nitrate reduction, nitrate => ammonia
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.7  Acting on other nitrogenous compounds as donors
+               1.7.5  With a quinone or similar compound as acceptor
+                1.7.5.1
+                 R09497  Nitrate + Hydroquinone <=> Nitrite + Quinone + H2O
+ORTHOLOGY   K00370  nitrate reductase / nitrite oxidoreductase, alpha subunit [EC:1.7.5.1 1.7.99.-]
+            K00371  nitrate reductase / nitrite oxidoreductase, beta subunit [EC:1.7.5.1 1.7.99.-]
+            K00374  nitrate reductase gamma subunit [EC:1.7.5.1 1.7.99.-]
+DBLINKS     RHEA: 56147
+///
+
+ENTRY       R09565                      Reaction
+NAME        gallate:oxygen oxidoreductase
+DEFINITION  Gallate + Oxygen <=> (1E)-4-Oxobut-1-ene-1,2,4-tricarboxylate
+EQUATION    C01424 + C00007 <=> C04434
+RCLASS      RC02567  C01424_C04434
+ENZYME      1.13.11.8       1.13.11.57
+PATHWAY     rn00627  Aminobenzoate degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.13  Acting on single donors with incorporation of molecular oxygen (oxygenases)
+               1.13.11  With incorporation of two atoms of oxygen
+                1.13.11.8
+                 R09565  Gallate + Oxygen <=> (1E)-4-Oxobut-1-ene-1,2,4-tricarboxylate
+                1.13.11.57
+                 R09565  Gallate + Oxygen <=> (1E)-4-Oxobut-1-ene-1,2,4-tricarboxylate
+ORTHOLOGY   K04099  gallate dioxygenase [EC:1.13.11.57]
+            K04100  protocatechuate 4,5-dioxygenase, alpha chain [EC:1.13.11.8]
+            K04101  protocatechuate 4,5-dioxygenase, beta chain [EC:1.13.11.8]
+///
+
+ENTRY       R09600                      Reaction
+NAME        2,3-diacetamido-2,3-dideoxy-alpha-D-glucuronate 2-epimerase
+DEFINITION  UDP-2,3-diacetamido-2,3-dideoxy-alpha-D-glucuronate <=> UDP-2,3-diacetamido-2,3-dideoxy-alpha-D-mannuronate
+EQUATION    C19725 <=> C19745
+RCLASS      RC00290  C19725_C19745
+ENZYME      5.1.3.23
+PATHWAY     rn00541  Biosynthesis of various nucleotide sugars
+            rn01100  Metabolic pathways
+            rn01250  Biosynthesis of nucleotide sugars
+MODULE      M01035  UDP-ManNAc3NAcA biosynthesis, UDP-GlcNAc => UDP-ManNAc3NAcA
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.1  Racemases and epimerases
+               5.1.3  Acting on carbohydrates and derivatives
+                5.1.3.23
+                 R09600  UDP-2,3-diacetamido-2,3-dideoxy-alpha-D-glucuronate <=> UDP-2,3-diacetamido-2,3-dideoxy-alpha-D-mannuronate
+ORTHOLOGY   K13019  UDP-GlcNAc3NAcA epimerase [EC:5.1.3.23]
+DBLINKS     RHEA: 24767
+///
+
+ENTRY       R09675                      Reaction
+NAME        ATP:3'-dephospho-CoA 5-triphospho-alpha-D-ribosyltransferase
+DEFINITION  ATP + Dephospho-CoA <=> 2'-(5-Triphosphoribosyl)-3'-dephospho-CoA + Adenine
+EQUATION    C00002 + C00882 <=> C19771 + C00147
+RCLASS      RC00049  C00882_C19771
+            RC00063  C00002_C00147
+ENZYME      2.4.2.52
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.2  Pentosyltransferases
+                2.4.2.52
+                 R09675  ATP + Dephospho-CoA <=> 2'-(5-Triphosphoribosyl)-3'-dephospho-CoA + Adenine
+ORTHOLOGY   K05966  triphosphoribosyl-dephospho-CoA synthase [EC:2.4.2.52]
+            K13927  holo-ACP synthase / triphosphoribosyl-dephospho-CoA synthase [EC:2.7.7.61 2.4.2.52]
+            K13930  triphosphoribosyl-dephospho-CoA synthase [EC:2.4.2.52]
+DBLINKS     RHEA: 15120
+///

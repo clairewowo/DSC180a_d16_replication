@@ -1,0 +1,207 @@
+ENTRY       R04074                      Reaction
+NAME        NAD+:peptide-diphthamide N-(ADP-D-ribosyl)transferase
+DEFINITION  NAD+ + Peptide diphthamide <=> Nicotinamide + Peptide N-(ADP-D-ribosyl)diphthamide
+EQUATION    C00003 + C02872 <=> C00153 + C04339
+RCLASS      RC00033  C00003_C00153
+            RC00063  C02872_C04339
+ENZYME      2.4.2.36
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.2  Pentosyltransferases
+                2.4.2.36
+                 R04074  NAD+ + Peptide diphthamide <=> Nicotinamide + Peptide N-(ADP-D-ribosyl)diphthamide
+DBLINKS     RHEA: 11823
+///
+
+ENTRY       R04076                      Reaction
+NAME        protein-N(pi)-phosphohistidine:L-sorbose 1-phosphotransferase
+DEFINITION  Protein N(pi)-phospho-L-histidine + L-Sorbose <=> Protein histidine + Sorbose 1-phosphate
+EQUATION    C04261 + C00247 <=> C00615 + C02888
+RCLASS      RC01069  C00247_C02888
+            RC03206  C00615_C04261
+ENZYME      2.7.1.206
+PATHWAY     rn00051  Fructose and mannose metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.206
+                 R04076  Protein N(pi)-phospho-L-histidine + L-Sorbose <=> Protein histidine + Sorbose 1-phosphate
+ORTHOLOGY   K02812  sorbose PTS system EIIA component [EC:2.7.1.206]
+            K02813  sorbose PTS system EIIB component [EC:2.7.1.206]
+            K02814  sorbose PTS system EIIC component
+            K02815  sorbose PTS system EIID component
+DBLINKS     RHEA: 49299
+///
+
+ENTRY       R04089                      Reaction
+NAME        3-methylcatechol:oxygen 2,3-oxidoreductase(decyclizing)
+DEFINITION  2,3-Dihydroxytoluene + Oxygen <=> 2-Hydroxy-6-keto-2,4-heptadienoate
+EQUATION    C02923 + C00007 <=> C06210
+RCLASS      RC01075  C02923_C06210
+ENZYME      1.13.11.2       1.13.11.-
+PATHWAY     rn00622  Xylene degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01220  Degradation of aromatic compounds
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.13  Acting on single donors with incorporation of molecular oxygen (oxygenases)
+               1.13.11  With incorporation of two atoms of oxygen
+                1.13.11.2
+                 R04089  2,3-Dihydroxytoluene + Oxygen <=> 2-Hydroxy-6-keto-2,4-heptadienoate
+                1.13.11.-
+                 R04089  2,3-Dihydroxytoluene + Oxygen <=> 2-Hydroxy-6-keto-2,4-heptadienoate
+ORTHOLOGY   K00446  catechol 2,3-dioxygenase [EC:1.13.11.2]
+            K07104  catechol 2,3-dioxygenase [EC:1.13.11.2]
+            K16270  3-methylcatechol 2,3-dioxygenase [EC:1.13.11.-]
+DBLINKS     RHEA: 48999
+///
+
+ENTRY       R04090                      Reaction
+NAME        S-(2-hydroxyacyl)glutathione hydrolase
+DEFINITION  S-(2-Hydroxyacyl)glutathione + H2O <=> Glutathione + 2-Hydroxy carboxylate
+EQUATION    C03899 + C00001 <=> C00051 + C02929
+RCLASS      RC00004  C00051_C03899
+            RC00137  C02929_C03899
+ENZYME      3.1.2.6
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.2  Thioester hydrolases
+                3.1.2.6
+                 R04090  S-(2-Hydroxyacyl)glutathione + H2O <=> Glutathione + 2-Hydroxy carboxylate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.1.2.6
+               R04090  S-(2-Hydroxyacyl)glutathione <=> 2-Hydroxy carboxylate
+DBLINKS     RHEA: 21867
+///
+
+ENTRY       R04097                      Reaction
+NAME        3-methylbutanoyl-CoA:enzyme N6-(dihydrolipoyl)lysine S-(3-methylbutanoyl)transferase
+DEFINITION  3-Methylbutanoyl-CoA + Enzyme N6-(dihydrolipoyl)lysine <=> CoA + [Dihydrolipoyllysine-residue (2-methylpropanoyl)transferase] S-(3-methylbutanoyl)dihydrolipoyllysine
+EQUATION    C02939 + C15973 <=> C00010 + C15975
+COMMENT     3-methyl-2-oxobutanoate dehydrogenase complexes:3-methyl-2-oxobutanoate dehydrogenase
+            a part of multi-step reaction (see R01702+R04097+R07618, possibly identical to R01651)
+            following after R01702
+RCLASS      RC00004  C00010_C02939  C15973_C15975
+            RC02727  C02939_C15975
+ENZYME      2.3.1.168
+PATHWAY     rn00280  Valine, leucine and isoleucine degradation
+            rn00785  Lipoic acid metabolism
+            rn01100  Metabolic pathways
+MODULE      M00036  Leucine degradation, leucine => acetoacetate + acetyl-CoA
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.168
+                 R04097  3-Methylbutanoyl-CoA + Enzyme N6-(dihydrolipoyl)lysine <=> CoA + [Dihydrolipoyllysine-residue (2-methylpropanoyl)transferase] S-(3-methylbutanoyl)dihydrolipoyllysine
+ORTHOLOGY   K09699  2-oxoisovalerate dehydrogenase E2 component (dihydrolipoyl transacylase) [EC:2.3.1.168]
+///
+
+ENTRY       R04100                      Reaction
+NAME        3-cis-dodecenoyl-CoA delta3-cis-delta2-trans-isomerase
+DEFINITION  3-cis-Dodecenoyl-CoA <=> 2-trans-Dodecenoyl-CoA
+EQUATION    C02944 <=> C03221
+RCLASS      RC01078  C02944_C03221
+ENZYME      5.3.3.8
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.3  Intramolecular oxidoreductases
+               5.3.3  Transposing C=C bonds
+                5.3.3.8
+                 R04100  3-cis-Dodecenoyl-CoA <=> 2-trans-Dodecenoyl-CoA
+DBLINKS     RHEA: 23719
+///
+
+ENTRY       R04103                      Reaction
+NAME        penicillin amidohydrolase
+DEFINITION  Penicillin G + H2O <=> 6-Aminopenicillanate + Phenylacetic acid
+EQUATION    C05551 + C00001 <=> C02954 + C07086
+RCLASS      RC00090  C05551_C07086
+            RC00166  C02954_C05551
+ENZYME      3.5.1.11
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.1  In linear amides
+                3.5.1.11
+                 R04103  Penicillin G + H2O <=> 6-Aminopenicillanate + Phenylacetic acid
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.5.1.11
+               R02170  Penicillin <=> Carboxylate
+                R04103  Penicillin G <=> Phenylacetic acid
+///
+
+ENTRY       R04109                      Reaction
+NAME        L-glutamate-semialdehyde: NADP+ oxidoreductase (L-glutamyl-tRNA(Glu)-forming)
+DEFINITION  L-Glutamyl-tRNA(Glu) + NADPH + H+ <=> (S)-4-Amino-5-oxopentanoate + tRNA(Glu) + NADP+
+EQUATION    C02987 + C00005 + C00080 <=> C03741 + C01641 + C00006
+RCLASS      RC00001  C00005_C00006
+            RC00055  C01641_C02987
+            RC00149  C02987_C03741
+ENZYME      1.2.1.70
+PATHWAY     rn00860  Porphyrin metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01240  Biosynthesis of cofactors
+MODULE      M00121  Heme biosynthesis, plants and bacteria, glutamate => heme
+            M00846  Siroheme biosynthesis, glutamyl-tRNA => siroheme
+            M00926  Heme biosynthesis, bacteria, glutamyl-tRNA => coproporphyrin III => heme
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.70
+                 R04109  L-Glutamyl-tRNA(Glu) + NADPH + H+ <=> (S)-4-Amino-5-oxopentanoate + tRNA(Glu) + NADP+
+ORTHOLOGY   K02492  glutamyl-tRNA reductase [EC:1.2.1.70]
+DBLINKS     RHEA: 12347
+///
+
+ENTRY       R04111                      Reaction
+NAME        protein-N(pi)-phosphohistidine:maltose 6'-phosphotransferase
+DEFINITION  Protein N(pi)-phospho-L-histidine + Maltose <=> Protein histidine + Maltose 6'-phosphate
+EQUATION    C04261 + C00208 <=> C00615 + C02995
+REMARK      Same as: R06236
+RCLASS      RC00017  C00208_C02995
+            RC03206  C00615_C04261
+ENZYME      2.7.1.208
+PATHWAY     rn00500  Starch and sucrose metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.208
+                 R04111  Protein N(pi)-phospho-L-histidine + Maltose <=> Protein histidine + Maltose 6'-phosphate
+ORTHOLOGY   K02750  alpha-glucoside PTS system EIICB component [EC:2.7.1.208 2.7.1.-]
+            K02777  sugar PTS system EIIA component [EC:2.7.1.-]
+            K02791  maltose/glucose PTS system EIICB component [EC:2.7.1.199 2.7.1.208]
+            K20108  maltose PTS system EIICB or EIICBA component [EC:2.7.1.208]
+DBLINKS     RHEA: 49303
+///
+
+ENTRY       R04112                      Reaction
+NAME        N-acetylmuramoyl-Ala amidohydrolase
+DEFINITION  N-Acetylmuramoyl-Ala + H2O <=> N-Acetylmuramate + L-Alanine
+EQUATION    C02999 + C00001 <=> C02713 + C00041
+RCLASS      RC00064  C00041_C02999
+            RC00141  C02713_C02999
+ENZYME      3.5.1.28
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.1  In linear amides
+                3.5.1.28
+                 R04112  N-Acetylmuramoyl-Ala + H2O <=> N-Acetylmuramate + L-Alanine
+ORTHOLOGY   K01446  peptidoglycan recognition protein
+            K01447  N-acetylmuramoyl-L-alanine amidase [EC:3.5.1.28]
+            K01448  N-acetylmuramoyl-L-alanine amidase [EC:3.5.1.28]
+            K01449  cell wall hydrolase
+DBLINKS     RHEA: 31086
+///

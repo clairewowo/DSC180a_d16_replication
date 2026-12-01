@@ -1,0 +1,267 @@
+ENTRY       R00925                      Reaction
+NAME        propanoate:CoA ligase (AMP-forming)
+DEFINITION  ATP + Propanoate + CoA <=> AMP + Diphosphate + Propanoyl-CoA
+EQUATION    C00002 + C00163 + C00010 <=> C00020 + C00013 + C00100
+COMMENT     two-step reaction (see R01354+R00926)
+RCLASS      RC00004  C00010_C00100
+            RC00014  C00100_C00163
+ENZYME      6.2.1.1         6.2.1.17
+PATHWAY     rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.2  Forming carbon-sulfur bonds
+               6.2.1  Acid-thiol ligases
+                6.2.1.1
+                 R00925  ATP + Propanoate + CoA <=> AMP + Diphosphate + Propanoyl-CoA
+                6.2.1.17
+                 R00925  ATP + Propanoate + CoA <=> AMP + Diphosphate + Propanoyl-CoA
+ORTHOLOGY   K01895  acetyl-CoA synthetase [EC:6.2.1.1]
+            K01908  propionyl-CoA synthetase [EC:6.2.1.17]
+DBLINKS     RHEA: 20376
+///
+
+ENTRY       R00926                      Reaction
+NAME        propionyladenylate:CoA propionyltransferase
+DEFINITION  Propionyladenylate + CoA <=> AMP + Propanoyl-CoA
+EQUATION    C05983 + C00010 <=> C00020 + C00100
+COMMENT     the second step of two-step reaction (see R00925, R01354+R00926)
+            following after R01354
+RCLASS      RC00004  C00010_C00100
+            RC00070  C00020_C05983
+            RC02816  C00100_C05983
+ENZYME      6.2.1.1         6.2.1.17
+PATHWAY     rn00640  Propanoate metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.2  Forming carbon-sulfur bonds
+               6.2.1  Acid-thiol ligases
+                6.2.1.1
+                 R00926  Propionyladenylate + CoA <=> AMP + Propanoyl-CoA
+                6.2.1.17
+                 R00926  Propionyladenylate + CoA <=> AMP + Propanoyl-CoA
+ORTHOLOGY   K01895  acetyl-CoA synthetase [EC:6.2.1.1]
+            K01908  propionyl-CoA synthetase [EC:6.2.1.17]
+///
+
+ENTRY       R00927                      Reaction
+NAME        acetyl-CoA:propanoyl-CoA 2-C-acetyltransferase;
+            2-methylacetoacetyl-CoA thiolase
+DEFINITION  Propanoyl-CoA + Acetyl-CoA <=> CoA + 2-Methylacetoacetyl-CoA
+EQUATION    C00100 + C00024 <=> C00010 + C03344
+RCLASS      RC00004  C00010_C00024
+            RC00405  C00100_C03344
+ENZYME      2.3.1.9         2.3.1.16
+PATHWAY     rn00280  Valine, leucine and isoleucine degradation
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.9
+                 R00927  Propanoyl-CoA + Acetyl-CoA <=> CoA + 2-Methylacetoacetyl-CoA
+                2.3.1.16
+                 R00927  Propanoyl-CoA + Acetyl-CoA <=> CoA + 2-Methylacetoacetyl-CoA
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.3.1.16
+               R00391  Acyl-CoA <=> 3-Oxoacyl-CoA
+                R00927  Propanoyl-CoA <=> 2-Methylacetoacetyl-CoA
+ORTHOLOGY   K00632  acetyl-CoA acyltransferase [EC:2.3.1.16]
+            K07508  acetyl-CoA acyltransferase 2 [EC:2.3.1.16]
+            K07509  acetyl-CoA acyltransferase [EC:2.3.1.16]
+            K07513  acetyl-CoA acyltransferase 1 [EC:2.3.1.16]
+DBLINKS     RHEA: 30722
+///
+
+ENTRY       R00928                      Reaction
+NAME        acetyl-CoA:propanoate CoA-transferase
+DEFINITION  Acetyl-CoA + Propanoate <=> Acetate + Propanoyl-CoA
+EQUATION    C00024 + C00163 <=> C00033 + C00100
+RCLASS      RC00012  C00024_C00033
+            RC00014  C00100_C00163
+ENZYME      2.8.3.1
+PATHWAY     rn00620  Pyruvate metabolism
+            rn00640  Propanoate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.8  Transferring sulfur-containing groups
+               2.8.3  CoA-transferases
+                2.8.3.1
+                 R00928  Acetyl-CoA + Propanoate <=> Acetate + Propanoyl-CoA
+ORTHOLOGY   K01026  propionate CoA-transferase [EC:2.8.3.1]
+DBLINKS     RHEA: 23523
+///
+
+ENTRY       R00930                      Reaction
+NAME        (S)-2-methyl-3-oxopropanoyl-CoA:pyruvate carboxyltransferase
+DEFINITION  (S)-Methylmalonyl-CoA + Pyruvate <=> Propanoyl-CoA + Oxaloacetate
+EQUATION    C00683 + C00022 <=> C00100 + C00036
+RCLASS      RC00040  C00022_C00036
+            RC00097  C00100_C00683
+ENZYME      2.1.3.1
+PATHWAY     rn00640  Propanoate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.3  Carboxy- and carbamoyltransferases
+                2.1.3.1
+                 R00930  (S)-Methylmalonyl-CoA + Pyruvate <=> Propanoyl-CoA + Oxaloacetate
+ORTHOLOGY   K03416  methylmalonyl-CoA carboxyltransferase 5S subunit [EC:2.1.3.1]
+DBLINKS     RHEA: 20767
+///
+
+ENTRY       R00931                      Reaction
+NAME        propanoyl-CoA:oxaloacetate C-propanoyltransferase (thioester-hydrolysing, 1-carboxyethyl-forming);
+            2-methylcitrate oxaloacetate-lyase
+DEFINITION  2-Methylcitrate + CoA <=> Propanoyl-CoA + Oxaloacetate + H2O
+EQUATION    C02225 + C00010 <=> C00100 + C00036 + C00001
+RCLASS      RC00004  C00010_C00100
+            RC00406  C00036_C02225
+            RC02827  C00100_C02225
+ENZYME      2.3.3.5
+PATHWAY     rn00640  Propanoate metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+MODULE      M00982  Methylcitrate cycle
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.3  Acyl groups converted into alkyl groups on transfer
+                2.3.3.5
+                 R00931  2-Methylcitrate + CoA <=> Propanoyl-CoA + Oxaloacetate + H2O
+ORTHOLOGY   K01659  2-methylcitrate synthase [EC:2.3.3.5]
+            K27797  2-methylcitrate synthase [EC:2.3.3.5]
+DBLINKS     RHEA: 23783
+///
+
+ENTRY       R00934                      Reaction
+NAME        L-erythro-3-methylmalyl-CoA glyoxylate-lyase (propanoyl-CoA-forming)
+DEFINITION  Propanoyl-CoA + Glyoxylate <=> L-erythro-3-Methylmalyl-CoA
+EQUATION    C00100 + C00048 <=> C06027
+RCLASS      RC00311  C00048_C06027
+            RC00407  C00100_C06027
+ENZYME      4.1.3.24
+PATHWAY     rn00630  Glyoxylate and dicarboxylate metabolism
+            rn00660  C5-Branched dibasic acid metabolism
+            rn00720  Other carbon fixation pathways
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+MODULE      M00373  Ethylmalonyl pathway
+            M00376  3-Hydroxypropionate bi-cycle
+            M00740  Methylaspartate cycle
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.3  Oxo-acid-lyases
+                4.1.3.24
+                 R00934  Propanoyl-CoA + Glyoxylate <=> L-erythro-3-Methylmalyl-CoA
+            Overall reaction [br08210.html]
+             Carbon fixation
+              R00934
+ORTHOLOGY   K08691  malyl-CoA/(S)-citramalyl-CoA lyase [EC:4.1.3.24 4.1.3.25]
+            K19281  beta-methylmalyl-CoA/(S)-malyl-CoA lyase [EC:4.1.3.24]
+REFERENCE   1  [PMID:12374834]
+  AUTHORS   Herter S, Busch A, Fuchs G
+  TITLE     L-Malyl-coenzyme A lyase/beta-methylmalyl-coenzyme A lyase from Chloroflexus aurantiacus, a bifunctional enzyme involved in autotrophic CO(2) fixation.
+  JOURNAL   J Bacteriol 184:5999-6006 (2002)
+            DOI:10.1128/JB.184.21.5999-6006.2002
+DBLINKS     RHEA: 38262
+///
+
+ENTRY       R00936                      Reaction
+NAME        5,6,7,8-tetrahydrofolate:NAD+ oxidoreductase
+DEFINITION  Tetrahydrofolate + NAD+ <=> Dihydrofolate + NADH + H+
+EQUATION    C00101 + C00003 <=> C00415 + C00004 + C00080
+COMMENT     NADPH (see R00939)
+RCLASS      RC00001  C00003_C00004
+            RC00109  C00101_C00415
+ENZYME      1.5.1.3
+PATHWAY     rn00670  One carbon pool by folate
+            rn00790  Folate biosynthesis
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00126  Tetrahydrofolate biosynthesis, GTP => THF
+            M00840  Tetrahydrofolate biosynthesis, mediated by ribA and trpF, GTP => THF
+            M00841  Tetrahydrofolate biosynthesis, mediated by PTPS, GTP => THF
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.5  Acting on the CH-NH group of donors
+               1.5.1  With NAD+ or NADP+ as acceptor
+                1.5.1.3
+                 R00936  Tetrahydrofolate + NAD+ <=> Dihydrofolate + NADH + H+
+ORTHOLOGY   K00287  dihydrofolate reductase [EC:1.5.1.3]
+            K13938  dihydromonapterin reductase / dihydrofolate reductase [EC:1.5.1.50 1.5.1.3]
+            K13998  dihydrofolate reductase / thymidylate synthase [EC:1.5.1.3 2.1.1.45]
+            K18589  dihydrofolate reductase (trimethoprim resistance protein) [EC:1.5.1.3]
+            K18590  dihydrofolate reductase (trimethoprim resistance protein) [EC:1.5.1.3]
+            K18591  dihydrofolate reductase (trimethoprim resistance protein) [EC:1.5.1.3]
+            K19643  dihydrofolate reductase (trimethoprim resistance protein) [EC:1.5.1.3]
+            K19644  dihydrofolate reductase (trimethoprim resistance protein) [EC:1.5.1.3]
+            K19645  dihydrofolate reductase (trimethoprim resistance protein) [EC:1.5.1.3]
+///
+
+ENTRY       R00937                      Reaction
+NAME        5,6,7,8-tetrahydrofolate:NAD+ oxidoreductase
+DEFINITION  Tetrahydrofolate + 2 NAD+ <=> Folate + 2 NADH + 2 H+
+EQUATION    C00101 + 2 C00003 <=> C00504 + 2 C00004 + 2 C00080
+COMMENT     two-step reaction (see R00936+R02235)
+            NADP+ (see R00940)
+RCLASS      RC00001  C00003_C00004
+            RC00110  C00101_C00504
+ENZYME      1.5.1.3
+PATHWAY     rn00670  One carbon pool by folate
+            rn00790  Folate biosynthesis
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.5  Acting on the CH-NH group of donors
+               1.5.1  With NAD+ or NADP+ as acceptor
+                1.5.1.3
+                 R00937  Tetrahydrofolate + 2 NAD+ <=> Folate + 2 NADH + 2 H+
+ORTHOLOGY   K00287  dihydrofolate reductase [EC:1.5.1.3]
+            K13998  dihydrofolate reductase / thymidylate synthase [EC:1.5.1.3 2.1.1.45]
+            K18589  dihydrofolate reductase (trimethoprim resistance protein) [EC:1.5.1.3]
+            K18590  dihydrofolate reductase (trimethoprim resistance protein) [EC:1.5.1.3]
+            K18591  dihydrofolate reductase (trimethoprim resistance protein) [EC:1.5.1.3]
+            K19643  dihydrofolate reductase (trimethoprim resistance protein) [EC:1.5.1.3]
+            K19644  dihydrofolate reductase (trimethoprim resistance protein) [EC:1.5.1.3]
+///
+
+ENTRY       R00939                      Reaction
+NAME        5,6,7,8-tetrahydrofolate:NADP+ oxidoreductase
+DEFINITION  Tetrahydrofolate + NADP+ <=> Dihydrofolate + NADPH + H+
+EQUATION    C00101 + C00006 <=> C00415 + C00005 + C00080
+COMMENT     NADH (see R00936)
+RCLASS      RC00001  C00005_C00006
+            RC00109  C00101_C00415
+ENZYME      1.5.1.3
+PATHWAY     rn00670  One carbon pool by folate
+            rn00790  Folate biosynthesis
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00126  Tetrahydrofolate biosynthesis, GTP => THF
+            M00840  Tetrahydrofolate biosynthesis, mediated by ribA and trpF, GTP => THF
+            M00841  Tetrahydrofolate biosynthesis, mediated by PTPS, GTP => THF
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.5  Acting on the CH-NH group of donors
+               1.5.1  With NAD+ or NADP+ as acceptor
+                1.5.1.3
+                 R00939  Tetrahydrofolate + NADP+ <=> Dihydrofolate + NADPH + H+
+ORTHOLOGY   K00287  dihydrofolate reductase [EC:1.5.1.3]
+            K13938  dihydromonapterin reductase / dihydrofolate reductase [EC:1.5.1.50 1.5.1.3]
+            K13998  dihydrofolate reductase / thymidylate synthase [EC:1.5.1.3 2.1.1.45]
+            K18589  dihydrofolate reductase (trimethoprim resistance protein) [EC:1.5.1.3]
+            K18590  dihydrofolate reductase (trimethoprim resistance protein) [EC:1.5.1.3]
+            K18591  dihydrofolate reductase (trimethoprim resistance protein) [EC:1.5.1.3]
+            K19643  dihydrofolate reductase (trimethoprim resistance protein) [EC:1.5.1.3]
+            K19644  dihydrofolate reductase (trimethoprim resistance protein) [EC:1.5.1.3]
+            K19645  dihydrofolate reductase (trimethoprim resistance protein) [EC:1.5.1.3]
+DBLINKS     RHEA: 15012
+///

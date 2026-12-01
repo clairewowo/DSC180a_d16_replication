@@ -1,0 +1,233 @@
+ENTRY       R03066                      Reaction
+NAME        6-(hydroxymethyl)-7,8-dihydropterin:4-aminobenzoate 2-amino-4-hydroxydihydropteridine-6-methenyltransferase
+DEFINITION  6-(Hydroxymethyl)-7,8-dihydropterin + 4-Aminobenzoate <=> Dihydropteroate + H2O
+EQUATION    C01300 + C00568 <=> C00921 + C00001
+RCLASS      RC00121  C00568_C00921
+            RC00842  C00921_C01300
+ENZYME      2.5.1.15
+PATHWAY     rn00790  Folate biosynthesis
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00126  Tetrahydrofolate biosynthesis, GTP => THF
+            M00840  Tetrahydrofolate biosynthesis, mediated by ribA and trpF, GTP => THF
+            M00841  Tetrahydrofolate biosynthesis, mediated by PTPS, GTP => THF
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.15
+                 R03066  6-(Hydroxymethyl)-7,8-dihydropterin + 4-Aminobenzoate <=> Dihydropteroate + H2O
+ORTHOLOGY   K00796  dihydropteroate synthase [EC:2.5.1.15]
+            K13939  dihydroneopterin aldolase / 2-amino-4-hydroxy-6-hydroxymethyldihydropteridine diphosphokinase / dihydropteroate synthase [EC:4.1.2.25 2.7.6.3 2.5.1.15]
+            K13941  2-amino-4-hydroxy-6-hydroxymethyldihydropteridine diphosphokinase / dihydropteroate synthase [EC:2.7.6.3 2.5.1.15]
+            K18824  dihydropteroate synthase type 2 [EC:2.5.1.15]
+            K18825  dihydropteroate synthase type 3 [EC:2.5.1.15]
+            K18974  dihydropteroate synthase type 1 [EC:2.5.1.15]
+            K24102  dihydrofolate synthase / dihydropteroate synthase [EC:6.3.2.12 2.5.1.15]
+DBLINKS     RHEA: 30890
+///
+
+ENTRY       R03067                      Reaction
+NAME        (7,8-dihydropterin-6-yl)methyl diphosphate:4-aminobenzoate 2-amino-4-hydroxy-7,8-dihydropteridine-6-methenyltransferase
+DEFINITION  6-Hydroxymethyl-7,8-dihydropterin diphosphate + 4-Aminobenzoate <=> Diphosphate + Dihydropteroate
+EQUATION    C04807 + C00568 <=> C00013 + C00921
+RCLASS      RC00121  C00568_C00921
+ENZYME      2.5.1.15
+PATHWAY     rn00790  Folate biosynthesis
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00126  Tetrahydrofolate biosynthesis, GTP => THF
+            M00840  Tetrahydrofolate biosynthesis, mediated by ribA and trpF, GTP => THF
+            M00841  Tetrahydrofolate biosynthesis, mediated by PTPS, GTP => THF
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.15
+                 R03067  6-Hydroxymethyl-7,8-dihydropterin diphosphate + 4-Aminobenzoate <=> Diphosphate + Dihydropteroate
+ORTHOLOGY   K00796  dihydropteroate synthase [EC:2.5.1.15]
+            K13939  dihydroneopterin aldolase / 2-amino-4-hydroxy-6-hydroxymethyldihydropteridine diphosphokinase / dihydropteroate synthase [EC:4.1.2.25 2.7.6.3 2.5.1.15]
+            K13941  2-amino-4-hydroxy-6-hydroxymethyldihydropteridine diphosphokinase / dihydropteroate synthase [EC:2.7.6.3 2.5.1.15]
+            K18824  dihydropteroate synthase type 2 [EC:2.5.1.15]
+            K18825  dihydropteroate synthase type 3 [EC:2.5.1.15]
+            K18974  dihydropteroate synthase type 1 [EC:2.5.1.15]
+            K24102  dihydrofolate synthase / dihydropteroate synthase [EC:6.3.2.12 2.5.1.15]
+DBLINKS     RHEA: 19952
+///
+
+ENTRY       R03071                      Reaction
+NAME        ferrocytochrome:nitrate oxidoreductase
+DEFINITION  2 Ferrocytochrome + Nitrate <=> 2 Ferricytochrome + Nitrite + H2O
+EQUATION    2 C00924 + C00244 <=> 2 C00923 + C00088 + C00001
+COMMENT     nitrate reductase (cytochrome)
+RCLASS      RC02812  C00088_C00244
+ENZYME      1.9.6.1
+PATHWAY     rn00910  Nitrogen metabolism
+            rn01100  Metabolic pathways
+            rn01310  Nitrogen cycle
+MODULE      M00529  Denitrification, nitrate => nitrogen
+            M00530  Dissimilatory nitrate reduction, nitrate => ammonia
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.9  Acting on a heme group of donors
+               1.9.6  With a nitrogenous group as acceptor
+                1.9.6.1
+                 R03071  2 Ferrocytochrome + Nitrate <=> 2 Ferricytochrome + Nitrite + H2O
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.9.6.1
+               R03071  Ferrocytochrome <=> Ferricytochrome
+ORTHOLOGY   K02567  nitrate reductase (cytochrome) [EC:1.9.6.1]
+DBLINKS     RHEA: 12912
+///
+
+ENTRY       R03080                      Reaction
+NAME        (R)-propane-1,2-diol:NAD+ oxidoreductase
+DEFINITION  (R)-Propane-1,2-diol + NAD+ <=> (R)-Lactaldehyde + NADH + H+
+EQUATION    C02912 + C00003 <=> C00937 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00099  C00937_C02912
+ENZYME      1.1.1.77
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.77
+                 R03080  (R)-Propane-1,2-diol + NAD+ <=> (R)-Lactaldehyde + NADH + H+
+DBLINKS     RHEA: 23875
+///
+
+ENTRY       R03083                      Reaction
+NAME        2-dehydro-3-deoxy-D-arabino-heptonate 7-phosphate phosphate-lyase (cyclyzing)
+DEFINITION  2-Dehydro-3-deoxy-D-arabino-heptonate 7-phosphate <=> 3-Dehydroquinate + Orthophosphate
+EQUATION    C04691 <=> C00944 + C00009
+COMMENT     multi-step reaction
+RCLASS      RC00847  C00944_C04691
+ENZYME      4.2.3.4
+PATHWAY     rn00400  Phenylalanine, tyrosine and tryptophan biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01230  Biosynthesis of amino acids
+MODULE      M00022  Shikimate pathway, phosphoenolpyruvate + erythrose-4P => chorismate
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.3  Acting on phosphates
+                4.2.3.4
+                 R03083  2-Dehydro-3-deoxy-D-arabino-heptonate 7-phosphate <=> 3-Dehydroquinate + Orthophosphate
+ORTHOLOGY   K01735  3-dehydroquinate synthase [EC:4.2.3.4]
+            K13829  shikimate kinase / 3-dehydroquinate synthase [EC:2.7.1.71 4.2.3.4]
+            K13830  pentafunctional AROM polypeptide [EC:4.2.3.4 4.2.1.10 1.1.1.25 2.7.1.71 2.5.1.19]
+DBLINKS     RHEA: 21971
+///
+
+ENTRY       R03084                      Reaction
+NAME        3-dehydroquinate hydro-lyase
+DEFINITION  3-Dehydroquinate <=> 3-Dehydroshikimate + H2O
+EQUATION    C00944 <=> C02637 + C00001
+RCLASS      RC00848  C00944_C02637
+ENZYME      4.2.1.10
+PATHWAY     rn00400  Phenylalanine, tyrosine and tryptophan biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01230  Biosynthesis of amino acids
+MODULE      M00022  Shikimate pathway, phosphoenolpyruvate + erythrose-4P => chorismate
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.10
+                 R03084  3-Dehydroquinate <=> 3-Dehydroshikimate + H2O
+ORTHOLOGY   K03785  3-dehydroquinate dehydratase I [EC:4.2.1.10]
+            K03786  3-dehydroquinate dehydratase II [EC:4.2.1.10]
+            K13830  pentafunctional AROM polypeptide [EC:4.2.3.4 4.2.1.10 1.1.1.25 2.7.1.71 2.5.1.19]
+            K13832  3-dehydroquinate dehydratase / shikimate dehydrogenase [EC:4.2.1.10 1.1.1.25]
+DBLINKS     RHEA: 21099
+///
+
+ENTRY       R03088                      Reaction
+DEFINITION  Estradiol-17beta + H+ + Oxygen + NADH <=> 2-Hydroxyestradiol + NAD+ + H2O
+EQUATION    C00951 + C00080 + C00007 + C00004 <=> C05301 + C00003 + C00001
+RCLASS      RC00001  C00003_C00004
+            RC00046  C00951_C05301
+ENZYME      1.14.14.1
+PATHWAY     rn00140  Steroid hormone biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.1
+                 R03088  Estradiol-17beta + H+ + Oxygen + NADH <=> 2-Hydroxyestradiol + NAD+ + H2O
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.14.14.1
+               R04122  Alkane <=> ROH
+                R03088  Estradiol-17beta <=> 2-Hydroxyestradiol
+ORTHOLOGY   K07410  cytochrome P450 family 1 subfamily B1 [EC:1.14.14.1]
+///
+
+ENTRY       R03089                      Reaction
+DEFINITION  Estradiol-17beta + H+ + Oxygen + NADPH <=> Estriol + NADP+ + H2O
+EQUATION    C00951 + C00080 + C00007 + C00005 <=> C05141 + C00006 + C00001
+RCLASS      RC00001  C00005_C00006
+            RC00661  C00951_C05141
+ENZYME      1.14.14.1
+PATHWAY     rn00140  Steroid hormone biosynthesis
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.1
+                 R03089  Estradiol-17beta + H+ + Oxygen + NADPH <=> Estriol + NADP+ + H2O
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.14.14.1
+               R04122  Alkane <=> ROH
+                R03089  Estradiol-17beta <=> Estriol
+ORTHOLOGY   K07408  cytochrome P450 family 1 subfamily A1 [EC:1.14.14.1]
+///
+
+ENTRY       R03090                      Reaction
+DEFINITION  Estradiol-17beta + H+ + Oxygen + NADPH <=> 2-Hydroxyestradiol + NADP+ + H2O
+EQUATION    C00951 + C00080 + C00007 + C00005 <=> C05301 + C00006 + C00001
+RCLASS      RC00001  C00005_C00006
+            RC00046  C00951_C05301
+ENZYME      1.14.14.1
+PATHWAY     rn00140  Steroid hormone biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.1
+                 R03090  Estradiol-17beta + H+ + Oxygen + NADPH <=> 2-Hydroxyestradiol + NADP+ + H2O
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.14.14.1
+               R04122  Alkane <=> ROH
+                R03090  Estradiol-17beta <=> 2-Hydroxyestradiol
+ORTHOLOGY   K07410  cytochrome P450 family 1 subfamily B1 [EC:1.14.14.1]
+///
+
+ENTRY       R03093                      Reaction
+NAME        3-indoleacetonitrile aminohydrolase
+DEFINITION  3-Indoleacetonitrile + 2 H2O <=> Indole-3-acetate + Ammonia
+EQUATION    C02938 + 2 C00001 <=> C00954 + C00014
+RCLASS      RC00315  C00954_C02938
+ENZYME      3.5.5.1
+PATHWAY     rn00380  Tryptophan metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.5  In nitriles
+                3.5.5.1
+                 R03093  3-Indoleacetonitrile + 2 H2O <=> Indole-3-acetate + Ammonia
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.5.5.1
+               R00540  Nitrile <=> Carboxylate
+                R03093  3-Indoleacetonitrile <=> Indole-3-acetate
+ORTHOLOGY   K01501  nitrilase [EC:3.5.5.1]
+DBLINKS     RHEA: 45779
+///

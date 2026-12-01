@@ -1,0 +1,201 @@
+ENTRY       R10551                      Reaction
+NAME        long-chain-aldehyde,FMNH2:oxygen oxidoreductase (1-hydroxylating, luminescing)
+DEFINITION  Long-chain aldehyde + Reduced FMN + Oxygen <=> Long-chain fatty acid + hn + FMN + H2O
+EQUATION    C00609 + C01847 + C00007 <=> C00638 + C00205 + C00061 + C00001
+RCLASS      RC00080  C00609_C00638
+            RC00126  C00061_C01847
+ENZYME      1.14.14.3
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.3
+                 R10551  Long-chain aldehyde + Reduced FMN + Oxygen <=> Long-chain fatty acid + hn + FMN + H2O
+ORTHOLOGY   K00494  alkanal monooxygenase alpha chain [EC:1.14.14.3]
+            K15854  alkanal monooxygenase beta chain [EC:1.14.14.3]
+///
+
+ENTRY       R10619                      Reaction
+NAME        D-galactose 1-epimerase;
+            aldose 1-epimerase
+DEFINITION  D-Galactose <=> alpha-D-Galactose
+EQUATION    C00124 <=> C00984
+COMMENT     beta-D-Galactose <=> alpha-D-Galactose
+RCLASS      RC00563  C00124_C00984
+ENZYME      5.1.3.3
+PATHWAY     rn00052  Galactose metabolism
+            rn01100  Metabolic pathways
+MODULE      M00632  Galactose degradation, Leloir pathway, galactose => alpha-D-glucose-1P
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.1  Racemases and epimerases
+               5.1.3  Acting on carbohydrates and derivatives
+                5.1.3.3
+                 R10619  D-Galactose <=> alpha-D-Galactose
+ORTHOLOGY   K01785  aldose 1-epimerase [EC:5.1.3.3]
+DBLINKS     RHEA: 28678
+///
+
+ENTRY       R10687                      Reaction
+DEFINITION  N-Acetylaspartylglutamate + H2O <=> N-Acetyl-L-aspartate + L-Glutamate
+EQUATION    C12270 + C00001 <=> C01042 + C00025
+COMMENT     Glutamate carboxypeptidase II
+RCLASS      RC00064  C00025_C12270
+            RC00141  C01042_C12270
+ENZYME      3.4.17.21
+PATHWAY     rn00250  Alanine, aspartate and glutamate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.4  Acting on peptide bonds (peptidases)
+               3.4.17  Metallocarboxypeptidases
+                3.4.17.21
+                 R10687  N-Acetylaspartylglutamate + H2O <=> N-Acetyl-L-aspartate + L-Glutamate
+ORTHOLOGY   K14592  glutamate carboxypeptidase II (folate hydrolase 1) [EC:3.4.17.21]
+DBLINKS     RHEA: 68359
+///
+
+ENTRY       R10688                      Reaction
+DEFINITION  N-Acetylaspartylglutamylglutamate + H2O <=> N-Acetylaspartylglutamate + L-Glutamate
+EQUATION    C20776 + C00001 <=> C12270 + C00025
+COMMENT     Glutamate carboxypeptidase II
+RCLASS      RC00064  C00025_C20776
+            RC00141  C12270_C20776
+ENZYME      3.4.17.21
+PATHWAY     rn00250  Alanine, aspartate and glutamate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.4  Acting on peptide bonds (peptidases)
+               3.4.17  Metallocarboxypeptidases
+                3.4.17.21
+                 R10688  N-Acetylaspartylglutamylglutamate + H2O <=> N-Acetylaspartylglutamate + L-Glutamate
+ORTHOLOGY   K14592  glutamate carboxypeptidase II (folate hydrolase 1) [EC:3.4.17.21]
+///
+
+ENTRY       R10706                      Reaction
+NAME        2'-(5-triphosphoribosyl)-3'-dephospho-CoA:apo-malonate-decarboxylase 2'-(5-phosphoribosyl)-3'-dephospho-CoA-transferase
+DEFINITION  2'-(5-Triphosphoribosyl)-3'-dephospho-CoA + Apo-[acyl-carrier protein] <=> Acyl-carrier protein + Diphosphate
+EQUATION    C19771 + C03688 <=> C00229 + C00013
+ENZYME      2.7.7.61        2.7.7.66
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.7  Nucleotidyltransferases
+                2.7.7.61
+                 R10706  2'-(5-Triphosphoribosyl)-3'-dephospho-CoA + Apo-[acyl-carrier protein] <=> Acyl-carrier protein + Diphosphate
+                2.7.7.66
+                 R10706  2'-(5-Triphosphoribosyl)-3'-dephospho-CoA + Apo-[acyl-carrier protein] <=> Acyl-carrier protein + Diphosphate
+ORTHOLOGY   K05964  holo-ACP synthase [EC:2.7.7.61]
+            K13927  holo-ACP synthase / triphosphoribosyl-dephospho-CoA synthase [EC:2.7.7.61 2.4.2.52]
+            K13934  phosphoribosyl-dephospho-CoA transferase [EC:2.7.7.66]
+DBLINKS     RHEA: 16336 42647
+///
+
+ENTRY       R10707                      Reaction
+NAME        acetyl-CoA:malonyl-[acyl-carrier protein] C-acetyltransferase (decarboxylating)
+DEFINITION  Acetyl-CoA + Malonyl-[acyl-carrier protein] <=> Acetoacetyl-[acp] + CoA + CO2
+EQUATION    C00024 + C01209 <=> C05744 + C00010 + C00011
+RCLASS      RC00004  C00010_C00024
+            RC02729  C00024_C05744
+            RC02888  C01209_C05744
+ENZYME      2.3.1.180
+PATHWAY     rn00061  Fatty acid biosynthesis
+            rn01100  Metabolic pathways
+            rn01212  Fatty acid metabolism
+MODULE      M00082  Fatty acid biosynthesis, initiation
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.180
+                 R10707  Acetyl-CoA + Malonyl-[acyl-carrier protein] <=> Acetoacetyl-[acp] + CoA + CO2
+ORTHOLOGY   K00648  3-oxoacyl-[acyl-carrier-protein] synthase III [EC:2.3.1.180]
+            K18473  acetoacetyl-[acyl-carrier protein] synthase [EC:2.3.1.180]
+DBLINKS     RHEA: 12083
+///
+
+ENTRY       R10712                      Reaction
+NAME        2-methyl-4-amino-5-hydroxymethylpyrimidine-diphosphate:2-(2-carboxy-4-methylthiazol-5-yl)ethyl phosphate 2-methyl-4-aminopyrimidine-5-methenyltransferase
+DEFINITION  4-Amino-5-hydroxymethyl-2-methylpyrimidine diphosphate + 2-(2-Carboxy-4-methylthiazol-5-yl)ethyl phosphate <=> Thiamin monophosphate + Diphosphate + CO2
+EQUATION    C04752 + C20247 <=> C01081 + C00013 + C00011
+RCLASS      RC03255  C01081_C20247
+            RC03397  C01081_C04752
+ENZYME      2.5.1.3
+PATHWAY     rn00730  Thiamine metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00127  Thiamine biosynthesis, prokaryotes, AIR (+ DXP/tyrosine) => TMP/TPP
+            M00895  Thiamine biosynthesis, prokaryotes, AIR (+ DXP/glycine) => TMP/TPP
+            M00896  Thiamine biosynthesis, archaea, AIR (+ NAD+) => TMP/TPP
+            M00897  Thiamine biosynthesis, plants, AIR (+ NAD+) => TMP/thiamine/TPP
+            M00898  Thiamine biosynthesis, pyridoxal-5P => TMP/thiamine/TPP
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.3
+                 R10712  4-Amino-5-hydroxymethyl-2-methylpyrimidine diphosphate + 2-(2-Carboxy-4-methylthiazol-5-yl)ethyl phosphate <=> Thiamin monophosphate + Diphosphate + CO2
+ORTHOLOGY   K00788  thiamine-phosphate pyrophosphorylase [EC:2.5.1.3]
+            K14153  hydroxymethylpyrimidine kinase / phosphomethylpyrimidine kinase / thiamine-phosphate diphosphorylase [EC:2.7.1.49 2.7.4.7 2.5.1.3]
+            K14154  thiamine-phosphate diphosphorylase / hydroxyethylthiazole kinase [EC:2.5.1.3 2.7.1.50]
+            K21219  hydroxymethylpyrimidine kinase / phosphomethylpyrimidine kinase / thiamine-phosphate diphosphorylase [EC:2.7.1.49 2.7.4.7 2.5.1.3]
+            K21220  thiamine-phosphate diphosphorylase [EC:2.5.1.3]
+DBLINKS     RHEA: 47851
+///
+
+ENTRY       R10713                      Reaction
+NAME        primary alcohol:cytochrome cL oxidoreductase
+DEFINITION  Primary alcohol + 2 Ferricytochrome cL <=> Aldehyde + 2 Ferrocytochrome cL + 2 H+
+EQUATION    C00226 + 2 C18233 <=> C00071 + 2 C18234 + 2 C00080
+RCLASS      RC00050  C00071_C00226
+ENZYME      1.1.2.7
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.2  With a cytochrome as acceptor
+                1.1.2.7
+                 R10713  Primary alcohol + 2 Ferricytochrome cL <=> Aldehyde + 2 Ferrocytochrome cL + 2 H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.2.7
+               R10713  Primary alcohol <=> Aldehyde
+ORTHOLOGY   K14028  methanol dehydrogenase (cytochrome c) subunit 1 [EC:1.1.2.7]
+            K14029  methanol dehydrogenase (cytochrome c) subunit 2 [EC:1.1.2.7]
+DBLINKS     RHEA: 51007
+///
+
+ENTRY       R10715                      Reaction
+DEFINITION  (S)-Lactaldehyde + NAD+ <=> Methylglyoxal + NADH + H+
+EQUATION    C00424 + C00003 <=> C00546 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00670  C00424_C00546
+ENZYME      1.1.1.6
+PATHWAY     rn00640  Propanoate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.6
+                 R10715  (S)-Lactaldehyde + NAD+ <=> Methylglyoxal + NADH + H+
+ORTHOLOGY   K00005  glycerol dehydrogenase [EC:1.1.1.6]
+///
+
+ENTRY       R10717                      Reaction
+NAME        propane-1,2-diol:NAD+ 2-oxidoreductase
+DEFINITION  Propane-1,2-diol + NAD+ <=> Hydroxyacetone + NADH + H+
+EQUATION    C00583 + C00003 <=> C05235 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00117  C00583_C05235
+ENZYME      1.1.1.6
+PATHWAY     rn00640  Propanoate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.6
+                 R10717  Propane-1,2-diol + NAD+ <=> Hydroxyacetone + NADH + H+
+ORTHOLOGY   K00005  glycerol dehydrogenase [EC:1.1.1.6]
+///

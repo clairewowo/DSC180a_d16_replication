@@ -1,0 +1,233 @@
+ENTRY       R03313                      Reaction
+NAME        L-glutamate-5-semialdehyde:NADP+ 5-oxidoreductase (phosphorylating)
+DEFINITION  L-Glutamate 5-semialdehyde + Orthophosphate + NADP+ <=> L-Glutamyl 5-phosphate + NADPH + H+
+EQUATION    C01165 + C00009 + C00006 <=> C03287 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00684  C01165_C03287
+ENZYME      1.2.1.41
+PATHWAY     rn00330  Arginine and proline metabolism
+            rn00332  Carbapenem biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01230  Biosynthesis of amino acids
+MODULE      M00015  Proline biosynthesis, glutamate => proline
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.41
+                 R03313  L-Glutamate 5-semialdehyde + Orthophosphate + NADP+ <=> L-Glutamyl 5-phosphate + NADPH + H+
+ORTHOLOGY   K00147  glutamate-5-semialdehyde dehydrogenase [EC:1.2.1.41]
+            K12657  delta-1-pyrroline-5-carboxylate synthetase [EC:2.7.2.11 1.2.1.41]
+DBLINKS     RHEA: 19544
+///
+
+ENTRY       R03316                      Reaction
+DEFINITION  3-Carboxy-1-hydroxypropyl-ThPP + Enzyme N6-(lipoyl)lysine <=> [Dihydrolipoyllysine-residue succinyltransferase] S-succinyldihydrolipoyllysine + Thiamin diphosphate
+EQUATION    C05381 + C15972 <=> C16254 + C00068
+COMMENT     2-oxoglutarate dehydrogenase complex: 2-oxoglutarate dehydrogenase (see R01700)
+            TPP-dependent enzymatic reaction (see R00621+R03316)
+            following after R00621
+RCLASS      RC00027  C00068_C05381
+            RC00627  C15972_C16254
+            RC02883  C05381_C16254
+ENZYME      1.2.4.2
+PATHWAY     rn00020  Citrate cycle (TCA cycle)
+            rn00785  Lipoic acid metabolism
+MODULE      M00009  Citrate cycle (TCA cycle, Krebs cycle)
+            M00011  Citrate cycle, second carbon oxidation, 2-oxoglutarate => oxaloacetate
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.4  With a disulfide as acceptor
+                1.2.4.2
+                 R03316  3-Carboxy-1-hydroxypropyl-ThPP + Enzyme N6-(lipoyl)lysine <=> [Dihydrolipoyllysine-residue succinyltransferase] S-succinyldihydrolipoyllysine + Thiamin diphosphate
+ORTHOLOGY   K00164  2-oxoglutarate dehydrogenase E1 component [EC:1.2.4.2]
+            K01616  multifunctional 2-oxoglutarate metabolism enzyme [EC:2.2.1.5 4.1.1.71 1.2.4.2 2.3.1.61]
+///
+
+ENTRY       R03319                      Reaction
+NAME        alpha-D-hexose 1-phosphate 1,6-phosphomutase
+DEFINITION  alpha-D-Hexose 1-phosphate <=> alpha-D-Hexose 6-phosphate
+EQUATION    C01171 <=> C03735
+RCLASS      RC00408  C01171_C03735
+ENZYME      5.4.2.2
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.4  Intramolecular transferases
+               5.4.2  Phosphotransferases (phosphomutases)
+                5.4.2.2
+                 R03319  alpha-D-Hexose 1-phosphate <=> alpha-D-Hexose 6-phosphate
+///
+
+ENTRY       R03321                      Reaction
+NAME        beta-D-glucose 6-phosphate ketol-isomerase
+DEFINITION  beta-D-Glucose 6-phosphate <=> beta-D-Fructose 6-phosphate
+EQUATION    C01172 <=> C05345
+RCLASS      RC00376  C01172_C05345
+ENZYME      5.3.1.9
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.3  Intramolecular oxidoreductases
+               5.3.1  Interconverting aldoses and ketoses, and related compounds
+                5.3.1.9
+                 R03321  beta-D-Glucose 6-phosphate <=> beta-D-Fructose 6-phosphate
+ORTHOLOGY   K01810  glucose-6-phosphate isomerase [EC:5.3.1.9]
+            K06859  glucose-6-phosphate isomerase, archaeal [EC:5.3.1.9]
+            K13810  transaldolase / glucose-6-phosphate isomerase [EC:2.2.1.2 5.3.1.9]
+            K15916  glucose/mannose-6-phosphate isomerase [EC:5.3.1.9 5.3.1.8]
+///
+
+ENTRY       R03327                      Reaction
+NAME        17alpha-hydroxypregnenolone:NAD+ 3-oxidoreductase
+DEFINITION  17alpha-Hydroxypregnenolone + NAD+ <=> 17alpha-Hydroxyprogesterone + NADH + H+
+EQUATION    C05138 + C00003 <=> C01176 + C00004 + C00080
+COMMENT     NADP+ (see R03328)
+            multi-step reaction (see R03176+R02644)
+RCLASS      RC00001  C00003_C00004
+            RC00146  C01176_C05138
+ENZYME      1.1.1.145       5.3.3.1
+PATHWAY     rn00140  Steroid hormone biosynthesis
+            rn01100  Metabolic pathways
+MODULE      M00977  C19-Steroid hormone biosynthesis (androgen backdoor pathway), pregnenolone => androsterone => dihydrotestosterone
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.145
+                 R03327  17alpha-Hydroxypregnenolone + NAD+ <=> 17alpha-Hydroxyprogesterone + NADH + H+
+             5. Isomerase reactions
+              5.3  Intramolecular oxidoreductases
+               5.3.3  Transposing C=C bonds
+                5.3.3.1
+                 R03327  17alpha-Hydroxypregnenolone + NAD+ <=> 17alpha-Hydroxyprogesterone + NADH + H+
+ORTHOLOGY   K00070  3beta-hydroxy-Delta5-steroid dehydrogenase / steroid Delta-isomerase [EC:1.1.1.145 5.3.3.1]
+///
+
+ENTRY       R03332                      Reaction
+NAME        1-phosphatidyl-D-myo-inositol inositolphosphohydrolase
+DEFINITION  1-Phosphatidyl-D-myo-inositol + H2O <=> Inositol 1-phosphate + 1,2-Diacyl-sn-glycerol
+EQUATION    C01194 + C00001 <=> C01177 + C00641
+RCLASS      RC00017  C00641_C01194
+            RC00425  C01177_C01194
+ENZYME      3.1.4.3         3.1.4.11        4.6.1.13
+PATHWAY     rn00562  Inositol phosphate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.4  Phosphoric-diester hydrolases
+                3.1.4.3
+                 R03332  1-Phosphatidyl-D-myo-inositol + H2O <=> Inositol 1-phosphate + 1,2-Diacyl-sn-glycerol
+                3.1.4.11
+                 R03332  1-Phosphatidyl-D-myo-inositol + H2O <=> Inositol 1-phosphate + 1,2-Diacyl-sn-glycerol
+             4. Lyase reactions
+              4.6  Phosphorus-oxygen lyases
+               4.6.1  Phosphorus-oxygen lyases (only sub-subclass identified to date)
+                4.6.1.13
+                 R03332  1-Phosphatidyl-D-myo-inositol + H2O <=> Inositol 1-phosphate + 1,2-Diacyl-sn-glycerol
+ORTHOLOGY   K01114  phospholipase C [EC:3.1.4.3]
+            K01116  phosphatidylinositol phospholipase C, gamma-1 [EC:3.1.4.11]
+            K01771  1-phosphatidylinositol phosphodiesterase [EC:4.6.1.13]
+            K05857  phosphatidylinositol phospholipase C, delta [EC:3.1.4.11]
+            K05858  phosphatidylinositol phospholipase C, beta [EC:3.1.4.11]
+            K05859  phosphatidylinositol phospholipase C, gamma-2 [EC:3.1.4.11]
+            K05860  phosphatidylinositol phospholipase C, epsilon [EC:3.1.4.11]
+            K05861  phosphatidylinositol phospholipase C, zeta [EC:3.1.4.11]
+            K16619  phospholipase C / alpha-toxin [EC:3.1.4.3]
+            K19006  phosphatidylinositol phospholipase C, eta [EC:3.1.4.11]
+///
+
+ENTRY       R03344                      Reaction
+NAME        N,N-dimethylaniline,NADPH:oxygen oxidoreductase (N-oxide-forming)
+DEFINITION  N,N-Dimethylaniline + Oxygen + NADPH + H+ <=> N,N-Dimethylaniline N-oxide + NADP+ + H2O
+EQUATION    C02846 + C00007 + C00005 + C00080 <=> C01183 + C00006 + C00001
+RCLASS      RC00001  C00005_C00006
+            RC00907  C01183_C02846
+ENZYME      1.14.13.8
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.13  With NADH or NADPH as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.13.8
+                 R03344  N,N-Dimethylaniline + Oxygen + NADPH + H+ <=> N,N-Dimethylaniline N-oxide + NADP+ + H2O
+DBLINKS     RHEA: 24471
+///
+
+ENTRY       R03346                      Reaction
+NAME        nicotinate D-ribonucleotide phosphohydrolase
+DEFINITION  Nicotinate D-ribonucleotide + H2O <=> Nicotinate D-ribonucleoside + Orthophosphate
+EQUATION    C01185 + C00001 <=> C05841 + C00009
+RCLASS      RC00017  C01185_C05841
+ENZYME      3.1.3.5         3.1.3.-
+PATHWAY     rn00760  Nicotinate and nicotinamide metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.3  Phosphoric-monoester hydrolases
+                3.1.3.5
+                 R03346  Nicotinate D-ribonucleotide + H2O <=> Nicotinate D-ribonucleoside + Orthophosphate
+                3.1.3.-
+                 R03346  Nicotinate D-ribonucleotide + H2O <=> Nicotinate D-ribonucleoside + Orthophosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.1.3.5
+               R07297  5'-Ribonucleotide <=> Ribonucleoside
+                R03346  Nicotinate D-ribonucleotide <=> Nicotinate D-ribonucleoside
+ORTHOLOGY   K01081  5'-nucleotidase [EC:3.1.3.5]
+            K02566  5'-nucleotidase [EC:3.1.3.5]
+            K03787  5'/3'-nucleotidase [EC:3.1.3.5 3.1.3.6]
+            K08693  2',3'-cyclic-nucleotide 2'-phosphodiesterase / 3'-nucleotidase / 5'-nucleotidase [EC:3.1.4.16 3.1.3.6 3.1.3.5]
+            K11751  5'-nucleotidase / UDP-sugar diphosphatase [EC:3.1.3.5 3.6.1.45]
+            K18550  IMP and pyridine-specific 5'-nucleotidase [EC:3.1.3.99 3.1.3.-]
+            K18551  pyrimidine and pyridine-specific 5'-nucleotidase [EC:3.1.3.-]
+            K19970  5'-nucleotidase [EC:3.1.3.5]
+REFERENCE   1  [PMID:19846558]
+  AUTHORS   Bogan KL, Evans C, Belenky P, Song P, Burant CF, Kennedy R, Brenner C
+  TITLE     Identification of Isn1 and Sdt1 as glucose- and vitamin-regulated nicotinamide mononucleotide and nicotinic acid mononucleotide [corrected] 5'-nucleotidases responsible for production of nicotinamide riboside and nicotinic acid riboside.
+  JOURNAL   J Biol Chem 284:34861-9 (2009)
+            DOI:10.1074/jbc.M109.056689
+DBLINKS     RHEA: 30938
+///
+
+ENTRY       R03348                      Reaction
+NAME        nicotinate-nucleotide:pyrophosphate phosphoribosyltransferase (carboxylating)
+DEFINITION  Nicotinate D-ribonucleotide + Diphosphate + CO2 <=> Quinolinate + 5-Phospho-alpha-D-ribose 1-diphosphate
+EQUATION    C01185 + C00013 + C00011 <=> C03722 + C00119
+RCLASS      RC02877  C01185_C03722
+ENZYME      2.4.2.19
+PATHWAY     rn00760  Nicotinate and nicotinamide metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00115  NAD biosynthesis, aspartate => quinolinate => NAD
+            M00912  NAD biosynthesis, tryptophan => quinolinate => NAD
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.2  Pentosyltransferases
+                2.4.2.19
+                 R03348  Nicotinate D-ribonucleotide + Diphosphate + CO2 <=> Quinolinate + 5-Phospho-alpha-D-ribose 1-diphosphate
+ORTHOLOGY   K00767  nicotinate-nucleotide pyrophosphorylase (carboxylating) [EC:2.4.2.19]
+DBLINKS     RHEA: 12736
+///
+
+ENTRY       R03350                      Reaction
+NAME        3-deoxy-D-manno-octulosonate-8-phosphate 8-phosphohydrolase
+DEFINITION  3-Deoxy-D-manno-octulosonate 8-phosphate + H2O <=> 3-Deoxy-D-manno-octulosonate + Orthophosphate
+EQUATION    C04478 + C00001 <=> C01187 + C00009
+RCLASS      RC00017  C01187_C04478
+ENZYME      3.1.3.45
+PATHWAY     rn00541  Biosynthesis of various nucleotide sugars
+            rn01100  Metabolic pathways
+            rn01250  Biosynthesis of nucleotide sugars
+MODULE      M00063  CMP-KDO biosynthesis, ribulose-5P => CMP-KDO
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.3  Phosphoric-monoester hydrolases
+                3.1.3.45
+                 R03350  3-Deoxy-D-manno-octulosonate 8-phosphate + H2O <=> 3-Deoxy-D-manno-octulosonate + Orthophosphate
+ORTHOLOGY   K03270  3-deoxy-D-manno-octulosonate 8-phosphate phosphatase (KDO 8-P phosphatase) [EC:3.1.3.45]
+DBLINKS     RHEA: 11503
+///

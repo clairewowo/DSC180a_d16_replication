@@ -1,0 +1,184 @@
+ENTRY       R11170                      Reaction
+NAME        protein-Npi-phospho-L-histidine:N,N'-diacetylchitobiose 6'-O-phosphotransferase
+DEFINITION  Protein N(pi)-phospho-L-histidine + Chitobiose <=> Protein histidine + N,N'-Diacetylchitobiose 6'-phosphate
+EQUATION    C04261 + C01674 <=> C00615 + C21152
+RCLASS      RC00017  C01674_C21152
+            RC03206  C00615_C04261
+ENZYME      2.7.1.196
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.196
+                 R11170  Protein N(pi)-phospho-L-histidine + Chitobiose <=> Protein histidine + N,N'-Diacetylchitobiose 6'-phosphate
+ORTHOLOGY   K02759  cellobiose PTS system EIIA component [EC:2.7.1.196 2.7.1.205]
+            K02760  cellobiose PTS system EIIB component [EC:2.7.1.196 2.7.1.205]
+            K02761  cellobiose PTS system EIIC component
+DBLINKS     RHEA: 33426
+///
+
+ENTRY       R11171                      Reaction
+NAME        protein-Npi-phospho-L-histidine:D-galactose 6-O-phosphotransferase
+DEFINITION  Protein N(pi)-phospho-L-histidine + D-Galactose <=> Protein histidine + D-Galactose 6-phosphate
+EQUATION    C04261 + C00124 <=> C00615 + C01113
+RCLASS      RC00017  C00124_C01113
+            RC03206  C00615_C04261
+ENZYME      2.7.1.204
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.204
+                 R11171  Protein N(pi)-phospho-L-histidine + D-Galactose <=> Protein histidine + D-Galactose 6-phosphate
+ORTHOLOGY   K20112  galactose PTS system EIIA component [EC:2.7.1.204]
+            K20113  galactose PTS system EIIB component [EC:2.7.1.204]
+            K20114  galactose PTS system EIIC component
+///
+
+ENTRY       R11172                      Reaction
+NAME        protein-Npi-phospho-L-histidine:cellobiose 6'-O-phosphotransferase
+DEFINITION  Protein N(pi)-phospho-L-histidine + Cellobiose <=> Protein histidine + 6-Phospho-beta-D-glucosyl-(1,4)-D-glucose
+EQUATION    C04261 + C00185 <=> C00615 + C04534
+RCLASS      RC00017  C00185_C04534
+            RC03206  C00615_C04261
+ENZYME      2.7.1.205
+PATHWAY     rn00500  Starch and sucrose metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.205
+                 R11172  Protein N(pi)-phospho-L-histidine + Cellobiose <=> Protein histidine + 6-Phospho-beta-D-glucosyl-(1,4)-D-glucose
+ORTHOLOGY   K02759  cellobiose PTS system EIIA component [EC:2.7.1.196 2.7.1.205]
+            K02760  cellobiose PTS system EIIB component [EC:2.7.1.196 2.7.1.205]
+            K02761  cellobiose PTS system EIIC component
+DBLINKS     RHEA: 49295
+///
+
+ENTRY       R11173                      Reaction
+NAME        adenosylcobalamin-5'-phosphate phosphohydrolase
+DEFINITION  Adenosylcobalamin 5'-phosphate + H2O <=> Cobamide coenzyme + Orthophosphate
+EQUATION    C21153 + C00001 <=> C00194 + C00009
+RCLASS      RC00017  C00194_C21153
+ENZYME      3.1.3.73
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.3  Phosphoric-monoester hydrolases
+                3.1.3.73
+                 R11173  Adenosylcobalamin 5'-phosphate + H2O <=> Cobamide coenzyme + Orthophosphate
+ORTHOLOGY   K02226  alpha-ribazole phosphatase [EC:3.1.3.73]
+///
+
+ENTRY       R11174                      Reaction
+NAME        adenosylcobinamide-GDP:alpha-ribazole adenosylcobinamide-phosphotransferase
+DEFINITION  Adenosine-GDP-cobinamide + N1-(5-Phospho-alpha-D-ribosyl)-5,6-dimethylbenzimidazole <=> GMP + Adenosylcobalamin 5'-phosphate
+EQUATION    C06510 + C04778 <=> C00144 + C21153
+RCLASS      RC00002  C00144_C06510
+            RC00078  C04778_C21153
+ENZYME      2.7.8.26
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.8  Transferases for other substituted phosphate groups
+                2.7.8.26
+                 R11174  Adenosine-GDP-cobinamide + N1-(5-Phospho-alpha-D-ribosyl)-5,6-dimethylbenzimidazole <=> GMP + Adenosylcobalamin 5'-phosphate
+ORTHOLOGY   K02233  adenosylcobinamide-GDP ribazoletransferase [EC:2.7.8.26]
+///
+
+ENTRY       R11194                      Reaction
+NAME        2,4-dimethylphenol:oxidized azurin oxidoreductase (methyl-hydroxylating)
+DEFINITION  2,4-Dimethylphenol + 4 Oxidized azurin + H2O <=> 4-Hydroxy-3-methylbenzaldehyde + 4 Reduced azurin + 4 H+
+EQUATION    C14582 + 4 C05357 + C00001 <=> C21166 + 4 C05358 + 4 C00080
+RCLASS      RC00769  C14582_C21166
+ENZYME      1.17.9.1
+PATHWAY     rn00623  Toluene degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.17  Acting on CH or CH2 groups
+               1.17.9  With a copper protein as acceptor
+                1.17.9.1
+                 R11194  2,4-Dimethylphenol + 4 Oxidized azurin + H2O <=> 4-Hydroxy-3-methylbenzaldehyde + 4 Reduced azurin + 4 H+
+ORTHOLOGY   K05797  4-cresol dehydrogenase (hydroxylating) flavoprotein subunit [EC:1.17.9.1]
+            K20200  4-cresol dehydrogenase (hydroxylating) cytochrome subunit
+///
+
+ENTRY       R11256                      Reaction
+NAME        4-alpha-D-[(1->4)-alpha-D-glucano]trehalose glucanohydrolase (trehalose-producing)
+DEFINITION  1-alpha-D-[(1->4)-alpha-D-Glucosyl](n-1)-alpha-D-glucopyranoside + H2O <=> alpha,alpha-Trehalose + Maltodextrin
+EQUATION    C06400 + C00001 <=> C01083 + C01935
+RCLASS      RC00049  C01083_C06400
+ENZYME      3.2.1.141
+PATHWAY     rn00500  Starch and sucrose metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00565  Trehalose biosynthesis, D-glucose-1P => trehalose
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.141
+                 R11256  1-alpha-D-[(1->4)-alpha-D-Glucosyl](n-1)-alpha-D-glucopyranoside + H2O <=> alpha,alpha-Trehalose + Maltodextrin
+ORTHOLOGY   K01236  maltooligosyltrehalose trehalohydrolase [EC:3.2.1.141]
+///
+
+ENTRY       R11260                      Reaction
+DEFINITION  Starch <=> Cyclomaltodextrin
+EQUATION    C00369 <=> C00973
+ENZYME      2.4.1.19
+PATHWAY     rn00500  Starch and sucrose metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.19
+                 R11260  Starch <=> Cyclomaltodextrin
+ORTHOLOGY   K00701  cyclomaltodextrin glucanotransferase [EC:2.4.1.19]
+///
+
+ENTRY       R11261                      Reaction
+DEFINITION  Starch + n H2O <=> (n+1) Maltodextrin
+EQUATION    C00369 + n C00001 <=> (n+1) C01935
+ENZYME      3.2.1.68
+PATHWAY     rn00500  Starch and sucrose metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00565  Trehalose biosynthesis, D-glucose-1P => trehalose
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.68
+                 R11261  Starch + n H2O <=> (n+1) Maltodextrin
+ORTHOLOGY   K01214  isoamylase [EC:3.2.1.68]
+///
+
+ENTRY       R11262                      Reaction
+NAME        maltodextrin maltohydrolase
+DEFINITION  Maltodextrin + H2O <=> Maltose
+EQUATION    C01935 + C00001 <=> C00208
+COMMENT     ec 3.2.1.1 and 3.2.1.133 form alpha-maltose [CPD:C00897]
+            ec 3.2.1.2 forms beta-maltose [CPD:C01971]
+ENZYME      3.2.1.1         3.2.1.2         3.2.1.133
+PATHWAY     rn00500  Starch and sucrose metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.1
+                 R11262  Maltodextrin + H2O <=> Maltose
+                3.2.1.2
+                 R11262  Maltodextrin + H2O <=> Maltose
+                3.2.1.133
+                 R11262  Maltodextrin + H2O <=> Maltose
+ORTHOLOGY   K01176  alpha-amylase [EC:3.2.1.1]
+            K01177  beta-amylase [EC:3.2.1.2]
+            K01208  cyclomaltodextrinase / maltogenic alpha-amylase / neopullulanase [EC:3.2.1.54 3.2.1.133 3.2.1.135]
+            K05343  maltose alpha-D-glucosyltransferase / alpha-amylase [EC:5.4.99.16 3.2.1.1]
+            K05992  maltogenic alpha-amylase [EC:3.2.1.133]
+            K07405  alpha-amylase [EC:3.2.1.1]
+///

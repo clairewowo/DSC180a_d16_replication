@@ -1,0 +1,220 @@
+ENTRY       R01821                      Reaction
+NAME        1,4-alpha-D-glucan:orthophosphate alpha-D-glucosyltransferase
+DEFINITION  Amylose + Orthophosphate <=> Amylose + D-Glucose 1-phosphate
+EQUATION    C00718 + C00009 <=> C00718 + C00103
+REMARK      Same as: R06050
+ENZYME      2.4.1.1
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.1
+                 R01821  Amylose + Orthophosphate <=> Amylose + D-Glucose 1-phosphate
+DBLINKS     RHEA: 41735
+///
+
+ENTRY       R01823                      Reaction
+NAME        sucrose:1,4-alpha-D-glucan 4-alpha-D-glucosyltransferase
+DEFINITION  Sucrose + Amylose <=> D-Fructose + Amylose
+EQUATION    C00089 + C00718 <=> C00095 + C00718
+REMARK      Same as: R06052
+RCLASS      RC00028  C00089_C00095
+ENZYME      2.4.1.4
+PATHWAY     rn00500  Starch and sucrose metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.4
+                 R01823  Sucrose + Amylose <=> D-Fructose + Amylose
+ORTHOLOGY   K05341  amylosucrase [EC:2.4.1.4]
+DBLINKS     RHEA: 24575
+///
+
+ENTRY       R01824                      Reaction
+NAME        maltodextrin 1-alpha-D-glucosylmutase
+DEFINITION  Maltodextrin <=> 1-alpha-D-[(1->4)-alpha-D-Glucosyl](n-1)-alpha-D-glucopyranoside
+EQUATION    C01935 <=> C06400
+REMARK      Same as: R06243
+ENZYME      5.4.99.15
+PATHWAY     rn00500  Starch and sucrose metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00565  Trehalose biosynthesis, D-glucose-1P => trehalose
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.4  Intramolecular transferases
+               5.4.99  Transferring other groups
+                5.4.99.15
+                 R01824  Maltodextrin <=> 1-alpha-D-[(1->4)-alpha-D-Glucosyl](n-1)-alpha-D-glucopyranoside
+ORTHOLOGY   K06044  (1->4)-alpha-D-glucan 1-alpha-D-glucosylmutase [EC:5.4.99.15]
+DBLINKS     RHEA: 13624
+///
+
+ENTRY       R01825                      Reaction
+NAME        D-erythrose 4-phosphate:NAD+ oxidoreductase
+DEFINITION  D-Erythrose 4-phosphate + NAD+ + H2O <=> 4-Phospho-D-erythronate + NADH + H+
+EQUATION    C00279 + C00003 + C00001 <=> C03393 + C00004 + C00080
+COMMENT     epd
+RCLASS      RC00001  C00003_C00004
+            RC00242  C00279_C03393
+ENZYME      1.2.1.72
+PATHWAY     rn00750  Vitamin B6 metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00124  Pyridoxal phosphate biosynthesis, erythrose-4P => pyridoxal-P
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.72
+                 R01825  D-Erythrose 4-phosphate + NAD+ + H2O <=> 4-Phospho-D-erythronate + NADH + H+
+ORTHOLOGY   K03472  D-erythrose 4-phosphate dehydrogenase [EC:1.2.1.72]
+DBLINKS     RHEA: 12059
+///
+
+ENTRY       R01826                      Reaction
+NAME        phosphoenolpyruvate:D-erythrose-4-phosphate C-(1-carboxyvinyl)transferase (phosphate hydrolysing, 2-carboxy-2-oxoethyl-forming)
+DEFINITION  Phosphoenolpyruvate + D-Erythrose 4-phosphate + H2O <=> 2-Dehydro-3-deoxy-D-arabino-heptonate 7-phosphate + Orthophosphate
+EQUATION    C00074 + C00279 + C00001 <=> C04691 + C00009
+COMMENT     multi-step reaction
+RCLASS      RC00435  C00279_C04691
+ENZYME      2.5.1.54
+PATHWAY     rn00400  Phenylalanine, tyrosine and tryptophan biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01230  Biosynthesis of amino acids
+MODULE      M00022  Shikimate pathway, phosphoenolpyruvate + erythrose-4P => chorismate
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.54
+                 R01826  Phosphoenolpyruvate + D-Erythrose 4-phosphate + H2O <=> 2-Dehydro-3-deoxy-D-arabino-heptonate 7-phosphate + Orthophosphate
+ORTHOLOGY   K01626  3-deoxy-7-phosphoheptulonate synthase [EC:2.5.1.54]
+            K03856  3-deoxy-7-phosphoheptulonate synthase [EC:2.5.1.54]
+            K13853  3-deoxy-7-phosphoheptulonate synthase / chorismate mutase [EC:2.5.1.54 5.4.99.5]
+DBLINKS     RHEA: 14720
+///
+
+ENTRY       R01827                      Reaction
+NAME        sedoheptulose-7-phosphate:D-glyceraldehyde-3-phosphate glyceronetransferase
+DEFINITION  Sedoheptulose 7-phosphate + D-Glyceraldehyde 3-phosphate <=> D-Erythrose 4-phosphate + beta-D-Fructose 6-phosphate
+EQUATION    C05382 + C00118 <=> C00279 + C05345
+RCLASS      RC00439  C00118_C05345
+            RC00604  C00279_C05382
+ENZYME      2.2.1.2
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.2  Transferring aldehyde or ketonic groups
+               2.2.1  Transketolases and transaldolases
+                2.2.1.2
+                 R01827  Sedoheptulose 7-phosphate + D-Glyceraldehyde 3-phosphate <=> D-Erythrose 4-phosphate + beta-D-Fructose 6-phosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.2.1.2
+               R08575  Sedoheptulose 7-phosphate <=> D-Erythrose 4-phosphate
+                R01827  Sedoheptulose 7-phosphate <=> D-Erythrose 4-phosphate
+ORTHOLOGY   K00616  transaldolase [EC:2.2.1.2]
+            K13810  transaldolase / glucose-6-phosphate isomerase [EC:2.2.1.2 5.3.1.9]
+DBLINKS     RHEA: 17056
+///
+
+ENTRY       R01829                      Reaction
+NAME        sedoheptulose 1,7-bisphosphate D-glyceraldehyde-3-phosphate-lyase
+DEFINITION  Sedoheptulose 1,7-bisphosphate <=> Glycerone phosphate + D-Erythrose 4-phosphate
+EQUATION    C00447 <=> C00111 + C00279
+RCLASS      RC00603  C00111_C00447
+            RC00604  C00279_C00447
+ENZYME      4.1.2.13
+PATHWAY     rn00710  Carbon fixation by Calvin cycle
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+MODULE      M00165  Reductive pentose phosphate cycle (Calvin cycle)
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.2  Aldehyde-lyases
+                4.1.2.13
+                 R01829  Sedoheptulose 1,7-bisphosphate <=> Glycerone phosphate + D-Erythrose 4-phosphate
+            Overall reaction [br08210.html]
+             Oxygenic photosynthesis
+              R01829
+             Carbon fixation
+              R01829
+ORTHOLOGY   K01623  fructose-bisphosphate aldolase, class I [EC:4.1.2.13]
+            K01624  fructose-bisphosphate aldolase, class II [EC:4.1.2.13]
+            K11645  fructose-bisphosphate aldolase, class I [EC:4.1.2.13]
+DBLINKS     RHEA: 30170
+///
+
+ENTRY       R01830                      Reaction
+NAME        beta-D-fructose 6-phosphate:D-glyceraldehyde-3-phosphate glycolaldehyde transferase
+DEFINITION  beta-D-Fructose 6-phosphate + D-Glyceraldehyde 3-phosphate <=> D-Erythrose 4-phosphate + D-Xylulose 5-phosphate
+EQUATION    C05345 + C00118 <=> C00279 + C00231
+RCLASS      RC00032  C00118_C00231
+            RC00226  C00279_C05345
+ENZYME      2.2.1.1
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.2  Transferring aldehyde or ketonic groups
+               2.2.1  Transketolases and transaldolases
+                2.2.1.1
+                 R01830  beta-D-Fructose 6-phosphate + D-Glyceraldehyde 3-phosphate <=> D-Erythrose 4-phosphate + D-Xylulose 5-phosphate
+ORTHOLOGY   K00615  transketolase [EC:2.2.1.1]
+DBLINKS     RHEA: 27629
+///
+
+ENTRY       R01834                      Reaction
+NAME        3-oxo-5alpha-steroid:(acceptor) delta4-oxidoreductase
+DEFINITION  5alpha-Androstane-3,17-dione + Acceptor <=> Androstenedione + Reduced acceptor
+EQUATION    C00674 + C00028 <=> C00280 + C00030
+RCLASS      RC00145  C00280_C00674
+ENZYME      1.3.99.5
+PATHWAY     rn00984  Steroid degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.99  With unknown physiological acceptors
+                1.3.99.5
+                 R01834  5alpha-Androstane-3,17-dione + Acceptor <=> Androstenedione + Reduced acceptor
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.3.99.5
+               R02643  3-Oxo-5alpha-steroid <=> 3-Oxo-Delta4-steroid
+                R01834  5alpha-Androstane-3,17-dione <=> Androstenedione
+ORTHOLOGY   K16051  3-oxo-5alpha-steroid 4-dehydrogenase [EC:1.3.99.5]
+DBLINKS     RHEA: 51051
+///
+
+ENTRY       R01836                      Reaction
+NAME        testosterone:NAD+ 17-oxidoreductase
+DEFINITION  Testosterone + NAD+ <=> Androstenedione + NADH + H+
+EQUATION    C00535 + C00003 <=> C00280 + C00004 + C00080
+COMMENT     NADP+ (see R01838)
+RCLASS      RC00001  C00003_C00004
+            RC00127  C00280_C00535
+ENZYME      1.1.1.51        1.1.1.239
+PATHWAY     rn00140  Steroid hormone biosynthesis
+            rn00984  Steroid degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+MODULE      M00976  C19-Steroid hormone biosynthesis, pregnenolone => testosterone => dihydrotestosterone
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.51
+                 R01836  Testosterone + NAD+ <=> Androstenedione + NADH + H+
+                1.1.1.239
+                 R01836  Testosterone + NAD+ <=> Androstenedione + NADH + H+
+ORTHOLOGY   K04119  aldo-keto reductase family 1 member C3 [EC:1.1.1.51 1.1.1.188 1.1.1.213 1.1.1.357]
+            K05296  3(or 17)beta-hydroxysteroid dehydrogenase [EC:1.1.1.51]
+            K13368  17beta-estradiol 17-dehydrogenase / 3alpha(17beta)-hydroxysteroid dehydrogenase (NAD+) [EC:1.1.1.62 1.1.1.239]
+            K13369  17beta-estradiol 17-dehydrogenase / all-trans-retinol dehydrogenase (NAD+) / 3alpha(17beta)-hydroxysteroid dehydrogenase (NAD+) [EC:1.1.1.62 1.1.1.105 1.1.1.239]
+            K13370  17beta-estradiol 17-dehydrogenase / 3alpha(17beta)-hydroxysteroid dehydrogenase (NAD+) / 3-oxoacyl-[acyl-carrier protein] reductase alpha subunit [EC:1.1.1.62 1.1.1.239]
+DBLINKS     RHEA: 14932
+///

@@ -1,0 +1,157 @@
+ENTRY       R05996                      Reaction
+DEFINITION  GT1b + N-Acetylneuraminate <=> GQ1b + H2O
+EQUATION    G00116 + C00270 <=> G00117 + C00001
+REMARK      Same as: R05115
+ENZYME      3.2.1.18
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.18
+                 R05996  GT1b + N-Acetylneuraminate <=> GQ1b + H2O
+            Glycosyltransferase reactions [br08203.html]
+             Sialyltransferase reactions
+              R05996
+///
+
+ENTRY       R05998                      Reaction
+DEFINITION  GT1b + H2O <=> GD1b + N-Acetylneuraminate
+EQUATION    G00116 + C00001 <=> G00115 + C00270
+REMARK      Same as: R05117
+ENZYME      3.2.1.18
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.18
+                 R05998  GT1b + H2O <=> GD1b + N-Acetylneuraminate
+///
+
+ENTRY       R05999                      Reaction
+DEFINITION  Lactosylceramide + N-Acetylneuraminate <=> GM3 + H2O
+EQUATION    G00092 + C00270 <=> G00108 + C00001
+REMARK      Same as: R03491
+ENZYME      3.2.1.18
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.18
+                 R05999  Lactosylceramide + N-Acetylneuraminate <=> GM3 + H2O
+ORTHOLOGY   K01186  sialidase-1 [EC:3.2.1.18]
+            K12357  sialidase-2/3/4 [EC:3.2.1.18]
+///
+
+ENTRY       R06001                      Reaction
+DEFINITION  GA2 + H2O <=> Lactosylceramide + N-Acetyl-D-galactosamine
+EQUATION    G00123 + C00001 <=> G00092 + C01132
+REMARK      Same as: R03492
+ENZYME      3.2.1.52
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.52
+                 R06001  GA2 + H2O <=> Lactosylceramide + N-Acetyl-D-galactosamine
+ORTHOLOGY   K12373  hexosaminidase [EC:3.2.1.52]
+///
+
+ENTRY       R06004                      Reaction
+DEFINITION  GM2 + H2O <=> GM3 + N-Acetyl-D-galactosamine
+EQUATION    G00109 + C00001 <=> G00108 + C01132
+REMARK      Same as: R04586
+ENZYME      3.2.1.52
+PATHWAY     rn00604  Glycosphingolipid biosynthesis - ganglio series
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.52
+                 R06004  GM2 + H2O <=> GM3 + N-Acetyl-D-galactosamine
+ORTHOLOGY   K12373  hexosaminidase [EC:3.2.1.52]
+DBLINKS     RHEA: 47943
+///
+
+ENTRY       R06010                      Reaction
+DEFINITION  GM1 + H2O <=> GM2 + D-Galactose
+EQUATION    G00110 + C00001 <=> G00109 + C00124
+REMARK      Same as: R04633
+ENZYME      3.2.1.23
+PATHWAY     rn00604  Glycosphingolipid biosynthesis - ganglio series
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.23
+                 R06010  GM1 + H2O <=> GM2 + D-Galactose
+ORTHOLOGY   K12309  beta-galactosidase [EC:3.2.1.23]
+DBLINKS     RHEA: 48051
+///
+
+ENTRY       R06012                      Reaction
+DEFINITION  GM2 + H2O <=> GA2 + N-Acetylneuraminate
+EQUATION    G00109 + C00001 <=> G00123 + C00270
+REMARK      Same as: R04634
+ENZYME      3.2.1.18
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.18
+                 R06012  GM2 + H2O <=> GA2 + N-Acetylneuraminate
+///
+
+ENTRY       R06023                      Reaction
+NAME        UDP-glucose:1,4-beta-D-glucan 4-beta-D-glucosyltransferase
+DEFINITION  1,4-beta-D-Glucan(n) + UDP-D-glucose <=> 1,4-beta-D-Glucan(n+1) + UDP
+EQUATION    G10481(n) + G10608 <=> G10481(n+1) + G10619
+REMARK      Same as: R02889
+ENZYME      2.4.1.12
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.12
+                 R06023  1,4-beta-D-Glucan(n) + UDP-D-glucose <=> 1,4-beta-D-Glucan(n+1) + UDP
+            Glycosyltransferase reactions [br08203.html]
+             Glucosyltransferase reactions
+              R06023
+///
+
+ENTRY       R06034                      Reaction
+NAME        sucrose:phosphate alpha-D-glucosyltransferase
+DEFINITION  Sucrose + Orthophosphate <=> D-Fructose + D-Glucose 1-phosphate
+EQUATION    G00370 + C00009 <=> C00095 + C00103
+REMARK      Same as: R00803
+ENZYME      2.4.1.7
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.7
+                 R06034  Sucrose + Orthophosphate <=> D-Fructose + D-Glucose 1-phosphate
+///
+
+ENTRY       R06036                      Reaction
+NAME        UDP-glucose:D-fructose 2-alpha-D-glucosyltransferase
+DEFINITION  UDP-D-glucose + D-Fructose <=> Sucrose + UDP
+EQUATION    G10608 + C00095 <=> G00370 + G10619
+REMARK      Same as: R00806
+ENZYME      2.4.1.13
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.13
+                 R06036  UDP-D-glucose + D-Fructose <=> Sucrose + UDP
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.4.1.13
+               R07256  NDP-glucose <=> NDP
+                R06036  UDP-D-glucose <=> UDP
+            Glycosyltransferase reactions [br08203.html]
+             Glucosyltransferase reactions
+              R06036
+///

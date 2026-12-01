@@ -1,0 +1,212 @@
+ENTRY       R00856                      Reaction
+NAME        CTP:sn-glycerol-3-phosphate cytidylyltransferase
+DEFINITION  CTP + sn-Glycerol 3-phosphate <=> Diphosphate + CDP-glycerol
+EQUATION    C00063 + C00093 <=> C00013 + C00513
+RCLASS      RC00002  C00093_C00513
+ENZYME      2.7.7.39
+PATHWAY     rn00564  Glycerophospholipid metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.7  Nucleotidyltransferases
+                2.7.7.39
+                 R00856  CTP + sn-Glycerol 3-phosphate <=> Diphosphate + CDP-glycerol
+ORTHOLOGY   K00980  glycerol-3-phosphate cytidylyltransferase [EC:2.7.7.39]
+DBLINKS     RHEA: 13364
+///
+
+ENTRY       R00857                      Reaction
+NAME        glycerophosphodiester glycerophosphohydrolase
+DEFINITION  Glycerophosphodiester + H2O <=> Alcohol + sn-Glycerol 3-phosphate
+EQUATION    C03120 + C00001 <=> C00069 + C00093
+RCLASS      RC00338  C00069_C03120
+            RC00398  C00093_C03120
+ENZYME      3.1.4.46
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.4  Phosphoric-diester hydrolases
+                3.1.4.46
+                 R00857  Glycerophosphodiester + H2O <=> Alcohol + sn-Glycerol 3-phosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.1.4.46
+               R00857  Glycerophosphodiester <=> Alcohol
+DBLINKS     RHEA: 12972
+///
+
+ENTRY       R00858                      Reaction
+NAME        hydrogen-sulfide:NADP+ oxidoreductase
+DEFINITION  Hydrogen sulfide + 3 NADP+ + 3 H2O <=> Sulfite + 3 NADPH + 3 H+
+EQUATION    C00283 + 3 C00006 + 3 C00001 <=> C00094 + 3 C00005 + 3 C00080
+RCLASS      RC00001  C00005_C00006
+            RC00065  C00094_C00283
+ENZYME      1.8.1.2
+PATHWAY     rn00920  Sulfur metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01320  Sulfur cycle
+MODULE      M00176  Assimilatory sulfate reduction, sulfate => H2S
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.8  Acting on a sulfur group of donors
+               1.8.1  With NAD+ or NADP+ as acceptor
+                1.8.1.2
+                 R00858  Hydrogen sulfide + 3 NADP+ + 3 H2O <=> Sulfite + 3 NADPH + 3 H+
+ORTHOLOGY   K00380  sulfite reductase (NADPH) flavoprotein alpha-component [EC:1.8.1.2]
+            K00381  sulfite reductase (NADPH) hemoprotein beta-component [EC:1.8.1.2]
+            K00385  anaerobic sulfite reductase subunit C
+            K16950  anaerobic sulfite reductase subunit A
+            K16951  anaerobic sulfite reductase subunit B
+DBLINKS     RHEA: 13804
+///
+
+ENTRY       R00859                      Reaction
+NAME        hydrogen-sulfide:ferredoxin oxidoreductase
+DEFINITION  Hydrogen sulfide + 6 Oxidized ferredoxin + 3 H2O <=> Sulfite + 6 Reduced ferredoxin + 6 H+
+EQUATION    C00283 + 6 C00139 + 3 C00001 <=> C00094 + 6 C00138 + 6 C00080
+RCLASS      RC00065  C00094_C00283
+ENZYME      1.8.7.1
+PATHWAY     rn00920  Sulfur metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01320  Sulfur cycle
+MODULE      M00176  Assimilatory sulfate reduction, sulfate => H2S
+            M00987  Assimilatory sulfate reduction, plants, sulfate => H2S
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.8  Acting on a sulfur group of donors
+               1.8.7  With an iron-sulfur protein as acceptor
+                1.8.7.1
+                 R00859  Hydrogen sulfide + 6 Oxidized ferredoxin + 3 H2O <=> Sulfite + 6 Reduced ferredoxin + 6 H+
+ORTHOLOGY   K00392  sulfite reductase (ferredoxin) [EC:1.8.7.1]
+DBLINKS     RHEA: 23135
+///
+
+ENTRY       R00860                      Reaction
+NAME        AMP,sulfite:acceptor oxidoreductase (adenosine-5'-phosphosulfate-forming)
+DEFINITION  Sulfite + Acceptor + AMP <=> Adenylyl sulfate + Reduced acceptor
+EQUATION    C00094 + C00028 + C00020 <=> C00224 + C00030
+RCLASS      RC00007  C00020_C00224
+            RC02862  C00094_C00224
+ENZYME      1.8.99.2
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.8  Acting on a sulfur group of donors
+               1.8.99  With unknown physiological acceptors
+                1.8.99.2
+                 R00860  Sulfite + Acceptor + AMP <=> Adenylyl sulfate + Reduced acceptor
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.8.99.2
+               R00860  Acceptor <=> Reduced acceptor
+ORTHOLOGY   K00394  adenylylsulfate reductase, subunit A [EC:1.8.99.2]
+            K00395  adenylylsulfate reductase, subunit B [EC:1.8.99.2]
+DBLINKS     RHEA: 24243
+///
+
+ENTRY       R00863                      Reaction
+NAME        3-sulfino-L-alanine 4-carboxy-lyase
+DEFINITION  3-Sulfino-L-alanine <=> L-Alanine + Sulfur dioxide
+EQUATION    C00606 <=> C00041 + C09306
+RCLASS      RC00399  C00041_C00606
+            RC00400  C00606_C09306
+ENZYME      4.1.1.12
+PATHWAY     rn00270  Cysteine and methionine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.1  Carboxy-lyases
+                4.1.1.12
+                 R00863  3-Sulfino-L-alanine <=> L-Alanine + Sulfur dioxide
+ORTHOLOGY   K09758  aspartate 4-decarboxylase [EC:4.1.1.12]
+DBLINKS     RHEA: 28281
+///
+
+ENTRY       R00866                      Reaction
+NAME        ATP:D-fructose 1-phosphotransferase
+DEFINITION  ATP + D-Fructose <=> ADP + D-Fructose 1-phosphate
+EQUATION    C00002 + C00095 <=> C00008 + C01094
+RCLASS      RC00002  C00002_C00008
+            RC00017  C00095_C01094
+ENZYME      2.7.1.3
+PATHWAY     rn00051  Fructose and mannose metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.3
+                 R00866  ATP + D-Fructose <=> ADP + D-Fructose 1-phosphate
+ORTHOLOGY   K00846  ketohexokinase [EC:2.7.1.3]
+            K27475  ketohexokinase [EC:2.7.1.3]
+DBLINKS     RHEA: 18148
+///
+
+ENTRY       R00867                      Reaction
+NAME        ATP:D-fructose 6-phosphotransferase
+DEFINITION  ATP + D-Fructose <=> ADP + beta-D-Fructose 6-phosphate
+EQUATION    C00002 + C00095 <=> C00008 + C05345
+RCLASS      RC00002  C00002_C00008
+            RC00017  C00095_C05345
+ENZYME      2.7.1.1         2.7.1.4
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.1
+                 R00867  ATP + D-Fructose <=> ADP + beta-D-Fructose 6-phosphate
+                2.7.1.4
+                 R00867  ATP + D-Fructose <=> ADP + beta-D-Fructose 6-phosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.7.1.1
+               R02848  D-Hexose <=> D-Hexose 6-phosphate
+                R00867  D-Fructose <=> beta-D-Fructose 6-phosphate
+              2.7.1.4
+               R00760  D-Fructose <=> D-Fructose 6-phosphate
+                R00867  beta-D-Fructose 6-phosphate
+ORTHOLOGY   K00844  hexokinase [EC:2.7.1.1]
+            K00847  fructokinase [EC:2.7.1.4]
+///
+
+ENTRY       R00868                      Reaction
+NAME        D-mannitol:NAD+ 2-oxidoreductase
+DEFINITION  Mannitol + NAD+ <=> D-Fructose + NADH + H+
+EQUATION    C00392 + C00003 <=> C00095 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00085  C00095_C00392
+ENZYME      1.1.1.11        1.1.1.67
+PATHWAY     rn00051  Fructose and mannose metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.11
+                 R00868  Mannitol + NAD+ <=> D-Fructose + NADH + H+
+                1.1.1.67
+                 R00868  Mannitol + NAD+ <=> D-Fructose + NADH + H+
+ORTHOLOGY   K00007  D-arabinitol 4-dehydrogenase [EC:1.1.1.11]
+            K00045  mannitol 2-dehydrogenase [EC:1.1.1.67]
+            K27924  mannitol 2-dehydrogenase [EC:1.1.1.67]
+DBLINKS     RHEA: 12087
+///
+
+ENTRY       R00874                      Reaction
+NAME        D-glucose:D-fructose oxidoreductase
+DEFINITION  D-Fructose + D-Glucose <=> D-Glucono-1,5-lactone + D-Sorbitol
+EQUATION    C00095 + C00031 <=> C00198 + C00794
+RCLASS      RC00066  C00031_C00198
+            RC00085  C00095_C00794
+ENZYME      1.1.99.28
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.99  With unknown physiological acceptors
+                1.1.99.28
+                 R00874  D-Fructose + D-Glucose <=> D-Glucono-1,5-lactone + D-Sorbitol
+DBLINKS     RHEA: 20640
+///

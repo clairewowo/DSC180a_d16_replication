@@ -1,0 +1,197 @@
+ENTRY       R08343                      Reaction
+DEFINITION  Citalopram <=> Demethylcitalopram
+EQUATION    C07572 <=> C16608
+COMMENT     CYP2C19,CYP2D6,CYP3A4: N-demethylation
+            incomplete reaction
+RCLASS      RC00181  C07572_C16608
+ENZYME      1.14.14.1       1.14.14.-
+PATHWAY     rn00982  Drug metabolism - cytochrome P450
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.1
+                 R08343  Citalopram <=> Demethylcitalopram
+                1.14.14.-
+                 R08343  Citalopram <=> Demethylcitalopram
+ORTHOLOGY   K17689  cytochrome P450 family 3 subfamily A4 [EC:1.14.13.32 1.14.14.55 1.14.14.56 1.14.14.57 1.14.14.73 1.14.14.-]
+            K17712  cytochrome P450 family 2 subfamily D6 [EC:1.14.14.1]
+            K17721  cytochrome P450 family 2 subfamily C19 [EC:1.14.14.51 1.14.14.52 1.14.14.53 1.14.14.75 1.14.14.-]
+///
+
+ENTRY       R08344                      Reaction
+DEFINITION  Citalopram <=> Citalopram N-oxide
+EQUATION    C07572 <=> C16607
+COMMENT     CYP2D6: N-oxidation
+            incomplete reaction
+RCLASS      RC02233  C07572_C16607
+ENZYME      1.14.14.1
+PATHWAY     rn00982  Drug metabolism - cytochrome P450
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.1
+                 R08344  Citalopram <=> Citalopram N-oxide
+ORTHOLOGY   K17712  cytochrome P450 family 2 subfamily D6 [EC:1.14.14.1]
+///
+
+ENTRY       R08345                      Reaction
+DEFINITION  Demethylcitalopram <=> Didemethylcitalopram
+EQUATION    C16608 <=> C16609
+COMMENT     CYP2D6: N-demethylation
+            incomplete reaction
+RCLASS      RC00060  C16608_C16609
+ENZYME      1.14.14.1
+PATHWAY     rn00982  Drug metabolism - cytochrome P450
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.1
+                 R08345  Demethylcitalopram <=> Didemethylcitalopram
+ORTHOLOGY   K17712  cytochrome P450 family 2 subfamily D6 [EC:1.14.14.1]
+///
+
+ENTRY       R08346                      Reaction
+NAME        citalopram:oxygen oxidoreductase(deaminating)(flavin-containing)
+DEFINITION  Citalopram + Oxygen + H2O <=> Citalopram aldehyde + Dimethylamine + Hydrogen peroxide
+EQUATION    C07572 + C00007 + C00001 <=> C16612 + C00543 + C00027
+COMMENT     monoamine oxidase
+RCLASS      RC01808  C00543_C07572
+            RC02226  C07572_C16612
+            RC02755  C00007_C00027
+ENZYME      1.4.3.4
+PATHWAY     rn00982  Drug metabolism - cytochrome P450
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.3  With oxygen as acceptor
+                1.4.3.4
+                 R08346  Citalopram + Oxygen + H2O <=> Citalopram aldehyde + Dimethylamine + Hydrogen peroxide
+ORTHOLOGY   K00274  monoamine oxidase [EC:1.4.3.4]
+///
+
+ENTRY       R08347                      Reaction
+NAME        demethylcitalopram:oxygen oxidoreductase(deaminating)(flavin-containing)
+DEFINITION  Demethylcitalopram + Oxygen + H2O <=> Citalopram aldehyde + Methylamine + Hydrogen peroxide
+EQUATION    C16608 + C00007 + C00001 <=> C16612 + C00218 + C00027
+COMMENT     monoamine oxidase
+RCLASS      RC00225  C16608_C16612
+            RC00807  C00218_C16608
+            RC02755  C00007_C00027
+ENZYME      1.4.3.4
+PATHWAY     rn00982  Drug metabolism - cytochrome P450
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.3  With oxygen as acceptor
+                1.4.3.4
+                 R08347  Demethylcitalopram + Oxygen + H2O <=> Citalopram aldehyde + Methylamine + Hydrogen peroxide
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.4.3.4
+               R11354  RCH2NHR' <=> Aldehyde
+                R08347  Demethylcitalopram <=> Citalopram aldehyde
+ORTHOLOGY   K00274  monoamine oxidase [EC:1.4.3.4]
+///
+
+ENTRY       R08348                      Reaction
+NAME        didemethylcitalopram:oxygen oxidoreductase(deaminating)(flavin-containing)
+DEFINITION  Didemethylcitalopram + H2O + Oxygen <=> Citalopram aldehyde + Ammonia + Hydrogen peroxide
+EQUATION    C16609 + C00001 + C00007 <=> C16612 + C00014 + C00027
+RCLASS      RC00062  C16609_C16612
+            RC02755  C00007_C00027
+ENZYME      1.4.3.4
+PATHWAY     rn00982  Drug metabolism - cytochrome P450
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.3  With oxygen as acceptor
+                1.4.3.4
+                 R08348  Didemethylcitalopram + H2O + Oxygen <=> Citalopram aldehyde + Ammonia + Hydrogen peroxide
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.4.3.4
+               R11354  RCH2NHR' <=> Aldehyde
+                R08348  Didemethylcitalopram <=> Citalopram aldehyde
+ORTHOLOGY   K00274  monoamine oxidase [EC:1.4.3.4]
+///
+
+ENTRY       R08359                      Reaction
+NAME        S-adenosylmethioninamine:cadaverine 3-aminopropyltransferase
+DEFINITION  S-Adenosylmethioninamine + Cadaverine <=> 5'-Methylthioadenosine + Aminopropylcadaverine
+EQUATION    C01137 + C01672 <=> C00170 + C16565
+RCLASS      RC00021  C00170_C01137
+            RC00053  C01672_C16565
+ENZYME      2.5.1.16
+PATHWAY     rn00480  Glutathione metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.16
+                 R08359  S-Adenosylmethioninamine + Cadaverine <=> 5'-Methylthioadenosine + Aminopropylcadaverine
+ORTHOLOGY   K00797  spermidine synthase [EC:2.5.1.16]
+            K24034  spermidine synthase / saccharopine dehydrogenase (NADP+, L-glutamate-forming) [EC:2.5.1.16 1.5.1.10]
+DBLINKS     RHEA: 33390
+///
+
+ENTRY       R08363                      Reaction
+NAME        2'-deoxyribonucleoside-diphosphate:tryparedoxin-disulfide 2'-oxidoreductase
+DEFINITION  2'-Deoxyribonucleoside diphosphate + Tryparedoxin disulfide + H2O <=> Ribonucleoside diphosphate + Tryparedoxin
+EQUATION    C04232 + C16664 + C00001 <=> C03723 + C16663
+RCLASS      RC00613  C03723_C04232
+ENZYME      1.17.4.1
+PATHWAY     rn00480  Glutathione metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.17  Acting on CH or CH2 groups
+               1.17.4  With a disulfide as acceptor
+                1.17.4.1
+                 R08363  2'-Deoxyribonucleoside diphosphate + Tryparedoxin disulfide + H2O <=> Ribonucleoside diphosphate + Tryparedoxin
+ORTHOLOGY   K10807  ribonucleoside-diphosphate reductase subunit M1 [EC:1.17.4.1]
+            K10808  ribonucleoside-diphosphate reductase subunit M2 [EC:1.17.4.1]
+///
+
+ENTRY       R08364                      Reaction
+NAME        2'-deoxyribonucleoside-diphosphate:trypanothione-disulfide 2'-oxidoreductase
+DEFINITION  2'-Deoxyribonucleoside diphosphate + Trypanothione disulfide + H2O <=> Ribonucleoside diphosphate + Trypanothione
+EQUATION    C04232 + C03170 + C00001 <=> C03723 + C02090
+COMMENT     intermediate (Tryparedoxin [CPD:C16663], see R08361+R08363)
+RCLASS      RC00613  C03723_C04232
+            RC01003  C02090_C03170
+ENZYME      1.17.4.1
+PATHWAY     rn00480  Glutathione metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.17  Acting on CH or CH2 groups
+               1.17.4  With a disulfide as acceptor
+                1.17.4.1
+                 R08364  2'-Deoxyribonucleoside diphosphate + Trypanothione disulfide + H2O <=> Ribonucleoside diphosphate + Trypanothione
+ORTHOLOGY   K10807  ribonucleoside-diphosphate reductase subunit M1 [EC:1.17.4.1]
+            K10808  ribonucleoside-diphosphate reductase subunit M2 [EC:1.17.4.1]
+///
+
+ENTRY       R08368                      Reaction
+NAME        purine-nucleoside:phosphate ribosyltransferase
+DEFINITION  N-D-Ribosylpurine + Orthophosphate <=> Purine + alpha-D-Ribose 1-phosphate
+EQUATION    C15586 + C00009 <=> C15587 + C00620
+COMMENT     general reaction (see R01561, R01863, R02147 and  R02297)
+RCLASS      RC00122  C15586_C15587
+ENZYME      2.4.2.1
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.2  Pentosyltransferases
+                2.4.2.1
+                 R08368  N-D-Ribosylpurine + Orthophosphate <=> Purine + alpha-D-Ribose 1-phosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.4.2.1
+               R08368  N-D-Ribosylpurine <=> Purine
+ORTHOLOGY   K03783  purine-nucleoside phosphorylase [EC:2.4.2.1]
+            K03784  purine-nucleoside phosphorylase [EC:2.4.2.1]
+DBLINKS     RHEA: 19808
+///

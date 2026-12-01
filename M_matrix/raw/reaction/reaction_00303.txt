@@ -1,0 +1,72 @@
+ENTRY       R13714                      Reaction
+NAME        L-glutamate:NAD+ oxidoreductase
+DEFINITION  L-Glutamate + NAD+ <=> 2-Iminoglutarate + NADH + H+
+EQUATION    C00025 + C00003 <=> C23180 + C00004 + C00080
+COMMENT     the first step of two-step reaction (see R00243, R13714+R13715)
+RCLASS      RC02566  C00025_C23180
+ENZYME      1.4.1.2
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.1  With NAD+ or NADP+ as acceptor
+                1.4.1.2
+                 R13714  L-Glutamate + NAD+ <=> 2-Iminoglutarate + NADH + H+
+ORTHOLOGY   K00260  glutamate dehydrogenase [EC:1.4.1.2]
+            K15371  glutamate dehydrogenase [EC:1.4.1.2]
+///
+
+ENTRY       R13715                      Reaction
+DEFINITION  2-Iminoglutarate + H2O <=> 2-Oxoglutarate + Ammonia
+EQUATION    C23180 + C00001 <=> C00026 + C00014
+COMMENT     the second step of two-step reaction (see R00243, R13714+R13715 / R00248, R13716+R13715)
+RCLASS      RC03275  C00026_C23180
+ENZYME      1.4.1.2         1.4.1.4
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.1  With NAD+ or NADP+ as acceptor
+                1.4.1.2
+                 R13715  2-Iminoglutarate + H2O <=> 2-Oxoglutarate + Ammonia
+                1.4.1.4
+                 R13715  2-Iminoglutarate + H2O <=> 2-Oxoglutarate + Ammonia
+ORTHOLOGY   K00260  glutamate dehydrogenase [EC:1.4.1.2]
+            K00262  glutamate dehydrogenase (NADP+) [EC:1.4.1.4]
+            K15371  glutamate dehydrogenase [EC:1.4.1.2]
+///
+
+ENTRY       R13716                      Reaction
+NAME        L-glutamate:NADP+ oxidoreductase
+DEFINITION  L-Glutamate + NADP+ <=> 2-Iminoglutarate + NADPH + H+
+EQUATION    C00025 + C00006 <=> C23180 + C00005 + C00080
+COMMENT     the first step of two-step reaction (see R00248, R13716+R13715)
+RCLASS      RC02566  C00025_C23180
+ENZYME      1.4.1.4
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.1  With NAD+ or NADP+ as acceptor
+                1.4.1.4
+                 R13716  L-Glutamate + NADP+ <=> 2-Iminoglutarate + NADPH + H+
+ORTHOLOGY   K00262  glutamate dehydrogenase (NADP+) [EC:1.4.1.4]
+///
+
+ENTRY       R13792                      Reaction
+DEFINITION  Sinigrin-6-phosphate + H2O <=> Allyl isothiocyanate + Sulfate + D-Glucose 6-phosphate
+EQUATION    C23240 + C00001 <=> C19317 + C00059 + C00092
+COMMENT     6-phospho-beta-glucosidase
+ENZYME      3.2.1.86
+PATHWAY     rn00966  Glucosinolate metabolism
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.86
+                 R13792  Sinigrin-6-phosphate + H2O <=> Allyl isothiocyanate + Sulfate + D-Glucose 6-phosphate
+ORTHOLOGY   K01223  6-phospho-beta-glucosidase [EC:3.2.1.86]
+REFERENCE   1  [PMID:34887468]
+  AUTHORS   Watanabe H, Usami R, Kishino S, Osada K, Aoki Y, Morisaka H, Takahashi M, Izumi Y, Bamba T, Aoki W, Suganuma H, Ogawa J.
+  TITLE     Enzyme systems involved in glucosinolate metabolism in Companilactobacillus  farciminis KB1089.
+  JOURNAL   Sci Rep 11:23715 (2021)
+            DOI:10.1038/s41598-021-03064-7
+///

@@ -1,0 +1,173 @@
+map	category	name	kgml_status
+map00010	Carbohydrate metabolism	Glycolysis / Gluconeogenesis	ok
+map00020	Carbohydrate metabolism	Citrate cycle (TCA cycle)	ok
+map00030	Carbohydrate metabolism	Pentose phosphate pathway	ok
+map00040	Carbohydrate metabolism	Pentose and glucuronate interconversions	ok
+map00051	Carbohydrate metabolism	Fructose and mannose metabolism	ok
+map00052	Carbohydrate metabolism	Galactose metabolism	ok
+map00053	Carbohydrate metabolism	Ascorbate and aldarate metabolism	ok
+map00500	Carbohydrate metabolism	Starch and sucrose metabolism	ok
+map00620	Carbohydrate metabolism	Pyruvate metabolism	ok
+map00630	Carbohydrate metabolism	Glyoxylate and dicarboxylate metabolism	ok
+map00640	Carbohydrate metabolism	Propanoate metabolism	ok
+map00650	Carbohydrate metabolism	Butanoate metabolism	ok
+map00660	Carbohydrate metabolism	C5-Branched dibasic acid metabolism	ok
+map00562	Carbohydrate metabolism	Inositol phosphate metabolism	ok
+map00566	Carbohydrate metabolism	Sulfoquinovose metabolism	ok
+map00190	Energy metabolism	Oxidative phosphorylation	no_kgml
+map00195	Energy metabolism	Photosynthesis	no_kgml
+map00196	Energy metabolism	Photosynthesis - antenna proteins	no_kgml
+map00710	Energy metabolism	Carbon fixation by Calvin cycle	ok
+map00720	Energy metabolism	Other carbon fixation pathways	ok
+map00680	Energy metabolism	Methane metabolism	ok
+map00910	Energy metabolism	Nitrogen metabolism	ok
+map00920	Energy metabolism	Sulfur metabolism	ok
+map00061	Lipid metabolism	Fatty acid biosynthesis	ok
+map00062	Lipid metabolism	Fatty acid elongation	ok
+map00071	Lipid metabolism	Fatty acid degradation	ok
+map00073	Lipid metabolism	Cutin, suberine and wax biosynthesis	ok
+map00074	Lipid metabolism	Mycolic acid biosynthesis	ok
+map00100	Lipid metabolism	Steroid biosynthesis	ok
+map00120	Lipid metabolism	Primary bile acid biosynthesis	ok
+map00121	Lipid metabolism	Secondary bile acid biosynthesis	no_kgml
+map00140	Lipid metabolism	Steroid hormone biosynthesis	ok
+map00561	Lipid metabolism	Glycerolipid metabolism	ok
+map00564	Lipid metabolism	Glycerophospholipid metabolism	ok
+map00565	Lipid metabolism	Ether lipid metabolism	ok
+map00600	Lipid metabolism	Sphingolipid metabolism	ok
+map00590	Lipid metabolism	Arachidonic acid metabolism	ok
+map00591	Lipid metabolism	Linoleic acid metabolism	ok
+map00592	Lipid metabolism	alpha-Linolenic acid metabolism	ok
+map01040	Lipid metabolism	Biosynthesis of unsaturated fatty acids	ok
+map00230	Nucleotide metabolism	Purine metabolism	ok
+map00240	Nucleotide metabolism	Pyrimidine metabolism	ok
+map00250	Amino acid metabolism	Alanine, aspartate and glutamate metabolism	ok
+map00260	Amino acid metabolism	Glycine, serine and threonine metabolism	ok
+map00270	Amino acid metabolism	Cysteine and methionine metabolism	ok
+map00280	Amino acid metabolism	Valine, leucine and isoleucine degradation	ok
+map00290	Amino acid metabolism	Valine, leucine and isoleucine biosynthesis	ok
+map00300	Amino acid metabolism	Lysine biosynthesis	ok
+map00310	Amino acid metabolism	Lysine degradation	ok
+map00220	Amino acid metabolism	Arginine biosynthesis	ok
+map00330	Amino acid metabolism	Arginine and proline metabolism	ok
+map00340	Amino acid metabolism	Histidine metabolism	ok
+map00350	Amino acid metabolism	Tyrosine metabolism	ok
+map00360	Amino acid metabolism	Phenylalanine metabolism	ok
+map00380	Amino acid metabolism	Tryptophan metabolism	ok
+map00400	Amino acid metabolism	Phenylalanine, tyrosine and tryptophan biosynthesis	ok
+map00410	Metabolism of other amino acids	beta-Alanine metabolism	ok
+map00430	Metabolism of other amino acids	Taurine and hypotaurine metabolism	ok
+map00440	Metabolism of other amino acids	Phosphonate and phosphinate metabolism	ok
+map00450	Metabolism of other amino acids	Selenocompound metabolism	ok
+map00460	Metabolism of other amino acids	Cyanoamino acid metabolism	ok
+map00470	Metabolism of other amino acids	D-Amino acid metabolism	ok
+map00480	Metabolism of other amino acids	Glutathione metabolism	ok
+map00520	Glycan biosynthesis and metabolism	Amino sugar and nucleotide sugar metabolism	ok
+map00541	Glycan biosynthesis and metabolism	Biosynthesis of various nucleotide sugars	ok
+map00510	Glycan biosynthesis and metabolism	N-Glycan biosynthesis	ok
+map00513	Glycan biosynthesis and metabolism	Various types of N-glycan biosynthesis	ok
+map00512	Glycan biosynthesis and metabolism	Mucin type O-glycan biosynthesis	ok
+map00515	Glycan biosynthesis and metabolism	Mannose type O-glycan biosynthesis	ok
+map00514	Glycan biosynthesis and metabolism	Other types of O-glycan biosynthesis	ok
+map00532	Glycan biosynthesis and metabolism	Glycosaminoglycan biosynthesis - chondroitin sulfate / dermatan sulfate	ok
+map00534	Glycan biosynthesis and metabolism	Glycosaminoglycan biosynthesis - heparan sulfate / heparin	ok
+map00533	Glycan biosynthesis and metabolism	Glycosaminoglycan biosynthesis - keratan sulfate	no_kgml
+map00531	Glycan biosynthesis and metabolism	Glycosaminoglycan degradation	ok
+map00563	Glycan biosynthesis and metabolism	Glycosylphosphatidylinositol (GPI)-anchor biosynthesis	ok
+map00601	Glycan biosynthesis and metabolism	Glycosphingolipid biosynthesis - lacto and neolacto series	ok
+map00603	Glycan biosynthesis and metabolism	Glycosphingolipid biosynthesis - globo and isoglobo series	ok
+map00604	Glycan biosynthesis and metabolism	Glycosphingolipid biosynthesis - ganglio series	ok
+map00511	Glycan biosynthesis and metabolism	Other glycan degradation	no_kgml
+map00540	Glycan biosynthesis and metabolism	Lipopolysaccharide biosynthesis	ok
+map00542	Glycan biosynthesis and metabolism	O-Antigen repeat unit biosynthesis	no_kgml
+map00550	Glycan biosynthesis and metabolism	Peptidoglycan biosynthesis	ok
+map00552	Glycan biosynthesis and metabolism	Teichoic acid biosynthesis	ok
+map00571	Glycan biosynthesis and metabolism	Lipoarabinomannan (LAM) biosynthesis	ok
+map00572	Glycan biosynthesis and metabolism	Arabinogalactan biosynthesis - Mycobacterium	ok
+map00543	Glycan biosynthesis and metabolism	Exopolysaccharide biosynthesis	no_kgml
+map00730	Metabolism of cofactors and vitamins	Thiamine metabolism	ok
+map00740	Metabolism of cofactors and vitamins	Riboflavin metabolism	ok
+map00750	Metabolism of cofactors and vitamins	Vitamin B6 metabolism	ok
+map00760	Metabolism of cofactors and vitamins	Nicotinate and nicotinamide metabolism	ok
+map00770	Metabolism of cofactors and vitamins	Pantothenate and CoA biosynthesis	ok
+map00780	Metabolism of cofactors and vitamins	Biotin metabolism	ok
+map00785	Metabolism of cofactors and vitamins	Lipoic acid metabolism	ok
+map00790	Metabolism of cofactors and vitamins	Folate biosynthesis	ok
+map00670	Metabolism of cofactors and vitamins	One carbon pool by folate	ok
+map00830	Metabolism of cofactors and vitamins	Retinol metabolism	ok
+map00860	Metabolism of cofactors and vitamins	Porphyrin metabolism	ok
+map00130	Metabolism of cofactors and vitamins	Ubiquinone and other terpenoid-quinone biosynthesis	ok
+map00900	Metabolism of terpenoids and polyketides	Terpenoid backbone biosynthesis	ok
+map00902	Metabolism of terpenoids and polyketides	Monoterpenoid biosynthesis	ok
+map00909	Metabolism of terpenoids and polyketides	Sesquiterpenoid and triterpenoid biosynthesis	ok
+map00904	Metabolism of terpenoids and polyketides	Diterpenoid biosynthesis	ok
+map00906	Metabolism of terpenoids and polyketides	Carotenoid biosynthesis	ok
+map00905	Metabolism of terpenoids and polyketides	Brassinosteroid biosynthesis	ok
+map00981	Metabolism of terpenoids and polyketides	Insect hormone biosynthesis	ok
+map00908	Metabolism of terpenoids and polyketides	Zeatin biosynthesis	ok
+map00903	Metabolism of terpenoids and polyketides	Limonene degradation	ok
+map00907	Metabolism of terpenoids and polyketides	Pinene, camphor and geraniol degradation	ok
+map01052	Metabolism of terpenoids and polyketides	Type I polyketide structures	no_kgml
+map00522	Metabolism of terpenoids and polyketides	Biosynthesis of 12-, 14- and 16-membered macrolides	ok
+map01051	Metabolism of terpenoids and polyketides	Biosynthesis of ansamycins	ok
+map01059	Metabolism of terpenoids and polyketides	Biosynthesis of enediyne antibiotics	ok
+map01056	Metabolism of terpenoids and polyketides	Biosynthesis of type II polyketide backbone	ok
+map01057	Metabolism of terpenoids and polyketides	Biosynthesis of type II polyketide products	ok
+map00253	Metabolism of terpenoids and polyketides	Tetracycline biosynthesis	ok
+map00523	Metabolism of terpenoids and polyketides	Polyketide sugar unit biosynthesis	ok
+map01054	Metabolism of terpenoids and polyketides	Nonribosomal peptide structures	ok
+map01053	Metabolism of terpenoids and polyketides	Biosynthesis of siderophore group nonribosomal peptides	ok
+map01055	Metabolism of terpenoids and polyketides	Biosynthesis of vancomycin group antibiotics	ok
+map00940	Biosynthesis of other secondary metabolites	Phenylpropanoid biosynthesis	ok
+map00945	Biosynthesis of other secondary metabolites	Stilbenoid, diarylheptanoid and gingerol biosynthesis	ok
+map00941	Biosynthesis of other secondary metabolites	Flavonoid biosynthesis	ok
+map00944	Biosynthesis of other secondary metabolites	Flavone and flavonol biosynthesis	ok
+map00942	Biosynthesis of other secondary metabolites	Anthocyanin biosynthesis	ok
+map00943	Biosynthesis of other secondary metabolites	Isoflavonoid biosynthesis	ok
+map00946	Biosynthesis of other secondary metabolites	Degradation of flavonoids	ok
+map00901	Biosynthesis of other secondary metabolites	Indole alkaloid biosynthesis	ok
+map00403	Biosynthesis of other secondary metabolites	Indole diterpene alkaloid biosynthesis	ok
+map00950	Biosynthesis of other secondary metabolites	Isoquinoline alkaloid biosynthesis	ok
+map00960	Biosynthesis of other secondary metabolites	Tropane, piperidine and pyridine alkaloid biosynthesis	ok
+map00996	Biosynthesis of other secondary metabolites	Biosynthesis of various alkaloids	ok
+map00232	Biosynthesis of other secondary metabolites	Caffeine metabolism	ok
+map00965	Biosynthesis of other secondary metabolites	Betalain biosynthesis	ok
+map00966	Biosynthesis of other secondary metabolites	Glucosinolate metabolism	ok
+map00402	Biosynthesis of other secondary metabolites	Benzoxazinoid biosynthesis	ok
+map00311	Biosynthesis of other secondary metabolites	Penicillin and cephalosporin biosynthesis	ok
+map00332	Biosynthesis of other secondary metabolites	Carbapenem biosynthesis	ok
+map00261	Biosynthesis of other secondary metabolites	Monobactam biosynthesis	ok
+map00331	Biosynthesis of other secondary metabolites	Clavulanic acid biosynthesis	ok
+map00521	Biosynthesis of other secondary metabolites	Streptomycin biosynthesis	ok
+map00524	Biosynthesis of other secondary metabolites	Neomycin, kanamycin and gentamicin biosynthesis	ok
+map00525	Biosynthesis of other secondary metabolites	Acarbose and validamycin biosynthesis	ok
+map00401	Biosynthesis of other secondary metabolites	Novobiocin biosynthesis	ok
+map00404	Biosynthesis of other secondary metabolites	Staurosporine biosynthesis	ok
+map00405	Biosynthesis of other secondary metabolites	Phenazine biosynthesis	ok
+map00333	Biosynthesis of other secondary metabolites	Prodigiosin biosynthesis	ok
+map00254	Biosynthesis of other secondary metabolites	Aflatoxin biosynthesis	ok
+map00975	Biosynthesis of other secondary metabolites	Biosynthesis of various siderophores	ok
+map00998	Biosynthesis of other secondary metabolites	Biosynthesis of various antibiotics	ok
+map00999	Biosynthesis of other secondary metabolites	Biosynthesis of various plant secondary metabolites	ok
+map00997	Biosynthesis of other secondary metabolites	Biosynthesis of various other secondary metabolites	ok
+map00362	Xenobiotics biodegradation and metabolism	Benzoate degradation	ok
+map00627	Xenobiotics biodegradation and metabolism	Aminobenzoate degradation	ok
+map00364	Xenobiotics biodegradation and metabolism	Fluorobenzoate degradation	ok
+map00625	Xenobiotics biodegradation and metabolism	Chloroalkane and chloroalkene degradation	ok
+map00361	Xenobiotics biodegradation and metabolism	Chlorocyclohexane and chlorobenzene degradation	ok
+map00623	Xenobiotics biodegradation and metabolism	Toluene degradation	ok
+map00622	Xenobiotics biodegradation and metabolism	Xylene degradation	ok
+map00633	Xenobiotics biodegradation and metabolism	Nitrotoluene degradation	ok
+map00642	Xenobiotics biodegradation and metabolism	Ethylbenzene degradation	ok
+map00643	Xenobiotics biodegradation and metabolism	Styrene degradation	ok
+map00791	Xenobiotics biodegradation and metabolism	Atrazine degradation	ok
+map00930	Xenobiotics biodegradation and metabolism	Caprolactam degradation	ok
+map00363	Xenobiotics biodegradation and metabolism	Bisphenol degradation	ok
+map00621	Xenobiotics biodegradation and metabolism	Dioxin degradation	ok
+map00626	Xenobiotics biodegradation and metabolism	Naphthalene degradation	ok
+map00624	Xenobiotics biodegradation and metabolism	Polycyclic aromatic hydrocarbon degradation	ok
+map00365	Xenobiotics biodegradation and metabolism	Furfural degradation	ok
+map00984	Xenobiotics biodegradation and metabolism	Steroid degradation	ok
+map00980	Xenobiotics biodegradation and metabolism	Metabolism of xenobiotics by cytochrome P450	ok
+map00982	Xenobiotics biodegradation and metabolism	Drug metabolism - cytochrome P450	ok
+map00983	Xenobiotics biodegradation and metabolism	Drug metabolism - other enzymes	ok

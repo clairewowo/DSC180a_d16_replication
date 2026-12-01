@@ -1,0 +1,233 @@
+ENTRY       R10092                      Reaction
+NAME        carbonate hydro-lyase (carbon-dioxide-forming)
+DEFINITION  HCO3- + H+ <=> CO2 + H2O
+EQUATION    C00288 + C00080 <=> C00011 + C00001
+RCLASS      RC02807  C00011_C00288
+ENZYME      4.2.1.1
+PATHWAY     rn00910  Nitrogen metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.1
+                 R10092  HCO3- + H+ <=> CO2 + H2O
+            IUBMB reaction hierarchy [BR:br08202]
+             4. Lyase reactions
+              4.2.1.1
+               R00132  Carbonic acid
+                R10092  HCO3-
+ORTHOLOGY   K01672  carbonic anhydrase [EC:4.2.1.1]
+            K01673  carbonic anhydrase [EC:4.2.1.1]
+            K01674  carbonic anhydrase [EC:4.2.1.1]
+            K01743  carbonic anhydrase [EC:4.2.1.1]
+            K18245  carbonic anhydrase 2 [EC:4.2.1.1]
+            K18246  carbonic anhydrase 4 [EC:4.2.1.1]
+            K28955  carbonic anhydrase [EC:4.2.1.1]
+            K28956  carbonic anhydrase [EC:4.2.1.1]
+///
+
+ENTRY       R10115                      Reaction
+NAME        malonyl-[acyl-carrier protein]-methyl-ester:malonyl-[acyl-carrier protein] C-acyltransferase
+DEFINITION  Malonyl-[acp] methyl ester + Malonyl-[acyl-carrier protein] <=> 3-Ketoglutaryl-[acp] methyl ester + CO2 + Acyl-carrier protein
+EQUATION    C19673 + C01209 <=> C20372 + C00011 + C00229
+RCLASS      RC00039  C00229_C19673
+            RC02728  C19673_C20372
+            RC02888  C01209_C20372
+ENZYME      2.3.1.41        2.3.1.179
+PATHWAY     rn00780  Biotin metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00572  Pimeloyl-ACP biosynthesis, BioC-BioH pathway, malonyl-ACP => pimeloyl-ACP
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.41
+                 R10115  Malonyl-[acp] methyl ester + Malonyl-[acyl-carrier protein] <=> 3-Ketoglutaryl-[acp] methyl ester + CO2 + Acyl-carrier protein
+                2.3.1.179
+                 R10115  Malonyl-[acp] methyl ester + Malonyl-[acyl-carrier protein] <=> 3-Ketoglutaryl-[acp] methyl ester + CO2 + Acyl-carrier protein
+ORTHOLOGY   K00647  3-oxoacyl-[acyl-carrier-protein] synthase I [EC:2.3.1.41]
+            K09458  3-oxoacyl-[acyl-carrier-protein] synthase II [EC:2.3.1.179]
+REFERENCE   1  [PMID:22965231]
+  AUTHORS   Lin S, Cronan JE
+  TITLE     The BioC O-methyltransferase catalyzes methyl esterification of malonyl-acyl carrier protein, an essential step in biotin synthesis.
+  JOURNAL   J Biol Chem 287:37010-20 (2012)
+            DOI:10.1074/jbc.M112.410290
+///
+
+ENTRY       R10116                      Reaction
+NAME        3-hydroxyglutaryl-[acp]-methyl-ester:NADP+ oxidoreductase
+DEFINITION  3-Ketoglutaryl-[acp] methyl ester + NADPH + H+ <=> 3-Hydroxyglutaryl-[acp] methyl ester + NADP+
+EQUATION    C20372 + C00005 + C00080 <=> C20373 + C00006
+RCLASS      RC00001  C00005_C00006
+            RC00029  C20372_C20373
+ENZYME      1.1.1.100
+PATHWAY     rn00780  Biotin metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00572  Pimeloyl-ACP biosynthesis, BioC-BioH pathway, malonyl-ACP => pimeloyl-ACP
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.100
+                 R10116  3-Ketoglutaryl-[acp] methyl ester + NADPH + H+ <=> 3-Hydroxyglutaryl-[acp] methyl ester + NADP+
+ORTHOLOGY   K00059  3-oxoacyl-[acyl-carrier protein] reductase [EC:1.1.1.100]
+///
+
+ENTRY       R10118                      Reaction
+NAME        glutaryl-[acp]-methyl-ester:NADP+ oxidoreductase
+DEFINITION  Enoylglutaryl-[acp] methyl ester + NADPH + H+ <=> Glutaryl-[acp] methyl ester + NADP+
+EQUATION    C20374 + C00005 + C00080 <=> C20375 + C00006
+RCLASS      RC00001  C00005_C00006
+            RC00052  C20374_C20375
+ENZYME      1.3.1.10
+PATHWAY     rn00780  Biotin metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00572  Pimeloyl-ACP biosynthesis, BioC-BioH pathway, malonyl-ACP => pimeloyl-ACP
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.1  With NAD+ or NADP+ as acceptor
+                1.3.1.10
+                 R10118  Enoylglutaryl-[acp] methyl ester + NADPH + H+ <=> Glutaryl-[acp] methyl ester + NADP+
+ORTHOLOGY   K00208  enoyl-[acyl-carrier protein] reductase I [EC:1.3.1.9 1.3.1.10]
+///
+
+ENTRY       R10119                      Reaction
+NAME        glutaryl-[acp]-methyl-ester:malonyl-[acyl-carrier protein] C-acyltransferase (decarboxylating)
+DEFINITION  Glutaryl-[acp] methyl ester + Malonyl-[acyl-carrier protein] <=> 3-Ketopimeloyl-[acp] methyl ester + CO2 + Acyl-carrier protein
+EQUATION    C20375 + C01209 <=> C20376 + C00011 + C00229
+RCLASS      RC00039  C00229_C20375
+            RC02728  C20375_C20376
+            RC02888  C01209_C20376
+ENZYME      2.3.1.41        2.3.1.179
+PATHWAY     rn00780  Biotin metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00572  Pimeloyl-ACP biosynthesis, BioC-BioH pathway, malonyl-ACP => pimeloyl-ACP
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.41
+                 R10119  Glutaryl-[acp] methyl ester + Malonyl-[acyl-carrier protein] <=> 3-Ketopimeloyl-[acp] methyl ester + CO2 + Acyl-carrier protein
+                2.3.1.179
+                 R10119  Glutaryl-[acp] methyl ester + Malonyl-[acyl-carrier protein] <=> 3-Ketopimeloyl-[acp] methyl ester + CO2 + Acyl-carrier protein
+ORTHOLOGY   K00647  3-oxoacyl-[acyl-carrier-protein] synthase I [EC:2.3.1.41]
+            K09458  3-oxoacyl-[acyl-carrier-protein] synthase II [EC:2.3.1.179]
+///
+
+ENTRY       R10120                      Reaction
+NAME        3-hydroxypimeloyl-[acp]-methyl-ester:NADP+ oxidoreductase
+DEFINITION  3-Ketopimeloyl-[acp] methyl ester + NADPH + H+ <=> 3-Hydroxypimeloyl-[acp] methyl ester + NADP+
+EQUATION    C20376 + C00005 + C00080 <=> C20377 + C00006
+RCLASS      RC00001  C00005_C00006
+            RC00029  C20376_C20377
+ENZYME      1.1.1.100
+PATHWAY     rn00780  Biotin metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00572  Pimeloyl-ACP biosynthesis, BioC-BioH pathway, malonyl-ACP => pimeloyl-ACP
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.100
+                 R10120  3-Ketopimeloyl-[acp] methyl ester + NADPH + H+ <=> 3-Hydroxypimeloyl-[acp] methyl ester + NADP+
+ORTHOLOGY   K00059  3-oxoacyl-[acyl-carrier protein] reductase [EC:1.1.1.100]
+///
+
+ENTRY       R10122                      Reaction
+NAME        pimelyl-[acyl-carrier protein]-methyl-ester:NADP+ oxidoreductase
+DEFINITION  Enoylpimeloyl-[acp] methyl ester + NADPH + H+ <=> Pimeloyl-[acyl-carrier protein] methyl ester + NADP+
+EQUATION    C20378 + C00005 + C00080 <=> C19846 + C00006
+RCLASS      RC00001  C00005_C00006
+            RC00052  C19846_C20378
+ENZYME      1.3.1.10
+PATHWAY     rn00780  Biotin metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00572  Pimeloyl-ACP biosynthesis, BioC-BioH pathway, malonyl-ACP => pimeloyl-ACP
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.1  With NAD+ or NADP+ as acceptor
+                1.3.1.10
+                 R10122  Enoylpimeloyl-[acp] methyl ester + NADPH + H+ <=> Pimeloyl-[acyl-carrier protein] methyl ester + NADP+
+ORTHOLOGY   K00208  enoyl-[acyl-carrier protein] reductase I [EC:1.3.1.9 1.3.1.10]
+///
+
+ENTRY       R10124                      Reaction
+NAME        pimeloyl-[acyl-carrier protein]:L-alanine C-pimeloyltransferase (decarboxylating)
+DEFINITION  Pimeloyl-[acyl-carrier protein] + L-Alanine <=> 8-Amino-7-oxononanoate + Acyl-carrier protein + CO2
+EQUATION    C19845 + C00041 <=> C01092 + C00229 + C00011
+RCLASS      RC00039  C00229_C19845
+            RC02725  C01092_C19845
+ENZYME      2.3.1.47
+PATHWAY     rn00780  Biotin metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00123  Biotin biosynthesis, pimeloyl-ACP/CoA => biotin
+            M00573  Biotin biosynthesis, BioI pathway, long-chain-acyl-ACP => pimeloyl-ACP => biotin
+            M00950  Biotin biosynthesis, BioU pathway, pimeloyl-ACP/CoA => biotin
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.47
+                 R10124  Pimeloyl-[acyl-carrier protein] + L-Alanine <=> 8-Amino-7-oxononanoate + Acyl-carrier protein + CO2
+ORTHOLOGY   K00652  8-amino-7-oxononanoate synthase [EC:2.3.1.47]
+///
+
+ENTRY       R10147                      Reaction
+NAME        L-aspartate-4-semialdehyde hydro-lyase [adding pyruvate and cyclizing; (2S,4S)-4-hydroxy-2,3,4,5-tetrahydrodipicolinate-forming]
+DEFINITION  L-Aspartate 4-semialdehyde + Pyruvate <=> (2S,4S)-4-Hydroxy-2,3,4,5-tetrahydrodipicolinate + H2O
+EQUATION    C00441 + C00022 <=> C20258 + C00001
+RCLASS      RC03062  C00441_C20258
+            RC03063  C00022_C20258
+ENZYME      4.3.3.7
+PATHWAY     rn00261  Monobactam biosynthesis
+            rn00300  Lysine biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01230  Biosynthesis of amino acids
+MODULE      M00016  Lysine biosynthesis, succinyl-DAP pathway, aspartate => lysine
+            M00525  Lysine biosynthesis, acetyl-DAP pathway, aspartate => lysine
+            M00526  Lysine biosynthesis, DAP dehydrogenase pathway, aspartate => lysine
+            M00527  Lysine biosynthesis, DAP aminotransferase pathway, aspartate => lysine
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.3  Carbon-nitrogen lyases
+               4.3.3  Amine-lyases
+                4.3.3.7
+                 R10147  L-Aspartate 4-semialdehyde + Pyruvate <=> (2S,4S)-4-Hydroxy-2,3,4,5-tetrahydrodipicolinate + H2O
+ORTHOLOGY   K01714  4-hydroxy-tetrahydrodipicolinate synthase [EC:4.3.3.7]
+DBLINKS     RHEA: 34174
+///
+
+ENTRY       R10159                      Reaction
+NAME        adrenodoxin:NADP+ oxidoreductase
+DEFINITION  2 Reduced adrenal ferredoxin + NADP+ + H+ <=> 2 Oxidized adrenal ferredoxin + NADPH
+EQUATION    2 C00662 + C00006 + C00080 <=> 2 C00667 + C00005
+RCLASS      RC00001  C00005_C00006
+ENZYME      1.18.1.2        1.18.1.6
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.18  Acting on iron-sulfur proteins as donors
+               1.18.1  With NAD+ or NADP+ as acceptor
+                1.18.1.2
+                 R10159  2 Reduced adrenal ferredoxin + NADP+ + H+ <=> 2 Oxidized adrenal ferredoxin + NADPH
+                1.18.1.6
+                 R10159  2 Reduced adrenal ferredoxin + NADP+ + H+ <=> 2 Oxidized adrenal ferredoxin + NADPH
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.18.1.2
+               R01195  Reduced ferredoxin <=> Oxidized ferredoxin
+                R10159  Reduced adrenal ferredoxin <=> Oxidized adrenal ferredoxin
+ORTHOLOGY   K00528  ferredoxin/flavodoxin---NADP+ reductase [EC:1.18.1.2 1.19.1.1]
+DBLINKS     RHEA: 42315
+///

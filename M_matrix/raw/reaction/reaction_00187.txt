@@ -1,0 +1,416 @@
+ENTRY       R04953                      Reaction
+NAME        (3R)-3-hydroxyhexanoyl-[acyl-carrier-protein]:NADP+ oxidoreductase
+DEFINITION  (3R)-3-Hydroxyhexanoyl-[acyl-carrier protein] + NADP+ <=> 3-Oxohexanoyl-[acp] + NADPH + H+
+EQUATION    C05747 + C00006 <=> C05746 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00029  C05746_C05747
+ENZYME      1.1.1.100       1.1.1.-         2.3.1.85        2.3.1.86        
+            2.3.1.-
+PATHWAY     rn00061  Fatty acid biosynthesis
+            rn01100  Metabolic pathways
+            rn01212  Fatty acid metabolism
+MODULE      M00083  Fatty acid biosynthesis, elongation
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.100
+                 R04953  (3R)-3-Hydroxyhexanoyl-[acyl-carrier protein] + NADP+ <=> 3-Oxohexanoyl-[acp] + NADPH + H+
+                1.1.1.-
+                 R04953  (3R)-3-Hydroxyhexanoyl-[acyl-carrier protein] + NADP+ <=> 3-Oxohexanoyl-[acp] + NADPH + H+
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.85
+                 R04953  (3R)-3-Hydroxyhexanoyl-[acyl-carrier protein] + NADP+ <=> 3-Oxohexanoyl-[acp] + NADPH + H+
+                2.3.1.86
+                 R04953  (3R)-3-Hydroxyhexanoyl-[acyl-carrier protein] + NADP+ <=> 3-Oxohexanoyl-[acp] + NADPH + H+
+                2.3.1.-
+                 R04953  (3R)-3-Hydroxyhexanoyl-[acyl-carrier protein] + NADP+ <=> 3-Oxohexanoyl-[acp] + NADPH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.100
+               R02767  (3R)-3-Hydroxyacyl-[acyl-carrier protein] <=> 3-Oxoacyl-[acyl-carrier protein]
+                R04953  (3R)-3-Hydroxyhexanoyl-[acyl-carrier protein] <=> 3-Oxohexanoyl-[acp]
+ORTHOLOGY   K00059  3-oxoacyl-[acyl-carrier protein] reductase [EC:1.1.1.100]
+            K00665  fatty acid synthase, animal type [EC:2.3.1.85]
+            K00667  fatty acid synthase subunit alpha, fungi type [EC:2.3.1.86]
+            K11533  fatty acid synthase, bacteria type [EC:2.3.1.-]
+            K11539  carbonyl reductase 4 / 3-oxoacyl-[acyl-carrier protein] reductase beta subunit [EC:1.1.1.-]
+REFERENCE   1  [PMID:25203508]
+  AUTHORS   Venkatesan R, Sah-Teli SK, Awoniyi LO, Jiang G, Prus P, Kastaniotis AJ, Hiltunen JK, Wierenga RK, Chen Z
+  TITLE     Insights into mitochondrial fatty acid synthesis from the structure of heterotetrameric 3-ketoacyl-ACP reductase/3R-hydroxyacyl-CoA dehydrogenase.
+  JOURNAL   Nat Commun 5:4805 (2014)
+            DOI:10.1038/ncomms5805
+REFERENCE   2  [PMID:30508570]
+  AUTHORS   Hiltunen JK, Kastaniotis AJ, Autio KJ, Jiang G, Chen Z, Glumoff T.
+  TITLE     17B-hydroxysteroid dehydrogenases as acyl thioester metabolizing enzymes.
+  JOURNAL   Mol Cell Endocrinol 489:107-118 (2019)
+            DOI:10.1016/j.mce.2018.11.012
+///
+
+ENTRY       R04955                      Reaction
+NAME        hexanoyl-[acp]:NAD+ trans-2-oxidoreductase
+DEFINITION  Hexanoyl-[acp] + NAD+ <=> trans-Hex-2-enoyl-[acp] + NADH + H+
+EQUATION    C05749 + C00003 <=> C05748 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00052  C05748_C05749
+ENZYME      1.3.1.9         2.3.1.-
+PATHWAY     rn00061  Fatty acid biosynthesis
+            rn01100  Metabolic pathways
+            rn01212  Fatty acid metabolism
+MODULE      M00083  Fatty acid biosynthesis, elongation
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.1  With NAD+ or NADP+ as acceptor
+                1.3.1.9
+                 R04955  Hexanoyl-[acp] + NAD+ <=> trans-Hex-2-enoyl-[acp] + NADH + H+
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.-
+                 R04955  Hexanoyl-[acp] + NAD+ <=> trans-Hex-2-enoyl-[acp] + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.3.1.9
+               R01403  Acyl-[acyl-carrier protein] <=> trans-2,3-Dehydroacyl-[acyl-carrier protein]
+                R04955  Hexanoyl-[acp] <=> trans-Hex-2-enoyl-[acp]
+ORTHOLOGY   K00208  enoyl-[acyl-carrier protein] reductase I [EC:1.3.1.9 1.3.1.10]
+            K00209  enoyl-[acyl-carrier protein] reductase / trans-2-enoyl-CoA reductase (NAD+) [EC:1.3.1.9 1.3.1.44]
+            K02371  enoyl-[acyl-carrier protein] reductase II [EC:1.3.1.9]
+            K11533  fatty acid synthase, bacteria type [EC:2.3.1.-]
+///
+
+ENTRY       R04956                      Reaction
+NAME        hexanoyl-[acp]:NADP+ trans-2-oxidoreductase
+DEFINITION  Hexanoyl-[acp] + NADP+ <=> trans-Hex-2-enoyl-[acp] + NADPH + H+
+EQUATION    C05749 + C00006 <=> C05748 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00052  C05748_C05749
+ENZYME      1.3.1.10        1.3.1.39        1.3.1.104       1.3.1.-         
+            2.3.1.85        2.3.1.86
+PATHWAY     rn00061  Fatty acid biosynthesis
+            rn01100  Metabolic pathways
+            rn01212  Fatty acid metabolism
+MODULE      M00083  Fatty acid biosynthesis, elongation
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.1  With NAD+ or NADP+ as acceptor
+                1.3.1.10
+                 R04956  Hexanoyl-[acp] + NADP+ <=> trans-Hex-2-enoyl-[acp] + NADPH + H+
+                1.3.1.39
+                 R04956  Hexanoyl-[acp] + NADP+ <=> trans-Hex-2-enoyl-[acp] + NADPH + H+
+                1.3.1.104
+                 R04956  Hexanoyl-[acp] + NADP+ <=> trans-Hex-2-enoyl-[acp] + NADPH + H+
+                1.3.1.-
+                 R04956  Hexanoyl-[acp] + NADP+ <=> trans-Hex-2-enoyl-[acp] + NADPH + H+
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.85
+                 R04956  Hexanoyl-[acp] + NADP+ <=> trans-Hex-2-enoyl-[acp] + NADPH + H+
+                2.3.1.86
+                 R04956  Hexanoyl-[acp] + NADP+ <=> trans-Hex-2-enoyl-[acp] + NADPH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.3.1.10
+               R01404  Acyl-[acyl-carrier protein] <=> trans-2,3-Dehydroacyl-[acyl-carrier protein]
+                R04956  Hexanoyl-[acp] <=> trans-Hex-2-enoyl-[acp]
+              1.3.1.39
+               R01404  Acyl-[acyl-carrier protein] <=> trans-2,3-Dehydroacyl-[acyl-carrier protein]
+                R04956  Hexanoyl-[acp] <=> trans-Hex-2-enoyl-[acp]
+              1.3.1.104
+               R01404  Acyl-[acyl-carrier protein] <=> trans-2,3-Dehydroacyl-[acyl-carrier protein]
+                R04956  Hexanoyl-[acp] <=> trans-Hex-2-enoyl-[acp]
+ORTHOLOGY   K00208  enoyl-[acyl-carrier protein] reductase I [EC:1.3.1.9 1.3.1.10]
+            K00665  fatty acid synthase, animal type [EC:2.3.1.85]
+            K00668  fatty acid synthase subunit beta, fungi type [EC:2.3.1.86]
+            K07512  mitochondrial enoyl-[acyl-carrier protein] reductase / trans-2-enoyl-CoA reductase [EC:1.3.1.- 1.3.1.38]
+            K10780  enoyl-[acyl-carrier protein] reductase III [EC:1.3.1.104]
+///
+
+ENTRY       R04957                      Reaction
+NAME        hexanoyl-[acyl-carrier protein]:malonyl-[acyl-carrier-protein] C-acyltransferase (decarboxylating)
+DEFINITION  Hexanoyl-[acp] + Malonyl-[acyl-carrier protein] <=> 3-Oxooctanoyl-[acp] + CO2 + Acyl-carrier protein
+EQUATION    C05749 + C01209 <=> C05750 + C00011 + C00229
+RCLASS      RC00039  C00229_C05749
+            RC02728  C05749_C05750
+            RC02888  C01209_C05750
+ENZYME      2.3.1.41        2.3.1.85        2.3.1.86        2.3.1.179       
+            2.3.1.-
+PATHWAY     rn00061  Fatty acid biosynthesis
+            rn01100  Metabolic pathways
+            rn01212  Fatty acid metabolism
+MODULE      M00083  Fatty acid biosynthesis, elongation
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.41
+                 R04957  Hexanoyl-[acp] + Malonyl-[acyl-carrier protein] <=> 3-Oxooctanoyl-[acp] + CO2 + Acyl-carrier protein
+                2.3.1.85
+                 R04957  Hexanoyl-[acp] + Malonyl-[acyl-carrier protein] <=> 3-Oxooctanoyl-[acp] + CO2 + Acyl-carrier protein
+                2.3.1.86
+                 R04957  Hexanoyl-[acp] + Malonyl-[acyl-carrier protein] <=> 3-Oxooctanoyl-[acp] + CO2 + Acyl-carrier protein
+                2.3.1.179
+                 R04957  Hexanoyl-[acp] + Malonyl-[acyl-carrier protein] <=> 3-Oxooctanoyl-[acp] + CO2 + Acyl-carrier protein
+                2.3.1.-
+                 R04957  Hexanoyl-[acp] + Malonyl-[acyl-carrier protein] <=> 3-Oxooctanoyl-[acp] + CO2 + Acyl-carrier protein
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.3.1.41
+               R02768  Acyl-[acyl-carrier protein] <=> 3-Oxoacyl-[acyl-carrier protein]
+                R04957  Hexanoyl-[acp] <=> 3-Oxooctanoyl-[acp]
+ORTHOLOGY   K00647  3-oxoacyl-[acyl-carrier-protein] synthase I [EC:2.3.1.41]
+            K00665  fatty acid synthase, animal type [EC:2.3.1.85]
+            K00667  fatty acid synthase subunit alpha, fungi type [EC:2.3.1.86]
+            K09458  3-oxoacyl-[acyl-carrier-protein] synthase II [EC:2.3.1.179]
+            K11533  fatty acid synthase, bacteria type [EC:2.3.1.-]
+DBLINKS     RHEA: 41839
+///
+
+ENTRY       R04958                      Reaction
+NAME        octanoyl-[acp]:NAD+ trans-2-oxidoreductase
+DEFINITION  Octanoyl-[acp] + NAD+ <=> trans-Oct-2-enoyl-[acp] + NADH + H+
+EQUATION    C05752 + C00003 <=> C05751 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00052  C05751_C05752
+ENZYME      1.3.1.9         2.3.1.-
+PATHWAY     rn00061  Fatty acid biosynthesis
+            rn01100  Metabolic pathways
+            rn01212  Fatty acid metabolism
+MODULE      M00083  Fatty acid biosynthesis, elongation
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.1  With NAD+ or NADP+ as acceptor
+                1.3.1.9
+                 R04958  Octanoyl-[acp] + NAD+ <=> trans-Oct-2-enoyl-[acp] + NADH + H+
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.-
+                 R04958  Octanoyl-[acp] + NAD+ <=> trans-Oct-2-enoyl-[acp] + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.3.1.9
+               R01403  Acyl-[acyl-carrier protein] <=> trans-2,3-Dehydroacyl-[acyl-carrier protein]
+                R04958  Octanoyl-[acp] <=> trans-Oct-2-enoyl-[acp]
+ORTHOLOGY   K00208  enoyl-[acyl-carrier protein] reductase I [EC:1.3.1.9 1.3.1.10]
+            K00209  enoyl-[acyl-carrier protein] reductase / trans-2-enoyl-CoA reductase (NAD+) [EC:1.3.1.9 1.3.1.44]
+            K02371  enoyl-[acyl-carrier protein] reductase II [EC:1.3.1.9]
+            K11533  fatty acid synthase, bacteria type [EC:2.3.1.-]
+///
+
+ENTRY       R04959                      Reaction
+NAME        octanoyl-[acp]:NADP+ trans-2-oxidoreductase
+DEFINITION  Octanoyl-[acp] + NADP+ <=> trans-Oct-2-enoyl-[acp] + NADPH + H+
+EQUATION    C05752 + C00006 <=> C05751 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00052  C05751_C05752
+ENZYME      1.3.1.10        1.3.1.39        1.3.1.104       1.3.1.-         
+            2.3.1.85        2.3.1.86
+PATHWAY     rn00061  Fatty acid biosynthesis
+            rn01100  Metabolic pathways
+            rn01212  Fatty acid metabolism
+MODULE      M00083  Fatty acid biosynthesis, elongation
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.1  With NAD+ or NADP+ as acceptor
+                1.3.1.10
+                 R04959  Octanoyl-[acp] + NADP+ <=> trans-Oct-2-enoyl-[acp] + NADPH + H+
+                1.3.1.39
+                 R04959  Octanoyl-[acp] + NADP+ <=> trans-Oct-2-enoyl-[acp] + NADPH + H+
+                1.3.1.104
+                 R04959  Octanoyl-[acp] + NADP+ <=> trans-Oct-2-enoyl-[acp] + NADPH + H+
+                1.3.1.-
+                 R04959  Octanoyl-[acp] + NADP+ <=> trans-Oct-2-enoyl-[acp] + NADPH + H+
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.85
+                 R04959  Octanoyl-[acp] + NADP+ <=> trans-Oct-2-enoyl-[acp] + NADPH + H+
+                2.3.1.86
+                 R04959  Octanoyl-[acp] + NADP+ <=> trans-Oct-2-enoyl-[acp] + NADPH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.3.1.10
+               R01404  Acyl-[acyl-carrier protein] <=> trans-2,3-Dehydroacyl-[acyl-carrier protein]
+                R04959  Octanoyl-[acp] <=> trans-Oct-2-enoyl-[acp]
+              1.3.1.39
+               R01404  Acyl-[acyl-carrier protein] <=> trans-2,3-Dehydroacyl-[acyl-carrier protein]
+                R04959  Octanoyl-[acp] <=> trans-Oct-2-enoyl-[acp]
+              1.3.1.104
+               R01404  Acyl-[acyl-carrier protein] <=> trans-2,3-Dehydroacyl-[acyl-carrier protein]
+                R04959  Octanoyl-[acp] <=> trans-Oct-2-enoyl-[acp]
+ORTHOLOGY   K00208  enoyl-[acyl-carrier protein] reductase I [EC:1.3.1.9 1.3.1.10]
+            K00665  fatty acid synthase, animal type [EC:2.3.1.85]
+            K00668  fatty acid synthase subunit beta, fungi type [EC:2.3.1.86]
+            K07512  mitochondrial enoyl-[acyl-carrier protein] reductase / trans-2-enoyl-CoA reductase [EC:1.3.1.- 1.3.1.38]
+            K10780  enoyl-[acyl-carrier protein] reductase III [EC:1.3.1.104]
+///
+
+ENTRY       R04960                      Reaction
+NAME        octanoyl-[acyl-carrier protein]:malonyl-[acyl-carrier-protein] C-acyltransferase (decarboxylating)
+DEFINITION  Octanoyl-[acp] + Malonyl-[acyl-carrier protein] <=> 3-Oxodecanoyl-[acp] + CO2 + Acyl-carrier protein
+EQUATION    C05752 + C01209 <=> C05753 + C00011 + C00229
+RCLASS      RC00039  C00229_C05752
+            RC02728  C05752_C05753
+            RC02888  C01209_C05753
+ENZYME      2.3.1.41        2.3.1.85        2.3.1.86        2.3.1.179       
+            2.3.1.-
+PATHWAY     rn00061  Fatty acid biosynthesis
+            rn01100  Metabolic pathways
+            rn01212  Fatty acid metabolism
+MODULE      M00083  Fatty acid biosynthesis, elongation
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.41
+                 R04960  Octanoyl-[acp] + Malonyl-[acyl-carrier protein] <=> 3-Oxodecanoyl-[acp] + CO2 + Acyl-carrier protein
+                2.3.1.85
+                 R04960  Octanoyl-[acp] + Malonyl-[acyl-carrier protein] <=> 3-Oxodecanoyl-[acp] + CO2 + Acyl-carrier protein
+                2.3.1.86
+                 R04960  Octanoyl-[acp] + Malonyl-[acyl-carrier protein] <=> 3-Oxodecanoyl-[acp] + CO2 + Acyl-carrier protein
+                2.3.1.179
+                 R04960  Octanoyl-[acp] + Malonyl-[acyl-carrier protein] <=> 3-Oxodecanoyl-[acp] + CO2 + Acyl-carrier protein
+                2.3.1.-
+                 R04960  Octanoyl-[acp] + Malonyl-[acyl-carrier protein] <=> 3-Oxodecanoyl-[acp] + CO2 + Acyl-carrier protein
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.3.1.41
+               R02768  Acyl-[acyl-carrier protein] <=> 3-Oxoacyl-[acyl-carrier protein]
+                R04960  Octanoyl-[acp] <=> 3-Oxodecanoyl-[acp]
+ORTHOLOGY   K00647  3-oxoacyl-[acyl-carrier-protein] synthase I [EC:2.3.1.41]
+            K00665  fatty acid synthase, animal type [EC:2.3.1.85]
+            K00667  fatty acid synthase subunit alpha, fungi type [EC:2.3.1.86]
+            K09458  3-oxoacyl-[acyl-carrier-protein] synthase II [EC:2.3.1.179]
+            K11533  fatty acid synthase, bacteria type [EC:2.3.1.-]
+DBLINKS     RHEA: 41855
+///
+
+ENTRY       R04961                      Reaction
+NAME        decanoyl-[acp]:NAD+ trans-2-oxidoreductase
+DEFINITION  Decanoyl-[acp] + NAD+ <=> trans-Dec-2-enoyl-[acp] + NADH + H+
+EQUATION    C05755 + C00003 <=> C05754 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00052  C05754_C05755
+ENZYME      1.3.1.9         2.3.1.-
+PATHWAY     rn00061  Fatty acid biosynthesis
+            rn01100  Metabolic pathways
+            rn01212  Fatty acid metabolism
+MODULE      M00083  Fatty acid biosynthesis, elongation
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.1  With NAD+ or NADP+ as acceptor
+                1.3.1.9
+                 R04961  Decanoyl-[acp] + NAD+ <=> trans-Dec-2-enoyl-[acp] + NADH + H+
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.-
+                 R04961  Decanoyl-[acp] + NAD+ <=> trans-Dec-2-enoyl-[acp] + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.3.1.9
+               R01403  Acyl-[acyl-carrier protein] <=> trans-2,3-Dehydroacyl-[acyl-carrier protein]
+                R04961  Decanoyl-[acp] <=> trans-Dec-2-enoyl-[acp]
+ORTHOLOGY   K00208  enoyl-[acyl-carrier protein] reductase I [EC:1.3.1.9 1.3.1.10]
+            K00209  enoyl-[acyl-carrier protein] reductase / trans-2-enoyl-CoA reductase (NAD+) [EC:1.3.1.9 1.3.1.44]
+            K02371  enoyl-[acyl-carrier protein] reductase II [EC:1.3.1.9]
+            K11533  fatty acid synthase, bacteria type [EC:2.3.1.-]
+///
+
+ENTRY       R04962                      Reaction
+NAME        decanoyl-[acp]:NADP+ trans-2-oxidoreductase
+DEFINITION  Decanoyl-[acp] + NADP+ <=> trans-Dec-2-enoyl-[acp] + NADPH + H+
+EQUATION    C05755 + C00006 <=> C05754 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00052  C05754_C05755
+ENZYME      1.3.1.10        1.3.1.39        1.3.1.104       1.3.1.-         
+            2.3.1.85        2.3.1.86
+PATHWAY     rn00061  Fatty acid biosynthesis
+            rn01100  Metabolic pathways
+            rn01212  Fatty acid metabolism
+MODULE      M00083  Fatty acid biosynthesis, elongation
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.1  With NAD+ or NADP+ as acceptor
+                1.3.1.10
+                 R04962  Decanoyl-[acp] + NADP+ <=> trans-Dec-2-enoyl-[acp] + NADPH + H+
+                1.3.1.39
+                 R04962  Decanoyl-[acp] + NADP+ <=> trans-Dec-2-enoyl-[acp] + NADPH + H+
+                1.3.1.104
+                 R04962  Decanoyl-[acp] + NADP+ <=> trans-Dec-2-enoyl-[acp] + NADPH + H+
+                1.3.1.-
+                 R04962  Decanoyl-[acp] + NADP+ <=> trans-Dec-2-enoyl-[acp] + NADPH + H+
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.85
+                 R04962  Decanoyl-[acp] + NADP+ <=> trans-Dec-2-enoyl-[acp] + NADPH + H+
+                2.3.1.86
+                 R04962  Decanoyl-[acp] + NADP+ <=> trans-Dec-2-enoyl-[acp] + NADPH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.3.1.10
+               R01404  Acyl-[acyl-carrier protein] <=> trans-2,3-Dehydroacyl-[acyl-carrier protein]
+                R04962  Decanoyl-[acp] <=> trans-Dec-2-enoyl-[acp]
+              1.3.1.39
+               R01404  Acyl-[acyl-carrier protein] <=> trans-2,3-Dehydroacyl-[acyl-carrier protein]
+                R04962  Decanoyl-[acp] <=> trans-Dec-2-enoyl-[acp]
+              1.3.1.104
+               R01404  Acyl-[acyl-carrier protein] <=> trans-2,3-Dehydroacyl-[acyl-carrier protein]
+                R04962  Decanoyl-[acp] <=> trans-Dec-2-enoyl-[acp]
+ORTHOLOGY   K00208  enoyl-[acyl-carrier protein] reductase I [EC:1.3.1.9 1.3.1.10]
+            K00665  fatty acid synthase, animal type [EC:2.3.1.85]
+            K00668  fatty acid synthase subunit beta, fungi type [EC:2.3.1.86]
+            K07512  mitochondrial enoyl-[acyl-carrier protein] reductase / trans-2-enoyl-CoA reductase [EC:1.3.1.- 1.3.1.38]
+            K10780  enoyl-[acyl-carrier protein] reductase III [EC:1.3.1.104]
+///
+
+ENTRY       R04963                      Reaction
+NAME        decanoyl-[acyl-carrier protein]:malonyl-[acyl-carrier-protein] C-acyltransferase (decarboxylating)
+DEFINITION  Decanoyl-[acp] + Malonyl-[acyl-carrier protein] <=> 3-Oxododecanoyl-[acp] + CO2 + Acyl-carrier protein
+EQUATION    C05755 + C01209 <=> C05756 + C00011 + C00229
+RCLASS      RC00039  C00229_C05755
+            RC02728  C05755_C05756
+            RC02888  C01209_C05756
+ENZYME      2.3.1.41        2.3.1.85        2.3.1.86        2.3.1.179       
+            2.3.1.-
+PATHWAY     rn00061  Fatty acid biosynthesis
+            rn01100  Metabolic pathways
+            rn01212  Fatty acid metabolism
+MODULE      M00083  Fatty acid biosynthesis, elongation
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.41
+                 R04963  Decanoyl-[acp] + Malonyl-[acyl-carrier protein] <=> 3-Oxododecanoyl-[acp] + CO2 + Acyl-carrier protein
+                2.3.1.85
+                 R04963  Decanoyl-[acp] + Malonyl-[acyl-carrier protein] <=> 3-Oxododecanoyl-[acp] + CO2 + Acyl-carrier protein
+                2.3.1.86
+                 R04963  Decanoyl-[acp] + Malonyl-[acyl-carrier protein] <=> 3-Oxododecanoyl-[acp] + CO2 + Acyl-carrier protein
+                2.3.1.179
+                 R04963  Decanoyl-[acp] + Malonyl-[acyl-carrier protein] <=> 3-Oxododecanoyl-[acp] + CO2 + Acyl-carrier protein
+                2.3.1.-
+                 R04963  Decanoyl-[acp] + Malonyl-[acyl-carrier protein] <=> 3-Oxododecanoyl-[acp] + CO2 + Acyl-carrier protein
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.3.1.41
+               R02768  Acyl-[acyl-carrier protein] <=> 3-Oxoacyl-[acyl-carrier protein]
+                R04963  Decanoyl-[acp] <=> 3-Oxododecanoyl-[acp]
+ORTHOLOGY   K00647  3-oxoacyl-[acyl-carrier-protein] synthase I [EC:2.3.1.41]
+            K00665  fatty acid synthase, animal type [EC:2.3.1.85]
+            K00667  fatty acid synthase subunit alpha, fungi type [EC:2.3.1.86]
+            K09458  3-oxoacyl-[acyl-carrier-protein] synthase II [EC:2.3.1.179]
+            K11533  fatty acid synthase, bacteria type [EC:2.3.1.-]
+DBLINKS     RHEA: 41871
+///

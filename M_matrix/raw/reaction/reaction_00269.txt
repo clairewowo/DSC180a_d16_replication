@@ -1,0 +1,176 @@
+ENTRY       R08854                      Reaction
+NAME        (5R)-albaflavenol,reduced-ferredoxin:oxygen oxidoreductase
+DEFINITION  (5R)-Albaflavenol + 2 Reduced [2Fe-2S] ferredoxin + 2 H+ + Oxygen <=> Albaflavenone + 2 Oxidized [2Fe-2S] ferredoxin + 2 H2O
+EQUATION    C17955 + 2 C22150 + 2 C00080 + C00007 <=> C17954 + 2 C22151 + 2 C00001
+COMMENT     the second step of two-step reaction (see R10072, R08853+R08854)
+            (S)-form (see R08851+R08852)
+RCLASS      RC00850  C17954_C17955
+ENZYME      1.14.15.39
+PATHWAY     rn00909  Sesquiterpenoid and triterpenoid biosynthesis
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.15  With reduced iron-sulfur protein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.15.39
+                 R08854  (5R)-Albaflavenol + 2 Reduced [2Fe-2S] ferredoxin + 2 H+ + Oxygen <=> Albaflavenone + 2 Oxidized [2Fe-2S] ferredoxin + 2 H2O
+ORTHOLOGY   K12645  epi-isozizaene 5-monooxygenase / beta-farnesene synthase [EC:1.14.15.39 4.2.3.47]
+DBLINKS     RHEA: 25991
+///
+
+ENTRY       R08868                      Reaction
+NAME        1-carboxyvinyl carboxyphosphonate phosphorylmutase
+DEFINITION  1-Carboxyvinyl carboxyphosphonate <=> Carboxyphosphonopyruvate
+EQUATION    C06367 <=> C17946
+COMMENT     the first step of two-step reaction (see R05165, R08868+R08869)
+            subsequently R08869
+RCLASS      RC02780  C06367_C17946
+ENZYME      2.7.8.23
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.8  Transferases for other substituted phosphate groups
+                2.7.8.23
+                 R08868  1-Carboxyvinyl carboxyphosphonate <=> Carboxyphosphonopyruvate
+ORTHOLOGY   K12909  carboxyvinyl-carboxyphosphonate phosphorylmutase [EC:2.7.8.23]
+///
+
+ENTRY       R08869                      Reaction
+NAME        carboxyphosphonopyruvate carboxy-lyase
+DEFINITION  Carboxyphosphonopyruvate <=> 3-(Hydrohydroxyphosphoryl)pyruvate + CO2
+EQUATION    C17946 <=> C06368 + C00011
+COMMENT     the second step of two-step reaction (see R05165, R08868+R08869)
+            following after R08868
+RCLASS      RC02374  C06368_C17946
+ENZYME      2.7.8.23
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.8  Transferases for other substituted phosphate groups
+                2.7.8.23
+                 R08869  Carboxyphosphonopyruvate <=> 3-(Hydrohydroxyphosphoryl)pyruvate + CO2
+ORTHOLOGY   K12909  carboxyvinyl-carboxyphosphonate phosphorylmutase [EC:2.7.8.23]
+///
+
+ENTRY       R08871                      Reaction
+NAME        acetyl-CoA:demethylphosphinothricin N-acetyltransferase
+DEFINITION  Demethylphosphinothricin + Acetyl-CoA <=> N-Acetyldemethylphosphinothricin + CoA
+EQUATION    C17962 + C00024 <=> C17949 + C00010
+COMMENT     phosphinothricin acetyltransferase
+RCLASS      RC00004  C00010_C00024
+            RC00064  C17949_C17962
+ENZYME      2.3.1.183
+PATHWAY     rn00440  Phosphonate and phosphinate metabolism
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.183
+                 R08871  Demethylphosphinothricin + Acetyl-CoA <=> N-Acetyldemethylphosphinothricin + CoA
+ORTHOLOGY   K03823  phosphinothricin acetyltransferase [EC:2.3.1.183]
+///
+
+ENTRY       R08878                      Reaction
+NAME        2-dehydro-L-idonate:NADP+ 5-oxidoreductase
+DEFINITION  2-Dehydro-L-idonate + NADP+ <=> 2,5-Didehydro-D-gluconate + NADPH + H+
+EQUATION    C15673 + C00006 <=> C02780 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00089  C02780_C15673
+ENZYME      1.1.1.274       1.1.1.346
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.274
+                 R08878  2-Dehydro-L-idonate + NADP+ <=> 2,5-Didehydro-D-gluconate + NADPH + H+
+                1.1.1.346
+                 R08878  2-Dehydro-L-idonate + NADP+ <=> 2,5-Didehydro-D-gluconate + NADPH + H+
+ORTHOLOGY   K06221  2,5-diketo-D-gluconate reductase A [EC:1.1.1.346]
+///
+
+ENTRY       R08879                      Reaction
+NAME        5-dehydro-D-gluconate:NADP+ 2-oxidoreductase
+DEFINITION  5-Dehydro-D-gluconate + NADP+ <=> 2,5-Didehydro-D-gluconate + NADPH + H+
+EQUATION    C01062 + C00006 <=> C02780 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00084  C01062_C02780
+ENZYME      1.1.1.215
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.215
+                 R08879  5-Dehydro-D-gluconate + NADP+ <=> 2,5-Didehydro-D-gluconate + NADPH + H+
+DBLINKS     RHEA: 27637
+///
+
+ENTRY       R08880                      Reaction
+NAME        L-idonate:NADP+ 2-oxidoreductase
+DEFINITION  L-Idonate + NADP+ <=> 2-Dehydro-L-idonate + NADPH + H+
+EQUATION    C00770 + C00006 <=> C15673 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00084  C00770_C15673
+ENZYME      1.1.1.215
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.215
+                 R08880  L-Idonate + NADP+ <=> 2-Dehydro-L-idonate + NADPH + H+
+DBLINKS     RHEA: 29842
+///
+
+ENTRY       R08912                      Reaction
+NAME        flaviolin,reduced ferredoxin:oxygen oxidoreductase
+DEFINITION  2 Flaviolin + 2 Reduced ferredoxin + 2 H+ + Oxygen <=> 3,3'-Biflaviolin + 2 Oxidized ferredoxin + 2 H2O
+EQUATION    2 C18012 + 2 C00138 + 2 C00080 + C00007 <=> C18013 + 2 C00139 + 2 C00001
+COMMENT     also catalysing R08913
+            CYP158A1 [KO:K19628] prefers R08912, while CYP158A2 [KO:K13074] prefers R08913.
+RCLASS      RC02378  C18012_C18013
+ENZYME      1.14.19.69
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.19  With oxidation of a pair of donors resulting in the reduction of O2 to two molecules of water
+                1.14.19.69
+                 R08912  2 Flaviolin + 2 Reduced ferredoxin + 2 H+ + Oxygen <=> 3,3'-Biflaviolin + 2 Oxidized ferredoxin + 2 H2O
+ORTHOLOGY   K13074  biflaviolin synthase [EC:1.14.19.69]
+            K19628  biflaviolin synthase [EC:1.14.19.69]
+DBLINKS     RHEA: 26034
+///
+
+ENTRY       R08913                      Reaction
+NAME        flaviolin,reduced ferredoxin:oxygen oxidoreductase
+DEFINITION  2 Flaviolin + 2 Reduced ferredoxin + 2 H+ + Oxygen <=> 3,8'-Biflaviolin + 2 Oxidized ferredoxin + 2 H2O
+EQUATION    2 C18012 + 2 C00138 + 2 C00080 + C00007 <=> C18014 + 2 C00139 + 2 C00001
+COMMENT     also catalysing R08912
+            CYP158A1 [KO:K19628] prefers R08912, while CYP158A2 [KO:K13074] prefers R08913.
+RCLASS      RC02379  C18012_C18014
+ENZYME      1.14.19.69
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.19  With oxidation of a pair of donors resulting in the reduction of O2 to two molecules of water
+                1.14.19.69
+                 R08913  2 Flaviolin + 2 Reduced ferredoxin + 2 H+ + Oxygen <=> 3,8'-Biflaviolin + 2 Oxidized ferredoxin + 2 H2O
+ORTHOLOGY   K13074  biflaviolin synthase [EC:1.14.19.69]
+            K19628  biflaviolin synthase [EC:1.14.19.69]
+DBLINKS     RHEA: 26038
+///
+
+ENTRY       R08924                      Reaction
+NAME        butanoyl-CoA:carbon-dioxide ligase (ADP-forming)
+DEFINITION  ATP + HCO3- + Butanoyl-CoA + H+ <=> ADP + Orthophosphate + (2S)-Ethylmalonyl-CoA
+EQUATION    C00002 + C00288 + C00136 + C00080 <=> C00008 + C00009 + C18026
+COMMENT     possibly two-step reaction (similar to R00742 or R04385+R04386)
+RCLASS      RC00002  C00002_C00008
+            RC00626  C00136_C18026
+ENZYME      6.4.1.3
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.4  Forming carbon-carbon bonds
+               6.4.1  Ligases that form carbon-carbon bonds (only sub-subclass identified to date)
+                6.4.1.3
+                 R08924  ATP + HCO3- + Butanoyl-CoA + H+ <=> ADP + Orthophosphate + (2S)-Ethylmalonyl-CoA
+///

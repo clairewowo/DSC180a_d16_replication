@@ -1,0 +1,221 @@
+ENTRY       R07104                      Reaction
+NAME        chloral:NAD(P)+ oxidoreductase
+DEFINITION  Chloral hydrate + NAD+ <=> Trichloroacetate + NADH + H+
+EQUATION    C06899 + C00003 <=> C11150 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC01735  C06899_C11150
+ENZYME      1.2.1.5
+PATHWAY     rn00980  Metabolism of xenobiotics by cytochrome P450
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.5
+                 R07104  Chloral hydrate + NAD+ <=> Trichloroacetate + NADH + H+
+ORTHOLOGY   K00129  aldehyde dehydrogenase (NAD(P)+) [EC:1.2.1.5]
+///
+
+ENTRY       R07105                      Reaction
+NAME        trichloroethanol:NAD+ oxidoreductase
+DEFINITION  Chloral hydrate + NADH + H+ <=> Trichloroethanol + NAD+ + H2O
+EQUATION    C06899 + C00004 + C00080 <=> C07490 + C00003 + C00001
+RCLASS      RC00001  C00003_C00004
+            RC01734  C06899_C07490
+ENZYME      1.1.1.1
+PATHWAY     rn00980  Metabolism of xenobiotics by cytochrome P450
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.1
+                 R07105  Chloral hydrate + NADH + H+ <=> Trichloroethanol + NAD+ + H2O
+ORTHOLOGY   K00121  S-(hydroxymethyl)glutathione dehydrogenase / alcohol dehydrogenase [EC:1.1.1.284 1.1.1.1]
+            K13951  alcohol dehydrogenase 1/7 [EC:1.1.1.1]
+            K13952  alcohol dehydrogenase 6 [EC:1.1.1.1]
+            K13953  alcohol dehydrogenase, propanol-preferring [EC:1.1.1.1]
+            K13980  alcohol dehydrogenase 4 [EC:1.1.1.1]
+///
+
+ENTRY       R07113                      Reaction
+NAME        1,2-dibromoethane:glutathione ethylenetransferase (episulfonium-forming)
+DEFINITION  1,2-Dibromoethane + Glutathione + H+ <=> Glutathione episulfonium ion + 2 Hydrobromic acid
+EQUATION    C11088 + C00051 + C00080 <=> C14874 + 2 C13645
+RCLASS      RC01706  C00051_C14874
+            RC02940  C11088_C14874
+ENZYME      2.5.1.18
+PATHWAY     rn00980  Metabolism of xenobiotics by cytochrome P450
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.18
+                 R07113  1,2-Dibromoethane + Glutathione + H+ <=> Glutathione episulfonium ion + 2 Hydrobromic acid
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.5.1.18
+               R03522  RX <=> R-S-Glutathione
+                R07113  1,2-Dibromoethane <=> Hydrobromic acid
+ORTHOLOGY   K00799  glutathione S-transferase [EC:2.5.1.18]
+            K04097  prostaglandin-H2 D-isomerase / glutathione transferase [EC:5.3.99.2 2.5.1.18]
+            K13299  glutathione S-transferase kappa 1 [EC:2.5.1.18]
+            K23790  glutathione S-transferase P [EC:2.5.1.18]
+///
+
+ENTRY       R07116                      Reaction
+NAME        2-bromoacetaldehyde:glutathione S-(formylmethyl)transferase
+DEFINITION  2-Bromoacetaldehyde + Glutathione <=> S-(Formylmethyl)glutathione + Hydrobromic acid
+EQUATION    C14870 + C00051 <=> C14871 + C13645
+RCLASS      RC00069  C00051_C14871
+            RC02944  C14870_C14871
+ENZYME      2.5.1.18
+PATHWAY     rn00980  Metabolism of xenobiotics by cytochrome P450
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.18
+                 R07116  2-Bromoacetaldehyde + Glutathione <=> S-(Formylmethyl)glutathione + Hydrobromic acid
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.5.1.18
+               R03522  RX <=> R-S-Glutathione
+                R07116  2-Bromoacetaldehyde <=> Hydrobromic acid
+ORTHOLOGY   K00799  glutathione S-transferase [EC:2.5.1.18]
+            K04097  prostaglandin-H2 D-isomerase / glutathione transferase [EC:5.3.99.2 2.5.1.18]
+            K13299  glutathione S-transferase kappa 1 [EC:2.5.1.18]
+            K23790  glutathione S-transferase P [EC:2.5.1.18]
+///
+
+ENTRY       R07125                      Reaction
+NAME        3-dehydro-L-gulonate-6-phosphate carboxy-lyase
+DEFINITION  3-Dehydro-L-gulonate 6-phosphate + H+ <=> L-Xylulose 5-phosphate + CO2
+EQUATION    C14899 + C00080 <=> C03291 + C00011
+RCLASS      RC01721  C03291_C14899
+ENZYME      4.1.1.85
+PATHWAY     rn00040  Pentose and glucuronate interconversions
+            rn00053  Ascorbate and aldarate metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+MODULE      M00550  Ascorbate degradation, ascorbate => D-xylulose-5P
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.1  Carboxy-lyases
+                4.1.1.85
+                 R07125  3-Dehydro-L-gulonate 6-phosphate + H+ <=> L-Xylulose 5-phosphate + CO2
+ORTHOLOGY   K03078  3-dehydro-L-gulonate-6-phosphate decarboxylase [EC:4.1.1.85]
+DBLINKS     RHEA: 14356
+///
+
+ENTRY       R07127                      Reaction
+NAME        ATP:3-dehydro-L-gulonate 6-phosphotransferase
+DEFINITION  3-Dehydro-L-gulonate + ATP <=> 3-Dehydro-L-gulonate 6-phosphate + ADP
+EQUATION    C00618 + C00002 <=> C14899 + C00008
+RCLASS      RC00002  C00002_C00008
+            RC00017  C00618_C14899
+ENZYME      2.7.1.53
+PATHWAY     rn00040  Pentose and glucuronate interconversions
+            rn00053  Ascorbate and aldarate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.53
+                 R07127  3-Dehydro-L-gulonate + ATP <=> 3-Dehydro-L-gulonate 6-phosphate + ADP
+ORTHOLOGY   K00880  L-xylulokinase [EC:2.7.1.53]
+REFERENCE   1  [PMID:11741871]
+  AUTHORS   Yew WS, Gerlt JA.
+  TITLE     Utilization of L-ascorbate by Escherichia coli K-12: assignments of functions to products of the yjf-sga and yia-sgb operons.
+  JOURNAL   J Bacteriol 184:302-6 (2002)
+            DOI:10.1128/JB.184.1.302-306.2002
+///
+
+ENTRY       R07133                      Reaction
+NAME        D-sorbitol-6-phosphate:NAD+ 2-oxidoreductase
+DEFINITION  Sorbitol 6-phosphate + NAD+ <=> D-Fructose 6-phosphate + NADH + H+
+EQUATION    C01096 + C00003 <=> C00085 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00085  C00085_C01096
+ENZYME      1.1.1.140
+PATHWAY     rn00051  Fructose and mannose metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.140
+                 R07133  Sorbitol 6-phosphate + NAD+ <=> D-Fructose 6-phosphate + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.140
+               R07133  D-Fructose 6-phosphate
+ORTHOLOGY   K00068  sorbitol-6-phosphate 2-dehydrogenase [EC:1.1.1.140]
+DBLINKS     RHEA: 19840
+///
+
+ENTRY       R07136                      Reaction
+NAME        (2R)-3-sulfolactate:NAD+ oxidoreductase
+DEFINITION  (2R)-3-Sulfolactate + NAD+ <=> 3-Sulfopyruvate + NADH + H+
+EQUATION    C11537 + C00003 <=> C05528 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00031  C05528_C11537
+ENZYME      1.1.1.37        1.1.1.337
+PATHWAY     rn00270  Cysteine and methionine metabolism
+            rn00566  Sulfoquinovose metabolism
+            rn00680  Methane metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01240  Biosynthesis of cofactors
+MODULE      M00358  Coenzyme M biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.37
+                 R07136  (2R)-3-Sulfolactate + NAD+ <=> 3-Sulfopyruvate + NADH + H+
+                1.1.1.337
+                 R07136  (2R)-3-Sulfolactate + NAD+ <=> 3-Sulfopyruvate + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.337
+               R10189  (S)-2-Hydroxyacid <=> 2-Oxo acid
+                R07136  (2R)-3-Sulfolactate <=> 3-Sulfopyruvate
+ORTHOLOGY   K00024  malate dehydrogenase [EC:1.1.1.37]
+            K00025  malate dehydrogenase [EC:1.1.1.37]
+            K00026  malate dehydrogenase [EC:1.1.1.37]
+            K05884  L-2-hydroxycarboxylate dehydrogenase (NAD+) [EC:1.1.1.337]
+DBLINKS     RHEA: 15536
+///
+
+ENTRY       R07140                      Reaction
+NAME        S-(hydroxymethyl)glutathione:NADP+ oxidoreductase
+DEFINITION  S-(Hydroxymethyl)glutathione + NADP+ <=> S-Formylglutathione + NADPH + H+
+EQUATION    C14180 + C00006 <=> C01031 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC01715  C01031_C14180
+ENZYME      1.1.1.284
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.284
+                 R07140  S-(Hydroxymethyl)glutathione + NADP+ <=> S-Formylglutathione + NADPH + H+
+DBLINKS     RHEA: 19984
+///
+
+ENTRY       R07145                      Reaction
+NAME        L-iditol:NAD+ 2-oxidoreductase
+DEFINITION  L-Iditol + NAD+ <=> L-Sorbose + NADH + H+
+EQUATION    C01507 + C00003 <=> C00247 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00102  C00247_C01507
+ENZYME      1.1.1.14
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.14
+                 R07145  L-Iditol + NAD+ <=> L-Sorbose + NADH + H+
+DBLINKS     RHEA: 10163
+///

@@ -1,0 +1,212 @@
+ENTRY       R07410                      Reaction
+NAME        L-aspartate:NAD+ oxidoreductase (deaminating)
+DEFINITION  L-Aspartate + NAD+ <=> Iminoaspartate + NADH + H+
+EQUATION    C00049 + C00003 <=> C05840 + C00004 + C00080
+COMMENT     the first step of two-step reaction (see R07164, R07410+R13023)
+RCLASS      RC00001  C00003_C00004
+            RC02566  C00049_C05840
+ENZYME      1.4.1.21        1.4.1.29
+PATHWAY     rn00630  Glyoxylate and dicarboxylate metabolism
+            rn00760  Nicotinate and nicotinamide metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01240  Biosynthesis of cofactors
+MODULE      M00115  NAD biosynthesis, aspartate => quinolinate => NAD
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.1  With NAD+ or NADP+ as acceptor
+                1.4.1.21
+                 R07410  L-Aspartate + NAD+ <=> Iminoaspartate + NADH + H+
+                1.4.1.29
+                 R07410  L-Aspartate + NAD+ <=> Iminoaspartate + NADH + H+
+ORTHOLOGY   K06989  aspartate dehydrogenase [EC:1.4.1.21]
+            K28178  iminosuccinate reductase [EC:1.4.1.29]
+REFERENCE   1  [PMID:12496312]
+  AUTHORS   Yang Z, Savchenko A, Yakunin A, Zhang R, Edwards A, Arrowsmith C, Tong L
+  TITLE     Aspartate dehydrogenase, a novel enzyme identified from structural and functional studies of TM1643.
+  JOURNAL   J Biol Chem 278:8804-8 (2003)
+            DOI:10.1074/jbc.M211892200
+DBLINKS     RHEA: 42443
+///
+
+ENTRY       R07414                      Reaction
+NAME        glutamate putrescine ligase
+DEFINITION  ATP + L-Glutamate + Putrescine <=> ADP + Orthophosphate + gamma-L-Glutamylputrescine
+EQUATION    C00002 + C00025 + C00134 <=> C00008 + C00009 + C15699
+RCLASS      RC00002  C00002_C00008
+            RC00090  C00025_C15699
+            RC00096  C00134_C15699
+ENZYME      6.3.1.11
+PATHWAY     rn00330  Arginine and proline metabolism
+            rn01100  Metabolic pathways
+MODULE      M00136  GABA biosynthesis, prokaryotes, putrescine => GABA
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.3  Forming carbon-nitrogen bonds
+               6.3.1  Acid-D-ammonia (or amine) ligases (amide synthases)
+                6.3.1.11
+                 R07414  ATP + L-Glutamate + Putrescine <=> ADP + Orthophosphate + gamma-L-Glutamylputrescine
+ORTHOLOGY   K09470  gamma-glutamylputrescine synthase [EC:6.3.1.11]
+DBLINKS     RHEA: 13636
+///
+
+ENTRY       R07416                      Reaction
+NAME        N-methylanthranilate:CoA ligase (AMP-forming)
+DEFINITION  ATP + N-Methylanthranilate + CoA <=> AMP + Diphosphate + N-Methylanthraniloyl-CoA
+EQUATION    C00002 + C03005 + C00010 <=> C00020 + C00013 + C12092
+RCLASS      RC00004  C00010_C12092
+            RC00174  C03005_C12092
+ENZYME      6.2.1.32
+PATHWAY     rn00996  Biosynthesis of various alkaloids
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.2  Forming carbon-sulfur bonds
+               6.2.1  Acid-thiol ligases
+                6.2.1.32
+                 R07416  ATP + N-Methylanthranilate + CoA <=> AMP + Diphosphate + N-Methylanthraniloyl-CoA
+///
+
+ENTRY       R07419                      Reaction
+NAME        4-(gamma-L-glutamylamino)butanoate amidohydrolase
+DEFINITION  4-(L-gamma-Glutamylamino)butanoate + H2O <=> 4-Aminobutanoate + L-Glutamate
+EQUATION    C15767 + C00001 <=> C00334 + C00025
+RCLASS      RC00090  C00025_C15767
+            RC00096  C00334_C15767
+ENZYME      3.5.1.94
+PATHWAY     rn00330  Arginine and proline metabolism
+            rn01100  Metabolic pathways
+MODULE      M00136  GABA biosynthesis, prokaryotes, putrescine => GABA
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.1  In linear amides
+                3.5.1.94
+                 R07419  4-(L-gamma-Glutamylamino)butanoate + H2O <=> 4-Aminobutanoate + L-Glutamate
+ORTHOLOGY   K09473  gamma-glutamyl-gamma-aminobutyrate hydrolase [EC:3.5.1.94]
+DBLINKS     RHEA: 19740
+///
+
+ENTRY       R07437                      Reaction
+NAME        4-coumaryl alcohol:NADP+ oxidoreductase
+DEFINITION  4-Hydroxycinnamyl aldehyde + NADPH + H+ <=> 4-Coumaryl alcohol + NADP+
+EQUATION    C05608 + C00005 + C00080 <=> C02646 + C00006
+COMMENT     cinnamyl alcohol dehydrogenase
+RCLASS      RC00001  C00005_C00006
+            RC00649  C02646_C05608
+ENZYME      1.1.1.195
+PATHWAY     rn00940  Phenylpropanoid biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00039  Monolignol biosynthesis, phenylalanine/tyrosine => monolignol
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.195
+                 R07437  4-Hydroxycinnamyl aldehyde + NADPH + H+ <=> 4-Coumaryl alcohol + NADP+
+ORTHOLOGY   K00083  cinnamyl-alcohol dehydrogenase [EC:1.1.1.195]
+            K22395  cinnamyl-alcohol dehydrogenase [EC:1.1.1.195]
+DBLINKS     RHEA: 45727
+///
+
+ENTRY       R07441                      Reaction
+NAME        sinapoyl aldehyde:NAD oxidoreductase
+DEFINITION  Sinapoyl aldehyde + NAD+ + H2O <=> Sinapate + NADH + H+
+EQUATION    C05610 + C00003 + C00001 <=> C00482 + C00004 + C00080
+COMMENT     see R07442 (NADP)
+RCLASS      RC00001  C00003_C00004
+            RC00218  C00482_C05610
+ENZYME      1.2.1.68
+PATHWAY     rn00940  Phenylpropanoid biosynthesis
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.68
+                 R07441  Sinapoyl aldehyde + NAD+ + H2O <=> Sinapate + NADH + H+
+ORTHOLOGY   K12355  coniferyl-aldehyde dehydrogenase [EC:1.2.1.68]
+///
+
+ENTRY       R07442                      Reaction
+NAME        sinapoyl aldehyde:NADP oxidoreductase
+DEFINITION  Sinapoyl aldehyde + NADP+ + H2O <=> Sinapate + NADPH + H+
+EQUATION    C05610 + C00006 + C00001 <=> C00482 + C00005 + C00080
+COMMENT     see R07441 (NADH)
+RCLASS      RC00001  C00005_C00006
+            RC00218  C00482_C05610
+ENZYME      1.2.1.68
+PATHWAY     rn00940  Phenylpropanoid biosynthesis
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.68
+                 R07442  Sinapoyl aldehyde + NADP+ + H2O <=> Sinapate + NADPH + H+
+ORTHOLOGY   K12355  coniferyl-aldehyde dehydrogenase [EC:1.2.1.68]
+///
+
+ENTRY       R07443                      Reaction
+NAME        donor:hydrogen-peroxide oxidoreductase
+DEFINITION  5-Hydroxyconiferyl alcohol <=> 5-Hydroxy-guaiacyl lignin
+EQUATION    C12205 <=> C15807
+COMMENT     oxidative polymerization (see R02596, R03919, R04007)
+ENZYME      1.11.1.7        1.11.1.21
+PATHWAY     rn00940  Phenylpropanoid biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.11  Acting on a peroxide as acceptor
+               1.11.1  Peroxidases
+                1.11.1.7
+                 R07443  5-Hydroxyconiferyl alcohol <=> 5-Hydroxy-guaiacyl lignin
+                1.11.1.21
+                 R07443  5-Hydroxyconiferyl alcohol <=> 5-Hydroxy-guaiacyl lignin
+ORTHOLOGY   K00430  peroxidase [EC:1.11.1.7]
+            K03782  catalase-peroxidase [EC:1.11.1.21]
+            K11188  peroxiredoxin 6 [EC:1.11.1.7 1.11.1.27 3.1.1.-]
+///
+
+ENTRY       R07460                      Reaction
+NAME        L-cysteine:[enzyme]-cysteine sulfurtransferase
+DEFINITION  [Enzyme]-cysteine + L-Cysteine <=> [Enzyme]-S-sulfanylcysteine + L-Alanine
+EQUATION    C15811 + C00097 <=> C15812 + C00041
+COMMENT     [Enzyme] is the enzyme itself [KO:K04487].
+RCLASS      RC01789  C00041_C00097
+            RC02313  C15811_C15812
+ENZYME      2.8.1.7
+PATHWAY     rn00730  Thiamine metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.8  Transferring sulfur-containing groups
+               2.8.1  Sulfurtransferases
+                2.8.1.7
+                 R07460  [Enzyme]-cysteine + L-Cysteine <=> [Enzyme]-S-sulfanylcysteine + L-Alanine
+ORTHOLOGY   K04487  cysteine desulfurase [EC:2.8.1.7]
+DBLINKS     RHEA: 17460
+///
+
+ENTRY       R07463                      Reaction
+NAME        glycine:oxygen oxidoreductase
+DEFINITION  Glycine + Oxygen <=> Iminoglycine + Hydrogen peroxide
+EQUATION    C00037 + C00007 <=> C15809 + C00027
+RCLASS      RC01788  C00037_C15809
+            RC02755  C00007_C00027
+ENZYME      1.4.3.19
+PATHWAY     rn00730  Thiamine metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00895  Thiamine biosynthesis, prokaryotes, AIR (+ DXP/glycine) => TMP/TPP
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.3  With oxygen as acceptor
+                1.4.3.19
+                 R07463  Glycine + Oxygen <=> Iminoglycine + Hydrogen peroxide
+ORTHOLOGY   K03153  glycine oxidase [EC:1.4.3.19]
+DBLINKS     RHEA: 33346
+///

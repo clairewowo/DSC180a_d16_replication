@@ -1,0 +1,231 @@
+ENTRY       R00310                      Reaction
+NAME        protoheme ferro-lyase (protoporphyrin-forming)
+DEFINITION  Protoporphyrin + Fe2+ <=> Heme + 2 H+
+EQUATION    C02191 + C14818 <=> C00032 + 2 C00080
+RCLASS      RC01012  C00032_C02191
+ENZYME      4.98.1.1
+PATHWAY     rn00860  Porphyrin metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01240  Biosynthesis of cofactors
+MODULE      M00121  Heme biosynthesis, plants and bacteria, glutamate => heme
+            M00868  Heme biosynthesis, animals and fungi, glycine => heme
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.98  ATP-independent chelatases
+               4.98.1  Forming coordination complexes
+                4.98.1.1
+                 R00310  Protoporphyrin + Fe2+ <=> Heme + 2 H+
+ORTHOLOGY   K01772  protoporphyrin/coproporphyrin ferrochelatase [EC:4.98.1.1 4.99.1.9]
+DBLINKS     RHEA: 22587
+///
+
+ENTRY       R00311                      Reaction
+NAME        protoheme,NADPH---hemoprotein reductase:oxygen oxidoreductase (alpha-methene-oxidizing, hydroxylating)
+DEFINITION  Heme + 3 [Reduced NADPH---hemoprotein reductase] + 3 Oxygen <=> Biliverdin + CO + Fe2+ + 3 [Oxidized NADPH---hemoprotein reductase] + 3 H2O
+EQUATION    C00032 + 3 C03024 + 3 C00007 <=> C00500 + C00237 + C14818 + 3 C03161 + 3 C00001
+COMMENT     multi-step reaction
+RCLASS      RC01270  C00032_C00500
+ENZYME      1.14.14.18
+PATHWAY     rn00860  Porphyrin metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.18
+                 R00311  Heme + 3 [Reduced NADPH---hemoprotein reductase] + 3 Oxygen <=> Biliverdin + CO + Fe2+ + 3 [Oxidized NADPH---hemoprotein reductase] + 3 H2O
+ORTHOLOGY   K00510  heme oxygenase 1 [EC:1.14.14.18]
+            K21418  heme oxygenase 2 [EC:1.14.14.18]
+DBLINKS     RHEA: 21767
+///
+
+ENTRY       R00315                      Reaction
+NAME        ATP:acetate phosphotransferase
+DEFINITION  ATP + Acetate <=> ADP + Acetyl phosphate
+EQUATION    C00002 + C00033 <=> C00008 + C00227
+RCLASS      RC00002  C00002_C00008
+            RC00043  C00033_C00227
+ENZYME      2.7.2.1         2.7.2.15
+PATHWAY     rn00430  Taurine and hypotaurine metabolism
+            rn00620  Pyruvate metabolism
+            rn00680  Methane metabolism
+            rn00720  Other carbon fixation pathways
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+MODULE      M00357  Methanogenesis, acetate => methane
+            M00579  Phosphate acetyltransferase-acetate kinase pathway, acetyl-CoA => acetate
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.2  Phosphotransferases with a carboxy group as acceptor
+                2.7.2.1
+                 R00315  ATP + Acetate <=> ADP + Acetyl phosphate
+                2.7.2.15
+                 R00315  ATP + Acetate <=> ADP + Acetyl phosphate
+ORTHOLOGY   K00925  acetate kinase [EC:2.7.2.1]
+DBLINKS     RHEA: 11355
+///
+
+ENTRY       R00316                      Reaction
+NAME        ATP:acetate adenylyltransferase
+DEFINITION  ATP + Acetate <=> Diphosphate + Acetyl adenylate
+EQUATION    C00002 + C00033 <=> C00013 + C05993
+COMMENT     the first step of two-step reaction (see R00235, R00316+R00236)
+            subsequently R00236
+RCLASS      RC00043  C00033_C05993
+ENZYME      6.2.1.1
+PATHWAY     rn00620  Pyruvate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.2  Forming carbon-sulfur bonds
+               6.2.1  Acid-thiol ligases
+                6.2.1.1
+                 R00316  ATP + Acetate <=> Diphosphate + Acetyl adenylate
+ORTHOLOGY   K01895  acetyl-CoA synthetase [EC:6.2.1.1]
+            K01913  acetate/butyrate---CoA ligase [EC:6.2.1.1 6.2.1.2]
+///
+
+ENTRY       R00317                      Reaction
+NAME        acetyl phosphate phosphohydrolase
+DEFINITION  Acetyl phosphate + H2O <=> Acetate + Orthophosphate
+EQUATION    C00227 + C00001 <=> C00033 + C00009
+RCLASS      RC00043  C00033_C00227
+ENZYME      3.6.1.7
+PATHWAY     rn00620  Pyruvate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.6  Acting on acid anhydrides
+               3.6.1  In phosphorus-containing anhydrides
+                3.6.1.7
+                 R00317  Acetyl phosphate + H2O <=> Acetate + Orthophosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.6.1.7
+               R00539  Acyl phosphate <=> Carboxylate
+                R00317  Acetyl phosphate <=> Acetate
+ORTHOLOGY   K01512  acylphosphatase [EC:3.6.1.7]
+///
+
+ENTRY       R00318                      Reaction
+NAME        phosphonoacetate phosphonohydrolase
+DEFINITION  Phosphonoacetate + H2O <=> Acetate + Orthophosphate
+EQUATION    C05682 + C00001 <=> C00033 + C00009
+RCLASS      RC01309  C00033_C05682
+ENZYME      3.11.1.2
+PATHWAY     rn00440  Phosphonate and phosphinate metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.11  Acting on carbon-phosphorus bonds
+               3.11.1  Acting on carbon-phosphorus bonds (only sub-subclass identified to date)
+                3.11.1.2
+                 R00318  Phosphonoacetate + H2O <=> Acetate + Orthophosphate
+ORTHOLOGY   K19670  phosphonoacetate hydrolase [EC:3.11.1.2]
+DBLINKS     RHEA: 16752
+///
+
+ENTRY       R00319                      Reaction
+NAME        (S)-lactate:oxygen 2-oxidoreductase (decarboxylating)
+DEFINITION  (S)-Lactate + Oxygen <=> Acetate + CO2 + H2O
+EQUATION    C00186 + C00007 <=> C00033 + C00011 + C00001
+RCLASS      RC01312  C00033_C00186
+ENZYME      1.13.12.4
+PATHWAY     rn00620  Pyruvate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.13  Acting on single donors with incorporation of molecular oxygen (oxygenases)
+               1.13.12  With incorporation of one atom of oxygen (internal monooxygenases or internal mixed-function oxidases)
+                1.13.12.4
+                 R00319  (S)-Lactate + Oxygen <=> Acetate + CO2 + H2O
+ORTHOLOGY   K00467  lactate 2-monooxygenase [EC:1.13.12.4]
+DBLINKS     RHEA: 16516
+///
+
+ENTRY       R00321                      Reaction
+NAME        acetamide amidohydrolase
+DEFINITION  Acetamide + H2O <=> Acetate + Ammonia
+EQUATION    C06244 + C00001 <=> C00033 + C00014
+RCLASS      RC01313  C00033_C06244
+ENZYME      3.5.1.4
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.1  In linear amides
+                3.5.1.4
+                 R00321  Acetamide + H2O <=> Acetate + Ammonia
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.5.1.4
+               R03909  Monocarboxylic acid amide <=> Carboxylate
+                R00321  Acetamide <=> Acetate
+DBLINKS     RHEA: 45051
+///
+
+ENTRY       R00328                      Reaction
+NAME        GDP phosphohydrolase
+DEFINITION  GDP + H2O <=> GMP + Orthophosphate
+EQUATION    C00035 + C00001 <=> C00144 + C00009
+RCLASS      RC00002  C00035_C00144
+ENZYME      3.6.1.5         3.6.1.6         3.6.1.42
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.6  Acting on acid anhydrides
+               3.6.1  In phosphorus-containing anhydrides
+                3.6.1.5
+                 R00328  GDP + H2O <=> GMP + Orthophosphate
+                3.6.1.6
+                 R00328  GDP + H2O <=> GMP + Orthophosphate
+                3.6.1.42
+                 R00328  GDP + H2O <=> GMP + Orthophosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.6.1.5
+               R10442  NDP <=> Nucleoside 5'-phosphate
+                R00328  GDP <=> GMP
+              3.6.1.6
+               R00329  NDP <=> Nucleotide
+                R00328  GDP <=> GMP
+ORTHOLOGY   K01510  apyrase [EC:3.6.1.5]
+            K01511  ectonucleoside triphosphate diphosphohydrolase 5/6 [EC:3.6.1.6]
+            K12304  soluble calcium-activated nucleotidase 1 [EC:3.6.1.6]
+            K12305  ectonucleoside triphosphate diphosphohydrolase 4 [EC:3.6.1.6]
+            K14641  apyrase [EC:3.6.1.5]
+            K14642  Golgi apyrase [EC:3.6.1.5]
+DBLINKS     RHEA: 22159
+///
+
+ENTRY       R00330                      Reaction
+NAME        ATP:GDP phosphotransferase
+DEFINITION  ATP + GDP <=> ADP + GTP
+EQUATION    C00002 + C00035 <=> C00008 + C00044
+RCLASS      RC00002  C00002_C00008  C00035_C00044
+ENZYME      2.7.4.6
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+MODULE      M00050  Guanine ribonucleotide biosynthesis, IMP => GDP,GTP
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.4  Phosphotransferases with a phosphate group as acceptor
+                2.7.4.6
+                 R00330  ATP + GDP <=> ADP + GTP
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.7.4.6
+               R00331  NDP <=> Nucleoside triphosphate
+                R00330  GDP <=> GTP
+ORTHOLOGY   K00940  nucleoside-diphosphate kinase [EC:2.7.4.6]
+            K18533  adenylate/nucleoside-diphosphate kinase [EC:2.7.4.3 2.7.4.6]
+DBLINKS     RHEA: 27689
+///

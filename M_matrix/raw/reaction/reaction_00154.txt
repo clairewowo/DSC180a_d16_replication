@@ -1,0 +1,207 @@
+ENTRY       R03868                      Reaction
+NAME        3-maleylpyruvate cis-trans-isomerase
+DEFINITION  Maleylpyruvate <=> 3-Fumarylpyruvate
+EQUATION    C02167 <=> C02514
+RCLASS      RC00867  C02167_C02514
+ENZYME      5.2.1.2         5.2.1.4
+PATHWAY     rn00350  Tyrosine metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.2  cis-trans-Isomerases
+               5.2.1  cis-trans Isomerases (only sub-subclass identified to date)
+                5.2.1.2
+                 R03868  Maleylpyruvate <=> 3-Fumarylpyruvate
+                5.2.1.4
+                 R03868  Maleylpyruvate <=> 3-Fumarylpyruvate
+ORTHOLOGY   K01801  maleylpyruvate isomerase [EC:5.2.1.4]
+            K16163  maleylpyruvate isomerase [EC:5.2.1.4]
+DBLINKS     RHEA: 17396
+///
+
+ENTRY       R03869                      Reaction
+NAME        (S)-methylmalonate semialdehyde:NAD+ oxidoreductase
+DEFINITION  (S)-Methylmalonate semialdehyde + NAD+ + H2O <=> Methylmalonate + NADH + H+
+EQUATION    C06002 + C00003 + C00001 <=> C02170 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00242  C02170_C06002
+ENZYME      1.2.1.3
+PATHWAY     rn00280  Valine, leucine and isoleucine degradation
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.3
+                 R03869  (S)-Methylmalonate semialdehyde + NAD+ + H2O <=> Methylmalonate + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.2.1.3
+               R00538  Aldehyde <=> Carboxylate
+                R03869  (S)-Methylmalonate semialdehyde <=> Methylmalonate
+ORTHOLOGY   K00128  aldehyde dehydrogenase (NAD+) [EC:1.2.1.3]
+            K00149  aldehyde dehydrogenase family 9 member A1 [EC:1.2.1.47 1.2.1.3]
+            K14085  aldehyde dehydrogenase family 7 member A1 [EC:1.2.1.31 1.2.1.8 1.2.1.3]
+DBLINKS     RHEA: 31046
+///
+
+ENTRY       R03877                      Reaction
+NAME        magnesium-protoporphyrin IX chelatase
+DEFINITION  ATP + Protoporphyrin + Magnesium cation + H2O <=> ADP + Orthophosphate + Magnesium protoporphyrin + 2 H+
+EQUATION    C00002 + C02191 + C00305 + C00001 <=> C00008 + C00009 + C03516 + 2 C00080
+RCLASS      RC00002  C00002_C00008
+            RC01012  C02191_C03516
+ENZYME      6.6.1.1
+PATHWAY     rn00860  Porphyrin metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.6  Forming nitrogen-metal bonds
+               6.6.1  Forming coordination complexes
+                6.6.1.1
+                 R03877  ATP + Protoporphyrin + Magnesium cation + H2O <=> ADP + Orthophosphate + Magnesium protoporphyrin + 2 H+
+ORTHOLOGY   K03403  magnesium chelatase subunit H [EC:6.6.1.1]
+            K03404  magnesium chelatase subunit D [EC:6.6.1.1]
+            K03405  magnesium chelatase subunit I [EC:6.6.1.1]
+DBLINKS     RHEA: 13964
+///
+
+ENTRY       R03884                      Reaction
+NAME        (E)-glutaconate CoA-transferase
+DEFINITION  Acetyl-CoA + (E)-Glutaconate <=> Acetate + Glutaconyl-1-CoA
+EQUATION    C00024 + C02214 <=> C00033 + C02411
+RCLASS      RC00012  C00024_C00033
+            RC00131  C02214_C02411
+ENZYME      2.8.3.12
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.8  Transferring sulfur-containing groups
+               2.8.3  CoA-transferases
+                2.8.3.12
+                 R03884  Acetyl-CoA + (E)-Glutaconate <=> Acetate + Glutaconyl-1-CoA
+DBLINKS     RHEA: 23211
+///
+
+ENTRY       R03889                      Reaction
+NAME        2-aminomuconate semialdehyde:NAD+ 6-oxidoreductase
+DEFINITION  2-Aminomuconate semialdehyde + NAD+ + H2O <=> 2-Aminomuconate + H+ + NADH
+EQUATION    C03824 + C00003 + C00001 <=> C02220 + C00080 + C00004
+RCLASS      RC00001  C00003_C00004
+            RC00218  C02220_C03824
+ENZYME      1.2.1.32
+PATHWAY     rn00380  Tryptophan metabolism
+            rn01100  Metabolic pathways
+MODULE      M00038  Tryptophan metabolism, tryptophan => kynurenine => 2-aminomuconate
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.32
+                 R03889  2-Aminomuconate semialdehyde + NAD+ + H2O <=> 2-Aminomuconate + H+ + NADH
+ORTHOLOGY   K10217  aminomuconate-semialdehyde/2-hydroxymuconate-6-semialdehyde dehydrogenase [EC:1.2.1.32 1.2.1.85]
+            K23234  aminomuconate-semialdehyde dehydrogenase [EC:1.2.1.32]
+DBLINKS     RHEA: 14472
+///
+
+ENTRY       R03891                      Reaction
+NAME        benzene-1,2,4-triol:oxygen 1,2-oxidoreductase (decyclizing)
+DEFINITION  Benzene-1,2,4-triol + Oxygen <=> 2-Maleylacetate
+EQUATION    C02814 + C00007 <=> C02222
+COMMENT     multi-step reaction (see R04061+R03892)
+RCLASS      RC01016  C02222_C02814
+ENZYME      1.13.11.37
+PATHWAY     rn00361  Chlorocyclohexane and chlorobenzene degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.13  Acting on single donors with incorporation of molecular oxygen (oxygenases)
+               1.13.11  With incorporation of two atoms of oxygen
+                1.13.11.37
+                 R03891  Benzene-1,2,4-triol + Oxygen <=> 2-Maleylacetate
+ORTHOLOGY   K04098  hydroxyquinol 1,2-dioxygenase [EC:1.13.11.37]
+///
+
+ENTRY       R03893                      Reaction
+NAME        4-carboxymethylenebut-2-en-4-olide lactonohydrolase
+DEFINITION  cis-4-Carboxymethylenebut-2-en-4-olide + H2O <=> 2-Maleylacetate
+EQUATION    C04431 + C00001 <=> C02222
+RCLASS      RC01018  C02222_C04431
+ENZYME      3.1.1.45
+PATHWAY     rn00361  Chlorocyclohexane and chlorobenzene degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.1  Carboxylic-ester hydrolases
+                3.1.1.45
+                 R03893  cis-4-Carboxymethylenebut-2-en-4-olide + H2O <=> 2-Maleylacetate
+ORTHOLOGY   K01061  carboxymethylenebutenolidase [EC:3.1.1.45]
+DBLINKS     RHEA: 12375
+///
+
+ENTRY       R03905                      Reaction
+NAME        Glu-tRNA(Gln):L-glutamine amido-ligase (ADP-forming)
+DEFINITION  Glutaminyl-tRNA + L-Glutamate + Orthophosphate + ADP <=> L-Glutamyl-tRNA(Gln) + L-Glutamine + ATP + H2O
+EQUATION    C02282 + C00025 + C00009 + C00008 <=> C06112 + C00064 + C00002 + C00001
+RCLASS      RC00002  C00002_C00008
+            RC00010  C00025_C00064  C02282_C06112
+ENZYME      6.3.5.7
+PATHWAY     rn00970  Aminoacyl-tRNA biosynthesis
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.3  Forming carbon-nitrogen bonds
+               6.3.5  Carbon-nitrogen ligases with glutamine as amido-N-donor
+                6.3.5.7
+                 R03905  Glutaminyl-tRNA + L-Glutamate + Orthophosphate + ADP <=> L-Glutamyl-tRNA(Gln) + L-Glutamine + ATP + H2O
+ORTHOLOGY   K02433  aspartyl-tRNA(Asn)/glutamyl-tRNA(Gln) amidotransferase subunit A [EC:6.3.5.6 6.3.5.7]
+            K02434  aspartyl-tRNA(Asn)/glutamyl-tRNA(Gln) amidotransferase subunit B [EC:6.3.5.6 6.3.5.7]
+            K02435  aspartyl-tRNA(Asn)/glutamyl-tRNA(Gln) amidotransferase subunit C [EC:6.3.5.6 6.3.5.7]
+            K03330  glutamyl-tRNA(Gln) amidotransferase subunit E [EC:6.3.5.7]
+            K03865  glutamyl-tRNA(Gln) amidotransferase subunit F [EC:6.3.5.7]
+            K09482  glutamyl-tRNA(Gln) amidotransferase subunit D [EC:6.3.5.7]
+DBLINKS     RHEA: 17524
+///
+
+ENTRY       R03909                      Reaction
+NAME        monocarboxylic acid amide amidohydrolase
+DEFINITION  Monocarboxylic acid amide + H2O <=> Carboxylate + Ammonia
+EQUATION    C03620 + C00001 <=> C00060 + C00014
+RCLASS      RC01025  C00060_C03620
+ENZYME      3.5.1.4
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.1  In linear amides
+                3.5.1.4
+                 R03909  Monocarboxylic acid amide + H2O <=> Carboxylate + Ammonia
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.5.1.4
+               R03909  Monocarboxylic acid amide <=> Carboxylate
+ORTHOLOGY   K01426  amidase [EC:3.5.1.4]
+DBLINKS     RHEA: 12023
+///
+
+ENTRY       R03910                      Reaction
+NAME        acetyl-CoA:alkane-alpha,omega-diamine N-acetyltransferase
+DEFINITION  Acetyl-CoA + Alkane-alpha,omega-diamine <=> CoA + N-Acetyldiamine
+EQUATION    C00024 + C03687 <=> C00010 + C02297
+RCLASS      RC00004  C00010_C00024
+            RC00096  C02297_C03687
+ENZYME      2.3.1.57
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.57
+                 R03910  Acetyl-CoA + Alkane-alpha,omega-diamine <=> CoA + N-Acetyldiamine
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.3.1.57
+               R03910  Alkane-alpha,omega-diamine <=> N-Acetyldiamine
+DBLINKS     RHEA: 11119
+///

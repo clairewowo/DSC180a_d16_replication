@@ -1,0 +1,249 @@
+ENTRY       R04430                      Reaction
+NAME        butyryl-[acp]:NADP+ trans-2-oxidoreductase
+DEFINITION  Butyryl-[acp] + NADP+ <=> But-2-enoyl-[acyl-carrier protein] + NADPH + H+
+EQUATION    C05745 + C00006 <=> C04246 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00076  C04246_C05745
+ENZYME      1.3.1.10        1.3.1.39        1.3.1.104       1.3.1.-         
+            2.3.1.85        2.3.1.86
+PATHWAY     rn00061  Fatty acid biosynthesis
+            rn01100  Metabolic pathways
+            rn01212  Fatty acid metabolism
+MODULE      M00083  Fatty acid biosynthesis, elongation
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.1  With NAD+ or NADP+ as acceptor
+                1.3.1.10
+                 R04430  Butyryl-[acp] + NADP+ <=> But-2-enoyl-[acyl-carrier protein] + NADPH + H+
+                1.3.1.39
+                 R04430  Butyryl-[acp] + NADP+ <=> But-2-enoyl-[acyl-carrier protein] + NADPH + H+
+                1.3.1.104
+                 R04430  Butyryl-[acp] + NADP+ <=> But-2-enoyl-[acyl-carrier protein] + NADPH + H+
+                1.3.1.-
+                 R04430  Butyryl-[acp] + NADP+ <=> But-2-enoyl-[acyl-carrier protein] + NADPH + H+
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.85
+                 R04430  Butyryl-[acp] + NADP+ <=> But-2-enoyl-[acyl-carrier protein] + NADPH + H+
+                2.3.1.86
+                 R04430  Butyryl-[acp] + NADP+ <=> But-2-enoyl-[acyl-carrier protein] + NADPH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.3.1.10
+               R01404  Acyl-[acyl-carrier protein] <=> trans-2,3-Dehydroacyl-[acyl-carrier protein]
+                R04430  Butyryl-[acp] <=> But-2-enoyl-[acyl-carrier protein]
+              1.3.1.39
+               R01404  Acyl-[acyl-carrier protein] <=> trans-2,3-Dehydroacyl-[acyl-carrier protein]
+                R04430  Butyryl-[acp] <=> But-2-enoyl-[acyl-carrier protein]
+              1.3.1.104
+               R01404  Acyl-[acyl-carrier protein] <=> trans-2,3-Dehydroacyl-[acyl-carrier protein]
+                R04430  Butyryl-[acp] <=> But-2-enoyl-[acyl-carrier protein]
+ORTHOLOGY   K00208  enoyl-[acyl-carrier protein] reductase I [EC:1.3.1.9 1.3.1.10]
+            K00665  fatty acid synthase, animal type [EC:2.3.1.85]
+            K00668  fatty acid synthase subunit beta, fungi type [EC:2.3.1.86]
+            K07512  mitochondrial enoyl-[acyl-carrier protein] reductase / trans-2-enoyl-CoA reductase [EC:1.3.1.- 1.3.1.38]
+            K10780  enoyl-[acyl-carrier protein] reductase III [EC:1.3.1.104]
+///
+
+ENTRY       R04433                      Reaction
+NAME        electron-transferring-flavoprotein:ubiquinone oxidoreductase
+DEFINITION  Reduced electron-transferring flavoprotein + Ubiquinone <=> Electron-transferring flavoprotein + Ubiquinol
+EQUATION    C04570 + C00399 <=> C04253 + C00390
+RCLASS      RC00061  C00390_C00399
+ENZYME      1.5.5.1
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.5  Acting on the CH-NH group of donors
+               1.5.5  With a quinone or similar compound as acceptor
+                1.5.5.1
+                 R04433  Reduced electron-transferring flavoprotein + Ubiquinone <=> Electron-transferring flavoprotein + Ubiquinol
+DBLINKS     RHEA: 24055
+///
+
+ENTRY       R04435                      Reaction
+NAME        phosphoenolpyruvate:N-acetyl-D-mannosamine-6-phosphate C-(1-carboxyvinyl)transferase (phosphate-hydrolysing, 2-carboxy-2-oxoethyl-forming);
+            N-acetylneuraminate 9-phosphate pyruvate-lyase (pyruvate-phosphorylating)
+DEFINITION  N-Acetylneuraminate 9-phosphate + Orthophosphate <=> N-Acetyl-D-mannosamine 6-phosphate + Phosphoenolpyruvate + H2O
+EQUATION    C06241 + C00009 <=> C04257 + C00074 + C00001
+COMMENT     multi-step reaction
+RCLASS      RC00159  C04257_C06241
+ENZYME      2.5.1.56        2.5.1.57
+PATHWAY     rn00541  Biosynthesis of various nucleotide sugars
+            rn01100  Metabolic pathways
+            rn01250  Biosynthesis of nucleotide sugars
+MODULE      M00955  CMP-Neu5Ac/Neu5Gc biosynthesis, animals, UDP-GlcNAc => CMP-Neu5Ac => CMP-Neu5Gc
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.56
+                 R04435  N-Acetylneuraminate 9-phosphate + Orthophosphate <=> N-Acetyl-D-mannosamine 6-phosphate + Phosphoenolpyruvate + H2O
+                2.5.1.57
+                 R04435  N-Acetylneuraminate 9-phosphate + Orthophosphate <=> N-Acetyl-D-mannosamine 6-phosphate + Phosphoenolpyruvate + H2O
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.5.1.57
+               R02769  N-Acylneuraminate 9-phosphate <=> N-Acyl-D-mannosamine 6-phosphate
+                R04435  N-Acetylneuraminate 9-phosphate <=> N-Acetyl-D-mannosamine 6-phosphate
+ORTHOLOGY   K01654  N-acetylneuraminate synthase [EC:2.5.1.56]
+            K05304  sialic acid synthase [EC:2.5.1.56 2.5.1.57 2.5.1.132]
+///
+
+ENTRY       R04439                      Reaction
+NAME        (R)-2,3-dihydroxy-3-methylbutanoate:NADP+ oxidoreductase (isomerizing)
+DEFINITION  (R)-2,3-Dihydroxy-3-methylbutanoate + NADP+ <=> (S)-2-Acetolactate + NADPH + H+
+EQUATION    C04272 + C00006 <=> C06010 + C00005 + C00080
+COMMENT     NAD+ (see R10916)
+RCLASS      RC00001  C00005_C00006
+            RC00836  C04272_C06010
+ENZYME      1.1.1.86        1.1.1.383
+PATHWAY     rn00770  Pantothenate and CoA biosynthesis
+            rn01100  Metabolic pathways
+MODULE      M00019  Valine/isoleucine biosynthesis, pyruvate => valine / 2-oxobutanoate => isoleucine
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.86
+                 R04439  (R)-2,3-Dihydroxy-3-methylbutanoate + NADP+ <=> (S)-2-Acetolactate + NADPH + H+
+                1.1.1.383
+                 R04439  (R)-2,3-Dihydroxy-3-methylbutanoate + NADP+ <=> (S)-2-Acetolactate + NADPH + H+
+ORTHOLOGY   K00053  ketol-acid reductoisomerase [EC:1.1.1.86]
+DBLINKS     RHEA: 22071
+///
+
+ENTRY       R04440                      Reaction
+NAME        (R)-2,3-dihydroxy-3-methylbutanoate:NADP+ oxidoreductase (isomerizing)
+DEFINITION  (R)-2,3-Dihydroxy-3-methylbutanoate + NADP+ <=> 3-Hydroxy-3-methyl-2-oxobutanoic acid + NADPH + H+
+EQUATION    C04272 + C00006 <=> C04181 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00726  C04181_C04272
+ENZYME      1.1.1.86
+PATHWAY     rn00290  Valine, leucine and isoleucine biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01210  2-Oxocarboxylic acid metabolism
+            rn01230  Biosynthesis of amino acids
+MODULE      M00019  Valine/isoleucine biosynthesis, pyruvate => valine / 2-oxobutanoate => isoleucine
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.86
+                 R04440  (R)-2,3-Dihydroxy-3-methylbutanoate + NADP+ <=> 3-Hydroxy-3-methyl-2-oxobutanoic acid + NADPH + H+
+ORTHOLOGY   K00053  ketol-acid reductoisomerase [EC:1.1.1.86]
+DBLINKS     RHEA: 31142
+///
+
+ENTRY       R04441                      Reaction
+NAME        (R)-2,3-dihydroxy-3-methylbutanoate hydro-lyase
+DEFINITION  (R)-2,3-Dihydroxy-3-methylbutanoate <=> 3-Methyl-2-oxobutanoic acid + H2O
+EQUATION    C04272 <=> C00141 + C00001
+RCLASS      RC00468  C00141_C04272
+ENZYME      4.2.1.9
+PATHWAY     rn00290  Valine, leucine and isoleucine biosynthesis
+            rn00770  Pantothenate and CoA biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01210  2-Oxocarboxylic acid metabolism
+            rn01230  Biosynthesis of amino acids
+MODULE      M00019  Valine/isoleucine biosynthesis, pyruvate => valine / 2-oxobutanoate => isoleucine
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.9
+                 R04441  (R)-2,3-Dihydroxy-3-methylbutanoate <=> 3-Methyl-2-oxobutanoic acid + H2O
+            IUBMB reaction hierarchy [BR:br08202]
+             4. Lyase reactions
+              4.2.1.9
+               R01209  2,3-Dihydroxy-3-methylbutanoate
+                R04441  (R)-2,3-Dihydroxy-3-methylbutanoate
+ORTHOLOGY   K01687  dihydroxy-acid dehydratase [EC:4.2.1.9]
+DBLINKS     RHEA: 24812
+///
+
+ENTRY       R04444                      Reaction
+NAME        L-1-pyrroline-3-hydroxy-5-carboxylate:NAD+ oxidoreductase
+DEFINITION  L-1-Pyrroline-3-hydroxy-5-carboxylate + NAD+ + 2 H2O <=> L-erythro-4-Hydroxyglutamate + NADH + H+
+EQUATION    C04281 + C00003 + 2 C00001 <=> C05947 + C00004 + C00080
+COMMENT     possibly two-step reaction (R04443+R05051)
+            NADPH (see R04445)
+RCLASS      RC00001  C00003_C00004
+            RC00255  C04281_C05947
+ENZYME      1.2.1.88
+PATHWAY     rn00330  Arginine and proline metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.88
+                 R04444  L-1-Pyrroline-3-hydroxy-5-carboxylate + NAD+ + 2 H2O <=> L-erythro-4-Hydroxyglutamate + NADH + H+
+ORTHOLOGY   K00294  1-pyrroline-5-carboxylate dehydrogenase [EC:1.2.1.88]
+            K13821  RHH-type transcriptional regulator, proline utilization regulon repressor / proline dehydrogenase / delta 1-pyrroline-5-carboxylate dehydrogenase [EC:1.5.5.2 1.2.1.88]
+DBLINKS     RHEA: 31158
+///
+
+ENTRY       R04445                      Reaction
+NAME        L-1-pyrroline-3-hydroxy-5-carboxylate:NADP+ oxidoreductase
+DEFINITION  L-1-Pyrroline-3-hydroxy-5-carboxylate + NADP+ + 2 H2O <=> L-erythro-4-Hydroxyglutamate + NADPH + H+
+EQUATION    C04281 + C00006 + 2 C00001 <=> C05947 + C00005 + C00080
+COMMENT     possibly two-step reaction
+            NADH (see R04444)
+RCLASS      RC00001  C00005_C00006
+            RC00255  C04281_C05947
+ENZYME      1.2.1.88
+PATHWAY     rn00330  Arginine and proline metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.88
+                 R04445  L-1-Pyrroline-3-hydroxy-5-carboxylate + NADP+ + 2 H2O <=> L-erythro-4-Hydroxyglutamate + NADPH + H+
+ORTHOLOGY   K00294  1-pyrroline-5-carboxylate dehydrogenase [EC:1.2.1.88]
+            K13821  RHH-type transcriptional regulator, proline utilization regulon repressor / proline dehydrogenase / delta 1-pyrroline-5-carboxylate dehydrogenase [EC:1.5.5.2 1.2.1.88]
+DBLINKS     RHEA: 24946
+///
+
+ENTRY       R04448                      Reaction
+NAME        ATP:4-methyl-5-(2-hydroxyethyl)thiazole 2-phosphotransferase
+DEFINITION  ATP + 5-(2-Hydroxyethyl)-4-methylthiazole <=> ADP + 4-Methyl-5-(2-phosphooxyethyl)thiazole
+EQUATION    C00002 + C04294 <=> C00008 + C04327
+RCLASS      RC00002  C00002_C00008
+            RC00017  C04294_C04327
+ENZYME      2.7.1.50
+PATHWAY     rn00730  Thiamine metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00899  Thiamine salvage pathway, HMP/HET => TMP
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.50
+                 R04448  ATP + 5-(2-Hydroxyethyl)-4-methylthiazole <=> ADP + 4-Methyl-5-(2-phosphooxyethyl)thiazole
+ORTHOLOGY   K00878  hydroxyethylthiazole kinase [EC:2.7.1.50]
+            K14154  thiamine-phosphate diphosphorylase / hydroxyethylthiazole kinase [EC:2.5.1.3 2.7.1.50]
+DBLINKS     RHEA: 24215
+///
+
+ENTRY       R04449                      Reaction
+NAME        acetate:holo-[citrate-(pro-3S)-lyase] ligase (AMP-forming)
+DEFINITION  ATP + Acetate + Holo-[citrate (pro-3S)-lyase] <=> AMP + Diphosphate + Acetyl-[citrate (pro-3S)-lyase]
+EQUATION    C00002 + C00033 + C04298 <=> C00020 + C00013 + C04334
+RCLASS      RC00012  C00033_C04334
+            RC00039  C04298_C04334
+ENZYME      6.2.1.22
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.2  Forming carbon-sulfur bonds
+               6.2.1  Acid-thiol ligases
+                6.2.1.22
+                 R04449  ATP + Acetate + Holo-[citrate (pro-3S)-lyase] <=> AMP + Diphosphate + Acetyl-[citrate (pro-3S)-lyase]
+ORTHOLOGY   K01910  [citrate (pro-3S)-lyase] ligase [EC:6.2.1.22]
+DBLINKS     RHEA: 23791
+///

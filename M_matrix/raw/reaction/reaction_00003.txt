@@ -1,0 +1,255 @@
+ENTRY       R00078                      Reaction
+NAME        Fe(II):oxygen oxidoreductase;
+            Fe2+:oxygen oxidoreductase
+DEFINITION  Oxygen + 4 Fe2+ + 4 H+ <=> 4 Fe3+ + 2 H2O
+EQUATION    C00007 + 4 C14818 + 4 C00080 <=> 4 C14819 + 2 C00001
+RCLASS      RC02758  C14818_C14819
+ENZYME      1.16.3.1
+PATHWAY     rn00860  Porphyrin metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.16  Oxidizing metal ions
+               1.16.3  With oxygen as acceptor
+                1.16.3.1
+                 R00078  Oxygen + 4 Fe2+ + 4 H+ <=> 4 Fe3+ + 2 H2O
+ORTHOLOGY   K00522  ferritin heavy chain [EC:1.16.3.1]
+            K03594  bacterioferritin [EC:1.16.3.1]
+            K13624  ceruloplasmin [EC:1.16.3.1]
+            K13625  ferritin light chain
+            K14735  hephaestin [EC:1.16.3.1]
+            K18495  ferritin, mitochondrial [EC:1.16.3.1]
+            K19054  frataxin [EC:1.16.3.1]
+            K22336  bacterioferritin B [EC:1.16.3.1]
+            K22552  multicopper oxidase [EC:1.16.3.1]
+DBLINKS     RHEA: 11151
+///
+
+ENTRY       R00081                      Reaction
+NAME        ferrocytochrome-c:oxygen oxidoreductase
+DEFINITION  Oxygen + 4 Ferrocytochrome c + 8 H+ <=> 4 Ferricytochrome c + 2 H2O + 4 H+
+EQUATION    C00007 + 4 C00126 + 8 C00080 <=> 4 C00125 + 2 C00001 + 4 C00080
+RCLASS      RC00016  C00125_C00126
+ENZYME      7.1.1.9
+PATHWAY     rn01100  Metabolic pathways
+MODULE      M00154  Cytochrome c oxidase
+            M00155  Cytochrome c oxidase, prokaryotes
+            M00156  Cytochrome c oxidase, cbb3-type
+BRITE       Enzymatic reactions [BR:br08201]
+             7. Translocase reactions
+              7.1  Catalysing the translocation of protons
+               7.1.1  Linked to oxidoreductase reactions
+                7.1.1.9
+                 R00081  Oxygen + 4 Ferrocytochrome c + 8 H+ <=> 4 Ferricytochrome c + 2 H2O + 4 H+
+DBLINKS     RHEA: 11439
+///
+
+ENTRY       R00082                      Reaction
+NAME        ferrocytochrome c2:oxygen oxidoreductase
+DEFINITION  Oxygen + 4 Ferrocytochrome c2 <=> 4 Ferricytochrome c2 + 2 H2O
+EQUATION    C00007 + 4 C01000 <=> 4 C00997 + 2 C00001
+ENZYME      7.1.1.9
+BRITE       Enzymatic reactions [BR:br08201]
+             7. Translocase reactions
+              7.1  Catalysing the translocation of protons
+               7.1.1  Linked to oxidoreductase reactions
+                7.1.1.9
+                 R00082  Oxygen + 4 Ferrocytochrome c2 <=> 4 Ferricytochrome c2 + 2 H2O
+///
+
+ENTRY       R00083                      Reaction
+NAME        benzenediol:oxygen oxidoreductase
+DEFINITION  Oxygen + 4 Benzenediol <=> 4 Semiquinone + 2 H2O
+EQUATION    C00007 + 4 C01785 <=> 4 C05309 + 2 C00001
+COMMENT     general reaction
+ENZYME      1.10.3.2
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.10  Acting on diphenols and related substances as donors
+               1.10.3  With oxygen as acceptor
+                1.10.3.2
+                 R00083  Oxygen + 4 Benzenediol <=> 4 Semiquinone + 2 H2O
+DBLINKS     RHEA: 11279
+///
+
+ENTRY       R00084                      Reaction
+NAME        porphobilinogen:(4-[2-carboxyethyl]-3-[carboxymethyl]pyrrol-2-yl)methyltransferase (hydrolysing);
+            porphobilinogen ammonia-lyase (polymerizing)
+DEFINITION  4 Porphobilinogen + H2O <=> Hydroxymethylbilane + 4 Ammonia
+EQUATION    4 C00931 + C00001 <=> C01024 + 4 C00014
+COMMENT     multi-step reaction
+RCLASS      RC02317  C00931_C01024
+ENZYME      2.5.1.61
+PATHWAY     rn00860  Porphyrin metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01240  Biosynthesis of cofactors
+MODULE      M00121  Heme biosynthesis, plants and bacteria, glutamate => heme
+            M00846  Siroheme biosynthesis, glutamyl-tRNA => siroheme
+            M00868  Heme biosynthesis, animals and fungi, glycine => heme
+            M00926  Heme biosynthesis, bacteria, glutamyl-tRNA => coproporphyrin III => heme
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.61
+                 R00084  4 Porphobilinogen + H2O <=> Hydroxymethylbilane + 4 Ammonia
+ORTHOLOGY   K01749  hydroxymethylbilane synthase [EC:2.5.1.61]
+DBLINKS     RHEA: 13188
+///
+
+ENTRY       R00085                      Reaction
+NAME        ATP diphosphohydrolase (phosphate-forming)
+DEFINITION  ATP + 2 H2O <=> AMP + 2 Orthophosphate
+EQUATION    C00002 + 2 C00001 <=> C00020 + 2 C00009
+COMMENT     possibly two-step reaction (see R00086+R00122)
+RCLASS      RC00002  C00002_C00020
+ENZYME      3.6.1.5
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.6  Acting on acid anhydrides
+               3.6.1  In phosphorus-containing anhydrides
+                3.6.1.5
+                 R00085  ATP + 2 H2O <=> AMP + 2 Orthophosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.6.1.5
+               R10443  Nucleoside triphosphate <=> Nucleoside 5'-phosphate
+                R00085  ATP <=> AMP
+DBLINKS     RHEA: 20991
+///
+
+ENTRY       R00086                      Reaction
+NAME        ATP phosphohydrolase
+DEFINITION  ATP + H2O <=> ADP + Orthophosphate
+EQUATION    C00002 + C00001 <=> C00008 + C00009
+RCLASS      RC00002  C00002_C00008
+ENZYME      3.6.1.5         3.6.1.8         3.6.1.15        3.6.1.-         
+            7.1.2.2
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01232  Nucleotide metabolism
+MODULE      M00157  F-type ATPase, prokaryotes and chloroplasts
+            M00158  F-type ATPase, eukaryotes
+            M00159  V/A-type ATPase, prokaryotes
+            M00160  V-type ATPase, eukaryotes
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.6  Acting on acid anhydrides
+               3.6.1  In phosphorus-containing anhydrides
+                3.6.1.5
+                 R00086  ATP + H2O <=> ADP + Orthophosphate
+                3.6.1.8
+                 R00086  ATP + H2O <=> ADP + Orthophosphate
+                3.6.1.15
+                 R00086  ATP + H2O <=> ADP + Orthophosphate
+                3.6.1.-
+                 R00086  ATP + H2O <=> ADP + Orthophosphate
+             7. Translocase reactions
+              7.1  Catalysing the translocation of protons
+               7.1.2  Linked to the hydrolysis of a nucleoside triphosphate
+                7.1.2.2
+                 R00086  ATP + H2O <=> ADP + Orthophosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.6.1.5
+               R02319  Nucleoside triphosphate <=> NDP
+                R00086  ATP <=> ADP
+              3.6.1.15
+               R02319  Nucleoside triphosphate <=> NDP
+                R00086  ATP <=> ADP
+            Overall reaction [br08210.html]
+             Oxygenic photosynthesis
+              R00086
+ORTHOLOGY   K01509  adenosinetriphosphatase [EC:3.6.1.-]
+            K01510  apyrase [EC:3.6.1.5]
+            K06928  nucleoside-triphosphatase [EC:3.6.1.15]
+            K14641  apyrase [EC:3.6.1.5]
+            K14642  Golgi apyrase [EC:3.6.1.5]
+DBLINKS     RHEA: 13068 14676 14736 15184 20624 20855
+///
+
+ENTRY       R00087                      Reaction
+NAME        ATP diphosphohydrolase (diphosphate-forming);
+            ATP pyrophosphohydrolase
+DEFINITION  ATP + H2O <=> AMP + Diphosphate
+EQUATION    C00002 + C00001 <=> C00020 + C00013
+COMMENT     the first step of two-step reaction (see R13610, R00087+R16308+R13609) 
+RCLASS      RC00002  C00002_C00020
+ENZYME      3.6.1.8         3.6.1.9         4.2.1.186
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.6  Acting on acid anhydrides
+               3.6.1  In phosphorus-containing anhydrides
+                3.6.1.8
+                 R00087  ATP + H2O <=> AMP + Diphosphate
+                3.6.1.9
+                 R00087  ATP + H2O <=> AMP + Diphosphate
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.186
+                 R00087  ATP + H2O <=> AMP + Diphosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.6.1.9
+               R01532  Nucleoside triphosphate <=> Nucleotide
+                R00087  ATP <=> AMP
+ORTHOLOGY   K01513  ectonucleotide pyrophosphatase/phosphodiesterase family member 1/3 [EC:3.1.4.1 3.6.1.9]
+            K04765  nucleoside triphosphate diphosphatase [EC:3.6.1.9]
+DBLINKS     RHEA: 14248
+///
+
+ENTRY       R00089                      Reaction
+NAME        ATP diphosphate-lyase (cyclizing; 3',5'-cyclic-AMP-forming)
+DEFINITION  ATP <=> 3',5'-Cyclic AMP + Diphosphate
+EQUATION    C00002 <=> C00575 + C00013
+RCLASS      RC00295  C00002_C00575
+ENZYME      4.6.1.1
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.6  Phosphorus-oxygen lyases
+               4.6.1  Phosphorus-oxygen lyases (only sub-subclass identified to date)
+                4.6.1.1
+                 R00089  ATP <=> 3',5'-Cyclic AMP + Diphosphate
+ORTHOLOGY   K01768  adenylate cyclase [EC:4.6.1.1]
+            K05851  adenylate cyclase, class 1 [EC:4.6.1.1]
+            K05873  adenylate cyclase, class 2 [EC:4.6.1.1]
+            K08041  adenylate cyclase 1 [EC:4.6.1.1]
+            K08042  adenylate cyclase 2 [EC:4.6.1.1]
+            K08043  adenylate cyclase 3 [EC:4.6.1.1]
+            K08044  adenylate cyclase 4 [EC:4.6.1.1]
+            K08045  adenylate cyclase 5 [EC:4.6.1.1]
+            K08046  adenylate cyclase 6 [EC:4.6.1.1]
+            K08047  adenylate cyclase 7 [EC:4.6.1.1]
+            K08048  adenylate cyclase 8 [EC:4.6.1.1]
+            K08049  adenylate cyclase 9 [EC:4.6.1.1]
+            K11029  anthrax edema toxin adenylate cyclase [EC:4.6.1.1]
+            K11265  adenylate cyclase 10 [EC:4.6.1.1]
+            K22944  bifunctional hemolysin/adenylate cyclase [EC:4.6.1.1]
+DBLINKS     RHEA: 15392
+///
+
+ENTRY       R00094                      Reaction
+NAME        glutathione:NAD+ oxidoreductase
+DEFINITION  2 Glutathione + NAD+ <=> Glutathione disulfide + NADH + H+
+EQUATION    2 C00051 + C00003 <=> C00127 + C00004 + C00080
+COMMENT     NADP+ (see R00115)
+RCLASS      RC00001  C00003_C00004
+            RC00011  C00051_C00127
+ENZYME      1.8.1.7
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.8  Acting on a sulfur group of donors
+               1.8.1  With NAD+ or NADP+ as acceptor
+                1.8.1.7
+                 R00094  2 Glutathione + NAD+ <=> Glutathione disulfide + NADH + H+
+ORTHOLOGY   K00383  glutathione reductase (NADPH) [EC:1.8.1.7]
+DBLINKS     RHEA: 75702
+///

@@ -1,0 +1,188 @@
+ENTRY       R08109                      Reaction
+NAME        3-fluorobenzoate,NADH:oxygen oxidoreductase (1,2-hydroxylating)
+DEFINITION  3-Fluorobenzoate + NADH + H+ + Oxygen <=> 5-Fluorocyclohexadiene-cis,cis-1,2-diol-1-carboxylate + NAD+
+EQUATION    C02364 + C00004 + C00080 + C00007 <=> C16479 + C00003
+RCLASS      RC00001  C00003_C00004
+            RC00270  C02364_C16479
+ENZYME      1.14.12.10
+PATHWAY     rn00364  Fluorobenzoate degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01220  Degradation of aromatic compounds
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.12  With NADH or NADPH as one donor, and incorporation of two atoms of oxygen into the other donor
+                1.14.12.10
+                 R08109  3-Fluorobenzoate + NADH + H+ + Oxygen <=> 5-Fluorocyclohexadiene-cis,cis-1,2-diol-1-carboxylate + NAD+
+ORTHOLOGY   K05549  benzoate/toluate 1,2-dioxygenase subunit alpha [EC:1.14.12.10 1.14.12.-]
+            K05550  benzoate/toluate 1,2-dioxygenase subunit beta [EC:1.14.12.10 1.14.12.-]
+            K05784  benzoate/toluate 1,2-dioxygenase reductase component [EC:1.18.1.-]
+///
+
+ENTRY       R08110                      Reaction
+NAME        4-fluorobenzoate,NADH:oxygen oxidoreductase (1,2-hydroxylating)
+DEFINITION  4-Fluorobenzoate + NADH + H+ + Oxygen <=> 4-Fluorocyclohexadiene-cis,cis-1,2-diol-1-carboxylate + NAD+
+EQUATION    C02371 + C00004 + C00080 + C00007 <=> C16480 + C00003
+RCLASS      RC00001  C00003_C00004
+            RC00270  C02371_C16480
+ENZYME      1.14.12.10
+PATHWAY     rn00364  Fluorobenzoate degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01220  Degradation of aromatic compounds
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.12  With NADH or NADPH as one donor, and incorporation of two atoms of oxygen into the other donor
+                1.14.12.10
+                 R08110  4-Fluorobenzoate + NADH + H+ + Oxygen <=> 4-Fluorocyclohexadiene-cis,cis-1,2-diol-1-carboxylate + NAD+
+ORTHOLOGY   K05549  benzoate/toluate 1,2-dioxygenase subunit alpha [EC:1.14.12.10 1.14.12.-]
+            K05550  benzoate/toluate 1,2-dioxygenase subunit beta [EC:1.14.12.10 1.14.12.-]
+            K05784  benzoate/toluate 1,2-dioxygenase reductase component [EC:1.18.1.-]
+///
+
+ENTRY       R08111                      Reaction
+NAME        3-fluorocyclohexadiene-cis,cis-1,2-diol-1-carboxylate:NAD+oxidoreductase (decarboxylating)
+DEFINITION  3-Fluorocyclohexadiene-cis,cis-1,2-diol-1-carboxylate + NAD+ <=> 3-Fluorocatechol + NADH + CO2 + H+
+EQUATION    C16478 + C00003 <=> C16472 + C00004 + C00011 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC01326  C16472_C16478
+ENZYME      1.3.1.25
+PATHWAY     rn00364  Fluorobenzoate degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.1  With NAD+ or NADP+ as acceptor
+                1.3.1.25
+                 R08111  3-Fluorocyclohexadiene-cis,cis-1,2-diol-1-carboxylate + NAD+ <=> 3-Fluorocatechol + NADH + CO2 + H+
+ORTHOLOGY   K05783  dihydroxycyclohexadiene carboxylate dehydrogenase [EC:1.3.1.25 1.3.1.-]
+///
+
+ENTRY       R08112                      Reaction
+NAME        5-fluorocyclohexadiene-cis,cis-1,2-diol-1-carboxylate:NAD+oxidoreductase (decarboxylating)
+DEFINITION  5-Fluorocyclohexadiene-cis,cis-1,2-diol-1-carboxylate + NAD+ <=> 4-Fluorocatechol + NADH + CO2 + H+
+EQUATION    C16479 + C00003 <=> C16473 + C00004 + C00011 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00271  C16473_C16479
+ENZYME      1.3.1.25
+PATHWAY     rn00364  Fluorobenzoate degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01220  Degradation of aromatic compounds
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.1  With NAD+ or NADP+ as acceptor
+                1.3.1.25
+                 R08112  5-Fluorocyclohexadiene-cis,cis-1,2-diol-1-carboxylate + NAD+ <=> 4-Fluorocatechol + NADH + CO2 + H+
+ORTHOLOGY   K05783  dihydroxycyclohexadiene carboxylate dehydrogenase [EC:1.3.1.25 1.3.1.-]
+///
+
+ENTRY       R08113                      Reaction
+NAME        4-fluorocyclohexadiene-cis,cis-1,2-diol-1-carboxylate:NAD+oxidoreductase (decarboxylating)
+DEFINITION  4-Fluorocyclohexadiene-cis,cis-1,2-diol-1-carboxylate + NAD+ <=> 4-Fluorocatechol + NADH + CO2 + H+
+EQUATION    C16480 + C00003 <=> C16473 + C00004 + C00011 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00271  C16473_C16480
+ENZYME      1.3.1.25
+PATHWAY     rn00364  Fluorobenzoate degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01220  Degradation of aromatic compounds
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.1  With NAD+ or NADP+ as acceptor
+                1.3.1.25
+                 R08113  4-Fluorocyclohexadiene-cis,cis-1,2-diol-1-carboxylate + NAD+ <=> 4-Fluorocatechol + NADH + CO2 + H+
+ORTHOLOGY   K05783  dihydroxycyclohexadiene carboxylate dehydrogenase [EC:1.3.1.25 1.3.1.-]
+///
+
+ENTRY       R08114                      Reaction
+NAME        3-fluorocatechol:oxygen 1,2-oxidoreductase
+DEFINITION  3-Fluorocatechol + Oxygen <=> 2-Fluoro-cis,cis-muconate
+EQUATION    C16472 + C00007 <=> C16475
+RCLASS      RC00535  C16472_C16475
+ENZYME      1.13.11.1
+PATHWAY     rn00364  Fluorobenzoate degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.13  Acting on single donors with incorporation of molecular oxygen (oxygenases)
+               1.13.11  With incorporation of two atoms of oxygen
+                1.13.11.1
+                 R08114  3-Fluorocatechol + Oxygen <=> 2-Fluoro-cis,cis-muconate
+ORTHOLOGY   K03381  catechol 1,2-dioxygenase [EC:1.13.11.1]
+///
+
+ENTRY       R08115                      Reaction
+NAME        4-fluorocatechol:oxygen 1,2-oxidoreductase
+DEFINITION  4-Fluorocatechol + Oxygen <=> 3-Fluoro-cis,cis-muconate
+EQUATION    C16473 + C00007 <=> C16474
+RCLASS      RC00388  C16473_C16474
+ENZYME      1.13.11.1
+PATHWAY     rn00364  Fluorobenzoate degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.13  Acting on single donors with incorporation of molecular oxygen (oxygenases)
+               1.13.11  With incorporation of two atoms of oxygen
+                1.13.11.1
+                 R08115  4-Fluorocatechol + Oxygen <=> 3-Fluoro-cis,cis-muconate
+ORTHOLOGY   K03381  catechol 1,2-dioxygenase [EC:1.13.11.1]
+///
+
+ENTRY       R08116                      Reaction
+NAME        4-fluoromuconolactone lyase (decyclizing)
+DEFINITION  3-Fluoro-cis,cis-muconate <=> 4-Fluoromuconolactone
+EQUATION    C16474 <=> C16476
+RCLASS      RC01108  C16474_C16476
+ENZYME      5.5.1.1
+PATHWAY     rn00364  Fluorobenzoate degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.5  Intramolecular lyases
+               5.5.1  Intramolecular lyases (only sub-subclass identified to date)
+                5.5.1.1
+                 R08116  3-Fluoro-cis,cis-muconate <=> 4-Fluoromuconolactone
+ORTHOLOGY   K01856  muconate cycloisomerase [EC:5.5.1.1]
+///
+
+ENTRY       R08119                      Reaction
+NAME        5-fluoromuconolactone lyase (decyclizing)
+DEFINITION  2-Fluoro-cis,cis-muconate <=> 5-Fluoromuconolactone
+EQUATION    C16475 <=> C16477
+RCLASS      RC02117  C16475_C16477
+ENZYME      5.5.1.7
+PATHWAY     rn00364  Fluorobenzoate degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.5  Intramolecular lyases
+               5.5.1  Intramolecular lyases (only sub-subclass identified to date)
+                5.5.1.7
+                 R08119  2-Fluoro-cis,cis-muconate <=> 5-Fluoromuconolactone
+ORTHOLOGY   K01860  chloromuconate cycloisomerase [EC:5.5.1.7]
+///
+
+ENTRY       R08120                      Reaction
+NAME        5-fluoromuconolactone lactonohydrolase
+DEFINITION  5-Fluoromuconolactone + H2O <=> 2-Maleylacetate + Hydrofluoric acid
+EQUATION    C16477 + C00001 <=> C02222 + C16487
+RCLASS      RC01907  C02222_C16477
+ENZYME      3.1.1.45
+PATHWAY     rn00364  Fluorobenzoate degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.1  Carboxylic-ester hydrolases
+                3.1.1.45
+                 R08120  5-Fluoromuconolactone + H2O <=> 2-Maleylacetate + Hydrofluoric acid
+ORTHOLOGY   K01061  carboxymethylenebutenolidase [EC:3.1.1.45]
+///

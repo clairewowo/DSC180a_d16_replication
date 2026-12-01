@@ -1,0 +1,304 @@
+ENTRY       R01055                      Reaction
+NAME        uracil hydro-lyase (adding D-ribose 5-phosphate;pseudouridine-5'-phosphate-forming)
+DEFINITION  Uracil + D-Ribose 5-phosphate <=> Pseudouridine 5'-phosphate + H2O
+EQUATION    C00106 + C00117 <=> C01168 + C00001
+RCLASS      RC00432  C00106_C01168
+            RC00433  C00117_C01168
+ENZYME      4.2.1.70
+PATHWAY     rn00240  Pyrimidine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.70
+                 R01055  Uracil + D-Ribose 5-phosphate <=> Pseudouridine 5'-phosphate + H2O
+ORTHOLOGY   K16329  pseudouridylate synthase [EC:4.2.1.70]
+            K16330  pseudouridylate synthase / pseudouridine kinase [EC:4.2.1.70 2.7.1.83]
+REFERENCE   1  [PMID:18591240]
+  AUTHORS   Preumont A, Snoussi K, Stroobant V, Collet JF, Van Schaftingen E
+  TITLE     Molecular identification of pseudouridine-metabolizing enzymes.
+  JOURNAL   J Biol Chem 283:25238-46 (2008)
+            DOI:10.1074/jbc.M804122200
+DBLINKS     RHEA: 18340
+///
+
+ENTRY       R01056                      Reaction
+NAME        D-ribose-5-phosphate aldose-ketose-isomerase
+DEFINITION  D-Ribose 5-phosphate <=> D-Ribulose 5-phosphate
+EQUATION    C00117 <=> C00199
+RCLASS      RC00434  C00117_C00199
+ENZYME      5.3.1.6
+PATHWAY     rn00030  Pentose phosphate pathway
+            rn00710  Carbon fixation by Calvin cycle
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+            rn01230  Biosynthesis of amino acids
+MODULE      M00004  Pentose phosphate pathway (Pentose phosphate cycle)
+            M00007  Pentose phosphate pathway, non-oxidative phase, fructose-6P => ribose-5P
+            M00165  Reductive pentose phosphate cycle (Calvin cycle)
+            M00580  Pentose phosphate pathway, archaea, fructose-6P => ribose-5P
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.3  Intramolecular oxidoreductases
+               5.3.1  Interconverting aldoses and ketoses, and related compounds
+                5.3.1.6
+                 R01056  D-Ribose 5-phosphate <=> D-Ribulose 5-phosphate
+            Overall reaction [br08210.html]
+             Oxygenic photosynthesis
+              R01056
+             Carbon fixation
+              R01056
+ORTHOLOGY   K01807  ribose 5-phosphate isomerase A [EC:5.3.1.6]
+            K01808  ribose 5-phosphate isomerase B [EC:5.3.1.6]
+DBLINKS     RHEA: 14660
+///
+
+ENTRY       R01057                      Reaction
+NAME        D-ribose 1,5-phosphomutase
+DEFINITION  alpha-D-Ribose 1-phosphate <=> D-Ribose 5-phosphate
+EQUATION    C00620 <=> C00117
+COMMENT     intermediate (see [CPD:C01151])
+RCLASS      RC00408  C00117_C00620
+ENZYME      5.4.2.2         5.4.2.7
+PATHWAY     rn00030  Pentose phosphate pathway
+            rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.4  Intramolecular transferases
+               5.4.2  Phosphotransferases (phosphomutases)
+                5.4.2.2
+                 R01057  alpha-D-Ribose 1-phosphate <=> D-Ribose 5-phosphate
+                5.4.2.7
+                 R01057  alpha-D-Ribose 1-phosphate <=> D-Ribose 5-phosphate
+ORTHOLOGY   K01835  phosphoglucomutase [EC:5.4.2.2]
+            K01839  phosphopentomutase [EC:5.4.2.7]
+            K15778  phosphomannomutase / phosphoglucomutase [EC:5.4.2.8 5.4.2.2]
+            K15779  phosphoglucomutase / phosphopentomutase [EC:5.4.2.2 5.4.2.7]
+            K22199  phosphopentomutase [EC:5.4.2.7]
+DBLINKS     RHEA: 18796
+///
+
+ENTRY       R01058                      Reaction
+NAME        D-glyceraldehyde 3-phosphate:NADP+ oxidoreductase
+DEFINITION  D-Glyceraldehyde 3-phosphate + NADP+ + H2O <=> 3-Phospho-D-glycerate + NADPH + H+
+EQUATION    C00118 + C00006 + C00001 <=> C00197 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00242  C00118_C00197
+ENZYME      1.2.1.9         1.2.1.90
+PATHWAY     rn00010  Glycolysis / Gluconeogenesis
+            rn00030  Pentose phosphate pathway
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+MODULE      M00633  Semi-phosphorylative Entner-Doudoroff pathway, gluconate/galactonate => glycerate-3P
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.9
+                 R01058  D-Glyceraldehyde 3-phosphate + NADP+ + H2O <=> 3-Phospho-D-glycerate + NADPH + H+
+                1.2.1.90
+                 R01058  D-Glyceraldehyde 3-phosphate + NADP+ + H2O <=> 3-Phospho-D-glycerate + NADPH + H+
+ORTHOLOGY   K00131  glyceraldehyde-3-phosphate dehydrogenase (NADP+) [EC:1.2.1.9]
+            K18978  glyceraldehyde-3-phosphate dehydrogenase [NAD(P)+] [EC:1.2.1.90]
+DBLINKS     RHEA: 14672
+///
+
+ENTRY       R01061                      Reaction
+NAME        D-glyceraldehyde-3-phosphate:NAD+ oxidoreductase (phosphorylating)
+DEFINITION  D-Glyceraldehyde 3-phosphate + Orthophosphate + NAD+ <=> 3-Phospho-D-glyceroyl phosphate + NADH + H+
+EQUATION    C00118 + C00009 + C00003 <=> C00236 + C00004 + C00080
+COMMENT     NADP+ (ec 1.2.1.59, see R01063)
+RCLASS      RC00001  C00003_C00004
+            RC00149  C00118_C00236
+ENZYME      1.2.1.12        1.2.1.59
+PATHWAY     rn00010  Glycolysis / Gluconeogenesis
+            rn00710  Carbon fixation by Calvin cycle
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+            rn01230  Biosynthesis of amino acids
+MODULE      M00001  Glycolysis (Embden-Meyerhof pathway), glucose => pyruvate
+            M00002  Glycolysis, core module involving three-carbon compounds
+            M00003  Gluconeogenesis, oxaloacetate => fructose-6P
+            M00165  Reductive pentose phosphate cycle (Calvin cycle)
+            M00308  Semi-phosphorylative Entner-Doudoroff pathway, gluconate => glycerate-3P
+            M00552  Galactonate degradation, De Ley-Doudoroff pathway, galactonate => glycerate-3P
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.12
+                 R01061  D-Glyceraldehyde 3-phosphate + Orthophosphate + NAD+ <=> 3-Phospho-D-glyceroyl phosphate + NADH + H+
+                1.2.1.59
+                 R01061  D-Glyceraldehyde 3-phosphate + Orthophosphate + NAD+ <=> 3-Phospho-D-glyceroyl phosphate + NADH + H+
+ORTHOLOGY   K00134  glyceraldehyde 3-phosphate dehydrogenase (phosphorylating) [EC:1.2.1.12]
+            K00150  glyceraldehyde-3-phosphate dehydrogenase (NAD(P)+) (phosphorylating) [EC:1.2.1.59]
+            K10705  glyceraldehyde-3-phosphate dehydrogenase (phosphorylating), spermatogenic [EC:1.2.1.12]
+DBLINKS     RHEA: 10303
+///
+
+ENTRY       R01063                      Reaction
+NAME        D-glyceraldehyde-3-phosphate:NADP+ oxidoreductase (phosphorylating)
+DEFINITION  D-Glyceraldehyde 3-phosphate + Orthophosphate + NADP+ <=> 3-Phospho-D-glyceroyl phosphate + NADPH + H+
+EQUATION    C00118 + C00009 + C00006 <=> C00236 + C00005 + C00080
+COMMENT     NAD+ (ec 1.2.1.59, see R01061)
+RCLASS      RC00001  C00005_C00006
+            RC00149  C00118_C00236
+ENZYME      1.2.1.13        1.2.1.59
+PATHWAY     rn00010  Glycolysis / Gluconeogenesis
+            rn00710  Carbon fixation by Calvin cycle
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+            rn01230  Biosynthesis of amino acids
+MODULE      M00001  Glycolysis (Embden-Meyerhof pathway), glucose => pyruvate
+            M00002  Glycolysis, core module involving three-carbon compounds
+            M00003  Gluconeogenesis, oxaloacetate => fructose-6P
+            M00165  Reductive pentose phosphate cycle (Calvin cycle)
+            M00308  Semi-phosphorylative Entner-Doudoroff pathway, gluconate => glycerate-3P
+            M00552  Galactonate degradation, De Ley-Doudoroff pathway, galactonate => glycerate-3P
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.13
+                 R01063  D-Glyceraldehyde 3-phosphate + Orthophosphate + NADP+ <=> 3-Phospho-D-glyceroyl phosphate + NADPH + H+
+                1.2.1.59
+                 R01063  D-Glyceraldehyde 3-phosphate + Orthophosphate + NADP+ <=> 3-Phospho-D-glyceroyl phosphate + NADPH + H+
+            Overall reaction [br08210.html]
+             Oxygenic photosynthesis
+              R01063
+             Carbon fixation
+              R01063
+ORTHOLOGY   K00150  glyceraldehyde-3-phosphate dehydrogenase (NAD(P)+) (phosphorylating) [EC:1.2.1.59]
+            K05298  glyceraldehyde-3-phosphate dehydrogenase (NADP+) (phosphorylating) [EC:1.2.1.13]
+DBLINKS     RHEA: 10299
+///
+
+ENTRY       R01064                      Reaction
+NAME        2-dehydro-3-deoxy-6-phospho-D-galactonate D-glyceraldehyde-3-phospho-lyase (pyruvate-forming)
+DEFINITION  2-Dehydro-3-deoxy-6-phospho-D-galactonate <=> Pyruvate + D-Glyceraldehyde 3-phosphate
+EQUATION    C01286 <=> C00022 + C00118
+RCLASS      RC00307  C00022_C01286
+            RC00435  C00118_C01286
+ENZYME      4.1.2.21        4.1.2.55
+PATHWAY     rn00052  Galactose metabolism
+            rn01100  Metabolic pathways
+MODULE      M00552  Galactonate degradation, De Ley-Doudoroff pathway, galactonate => glycerate-3P
+            M00633  Semi-phosphorylative Entner-Doudoroff pathway, gluconate/galactonate => glycerate-3P
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.2  Aldehyde-lyases
+                4.1.2.21
+                 R01064  2-Dehydro-3-deoxy-6-phospho-D-galactonate <=> Pyruvate + D-Glyceraldehyde 3-phosphate
+                4.1.2.55
+                 R01064  2-Dehydro-3-deoxy-6-phospho-D-galactonate <=> Pyruvate + D-Glyceraldehyde 3-phosphate
+ORTHOLOGY   K01631  2-dehydro-3-deoxyphosphogalactonate aldolase [EC:4.1.2.21]
+            K11395  2-dehydro-3-deoxy-phosphogluconate/2-dehydro-3-deoxy-6-phosphogalactonate aldolase [EC:4.1.2.55]
+            K28887  2-dehydro-3-deoxy-phosphogluconate/2-dehydro-3-deoxy-6-phosphogalactonate aldolase [EC:4.1.2.55 4.1.2.14]
+DBLINKS     RHEA: 24467
+///
+
+ENTRY       R01066                      Reaction
+NAME        2-deoxy-D-ribose-5-phosphate acetaldehyde-lyase (D-glyceraldehyde-3-phosphate-forming)
+DEFINITION  2-Deoxy-D-ribose 5-phosphate <=> D-Glyceraldehyde 3-phosphate + Acetaldehyde
+EQUATION    C00673 <=> C00118 + C00084
+RCLASS      RC00436  C00084_C00673
+            RC00437  C00118_C00673
+ENZYME      4.1.2.4
+PATHWAY     rn00030  Pentose phosphate pathway
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.2  Aldehyde-lyases
+                4.1.2.4
+                 R01066  2-Deoxy-D-ribose 5-phosphate <=> D-Glyceraldehyde 3-phosphate + Acetaldehyde
+ORTHOLOGY   K01619  deoxyribose-phosphate aldolase [EC:4.1.2.4]
+DBLINKS     RHEA: 12824
+///
+
+ENTRY       R01067                      Reaction
+NAME        D-fructose 6-phosphate:D-glyceraldehyde-3-phosphate glycolaldehyde transferase
+DEFINITION  D-Fructose 6-phosphate + D-Glyceraldehyde 3-phosphate <=> D-Erythrose 4-phosphate + D-Xylulose 5-phosphate
+EQUATION    C00085 + C00118 <=> C00279 + C00231
+RCLASS      RC00032  C00118_C00231
+            RC00226  C00085_C00279
+ENZYME      2.2.1.1
+PATHWAY     rn00030  Pentose phosphate pathway
+            rn00710  Carbon fixation by Calvin cycle
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+            rn01230  Biosynthesis of amino acids
+MODULE      M00004  Pentose phosphate pathway (Pentose phosphate cycle)
+            M00007  Pentose phosphate pathway, non-oxidative phase, fructose-6P => ribose-5P
+            M00165  Reductive pentose phosphate cycle (Calvin cycle)
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.2  Transferring aldehyde or ketonic groups
+               2.2.1  Transketolases and transaldolases
+                2.2.1.1
+                 R01067  D-Fructose 6-phosphate + D-Glyceraldehyde 3-phosphate <=> D-Erythrose 4-phosphate + D-Xylulose 5-phosphate
+            Overall reaction [br08210.html]
+             Oxygenic photosynthesis
+              R01067
+             Carbon fixation
+              R01067
+ORTHOLOGY   K00615  transketolase [EC:2.2.1.1]
+///
+
+ENTRY       R01068                      Reaction
+NAME        D-fructose-1,6-bisphosphate D-glyceraldehyde-3-phosphate-lyase (glycerone-phosphate-forming)
+DEFINITION  D-Fructose 1,6-bisphosphate <=> Glycerone phosphate + D-Glyceraldehyde 3-phosphate
+EQUATION    C00354 <=> C00111 + C00118
+RCLASS      RC00438  C00111_C00354
+            RC00439  C00118_C00354
+ENZYME      4.1.2.13
+PATHWAY     rn00010  Glycolysis / Gluconeogenesis
+            rn00030  Pentose phosphate pathway
+            rn00051  Fructose and mannose metabolism
+            rn00680  Methane metabolism
+            rn00710  Carbon fixation by Calvin cycle
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+            rn01230  Biosynthesis of amino acids
+MODULE      M00001  Glycolysis (Embden-Meyerhof pathway), glucose => pyruvate
+            M00003  Gluconeogenesis, oxaloacetate => fructose-6P
+            M00165  Reductive pentose phosphate cycle (Calvin cycle)
+            M00344  Formaldehyde assimilation, xylulose monophosphate pathway
+            M00345  Formaldehyde assimilation, ribulose monophosphate pathway
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.2  Aldehyde-lyases
+                4.1.2.13
+                 R01068  D-Fructose 1,6-bisphosphate <=> Glycerone phosphate + D-Glyceraldehyde 3-phosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             4. Lyase reactions
+              4.1.2.13
+               R01068  D-Fructose 1,6-bisphosphate
+            Overall reaction [br08210.html]
+             Oxygenic photosynthesis
+              R01068
+             Carbon fixation
+              R01068
+ORTHOLOGY   K01622  fructose 1,6-bisphosphate aldolase/phosphatase [EC:4.1.2.13 3.1.3.11]
+            K01623  fructose-bisphosphate aldolase, class I [EC:4.1.2.13]
+            K01624  fructose-bisphosphate aldolase, class II [EC:4.1.2.13]
+            K11645  fructose-bisphosphate aldolase, class I [EC:4.1.2.13]
+            K16305  fructose-bisphosphate aldolase / 6-deoxy-5-ketofructose 1-phosphate synthase [EC:4.1.2.13 2.2.1.11]
+            K16306  fructose-bisphosphate aldolase / 2-amino-3,7-dideoxy-D-threo-hept-6-ulosonate synthase [EC:4.1.2.13 2.2.1.10]
+DBLINKS     RHEA: 14732
+///

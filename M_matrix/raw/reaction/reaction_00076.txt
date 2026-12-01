@@ -1,0 +1,246 @@
+ENTRY       R01641                      Reaction
+NAME        sedoheptulose-7-phosphate:D-glyceraldehyde-3-phosphate glycolaldehyde transferase
+DEFINITION  Sedoheptulose 7-phosphate + D-Glyceraldehyde 3-phosphate <=> D-Ribose 5-phosphate + D-Xylulose 5-phosphate
+EQUATION    C05382 + C00118 <=> C00117 + C00231
+COMMENT     TPP-dependent enzyme (see R06863+R06861)
+RCLASS      RC00032  C00118_C00231
+            RC00571  C00117_C05382
+ENZYME      2.2.1.1
+PATHWAY     rn00030  Pentose phosphate pathway
+            rn00710  Carbon fixation by Calvin cycle
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+            rn01230  Biosynthesis of amino acids
+MODULE      M00004  Pentose phosphate pathway (Pentose phosphate cycle)
+            M00007  Pentose phosphate pathway, non-oxidative phase, fructose-6P => ribose-5P
+            M00165  Reductive pentose phosphate cycle (Calvin cycle)
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.2  Transferring aldehyde or ketonic groups
+               2.2.1  Transketolases and transaldolases
+                2.2.1.1
+                 R01641  Sedoheptulose 7-phosphate + D-Glyceraldehyde 3-phosphate <=> D-Ribose 5-phosphate + D-Xylulose 5-phosphate
+            Overall reaction [br08210.html]
+             Oxygenic photosynthesis
+              R01641
+             Carbon fixation
+              R01641
+ORTHOLOGY   K00615  transketolase [EC:2.2.1.1]
+DBLINKS     RHEA: 10511
+///
+
+ENTRY       R01644                      Reaction
+NAME        4-hydroxybutanoate:NAD+ oxidoreductase
+DEFINITION  4-Hydroxybutanoic acid + NAD+ <=> Succinate semialdehyde + NADH + H+
+EQUATION    C00989 + C00003 <=> C00232 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00087  C00232_C00989
+ENZYME      1.1.1.61
+PATHWAY     rn00650  Butanoate metabolism
+            rn01100  Metabolic pathways
+            rn01200  Carbon metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.61
+                 R01644  4-Hydroxybutanoic acid + NAD+ <=> Succinate semialdehyde + NADH + H+
+ORTHOLOGY   K00043  4-hydroxybutyrate dehydrogenase [EC:1.1.1.61]
+            K08318  4-hydroxybutyrate dehydrogenase / sulfolactaldehyde 3-reductase [EC:1.1.1.61 1.1.1.373]
+            K18120  4-hydroxybutyrate dehydrogenase [EC:1.1.1.61]
+DBLINKS     RHEA: 23951
+///
+
+ENTRY       R01648                      Reaction
+NAME        4-aminobutanoate:2-oxoglutarate aminotransferase
+DEFINITION  4-Aminobutanoate + 2-Oxoglutarate <=> Succinate semialdehyde + L-Glutamate
+EQUATION    C00334 + C00026 <=> C00232 + C00025
+RCLASS      RC00006  C00025_C00026
+            RC00062  C00232_C00334
+ENZYME      2.6.1.19
+PATHWAY     rn00250  Alanine, aspartate and glutamate metabolism
+            rn00650  Butanoate metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+MODULE      M00027  GABA (gamma-Aminobutyrate) shunt
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.6  Transferring nitrogenous groups
+               2.6.1  Transaminases
+                2.6.1.19
+                 R01648  4-Aminobutanoate + 2-Oxoglutarate <=> Succinate semialdehyde + L-Glutamate
+ORTHOLOGY   K00823  4-aminobutyrate aminotransferase [EC:2.6.1.19]
+            K07250  4-aminobutyrate aminotransferase / (S)-3-amino-2-methylpropionate transaminase / 5-aminovalerate transaminase [EC:2.6.1.19 2.6.1.22 2.6.1.48]
+            K13524  4-aminobutyrate aminotransferase / (S)-3-amino-2-methylpropionate transaminase [EC:2.6.1.19 2.6.1.22]
+            K14268  5-aminovalerate/4-aminobutyrate aminotransferase [EC:2.6.1.48 2.6.1.19]
+DBLINKS     RHEA: 23355
+///
+
+ENTRY       R01652                      Reaction
+DEFINITION  4-Methyl-2-oxopentanoate + CO2 <=> (2S)-2-Isopropyl-3-oxosuccinate
+EQUATION    C00233 + C00011 <=> C04236
+COMMENT     spontaneous (following EC 1.1.1.85 or R04426 reaction)
+RCLASS      RC00577  C00233_C04236
+ENZYME      1.1.1.85
+PATHWAY     rn00290  Valine, leucine and isoleucine biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01210  2-Oxocarboxylic acid metabolism
+MODULE      M00432  Leucine biosynthesis, 2-oxoisovalerate => 2-oxoisocaproate
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.85
+                 R01652  4-Methyl-2-oxopentanoate + CO2 <=> (2S)-2-Isopropyl-3-oxosuccinate
+DBLINKS     RHEA: 25081
+///
+
+ENTRY       R01654                      Reaction
+NAME        10-formyltetrahydrofolate:L-glutamate ligase (ADP-forming)
+DEFINITION  ATP + 10-Formyltetrahydrofolate + L-Glutamate <=> ADP + Orthophosphate + (6R)-10-Formyltetrahydropteroyldiglutamate
+EQUATION    C00002 + C00234 + C00025 <=> C00008 + C00009 + C05928
+RCLASS      RC00002  C00002_C00008
+            RC00064  C00025_C05928
+            RC00090  C00234_C05928
+ENZYME      6.3.2.12        6.3.2.17
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.3  Forming carbon-nitrogen bonds
+               6.3.2  Acid-D-amino-acid ligases (peptide synthases)
+                6.3.2.12
+                 R01654  ATP + 10-Formyltetrahydrofolate + L-Glutamate <=> ADP + Orthophosphate + (6R)-10-Formyltetrahydropteroyldiglutamate
+                6.3.2.17
+                 R01654  ATP + 10-Formyltetrahydrofolate + L-Glutamate <=> ADP + Orthophosphate + (6R)-10-Formyltetrahydropteroyldiglutamate
+///
+
+ENTRY       R01658                      Reaction
+NAME        dimethylallyl-diphosphate:isopentenyl-diphosphate dimethylallyltranstransferase
+DEFINITION  Dimethylallyl diphosphate + Isopentenyl diphosphate <=> Diphosphate + Geranyl diphosphate
+EQUATION    C00235 + C00129 <=> C00013 + C00341
+RCLASS      RC00279  C00129_C00341
+ENZYME      2.5.1.1
+PATHWAY     rn00900  Terpenoid backbone biosynthesis
+            rn00997  Biosynthesis of various other secondary metabolites
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00364  C10-C20 isoprenoid biosynthesis, bacteria
+            M00365  C10-C20 isoprenoid biosynthesis, archaea
+            M00366  C10-C20 isoprenoid biosynthesis, plants
+            M00367  C10-C20 isoprenoid biosynthesis, non-plant eukaryotes
+            M00921  Cyclooctatin biosynthesis, dimethylallyl-PP + isopentenyl-PP => cyclooctatin
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.1
+                 R01658  Dimethylallyl diphosphate + Isopentenyl diphosphate <=> Diphosphate + Geranyl diphosphate
+ORTHOLOGY   K00787  farnesyl diphosphate synthase [EC:2.5.1.1 2.5.1.10]
+            K00795  farnesyl diphosphate synthase [EC:2.5.1.1 2.5.1.10]
+            K00804  geranylgeranyl diphosphate synthase, type III [EC:2.5.1.1 2.5.1.10 2.5.1.29]
+            K13787  geranylgeranyl diphosphate synthase, type I [EC:2.5.1.1 2.5.1.10 2.5.1.29]
+            K13789  geranylgeranyl diphosphate synthase, type II [EC:2.5.1.1 2.5.1.10 2.5.1.29]
+            K14066  geranyl diphosphate synthase [EC:2.5.1.1]
+DBLINKS     RHEA: 22411
+///
+
+ENTRY       R01662                      Reaction
+NAME        3-phospho-D-glycerate 1,2-phosphomutase
+DEFINITION  3-Phospho-D-glyceroyl phosphate <=> 2,3-Bisphospho-D-glycerate
+EQUATION    C00236 <=> C01159
+RCLASS      RC00579  C00236_C01159
+ENZYME      5.4.2.4
+PATHWAY     rn00010  Glycolysis / Gluconeogenesis
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.4  Intramolecular transferases
+               5.4.2  Phosphotransferases (phosphomutases)
+                5.4.2.4
+                 R01662  3-Phospho-D-glyceroyl phosphate <=> 2,3-Bisphospho-D-glycerate
+ORTHOLOGY   K01837  bisphosphoglycerate/phosphoglycerate mutase [EC:5.4.2.4 5.4.2.11]
+DBLINKS     RHEA: 17768
+///
+
+ENTRY       R01663                      Reaction
+NAME        dCMP aminohydrolase
+DEFINITION  dCMP + H2O <=> dUMP + Ammonia
+EQUATION    C00239 + C00001 <=> C00365 + C00014
+RCLASS      RC00074  C00239_C00365
+ENZYME      3.5.4.12
+PATHWAY     rn00240  Pyrimidine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.4  In cyclic amidines
+                3.5.4.12
+                 R01663  dCMP + H2O <=> dUMP + Ammonia
+ORTHOLOGY   K01493  dCMP deaminase [EC:3.5.4.12]
+DBLINKS     RHEA: 22927
+///
+
+ENTRY       R01664                      Reaction
+NAME        2'-deoxycytidine 5'-monophosphate phosphohydrolase
+DEFINITION  dCMP + H2O <=> Deoxycytidine + Orthophosphate
+EQUATION    C00239 + C00001 <=> C00881 + C00009
+RCLASS      RC00017  C00239_C00881
+ENZYME      3.1.3.5         3.1.3.89        3.1.3.-
+PATHWAY     rn00240  Pyrimidine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.3  Phosphoric-monoester hydrolases
+                3.1.3.5
+                 R01664  dCMP + H2O <=> Deoxycytidine + Orthophosphate
+                3.1.3.89
+                 R01664  dCMP + H2O <=> Deoxycytidine + Orthophosphate
+                3.1.3.-
+                 R01664  dCMP + H2O <=> Deoxycytidine + Orthophosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.1.3.89
+               R10776  Deoxynucleoside 5'-phosphate <=> Deoxynucleoside
+                R01664  dCMP <=> Deoxycytidine
+ORTHOLOGY   K01081  5'-nucleotidase [EC:3.1.3.5]
+            K02566  5'-nucleotidase [EC:3.1.3.5]
+            K03787  5'/3'-nucleotidase [EC:3.1.3.5 3.1.3.6]
+            K06952  5'-nucleotidase [EC:3.1.3.89]
+            K07023  5'-deoxynucleotidase [EC:3.1.3.89]
+            K08693  2',3'-cyclic-nucleotide 2'-phosphodiesterase / 3'-nucleotidase / 5'-nucleotidase [EC:3.1.4.16 3.1.3.6 3.1.3.5]
+            K08722  5'-deoxynucleotidase [EC:3.1.3.89]
+            K08723  pyrimidine 5'-nucleotidase [EC:3.1.3.-]
+            K11751  5'-nucleotidase / UDP-sugar diphosphatase [EC:3.1.3.5 3.6.1.45]
+            K19970  5'-nucleotidase [EC:3.1.3.5]
+            K25434  pyrimidine 5'-nucleotidase [EC:3.1.3.-]
+DBLINKS     RHEA: 29366
+///
+
+ENTRY       R01665                      Reaction
+NAME        ATP:dCMP phosphotransferase
+DEFINITION  ATP + dCMP <=> ADP + dCDP
+EQUATION    C00002 + C00239 <=> C00008 + C00705
+RCLASS      RC00002  C00002_C00008  C00239_C00705
+ENZYME      2.7.4.14        2.7.4.25
+PATHWAY     rn00240  Pyrimidine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.4  Phosphotransferases with a phosphate group as acceptor
+                2.7.4.14
+                 R01665  ATP + dCMP <=> ADP + dCDP
+                2.7.4.25
+                 R01665  ATP + dCMP <=> ADP + dCDP
+ORTHOLOGY   K00945  CMP/dCMP kinase [EC:2.7.4.25]
+            K13799  pantoate ligase / CMP/dCMP kinase [EC:6.3.2.1 2.7.4.25]
+            K13800  UMP-CMP kinase [EC:2.7.4.14]
+            K13809  UMP-CMP kinase 2, mitochondrial [EC:2.7.4.14]
+DBLINKS     RHEA: 25097
+///

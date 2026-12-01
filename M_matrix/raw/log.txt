@@ -1,0 +1,4 @@
+microbio) clw009@clw009-2119963:~/private/DSC180A/M_matrix$ python kegg_download.py enzyme_list.txt .
+OK 1715 ECs {'incomplete_ec': 147, 'ok': 1343, 'transferred': 93, 'deleted': 10, 'no_reaction_in_kegg': 122}; 3034 reactions requested, 3034 returned, 0 missing; 147 with glycan IDs, 23 with non-integer coefficients
+(microbio) clw009@clw009-2119963:~/private/DSC180A/M_matrix$ python kgml.py .
+OK 172 Metabolism maps (163 with KGML, 9 without, 0 unparseable); 8027 reactions, 214 with direction conflicts across maps

@@ -1,0 +1,286 @@
+ENTRY       R00145                      Reaction
+NAME        alpha-amino acid:NAD+ oxidoreductase (deaminating)
+DEFINITION  alpha-Amino acid + H2O + NAD+ <=> 2-Oxo acid + Ammonia + NADH + H+
+EQUATION    C05167 + C00001 + C00003 <=> C00161 + C00014 + C00004 + C00080
+COMMENT     general reaction, NADPH(see R00146)
+RCLASS      RC00001  C00003_C00004
+            RC00025  C00161_C05167
+ENZYME      1.4.1.1         1.4.1.2         1.4.1.3         1.4.1.4         
+            1.4.1.5         1.4.1.7         1.4.1.8         1.4.1.9         
+            1.4.1.10        1.4.1.12        1.4.1.15        1.4.1.19        
+            1.4.1.20
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.1  With NAD+ or NADP+ as acceptor
+                1.4.1.1
+                 R00145  alpha-Amino acid + H2O + NAD+ <=> 2-Oxo acid + Ammonia + NADH + H+
+                1.4.1.2
+                 R00145  alpha-Amino acid + H2O + NAD+ <=> 2-Oxo acid + Ammonia + NADH + H+
+                1.4.1.3
+                 R00145  alpha-Amino acid + H2O + NAD+ <=> 2-Oxo acid + Ammonia + NADH + H+
+                1.4.1.4
+                 R00145  alpha-Amino acid + H2O + NAD+ <=> 2-Oxo acid + Ammonia + NADH + H+
+                1.4.1.5
+                 R00145  alpha-Amino acid + H2O + NAD+ <=> 2-Oxo acid + Ammonia + NADH + H+
+                1.4.1.7
+                 R00145  alpha-Amino acid + H2O + NAD+ <=> 2-Oxo acid + Ammonia + NADH + H+
+                1.4.1.8
+                 R00145  alpha-Amino acid + H2O + NAD+ <=> 2-Oxo acid + Ammonia + NADH + H+
+                1.4.1.9
+                 R00145  alpha-Amino acid + H2O + NAD+ <=> 2-Oxo acid + Ammonia + NADH + H+
+                1.4.1.10
+                 R00145  alpha-Amino acid + H2O + NAD+ <=> 2-Oxo acid + Ammonia + NADH + H+
+                1.4.1.12
+                 R00145  alpha-Amino acid + H2O + NAD+ <=> 2-Oxo acid + Ammonia + NADH + H+
+                1.4.1.15
+                 R00145  alpha-Amino acid + H2O + NAD+ <=> 2-Oxo acid + Ammonia + NADH + H+
+                1.4.1.19
+                 R00145  alpha-Amino acid + H2O + NAD+ <=> 2-Oxo acid + Ammonia + NADH + H+
+                1.4.1.20
+                 R00145  alpha-Amino acid + H2O + NAD+ <=> 2-Oxo acid + Ammonia + NADH + H+
+///
+
+ENTRY       R00146                      Reaction
+NAME        alpha-amino acid:NADP+ oxidoreductase (deaminating)
+DEFINITION  alpha-Amino acid + H2O + NADP+ <=> 2-Oxo acid + Ammonia + NADPH + H+
+EQUATION    C05167 + C00001 + C00006 <=> C00161 + C00014 + C00005 + C00080
+COMMENT     general reaction, NADH(see R00145)
+RCLASS      RC00001  C00005_C00006
+            RC00025  C00161_C05167
+ENZYME      1.4.1.1         1.4.1.2         1.4.1.3         1.4.1.4         
+            1.4.1.5         1.4.1.7         1.4.1.8         1.4.1.9         
+            1.4.1.10        1.4.1.12        1.4.1.15        1.4.1.19        
+            1.4.1.20
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.1  With NAD+ or NADP+ as acceptor
+                1.4.1.1
+                 R00146  alpha-Amino acid + H2O + NADP+ <=> 2-Oxo acid + Ammonia + NADPH + H+
+                1.4.1.2
+                 R00146  alpha-Amino acid + H2O + NADP+ <=> 2-Oxo acid + Ammonia + NADPH + H+
+                1.4.1.3
+                 R00146  alpha-Amino acid + H2O + NADP+ <=> 2-Oxo acid + Ammonia + NADPH + H+
+                1.4.1.4
+                 R00146  alpha-Amino acid + H2O + NADP+ <=> 2-Oxo acid + Ammonia + NADPH + H+
+                1.4.1.5
+                 R00146  alpha-Amino acid + H2O + NADP+ <=> 2-Oxo acid + Ammonia + NADPH + H+
+                1.4.1.7
+                 R00146  alpha-Amino acid + H2O + NADP+ <=> 2-Oxo acid + Ammonia + NADPH + H+
+                1.4.1.8
+                 R00146  alpha-Amino acid + H2O + NADP+ <=> 2-Oxo acid + Ammonia + NADPH + H+
+                1.4.1.9
+                 R00146  alpha-Amino acid + H2O + NADP+ <=> 2-Oxo acid + Ammonia + NADPH + H+
+                1.4.1.10
+                 R00146  alpha-Amino acid + H2O + NADP+ <=> 2-Oxo acid + Ammonia + NADPH + H+
+                1.4.1.12
+                 R00146  alpha-Amino acid + H2O + NADP+ <=> 2-Oxo acid + Ammonia + NADPH + H+
+                1.4.1.15
+                 R00146  alpha-Amino acid + H2O + NADP+ <=> 2-Oxo acid + Ammonia + NADPH + H+
+                1.4.1.19
+                 R00146  alpha-Amino acid + H2O + NADP+ <=> 2-Oxo acid + Ammonia + NADPH + H+
+                1.4.1.20
+                 R00146  alpha-Amino acid + H2O + NADP+ <=> 2-Oxo acid + Ammonia + NADPH + H+
+///
+
+ENTRY       R00150                      Reaction
+NAME        ATP:carbamate phosphotransferase
+DEFINITION  ATP + Ammonia + HCO3- <=> ADP + Carbamoyl phosphate + H2O
+EQUATION    C00002 + C00014 + C00288 <=> C00008 + C00169 + C00001
+COMMENT     two-step reaction (see R01395+R12185)
+RCLASS      RC00002  C00002_C00008
+            RC02804  C00014_C00169
+ENZYME      2.7.2.2
+PATHWAY     rn00220  Arginine biosynthesis
+            rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.2  Phosphotransferases with a carboxy group as acceptor
+                2.7.2.2
+                 R00150  ATP + Ammonia + HCO3- <=> ADP + Carbamoyl phosphate + H2O
+ORTHOLOGY   K00926  carbamate kinase [EC:2.7.2.2]
+DBLINKS     RHEA: 10155
+///
+
+ENTRY       R00153                      Reaction
+NAME        reduced ferredoxin:dinitrogen oxidoreductase (ATP-hydrolysing)
+DEFINITION  Hydrazine + 2 e- + 2 H+ <=> 2 Ammonia
+EQUATION    C05361 + 2 C05359 + 2 C00080 <=> 2 C00014
+COMMENT     a part of multi-step reaction (see R05185, R00002+R00067+R00153+R02802+R04782)
+ENZYME      1.18.6.1
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.18  Acting on iron-sulfur proteins as donors
+               1.18.6  With dinitrogen as acceptor
+                1.18.6.1
+                 R00153  Hydrazine + 2 e- + 2 H+ <=> 2 Ammonia
+///
+
+ENTRY       R00155                      Reaction
+NAME        UDP phosphohydrolase
+DEFINITION  UDP + H2O <=> UMP + Orthophosphate
+EQUATION    C00015 + C00001 <=> C00105 + C00009
+RCLASS      RC00002  C00015_C00105
+ENZYME      3.6.1.5         3.6.1.6
+PATHWAY     rn00240  Pyrimidine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.6  Acting on acid anhydrides
+               3.6.1  In phosphorus-containing anhydrides
+                3.6.1.5
+                 R00155  UDP + H2O <=> UMP + Orthophosphate
+                3.6.1.6
+                 R00155  UDP + H2O <=> UMP + Orthophosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.6.1.5
+               R10442  NDP <=> Nucleoside 5'-phosphate
+                R00155  UDP <=> UMP
+              3.6.1.6
+               R00329  NDP <=> Nucleotide
+                R00155  UDP <=> UMP
+ORTHOLOGY   K01510  apyrase [EC:3.6.1.5]
+            K01511  ectonucleoside triphosphate diphosphohydrolase 5/6 [EC:3.6.1.6]
+            K12304  soluble calcium-activated nucleotidase 1 [EC:3.6.1.6]
+            K12305  ectonucleoside triphosphate diphosphohydrolase 4 [EC:3.6.1.6]
+            K14641  apyrase [EC:3.6.1.5]
+            K14642  Golgi apyrase [EC:3.6.1.5]
+DBLINKS     RHEA: 64879
+///
+
+ENTRY       R00156                      Reaction
+NAME        ATP:UDP phosphotransferase
+DEFINITION  ATP + UDP <=> ADP + UTP
+EQUATION    C00002 + C00015 <=> C00008 + C00075
+RCLASS      RC00002  C00002_C00008  C00015_C00075
+ENZYME      2.7.4.6
+PATHWAY     rn00240  Pyrimidine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+            rn01240  Biosynthesis of cofactors
+MODULE      M00052  Pyrimidine ribonucleotide biosynthesis, UMP => UDP/UTP,CDP/CTP
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.4  Phosphotransferases with a phosphate group as acceptor
+                2.7.4.6
+                 R00156  ATP + UDP <=> ADP + UTP
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.7.4.6
+               R00331  NDP <=> Nucleoside triphosphate
+                R00156  UDP <=> UTP
+ORTHOLOGY   K00940  nucleoside-diphosphate kinase [EC:2.7.4.6]
+            K18533  adenylate/nucleoside-diphosphate kinase [EC:2.7.4.3 2.7.4.6]
+DBLINKS     RHEA: 25101
+///
+
+ENTRY       R00157                      Reaction
+NAME        uridine triphosphate:AMP phosphotransferase;
+            UTP:AMP phosphotransferase
+DEFINITION  UTP + AMP <=> UDP + ADP
+EQUATION    C00075 + C00020 <=> C00015 + C00008
+RCLASS      RC00002  C00008_C00020  C00015_C00075
+ENZYME      2.7.4.10
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.4  Phosphotransferases with a phosphate group as acceptor
+                2.7.4.10
+                 R00157  UTP + AMP <=> UDP + ADP
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.7.4.10
+               R00333  Nucleoside triphosphate <=> NDP
+                R00157  UTP <=> UDP
+ORTHOLOGY   K00944  nucleoside-triphosphate--adenylate kinase [EC:2.7.4.10]
+///
+
+ENTRY       R00158                      Reaction
+NAME        ATP:UMP phosphotransferase
+DEFINITION  ATP + UMP <=> ADP + UDP
+EQUATION    C00002 + C00105 <=> C00008 + C00015
+RCLASS      RC00002  C00002_C00008  C00015_C00105
+ENZYME      2.7.4.4         2.7.4.14        2.7.4.22
+PATHWAY     rn00240  Pyrimidine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+            rn01240  Biosynthesis of cofactors
+MODULE      M00052  Pyrimidine ribonucleotide biosynthesis, UMP => UDP/UTP,CDP/CTP
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.4  Phosphotransferases with a phosphate group as acceptor
+                2.7.4.4
+                 R00158  ATP + UMP <=> ADP + UDP
+                2.7.4.14
+                 R00158  ATP + UMP <=> ADP + UDP
+                2.7.4.22
+                 R00158  ATP + UMP <=> ADP + UDP
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.7.4.4
+               R00334  NDP
+                R00158  UMP <=> UDP
+ORTHOLOGY   K09903  uridylate kinase [EC:2.7.4.22]
+            K13800  UMP-CMP kinase [EC:2.7.4.14]
+            K13809  UMP-CMP kinase 2, mitochondrial [EC:2.7.4.14]
+DBLINKS     RHEA: 24403
+///
+
+ENTRY       R00159                      Reaction
+NAME        UTP phosphohydrolase
+DEFINITION  UTP + H2O <=> UDP + Orthophosphate
+EQUATION    C00075 + C00001 <=> C00015 + C00009
+RCLASS      RC00002  C00015_C00075
+ENZYME      3.6.1.5         3.6.1.39
+PATHWAY     rn00240  Pyrimidine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.6  Acting on acid anhydrides
+               3.6.1  In phosphorus-containing anhydrides
+                3.6.1.5
+                 R00159  UTP + H2O <=> UDP + Orthophosphate
+                3.6.1.39
+                 R00159  UTP + H2O <=> UDP + Orthophosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.6.1.5
+               R02319  Nucleoside triphosphate <=> NDP
+                R00159  UTP <=> UDP
+ORTHOLOGY   K01510  apyrase [EC:3.6.1.5]
+            K14641  apyrase [EC:3.6.1.5]
+            K14642  Golgi apyrase [EC:3.6.1.5]
+DBLINKS     RHEA: 64903
+///
+
+ENTRY       R00160                      Reaction
+NAME        FAD nucleotidohydrolase
+DEFINITION  FAD + H2O <=> AMP + FMN
+EQUATION    C00016 + C00001 <=> C00020 + C00061
+RCLASS      RC00002  C00016_C00020  C00016_C00061
+ENZYME      3.6.1.9         3.6.1.18
+PATHWAY     rn00740  Riboflavin metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.6  Acting on acid anhydrides
+               3.6.1  In phosphorus-containing anhydrides
+                3.6.1.9
+                 R00160  FAD + H2O <=> AMP + FMN
+                3.6.1.18
+                 R00160  FAD + H2O <=> AMP + FMN
+ORTHOLOGY   K01513  ectonucleotide pyrophosphatase/phosphodiesterase family member 1/3 [EC:3.1.4.1 3.6.1.9]
+            K18453  ADP-ribose/FAD diphosphatase [EC:3.6.1.13 3.6.1.18]
+DBLINKS     RHEA: 13892
+///

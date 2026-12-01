@@ -1,0 +1,204 @@
+ENTRY       R03540                      Reaction
+NAME        maleamate amidohydrolase
+DEFINITION  Maleic acid + Ammonia <=> Maleamate + H2O
+EQUATION    C01384 + C00014 <=> C01596 + C00001
+RCLASS      RC00950  C01384_C01596
+ENZYME      3.5.1.107
+PATHWAY     rn00760  Nicotinate and nicotinamide metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+MODULE      M00622  Nicotinate degradation, nicotinate => fumarate
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.1  In linear amides
+                3.5.1.107
+                 R03540  Maleic acid + Ammonia <=> Maleamate + H2O
+ORTHOLOGY   K13995  maleamate amidohydrolase [EC:3.5.1.107]
+DBLINKS     RHEA: 27388
+///
+
+ENTRY       R03542                      Reaction
+NAME        alpha-aminopropiononitrile aminohydrolase
+DEFINITION  alpha-Aminopropiononitrile + 2 H2O <=> Alanine + Ammonia
+EQUATION    C05714 + 2 C00001 <=> C01401 + C00014
+RCLASS      RC00617  C01401_C05714
+ENZYME      3.5.5.1
+PATHWAY     rn00460  Cyanoamino acid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.5  In nitriles
+                3.5.5.1
+                 R03542  alpha-Aminopropiononitrile + 2 H2O <=> Alanine + Ammonia
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.5.5.1
+               R00540  Nitrile <=> Carboxylate
+                R03542  alpha-Aminopropiononitrile <=> Alanine
+ORTHOLOGY   K01501  nitrilase [EC:3.5.5.1]
+///
+
+ENTRY       R03543                      Reaction
+NAME        benzene,NADH:oxygene 1,2-oxidoreductase
+DEFINITION  Benzene + Oxygen + NADH + H+ <=> cis-1,2-Dihydrobenzene-1,2-diol + NAD+
+EQUATION    C01407 + C00007 + C00004 + C00080 <=> C04091 + C00003
+RCLASS      RC00001  C00003_C00004
+            RC00951  C01407_C04091
+ENZYME      1.14.12.3
+PATHWAY     rn00361  Chlorocyclohexane and chlorobenzene degradation
+            rn00362  Benzoate degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01220  Degradation of aromatic compounds
+MODULE      M00547  Benzene/toluene degradation, benzene => catechol / toluene => 3-methylcatechol
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.12  With NADH or NADPH as one donor, and incorporation of two atoms of oxygen into the other donor
+                1.14.12.3
+                 R03543  Benzene + Oxygen + NADH + H+ <=> cis-1,2-Dihydrobenzene-1,2-diol + NAD+
+ORTHOLOGY   K03268  benzene/toluene/chlorobenzene dioxygenase subunit alpha [EC:1.14.12.3 1.14.12.11 1.14.12.26]
+            K16268  benzene/toluene/chlorobenzene dioxygenase subunit beta [EC:1.14.12.3 1.14.12.11 1.14.12.26]
+            K18089  benzene/toluene/chlorobenzene dioxygenase ferredoxin component
+            K18090  benzene/toluene/chlorobenzene dioxygenase ferredoxin reductase component [EC:1.18.1.3 1.18.1.-]
+DBLINKS     RHEA: 13816
+///
+
+ENTRY       R03546                      Reaction
+NAME        carbamate hydro-lyase;
+            cyanate hydratase;
+            cyanate C-N-lyase
+DEFINITION  Cyanate + H+ + HCO3- <=> CO2 + Carbamate
+EQUATION    C01417 + C00080 + C00288 <=> C00011 + C01563
+COMMENT     the first step of two-step reaction (see R10079, R03546+R07316)
+            bicarbonate is recycled (see R10092)
+RCLASS      RC00952  C01417_C01563
+            RC02807  C00011_C00288
+ENZYME      4.2.1.104
+PATHWAY     rn00910  Nitrogen metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.104
+                 R03546  Cyanate + H+ + HCO3- <=> CO2 + Carbamate
+ORTHOLOGY   K01725  cyanate lyase [EC:4.2.1.104]
+REFERENCE   1  [PMID:3110153]
+  AUTHORS   Johnson WV, Anderson PM.
+  TITLE     Bicarbonate is a recycling substrate for cyanase.
+  JOURNAL   J Biol Chem 262:9021-5 (1987)
+REFERENCE   2  [PMID:7947823]
+  AUTHORS   Anderson PM, Korte JJ, Holcomb TA.
+  TITLE     Reaction of the N-terminal methionine residues in cyanase with diethylpyrocarbonate.
+  JOURNAL   Biochemistry 33:14121-5 (1994)
+            DOI:10.1021/bi00251a022
+DBLINKS     RHEA: 17404 18492
+///
+
+ENTRY       R03549                      Reaction
+NAME        gallate:oxygen 3,4-oxidoreductase (decyclizing)
+DEFINITION  Gallate + Oxygen <=> 2-Pyrone-4,6-dicarboxylate + H2O
+EQUATION    C01424 + C00007 <=> C03671 + C00001
+RCLASS      RC00953  C01424_C03671
+ENZYME      1.13.11.3
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.13  Acting on single donors with incorporation of molecular oxygen (oxygenases)
+               1.13.11  With incorporation of two atoms of oxygen
+                1.13.11.3
+                 R03549  Gallate + Oxygen <=> 2-Pyrone-4,6-dicarboxylate + H2O
+ORTHOLOGY   K00448  protocatechuate 3,4-dioxygenase, alpha subunit [EC:1.13.11.3]
+            K00449  protocatechuate 3,4-dioxygenase, beta subunit [EC:1.13.11.3]
+///
+
+ENTRY       R03550                      Reaction
+NAME        gallate:oxygen 4,5-oxidoreductase (decyclizing)
+DEFINITION  Gallate + Oxygen <=> (1E,3E)-4-Hydroxybuta-1,3-diene-1,2,4-tricarboxylate
+EQUATION    C01424 + C00007 <=> C04324
+RCLASS      RC00535  C01424_C04324
+ENZYME      1.13.11.8       1.13.11.57
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.13  Acting on single donors with incorporation of molecular oxygen (oxygenases)
+               1.13.11  With incorporation of two atoms of oxygen
+                1.13.11.8
+                 R03550  Gallate + Oxygen <=> (1E,3E)-4-Hydroxybuta-1,3-diene-1,2,4-tricarboxylate
+                1.13.11.57
+                 R03550  Gallate + Oxygen <=> (1E,3E)-4-Hydroxybuta-1,3-diene-1,2,4-tricarboxylate
+ORTHOLOGY   K04099  gallate dioxygenase [EC:1.13.11.57]
+            K04100  protocatechuate 4,5-dioxygenase, alpha chain [EC:1.13.11.8]
+            K04101  protocatechuate 4,5-dioxygenase, beta chain [EC:1.13.11.8]
+DBLINKS     RHEA: 28930
+///
+
+ENTRY       R03552                      Reaction
+NAME        acetyl-CoA:histone acetyltransferase
+DEFINITION  Acetyl-CoA + Histone-L-lysine <=> CoA + Histone N6-acetyl-L-lysine
+EQUATION    C00024 + C02415 <=> C00010 + C01997
+RCLASS      RC00004  C00010_C00024
+            RC00096  C01997_C02415
+ENZYME      2.3.1.48
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.48
+                 R03552  Acetyl-CoA + Histone-L-lysine <=> CoA + Histone N6-acetyl-L-lysine
+DBLINKS     RHEA: 21995
+///
+
+ENTRY       R03557                      Reaction
+NAME        secondary alcohol:NADP+ oxidoreductase
+DEFINITION  Secondary alcohol + NADP+ <=> Ketone + NADPH + H+
+EQUATION    C01612 + C00006 <=> C01450 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00955  C01450_C01612
+ENZYME      1.1.1.184
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.184
+                 R03557  Secondary alcohol + NADP+ <=> Ketone + NADPH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.184
+               R03557  Secondary alcohol <=> Ketone
+DBLINKS     RHEA: 19260
+///
+
+ENTRY       R03566                      Reaction
+NAME        3-cresol,NADPH:oxogen oxidoreductase (2-hydroxylating)
+DEFINITION  3-Cresol + Oxygen + NADPH + H+ <=> 2,3-Dihydroxytoluene + NADP+ + H2O
+EQUATION    C01467 + C00007 + C00005 + C00080 <=> C02923 + C00006 + C00001
+RCLASS      RC00001  C00005_C00006
+            RC00236  C01467_C02923
+ENZYME      1.14.13.7
+PATHWAY     rn00623  Toluene degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.13  With NADH or NADPH as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.13.7
+                 R03566  3-Cresol + Oxygen + NADPH + H+ <=> 2,3-Dihydroxytoluene + NADP+ + H2O
+ORTHOLOGY   K03380  phenol 2-monooxygenase (NADPH) [EC:1.14.13.7]
+///
+
+ENTRY       R03568                      Reaction
+NAME        4-cresol,NADPH:oxogen oxidoreductase (2-hydroxylating)
+DEFINITION  4-Cresol + Oxygen + NADPH + H+ <=> 4-Methylcatechol + NADP+ + H2O
+EQUATION    C01468 + C00007 + C00005 + C00080 <=> C06730 + C00006 + C00001
+RCLASS      RC00001  C00005_C00006
+            RC00046  C01468_C06730
+ENZYME      1.14.13.7
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.13  With NADH or NADPH as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.13.7
+                 R03568  4-Cresol + Oxygen + NADPH + H+ <=> 4-Methylcatechol + NADP+ + H2O
+///

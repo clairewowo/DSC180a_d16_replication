@@ -1,0 +1,224 @@
+ENTRY       R02059                      Reaction
+NAME        N-acetyl-D-glucosamine-6-phosphate amidohydrolase
+DEFINITION  N-Acetyl-D-glucosamine 6-phosphate + H2O <=> D-Glucosamine 6-phosphate + Acetate
+EQUATION    C00357 + C00001 <=> C00352 + C00033
+RCLASS      RC00166  C00352_C00357
+            RC00300  C00033_C00357
+ENZYME      3.5.1.25
+PATHWAY     rn00520  Amino sugar and nucleotide sugar metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.1  In linear amides
+                3.5.1.25
+                 R02059  N-Acetyl-D-glucosamine 6-phosphate + H2O <=> D-Glucosamine 6-phosphate + Acetate
+ORTHOLOGY   K01443  N-acetylglucosamine-6-phosphate deacetylase [EC:3.5.1.25]
+DBLINKS     RHEA: 22939
+///
+
+ENTRY       R02060                      Reaction
+NAME        D-glucosamine 1-phosphate 1,6-phosphomutase;
+            D-glucosamine 1,6-phosphomutase
+DEFINITION  alpha-D-Glucosamine 1-phosphate <=> D-Glucosamine 6-phosphate
+EQUATION    C06156 <=> C00352
+COMMENT     intermediate (alpha-D-glucosamine 1,6-bisphosphate)
+RCLASS      RC00408  C00352_C06156
+ENZYME      5.4.2.10
+PATHWAY     rn00520  Amino sugar and nucleotide sugar metabolism
+            rn01100  Metabolic pathways
+            rn01250  Biosynthesis of nucleotide sugars
+MODULE      M00909  UDP-GlcNAc biosynthesis, prokaryotes, Fru-6P => UDP-GlcNAc
+            M00995  UDP-MurNAc biosynthesis, Fru-6P => UDP-MurNAc
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.4  Intramolecular transferases
+               5.4.2  Phosphotransferases (phosphomutases)
+                5.4.2.10
+                 R02060  alpha-D-Glucosamine 1-phosphate <=> D-Glucosamine 6-phosphate
+ORTHOLOGY   K03431  phosphoglucosamine mutase [EC:5.4.2.10]
+            K28126  phosphogalactosamine/phosphoglucosamine mutase [EC:5.4.2.13 5.4.2.10]
+DBLINKS     RHEA: 23427
+///
+
+ENTRY       R02063                      Reaction
+NAME        geranylgeranyl reductase
+DEFINITION  Geranylgeranyl diphosphate + 3 H+ + 3 NADPH <=> Phytyl diphosphate + 3 NADP+
+EQUATION    C00353 + 3 C00080 + 3 C00005 <=> C05427 + 3 C00006
+COMMENT     three-step reaction (see R08754+R08755+R08756)
+RCLASS      RC00001  C00005_C00006
+            RC01823  C00353_C05427
+ENZYME      1.3.1.83
+PATHWAY     rn00900  Terpenoid backbone biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.1  With NAD+ or NADP+ as acceptor
+                1.3.1.83
+                 R02063  Geranylgeranyl diphosphate + 3 H+ + 3 NADPH <=> Phytyl diphosphate + 3 NADP+
+ORTHOLOGY   K10960  geranylgeranyl diphosphate/geranylgeranyl-bacteriochlorophyllide a reductase [EC:1.3.1.83 1.3.1.111]
+///
+
+ENTRY       R02065                      Reaction
+NAME        geranylgeranyl-diphosphate:geranylgeranyl-diphosphate geranylgeranyltransferase (prephytoene-diphosphate-forming)
+DEFINITION  2 Geranylgeranyl diphosphate <=> Diphosphate + Prephytoene diphosphate
+EQUATION    2 C00353 <=> C00013 + C03427
+COMMENT     a part of multi-step reaction (see R07916, R02065+R07270)
+            subsequently R07270
+            a part of multi-step reaction (see R10177, R02065+R04218)
+            a part of multi-step reaction (see R12281, R02065+R12280)
+RCLASS      RC00362  C00353_C03427
+            RC02869  C00353_C03427
+ENZYME      2.5.1.32        2.5.1.148
+PATHWAY     rn00906  Carotenoid biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00097  Lycopene biosynthesis, geranylgeranyl-PP => lycopene
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.32
+                 R02065  2 Geranylgeranyl diphosphate <=> Diphosphate + Prephytoene diphosphate
+                2.5.1.148
+                 R02065  2 Geranylgeranyl diphosphate <=> Diphosphate + Prephytoene diphosphate
+ORTHOLOGY   K02291  15-cis-phytoene synthase [EC:2.5.1.32]
+            K17841  15-cis-phytoene synthase / lycopene beta-cyclase [EC:2.5.1.32 5.5.1.19]
+            K23152  lycopaoctaene synthase [EC:2.5.1.148]
+DBLINKS     RHEA: 22299
+///
+
+ENTRY       R02071                      Reaction
+NAME        ATP:D-fructose-1-phosphate 6-phosphotransferase
+DEFINITION  ATP + D-Fructose 1-phosphate <=> ADP + beta-D-Fructose 1,6-bisphosphate
+EQUATION    C00002 + C01094 <=> C00008 + C05378
+RCLASS      RC00002  C00002_C00008
+            RC00017  C01094_C05378
+ENZYME      2.7.1.56
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.56
+                 R02071  ATP + D-Fructose 1-phosphate <=> ADP + beta-D-Fructose 1,6-bisphosphate
+ORTHOLOGY   K00882  1-phosphofructokinase [EC:2.7.1.56]
+DBLINKS     RHEA: 14216
+///
+
+ENTRY       R02073                      Reaction
+NAME        diphosphate:beta-D-fructose-6-phosphate 1-phosphotransferase
+DEFINITION  Diphosphate + beta-D-Fructose 6-phosphate <=> Orthophosphate + beta-D-Fructose 1,6-bisphosphate
+EQUATION    C00013 + C05345 <=> C00009 + C05378
+RCLASS      RC00017  C05345_C05378
+ENZYME      2.7.1.90
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.90
+                 R02073  Diphosphate + beta-D-Fructose 6-phosphate <=> Orthophosphate + beta-D-Fructose 1,6-bisphosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.7.1.90
+               R00764  D-Fructose 6-phosphate <=> D-Fructose 1,6-bisphosphate
+                R02073  beta-D-Fructose 6-phosphate <=> beta-D-Fructose 1,6-bisphosphate
+ORTHOLOGY   K00895  diphosphate-dependent phosphofructokinase [EC:2.7.1.90]
+            K21071  ATP-dependent phosphofructokinase / diphosphate-dependent phosphofructokinase [EC:2.7.1.11 2.7.1.90]
+///
+
+ENTRY       R02078                      Reaction
+NAME        L-tyrosine,L-dopa:oxygen oxidoreductase
+DEFINITION  3,4-Dihydroxy-L-phenylalanine + L-Tyrosine + Oxygen <=> Dopaquinone + 3,4-Dihydroxy-L-phenylalanine + H2O
+EQUATION    C00355 + C00082 + C00007 <=> C00822 + C00355 + C00001
+RCLASS      RC00046  C00082_C00355
+            RC00180  C00355_C00822
+ENZYME      1.10.3.1        1.14.18.1
+PATHWAY     rn00350  Tyrosine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.10  Acting on diphenols and related substances as donors
+               1.10.3  With oxygen as acceptor
+                1.10.3.1
+                 R02078  3,4-Dihydroxy-L-phenylalanine + L-Tyrosine + Oxygen <=> Dopaquinone + 3,4-Dihydroxy-L-phenylalanine + H2O
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.18  With another compound as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.18.1
+                 R02078  3,4-Dihydroxy-L-phenylalanine + L-Tyrosine + Oxygen <=> Dopaquinone + 3,4-Dihydroxy-L-phenylalanine + H2O
+ORTHOLOGY   K00422  polyphenol oxidase [EC:1.10.3.1]
+            K00505  tyrosinase [EC:1.14.18.1]
+///
+
+ENTRY       R02080                      Reaction
+NAME        3,4-dihydroxy-L-phenylalanine carboxy-lyase
+DEFINITION  3,4-Dihydroxy-L-phenylalanine <=> Dopamine + CO2
+EQUATION    C00355 <=> C03758 + C00011
+RCLASS      RC00299  C00355_C03758
+ENZYME      4.1.1.25        4.1.1.28
+PATHWAY     rn00350  Tyrosine metabolism
+            rn00950  Isoquinoline alkaloid biosynthesis
+            rn00965  Betalain biosynthesis
+            rn00996  Biosynthesis of various alkaloids
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00042  Catecholamine biosynthesis, tyrosine => dopamine => noradrenaline => adrenaline
+            M01072  Mescaline biosynthesis, tyrosine => mescaline
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.1  Carboxy-lyases
+                4.1.1.25
+                 R02080  3,4-Dihydroxy-L-phenylalanine <=> Dopamine + CO2
+                4.1.1.28
+                 R02080  3,4-Dihydroxy-L-phenylalanine <=> Dopamine + CO2
+ORTHOLOGY   K01592  tyrosine decarboxylase [EC:4.1.1.25]
+            K01593  aromatic-L-amino-acid/L-tryptophan decarboxylase [EC:4.1.1.28 4.1.1.105]
+            K29212  L-tyrosine/L-DOPA decarboxylase [EC:4.1.1.25 4.1.1.28]
+DBLINKS     RHEA: 12275
+///
+
+ENTRY       R02081                      Reaction
+NAME        (R)-mevalonate:NAD+ oxidoreductase (CoA-acetylating)
+DEFINITION  (R)-Mevalonate + CoA + 2 NAD+ <=> (S)-3-Hydroxy-3-methylglutaryl-CoA + 2 NADH + 2 H+
+EQUATION    C00418 + C00010 + 2 C00003 <=> C00356 + 2 C00004 + 2 C00080
+RCLASS      RC00001  C00003_C00004
+            RC00004  C00010_C00356
+            RC00644  C00356_C00418
+ENZYME      1.1.1.88
+PATHWAY     rn00900  Terpenoid backbone biosynthesis
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00849  C5 isoprenoid biosynthesis, mevalonate pathway, archaea
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.88
+                 R02081  (R)-Mevalonate + CoA + 2 NAD+ <=> (S)-3-Hydroxy-3-methylglutaryl-CoA + 2 NADH + 2 H+
+ORTHOLOGY   K00054  hydroxymethylglutaryl-CoA reductase [EC:1.1.1.88]
+DBLINKS     RHEA: 14836
+///
+
+ENTRY       R02082                      Reaction
+NAME        (R)-mevalonate:NADP+ oxidoreductase (CoA acylating)
+DEFINITION  (R)-Mevalonate + CoA + 2 NADP+ <=> (S)-3-Hydroxy-3-methylglutaryl-CoA + 2 NADPH + 2 H+
+EQUATION    C00418 + C00010 + 2 C00006 <=> C00356 + 2 C00005 + 2 C00080
+RCLASS      RC00001  C00005_C00006
+            RC00004  C00010_C00356
+            RC00644  C00356_C00418
+ENZYME      1.1.1.34
+PATHWAY     rn00900  Terpenoid backbone biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00095  C5 isoprenoid biosynthesis, mevalonate pathway
+            M00849  C5 isoprenoid biosynthesis, mevalonate pathway, archaea
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.34
+                 R02082  (R)-Mevalonate + CoA + 2 NADP+ <=> (S)-3-Hydroxy-3-methylglutaryl-CoA + 2 NADPH + 2 H+
+ORTHOLOGY   K00021  hydroxymethylglutaryl-CoA reductase (NADPH) [EC:1.1.1.34]
+DBLINKS     RHEA: 15992
+///

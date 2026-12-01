@@ -1,0 +1,212 @@
+ENTRY       R03178                      Reaction
+NAME        2-oxo-5-guanidinopentanoate carboxy-lyase
+DEFINITION  5-Guanidino-2-oxopentanoate <=> 4-Guanidinobutanal + CO2
+EQUATION    C03771 <=> C02647 + C00011
+RCLASS      RC00506  C02647_C03771
+ENZYME      4.1.1.75
+PATHWAY     rn00330  Arginine and proline metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.1  Carboxy-lyases
+                4.1.1.75
+                 R03178  5-Guanidino-2-oxopentanoate <=> 4-Guanidinobutanal + CO2
+ORTHOLOGY   K12253  5-guanidino-2-oxopentanoate decarboxylase [EC:4.1.1.75]
+DBLINKS     RHEA: 11343
+///
+
+ENTRY       R03180                      Reaction
+NAME        4-guanidinobutanamide amidohydrolase
+DEFINITION  4-Guanidinobutanamide + H2O <=> 4-Guanidinobutanoate + Ammonia
+EQUATION    C03078 + C00001 <=> C01035 + C00014
+RCLASS      RC00010  C01035_C03078
+ENZYME      3.5.1.4
+PATHWAY     rn00330  Arginine and proline metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.1  In linear amides
+                3.5.1.4
+                 R03180  4-Guanidinobutanamide + H2O <=> 4-Guanidinobutanoate + Ammonia
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.5.1.4
+               R03909  Monocarboxylic acid amide <=> Carboxylate
+                R03180  4-Guanidinobutanamide <=> 4-Guanidinobutanoate
+ORTHOLOGY   K01426  amidase [EC:3.5.1.4]
+DBLINKS     RHEA: 34378
+///
+
+ENTRY       R03181                      Reaction
+NAME        4-maleylacetoacetate cis-trans-isomerase
+DEFINITION  4-Maleylacetoacetate <=> 4-Fumarylacetoacetate
+EQUATION    C01036 <=> C01061
+RCLASS      RC00867  C01036_C01061
+ENZYME      5.2.1.2
+PATHWAY     rn00350  Tyrosine metabolism
+            rn00643  Styrene degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+MODULE      M00044  Tyrosine degradation, tyrosine => homogentisate
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.2  cis-trans-Isomerases
+               5.2.1  cis-trans Isomerases (only sub-subclass identified to date)
+                5.2.1.2
+                 R03181  4-Maleylacetoacetate <=> 4-Fumarylacetoacetate
+ORTHOLOGY   K01800  maleylacetoacetate isomerase [EC:5.2.1.2]
+DBLINKS     RHEA: 14820
+///
+
+ENTRY       R03182                      Reaction
+NAME        7,8-diaminononanoate:carbon-dioxide cyclo-ligase
+DEFINITION  ATP + 7,8-Diaminononanoate + CO2 <=> ADP + Orthophosphate + Dethiobiotin
+EQUATION    C00002 + C01037 + C00011 <=> C00008 + C00009 + C01909
+COMMENT     two-step reaction (see R12933+R12934)
+RCLASS      RC00002  C00002_C00008
+            RC00868  C01037_C01909
+ENZYME      6.3.3.3
+PATHWAY     rn00780  Biotin metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00123  Biotin biosynthesis, pimeloyl-ACP/CoA => biotin
+            M00573  Biotin biosynthesis, BioI pathway, long-chain-acyl-ACP => pimeloyl-ACP => biotin
+            M00577  Biotin biosynthesis, BioW pathway, pimelate => pimeloyl-CoA => biotin
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.3  Forming carbon-nitrogen bonds
+               6.3.3  Cyclo-ligases
+                6.3.3.3
+                 R03182  ATP + 7,8-Diaminononanoate + CO2 <=> ADP + Orthophosphate + Dethiobiotin
+ORTHOLOGY   K01935  dethiobiotin synthetase [EC:6.3.3.3]
+            K19562  bifunctional dethiobiotin synthetase / spermidine---8-amino-7-oxononanoate transaminase [EC:6.3.3.3 2.6.1.127]
+DBLINKS     RHEA: 15808
+///
+
+ENTRY       R03184                      Reaction
+NAME        L-gulono-1,4-lactone:oxygen 2-oxidoreductase
+DEFINITION  L-Gulono-1,4-lactone + Oxygen <=> L-xylo-Hexulonolactone + Hydrogen peroxide
+EQUATION    C01040 + C00007 <=> C03289 + C00027
+COMMENT     the first step of two-step reaction (see R10053, R03184+R00647)
+RCLASS      RC00869  C01040_C03289
+            RC02755  C00007_C00027
+ENZYME      1.1.3.8
+PATHWAY     rn00053  Ascorbate and aldarate metabolism
+            rn01100  Metabolic pathways
+MODULE      M00129  Ascorbate biosynthesis, animals, glucose-1P => ascorbate
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.3  With oxygen as acceptor
+                1.1.3.8
+                 R03184  L-Gulono-1,4-lactone + Oxygen <=> L-xylo-Hexulonolactone + Hydrogen peroxide
+ORTHOLOGY   K00103  L-gulonolactone oxidase [EC:1.1.3.8]
+DBLINKS     RHEA: 12355
+///
+
+ENTRY       R03187                      Reaction
+NAME        N-methylimidazolidine-2,4-dione amidohydrolase (ATP-hydrolysing)
+DEFINITION  ATP + N-Methylhydantoin + 2 H2O <=> ADP + Orthophosphate + N-Carbamoylsarcosine
+EQUATION    C00002 + C02565 + 2 C00001 <=> C00008 + C00009 + C01043
+RCLASS      RC00002  C00002_C00008
+            RC00632  C01043_C02565
+ENZYME      3.5.2.14
+PATHWAY     rn00330  Arginine and proline metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.2  In cyclic amides
+                3.5.2.14
+                 R03187  ATP + N-Methylhydantoin + 2 H2O <=> ADP + Orthophosphate + N-Carbamoylsarcosine
+ORTHOLOGY   K01473  N-methylhydantoinase A [EC:3.5.2.14]
+            K01474  N-methylhydantoinase B [EC:3.5.2.14]
+DBLINKS     RHEA: 11723
+///
+
+ENTRY       R03189                      Reaction
+NAME        5-formyltetrahydrofolate:L-glutamate N-formiminotransferase
+DEFINITION  Folinic acid + L-Glutamate <=> Tetrahydrofolate + N-Formyl-L-glutamate
+EQUATION    C03479 + C00025 <=> C00101 + C01045
+RCLASS      RC00165  C00025_C01045
+            RC00870  C00101_C03479
+ENZYME      2.1.2.5
+PATHWAY     rn00670  One carbon pool by folate
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.2  Hydroxymethyl-, formyl- and related transferases
+                2.1.2.5
+                 R03189  Folinic acid + L-Glutamate <=> Tetrahydrofolate + N-Formyl-L-glutamate
+ORTHOLOGY   K00603  glutamate formiminotransferase / 5-formyltetrahydrofolate cyclo-ligase [EC:2.1.2.5 6.3.3.2]
+            K13990  glutamate formiminotransferase / formiminotetrahydrofolate cyclodeaminase [EC:2.1.2.5 4.3.1.4]
+DBLINKS     RHEA: 23243
+///
+
+ENTRY       R03191                      Reaction
+NAME        UDP-N-acetylmuramate:NADP+ oxidoreductase
+DEFINITION  UDP-N-acetylmuramate + NAD+ <=> UDP-N-acetyl-3-(1-carboxyvinyl)-D-glucosamine + NADH + H+
+EQUATION    C01050 + C00003 <=> C04631 + C00004 + C00080
+COMMENT     NADP+ (see R03192)
+RCLASS      RC00001  C00003_C00004
+            RC02639  C01050_C04631
+ENZYME      1.3.1.98
+PATHWAY     rn00520  Amino sugar and nucleotide sugar metabolism
+            rn00550  Peptidoglycan biosynthesis
+            rn01100  Metabolic pathways
+            rn01250  Biosynthesis of nucleotide sugars
+MODULE      M00995  UDP-MurNAc biosynthesis, Fru-6P => UDP-MurNAc
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.1  With NAD+ or NADP+ as acceptor
+                1.3.1.98
+                 R03191  UDP-N-acetylmuramate + NAD+ <=> UDP-N-acetyl-3-(1-carboxyvinyl)-D-glucosamine + NADH + H+
+ORTHOLOGY   K00075  UDP-N-acetylmuramate dehydrogenase [EC:1.3.1.98]
+///
+
+ENTRY       R03192                      Reaction
+NAME        UDP-N-acetylmuramate:NADP+ oxidoreductase
+DEFINITION  UDP-N-acetylmuramate + NADP+ <=> UDP-N-acetyl-3-(1-carboxyvinyl)-D-glucosamine + NADPH + H+
+EQUATION    C01050 + C00006 <=> C04631 + C00005 + C00080
+COMMENT     NAD+ (see R03191)
+RCLASS      RC00001  C00005_C00006
+            RC02639  C01050_C04631
+ENZYME      1.3.1.98
+PATHWAY     rn00520  Amino sugar and nucleotide sugar metabolism
+            rn00550  Peptidoglycan biosynthesis
+            rn01100  Metabolic pathways
+            rn01250  Biosynthesis of nucleotide sugars
+MODULE      M00995  UDP-MurNAc biosynthesis, Fru-6P => UDP-MurNAc
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.1  With NAD+ or NADP+ as acceptor
+                1.3.1.98
+                 R03192  UDP-N-acetylmuramate + NADP+ <=> UDP-N-acetyl-3-(1-carboxyvinyl)-D-glucosamine + NADPH + H+
+ORTHOLOGY   K00075  UDP-N-acetylmuramate dehydrogenase [EC:1.3.1.98]
+DBLINKS     RHEA: 12251
+///
+
+ENTRY       R03193                      Reaction
+NAME        UDP-N-acetylmuramate:L-alanine ligase (ADP-forming)
+DEFINITION  ATP + UDP-N-acetylmuramate + L-Alanine <=> ADP + Orthophosphate + UDP-N-acetylmuramoyl-L-alanine
+EQUATION    C00002 + C01050 + C00041 <=> C00008 + C00009 + C01212
+RCLASS      RC00002  C00002_C00008
+            RC00064  C00041_C01212
+            RC00141  C01050_C01212
+ENZYME      6.3.2.8
+PATHWAY     rn00550  Peptidoglycan biosynthesis
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.3  Forming carbon-nitrogen bonds
+               6.3.2  Acid-D-amino-acid ligases (peptide synthases)
+                6.3.2.8
+                 R03193  ATP + UDP-N-acetylmuramate + L-Alanine <=> ADP + Orthophosphate + UDP-N-acetylmuramoyl-L-alanine
+ORTHOLOGY   K01924  UDP-N-acetylmuramate--alanine ligase [EC:6.3.2.8]
+DBLINKS     RHEA: 23375
+///

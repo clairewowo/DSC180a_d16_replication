@@ -1,0 +1,194 @@
+ENTRY       R07256                      Reaction
+NAME        NDP-glucose:D-fructose 2-alpha-D-glucosyltransferase
+DEFINITION  NDP-glucose + D-Fructose <=> NDP + Sucrose
+EQUATION    C15541 + C10906 <=> C00454 + C00089
+RCLASS      RC00005  C00454_C15541
+            RC01800  C00089_C10906
+ENZYME      2.4.1.13
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.13
+                 R07256  NDP-glucose + D-Fructose <=> NDP + Sucrose
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.4.1.13
+               R07256  NDP-glucose <=> NDP
+            Glycosyltransferase reactions [br08203.html]
+             Glucosyltransferase reactions
+              R07256
+DBLINKS     RHEA: 16244
+///
+
+ENTRY       R07259                      Reaction
+NAME        UDP-N-acetyl-D-glucosamine:beta-D-mannosyl-glycoprotein 4-beta-N-acetyl-D-glucosaminyltransferase
+DEFINITION  UDP-N-acetyl-alpha-D-glucosamine + beta-D-Mannosyl-R <=> UDP + 4-(N-Acetyl-beta-D-glucosaminyl)-beta-D-mannosyl-R
+EQUATION    C00043 + C04942 <=> C00015 + C15544
+RCLASS      RC00005  C00015_C00043
+            RC00049  C04942_C15544
+ENZYME      2.4.1.144
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.144
+                 R07259  UDP-N-acetyl-alpha-D-glucosamine + beta-D-Mannosyl-R <=> UDP + 4-(N-Acetyl-beta-D-glucosaminyl)-beta-D-mannosyl-R
+            Glycosyltransferase reactions [br08203.html]
+             N-Acetylglucosaminyltransferase reactions
+              R07259
+///
+
+ENTRY       R07263                      Reaction
+NAME        4-(2-carboxyphenyl)-4-oxobutanoyl-CoA dehydratase (cyclizing)
+DEFINITION  2-Succinylbenzoyl-CoA <=> 1,4-Dihydroxy-2-naphthoyl-CoA + H2O
+EQUATION    C03160 <=> C15547 + C00001
+COMMENT     1,4-dihydroxy-2-naphthoyl-CoA synthase
+RCLASS      RC01923  C03160_C15547
+ENZYME      4.1.3.36
+PATHWAY     rn00130  Ubiquinone and other terpenoid-quinone biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01240  Biosynthesis of cofactors
+MODULE      M00116  Menaquinone biosynthesis, chorismate (+ polyprenyl-PP) => menaquinol
+            M00932  Phylloquinone biosynthesis, chorismate (+ phytyl-PP) => phylloquinol
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.3  Oxo-acid-lyases
+                4.1.3.36
+                 R07263  2-Succinylbenzoyl-CoA <=> 1,4-Dihydroxy-2-naphthoyl-CoA + H2O
+ORTHOLOGY   K01661  naphthoate synthase [EC:4.1.3.36]
+DBLINKS     RHEA: 26565
+///
+
+ENTRY       R07264                      Reaction
+NAME        2-alpha-D-glucosyl-D-glucose:phosphate beta-D-glucosyltransferase
+DEFINITION  2-alpha-D-Glucosyl-D-glucose + Orthophosphate <=> D-Glucose + beta-D-Glucose 1-phosphate
+EQUATION    C15548 + C00009 <=> C00031 + C00663
+RCLASS      RC00049  C00031_C15548
+ENZYME      2.4.1.230
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.230
+                 R07264  2-alpha-D-Glucosyl-D-glucose + Orthophosphate <=> D-Glucose + beta-D-Glucose 1-phosphate
+DBLINKS     RHEA: 11179
+///
+
+ENTRY       R07268                      Reaction
+NAME        ATP:cobinamide Cobeta-adenosyltransferase
+DEFINITION  ATP + Cobinamide <=> Triphosphate + Adenosyl cobinamide
+EQUATION    C00002 + C05774 <=> C00536 + C06508
+RCLASS      RC00533  C05774_C06508
+ENZYME      2.5.1.17
+PATHWAY     rn00860  Porphyrin metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.17
+                 R07268  ATP + Cobinamide <=> Triphosphate + Adenosyl cobinamide
+ORTHOLOGY   K00798  cob(I)alamin adenosyltransferase [EC:2.5.1.17]
+            K19221  cob(I)alamin adenosyltransferase [EC:2.5.1.17]
+DBLINKS     RHEA: 14728
+///
+
+ENTRY       R07270                      Reaction
+NAME        prephytoene diphosphate:geranylgeranyl-diphosphate geranylgeranyltransferase
+DEFINITION  Prephytoene diphosphate <=> all-trans-Phytoene + Diphosphate
+EQUATION    C03427 <=> C05413 + C00013
+COMMENT     see R07916
+RCLASS      RC01101  C03427_C05413
+ENZYME      2.5.1.32
+PATHWAY     rn00906  Carotenoid biosynthesis
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.32
+                 R07270  Prephytoene diphosphate <=> all-trans-Phytoene + Diphosphate
+ORTHOLOGY   K02291  15-cis-phytoene synthase [EC:2.5.1.32]
+            K17841  15-cis-phytoene synthase / lycopene beta-cyclase [EC:2.5.1.32 5.5.1.19]
+///
+
+ENTRY       R07274                      Reaction
+NAME        O-phospho-L-serine:hydrogen-sulfide 2-amino-2-carboxyethyltransferase
+DEFINITION  O-Phospho-L-serine + Hydrogen sulfide <=> L-Cysteine + Orthophosphate
+EQUATION    C01005 + C00283 <=> C00097 + C00009
+RCLASS      RC02814  C00097_C00283
+            RC02948  C00097_C01005
+ENZYME      2.5.1.47        2.5.1.65
+PATHWAY     rn00270  Cysteine and methionine metabolism
+            rn01100  Metabolic pathways
+            rn01230  Biosynthesis of amino acids
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.47
+                 R07274  O-Phospho-L-serine + Hydrogen sulfide <=> L-Cysteine + Orthophosphate
+                2.5.1.65
+                 R07274  O-Phospho-L-serine + Hydrogen sulfide <=> L-Cysteine + Orthophosphate
+ORTHOLOGY   K01738  cysteine synthase [EC:2.5.1.47]
+            K10150  cysteine synthase / O-phosphoserine sulfhydrylase / cystathionine beta-synthase [EC:2.5.1.47 2.5.1.65 4.2.1.22]
+DBLINKS     RHEA: 10255
+///
+
+ENTRY       R07281                      Reaction
+NAME        D-ribulose 5-phosphate formate-lyase (L-3,4-dihydroxybutan-2-one 4-phosphate-forming)
+DEFINITION  D-Ribulose 5-phosphate <=> L-3,4-Dihydroxybutan-2-one 4-phosphate + Formate
+EQUATION    C00199 <=> C15556 + C00058
+RCLASS      RC01792  C00058_C00199
+            RC01815  C00199_C15556
+ENZYME      4.1.99.12
+PATHWAY     rn00740  Riboflavin metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01240  Biosynthesis of cofactors
+MODULE      M00125  Riboflavin biosynthesis, plants and bacteria, GTP => riboflavin/FMN/FAD
+            M00911  Riboflavin biosynthesis, fungi, GTP => riboflavin/FMN/FAD
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.99  Other carbon-carbon lyases
+                4.1.99.12
+                 R07281  D-Ribulose 5-phosphate <=> L-3,4-Dihydroxybutan-2-one 4-phosphate + Formate
+ORTHOLOGY   K02858  3,4-dihydroxy 2-butanone 4-phosphate synthase [EC:4.1.99.12]
+            K14652  3,4-dihydroxy 2-butanone 4-phosphate synthase / GTP cyclohydrolase II [EC:4.1.99.12 3.5.4.25]
+DBLINKS     RHEA: 18460
+///
+
+ENTRY       R07282                      Reaction
+NAME        polyribonucleotide:phosphate nucleotidyltransferase
+DEFINITION  RNA + Orthophosphate <=> RNA + NDP
+EQUATION    C00046 + C00009 <=> C00046 + C00454
+ENZYME      2.7.7.8
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.7  Nucleotidyltransferases
+                2.7.7.8
+                 R07282  RNA + Orthophosphate <=> RNA + NDP
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.7.7.8
+               R07282  NDP
+DBLINKS     RHEA: 22099
+///
+
+ENTRY       R07285                      Reaction
+NAME        tRNA:phosphate nucleotidyltransferase
+DEFINITION  tRNA + Orthophosphate <=> tRNA + NDP
+EQUATION    C00066 + C00009 <=> C00066 + C00454
+ENZYME      2.7.7.56
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.7  Nucleotidyltransferases
+                2.7.7.56
+                 R07285  tRNA + Orthophosphate <=> tRNA + NDP
+DBLINKS     RHEA: 10631
+///

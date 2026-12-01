@@ -1,0 +1,170 @@
+ENTRY       R07290                      Reaction
+NAME        formyl-CoA:oxalate CoA-transferase
+DEFINITION  Formyl-CoA + Oxalate <=> Formate + Oxalyl-CoA
+EQUATION    C00798 + C00209 <=> C00058 + C00313
+RCLASS      RC00179  C00209_C00313
+            RC00320  C00058_C00798
+ENZYME      2.8.3.16
+PATHWAY     rn00630  Glyoxylate and dicarboxylate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.8  Transferring sulfur-containing groups
+               2.8.3  CoA-transferases
+                2.8.3.16
+                 R07290  Formyl-CoA + Oxalate <=> Formate + Oxalyl-CoA
+ORTHOLOGY   K07749  formyl-CoA transferase [EC:2.8.3.16]
+DBLINKS     RHEA: 16548
+///
+
+ENTRY       R07291                      Reaction
+NAME        2-lysophosphatidylcholine acylhydrolase
+DEFINITION  1-Acyl-sn-glycero-3-phosphocholine + H2O <=> sn-Glycero-3-phosphocholine + Carboxylate
+EQUATION    C04230 + C00001 <=> C00670 + C00060
+RCLASS      RC00020  C00060_C04230
+            RC00041  C00670_C04230
+ENZYME      3.1.1.5
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.1  Carboxylic-ester hydrolases
+                3.1.1.5
+                 R07291  1-Acyl-sn-glycero-3-phosphocholine + H2O <=> sn-Glycero-3-phosphocholine + Carboxylate
+///
+
+ENTRY       R07292                      Reaction
+NAME        4-hydroxy-3-methoxycinnamoyl-sugar hydrolase
+DEFINITION  Feruloyl-polysaccharide + H2O <=> Ferulate + Polysaccharide
+EQUATION    C06741 + C00001 <=> C01494 + C00420
+ENZYME      3.1.1.73
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.1  Carboxylic-ester hydrolases
+                3.1.1.73
+                 R07292  Feruloyl-polysaccharide + H2O <=> Ferulate + Polysaccharide
+///
+
+ENTRY       R07297                      Reaction
+NAME        5'-ribonucleotide phosphohydrolase
+DEFINITION  5'-Ribonucleotide + H2O <=> Ribonucleoside + Orthophosphate
+EQUATION    C02520 + C00001 <=> C00911 + C00009
+RCLASS      RC00017  C00911_C02520
+ENZYME      3.1.3.5
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.3  Phosphoric-monoester hydrolases
+                3.1.3.5
+                 R07297  5'-Ribonucleotide + H2O <=> Ribonucleoside + Orthophosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.1.3.5
+               R07297  5'-Ribonucleotide <=> Ribonucleoside
+DBLINKS     RHEA: 12487
+///
+
+ENTRY       R07300                      Reaction
+NAME        N8-acetylspermidine amidohydrolase
+DEFINITION  N8-Acetylspermidine + H2O <=> Acetate + Spermidine
+EQUATION    C01029 + C00001 <=> C00033 + C00315
+RCLASS      RC00096  C00315_C01029
+            RC00300  C00033_C01029
+ENZYME      3.5.1.48
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.1  In linear amides
+                3.5.1.48
+                 R07300  N8-Acetylspermidine + H2O <=> Acetate + Spermidine
+DBLINKS     RHEA: 23931
+///
+
+ENTRY       R07302                      Reaction
+NAME        adenosylcobyric acid:(R)-1-aminopropan-2-ol ligase (ADP-forming)
+DEFINITION  ATP + Adenosyl cobyrinate hexaamide + (R)-1-Aminopropan-2-ol <=> ADP + Orthophosphate + Adenosyl cobinamide
+EQUATION    C00002 + C06507 + C03194 <=> C00008 + C00009 + C06508
+RCLASS      RC00002  C00002_C00008
+            RC00090  C06507_C06508
+            RC00096  C03194_C06508
+ENZYME      6.3.1.10
+PATHWAY     rn00860  Porphyrin metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00122  Cobalamin biosynthesis, cobyrinate a,c-diamide => cobalamin
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.3  Forming carbon-nitrogen bonds
+               6.3.1  Acid-D-ammonia (or amine) ligases (amide synthases)
+                6.3.1.10
+                 R07302  ATP + Adenosyl cobyrinate hexaamide + (R)-1-Aminopropan-2-ol <=> ADP + Orthophosphate + Adenosyl cobinamide
+ORTHOLOGY   K02225  cobalamin biosynthesis protein CobC
+            K02227  adenosylcobinamide-phosphate synthase [EC:6.3.1.10]
+DBLINKS     RHEA: 12575
+///
+
+ENTRY       R07306                      Reaction
+NAME        GTP 8,9-hydrolase (phosphate-forming)
+DEFINITION  GTP + 3 H2O <=> 2-Amino-5-formylamino-6-(5-phospho-D-ribosylamino)pyrimidin-4(3H)-one + 2 Orthophosphate
+EQUATION    C00044 + 3 C00001 <=> C15563 + 2 C00009
+RCLASS      RC01790  C00044_C15563
+ENZYME      3.5.4.29
+PATHWAY     rn00740  Riboflavin metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.4  In cyclic amidines
+                3.5.4.29
+                 R07306  GTP + 3 H2O <=> 2-Amino-5-formylamino-6-(5-phospho-D-ribosylamino)pyrimidin-4(3H)-one + 2 Orthophosphate
+ORTHOLOGY   K08096  GTP cyclohydrolase IIa [EC:3.5.4.29]
+DBLINKS     RHEA: 22471
+///
+
+ENTRY       R07307                      Reaction
+NAME        dCTP aminohydrolase (dUMP-forming)
+DEFINITION  dCTP + 2 H2O <=> dUMP + Diphosphate + Ammonia
+EQUATION    C00458 + 2 C00001 <=> C00365 + C00013 + C00014
+RCLASS      RC01825  C00365_C00458
+ENZYME      3.5.4.30
+PATHWAY     rn00240  Pyrimidine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.4  In cyclic amidines
+                3.5.4.30
+                 R07307  dCTP + 2 H2O <=> dUMP + Diphosphate + Ammonia
+ORTHOLOGY   K09887  dCTP deaminase (dUMP-forming) [EC:3.5.4.30]
+DBLINKS     RHEA: 19208
+///
+
+ENTRY       R07311                      Reaction
+NAME        2'-hydroxybiphenyl-2-sulfinate sulfohydrolase
+DEFINITION  2'-Hydroxybiphenyl-2-sulfinate + H2O <=> 2-Hydroxybiphenyl + Sulfite
+EQUATION    C06742 + C00001 <=> C02499 + C00094
+RCLASS      RC01913  C02499_C06742
+ENZYME      3.13.1.3
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.13  Acting on carbon-sulfur bonds
+               3.13.1  Acting on carbon-sulfur bonds
+                3.13.1.3
+                 R07311  2'-Hydroxybiphenyl-2-sulfinate + H2O <=> 2-Hydroxybiphenyl + Sulfite
+DBLINKS     RHEA: 12948
+///
+
+ENTRY       R07314                      Reaction
+NAME        (3S)-3-hydroxyacyl-CoA hydro-lyase
+DEFINITION  (3S)-3-Hydroxyacyl-CoA <=> (3E)-3-Enoyl-CoA + H2O
+EQUATION    C00640 <=> C05067 + C00001
+ENZYME      4.2.1.17
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.17
+                 R07314  (3S)-3-Hydroxyacyl-CoA <=> (3E)-3-Enoyl-CoA + H2O
+DBLINKS     RHEA: 20727
+///

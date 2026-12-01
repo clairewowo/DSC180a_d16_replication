@@ -1,0 +1,288 @@
+ENTRY       R01271                      Reaction
+NAME        nicotinamide-D-ribonucleotide:diphosphate phospho-alpha-D-ribosyltransferase
+DEFINITION  Nicotinamide D-ribonucleotide + Diphosphate <=> Nicotinamide + 5-Phospho-alpha-D-ribose 1-diphosphate
+EQUATION    C00455 + C00013 <=> C00153 + C00119
+RCLASS      RC00033  C00153_C00455
+ENZYME      2.4.2.12
+PATHWAY     rn00760  Nicotinate and nicotinamide metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.2  Pentosyltransferases
+                2.4.2.12
+                 R01271  Nicotinamide D-ribonucleotide + Diphosphate <=> Nicotinamide + 5-Phospho-alpha-D-ribose 1-diphosphate
+ORTHOLOGY   K03462  nicotinamide phosphoribosyltransferase [EC:2.4.2.12]
+DBLINKS     RHEA: 16152
+///
+
+ENTRY       R01274                      Reaction
+NAME        palmitoyl-CoA hydrolase
+DEFINITION  Palmitoyl-CoA + H2O <=> CoA + Hexadecanoic acid
+EQUATION    C00154 + C00001 <=> C00010 + C00249
+RCLASS      RC00004  C00010_C00154
+            RC00014  C00154_C00249
+ENZYME      3.1.2.2         3.1.2.20        3.1.2.22        3.1.2.-
+PATHWAY     rn00062  Fatty acid elongation
+            rn01040  Biosynthesis of unsaturated fatty acids
+            rn01100  Metabolic pathways
+            rn01212  Fatty acid metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.2  Thioester hydrolases
+                3.1.2.2
+                 R01274  Palmitoyl-CoA + H2O <=> CoA + Hexadecanoic acid
+                3.1.2.20
+                 R01274  Palmitoyl-CoA + H2O <=> CoA + Hexadecanoic acid
+                3.1.2.22
+                 R01274  Palmitoyl-CoA + H2O <=> CoA + Hexadecanoic acid
+                3.1.2.-
+                 R01274  Palmitoyl-CoA + H2O <=> CoA + Hexadecanoic acid
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.1.2.20
+               R00383  Acyl-CoA <=> Carboxylate
+                R01274  Palmitoyl-CoA <=> Hexadecanoic acid
+ORTHOLOGY   K01068  acyl-coenzyme A thioesterase 1/2/4 [EC:3.1.2.2]
+            K01074  palmitoyl-protein thioesterase [EC:3.1.2.22]
+            K10804  acyl-CoA thioesterase I [EC:3.1.2.- 3.1.2.2 3.1.1.2 3.1.1.5]
+            K10805  acyl-CoA thioesterase II [EC:3.1.2.20]
+            K10806  acyl-CoA thioesterase [EC:3.1.2.-]
+            K17360  acyl-coenzyme A thioesterase 7 [EC:3.1.2.2]
+REFERENCE   1  [PMID:4871199]
+  AUTHORS   Barnes EM Jr, Wakil SJ
+  TITLE     Studies on the mechanism of fatty acid synthesis. XIX. Preparation and general properties of palmityl thioesterase.
+  JOURNAL   J Biol Chem 243:2955-62 (1968)
+REFERENCE   2  [PMID:4554913]
+  AUTHORS   Bonner WM, Bloch K.
+  TITLE     Purification and properties of fatty acyl thioesterase I from Escherichia coli.
+  JOURNAL   J Biol Chem 247:3123-33 (1972)
+REFERENCE   3  [PMID:235694]
+  AUTHORS   Barnes EM Jr.
+  TITLE     Long-chain fatty acyl thioesterases I and II from Escherichia coli.
+  JOURNAL   Methods Enzymol 35:102-9 (1975)
+            DOI:10.1016/0076-6879(75)35144-6
+REFERENCE   4  [PMID:4914740]
+  AUTHORS   Barnes EM Jr, Wakil SJ, Swindell AC.
+  TITLE     Purification and properties of a palmityl thioesterase II from Escherichia coli.
+  JOURNAL   J Biol Chem 245:3122-8 (1970)
+DBLINKS     RHEA: 16648
+///
+
+ENTRY       R01279                      Reaction
+NAME        palmitoyl-CoA:electron-transfer flavoprotein 2,3-oxidoreductase
+DEFINITION  Palmitoyl-CoA + FAD <=> trans-Hexadec-2-enoyl-CoA + FADH2
+EQUATION    C00154 + C00016 <=> C05272 + C01352
+RCLASS      RC00052  C00154_C05272
+            RC00126  C00016_C01352
+ENZYME      1.3.3.6         1.3.8.7         1.3.8.8         1.3.8.9         
+            1.3.99.-
+PATHWAY     rn00071  Fatty acid degradation
+            rn01100  Metabolic pathways
+            rn01212  Fatty acid metabolism
+MODULE      M00087  beta-Oxidation
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.3  With oxygen as acceptor
+                1.3.3.6
+                 R01279  Palmitoyl-CoA + FAD <=> trans-Hexadec-2-enoyl-CoA + FADH2
+               1.3.8  With a flavin as acceptor
+                1.3.8.7
+                 R01279  Palmitoyl-CoA + FAD <=> trans-Hexadec-2-enoyl-CoA + FADH2
+                1.3.8.8
+                 R01279  Palmitoyl-CoA + FAD <=> trans-Hexadec-2-enoyl-CoA + FADH2
+                1.3.8.9
+                 R01279  Palmitoyl-CoA + FAD <=> trans-Hexadec-2-enoyl-CoA + FADH2
+               1.3.99  With unknown physiological acceptors
+                1.3.99.-
+                 R01279  Palmitoyl-CoA + FAD <=> trans-Hexadec-2-enoyl-CoA + FADH2
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.3.8.7
+               R00392  Acyl-CoA <=> Electron-transferring flavoprotein
+                R01279  Palmitoyl-CoA <=> FAD
+              1.3.8.8
+               R00392  Acyl-CoA <=> Electron-transferring flavoprotein
+                R01279  Palmitoyl-CoA <=> FAD
+ORTHOLOGY   K00232  acyl-CoA oxidase [EC:1.3.3.6]
+            K00249  acyl-CoA dehydrogenase [EC:1.3.8.7]
+            K00255  long-chain-acyl-CoA dehydrogenase [EC:1.3.8.8]
+            K06445  acyl-CoA dehydrogenase [EC:1.3.99.-]
+            K09479  very long chain acyl-CoA dehydrogenase [EC:1.3.8.9]
+REFERENCE   1  [PMID:12057976]
+  AUTHORS   Campbell JW, Cronan JE Jr.
+  TITLE     The enigmatic Escherichia coli fadE gene is yafH.
+  JOURNAL   J Bacteriol 184:3759-64 (2002)
+            DOI:10.1128/JB.184.13.3759-3764.2002
+DBLINKS     RHEA: 30750
+///
+
+ENTRY       R01280                      Reaction
+NAME        palmitate:CoA ligase (AMP-forming)
+DEFINITION  ATP + Hexadecanoic acid + CoA <=> AMP + Palmitoyl-CoA + Diphosphate
+EQUATION    C00002 + C00249 + C00010 <=> C00020 + C00154 + C00013
+RCLASS      RC00004  C00010_C00154
+            RC00014  C00154_C00249
+ENZYME      6.2.1.3
+PATHWAY     rn00061  Fatty acid biosynthesis
+            rn00071  Fatty acid degradation
+            rn01100  Metabolic pathways
+            rn01212  Fatty acid metabolism
+MODULE      M00086  beta-Oxidation, acyl-CoA synthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.2  Forming carbon-sulfur bonds
+               6.2.1  Acid-thiol ligases
+                6.2.1.3
+                 R01280  ATP + Hexadecanoic acid + CoA <=> AMP + Palmitoyl-CoA + Diphosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             6. Ligase reactions
+              6.2.1.3
+               R00390  Long-chain fatty acid <=> Long-chain acyl-CoA
+                R01280  Hexadecanoic acid <=> Palmitoyl-CoA
+ORTHOLOGY   K01897  long-chain-fatty-acid---CoA ligase [EC:6.2.1.3]
+            K15013  long-chain-fatty-acid---CoA ligase [EC:6.2.1.3]
+            K28161  long-chain-fatty-acid---CoA ligase [EC:6.2.1.3]
+DBLINKS     RHEA: 30754
+///
+
+ENTRY       R01286                      Reaction
+NAME        L-cystathionine L-homocysteine-lyase (deaminating; pyruvate-forming)
+DEFINITION  L-Cystathionine + H2O <=> L-Homocysteine + Ammonia + Pyruvate
+EQUATION    C02291 + C00001 <=> C00155 + C00014 + C00022
+RCLASS      RC00069  C00155_C02291
+            RC00488  C00022_C02291
+ENZYME      4.4.1.13
+PATHWAY     rn00270  Cysteine and methionine metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01230  Biosynthesis of amino acids
+MODULE      M00017  Methionine biosynthesis, aspartate => homoserine => methionine
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.4  Carbon-sulfur lyases
+               4.4.1  Carbon-sulfur lyases (only sub-subclass identified to date)
+                4.4.1.13
+                 R01286  L-Cystathionine + H2O <=> L-Homocysteine + Ammonia + Pyruvate
+            IUBMB reaction hierarchy [BR:br08202]
+             4. Lyase reactions
+              4.4.1.13
+               R12188  L-Cysteine-S-conjugate <=> Thiol
+                R01286  L-Cystathionine <=> L-Homocysteine
+ORTHOLOGY   K00816  kynurenine---oxoglutarate transaminase / cysteine-S-conjugate beta-lyase / glutamine---phenylpyruvate transaminase [EC:2.6.1.7 4.4.1.13 2.6.1.64]
+            K01760  cysteine-S-conjugate beta-lyase [EC:4.4.1.13]
+            K14155  cysteine-S-conjugate beta-lyase [EC:4.4.1.13]
+DBLINKS     RHEA: 13968
+///
+
+ENTRY       R01287                      Reaction
+NAME        O-acetyl-L-homoserine:hydrogen sulfide S-(3-amino-3-carboxypropyl)transferase;
+            O-acetyl-L-homoserine acetate-lyase (adding hydrogen sulfide)
+DEFINITION  O-Acetyl-L-homoserine + Hydrogen sulfide <=> L-Homocysteine + Acetate
+EQUATION    C01077 + C00283 <=> C00155 + C00033
+RCLASS      RC00020  C00033_C01077
+            RC02814  C00155_C00283
+            RC02848  C00155_C01077
+ENZYME      2.5.1.49
+PATHWAY     rn00270  Cysteine and methionine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.49
+                 R01287  O-Acetyl-L-homoserine + Hydrogen sulfide <=> L-Homocysteine + Acetate
+ORTHOLOGY   K01740  O-acetylhomoserine (thiol)-lyase [EC:2.5.1.49]
+DBLINKS     RHEA: 27825
+///
+
+ENTRY       R01288                      Reaction
+NAME        O4-succinyl-L-homoserine:hydrogen sulfide S-(3-amino-3-carboxypropyl)transferase;
+            O-succinyl-L-homoserine succinate-lyase (adding hydrogen sulfide)
+DEFINITION  O-Succinyl-L-homoserine + Hydrogen sulfide <=> L-Homocysteine + Succinate
+EQUATION    C01118 + C00283 <=> C00155 + C00042
+RCLASS      RC00020  C00042_C01118
+            RC02814  C00155_C00283
+            RC02848  C00155_C01118
+ENZYME      2.5.1.48        2.5.1.-
+PATHWAY     rn00270  Cysteine and methionine metabolism
+            rn00920  Sulfur metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.48
+                 R01288  O-Succinyl-L-homoserine + Hydrogen sulfide <=> L-Homocysteine + Succinate
+                2.5.1.-
+                 R01288  O-Succinyl-L-homoserine + Hydrogen sulfide <=> L-Homocysteine + Succinate
+ORTHOLOGY   K01739  cystathionine gamma-synthase [EC:2.5.1.48]
+            K10764  O-succinylhomoserine sulfhydrylase [EC:2.5.1.-]
+DBLINKS     RHEA: 27829
+///
+
+ENTRY       R01289                      Reaction
+NAME        L-serine hydro-lyase (adding homocysteine)
+DEFINITION  L-Serine + L-Homocysteine <=> Cystathionine + H2O
+EQUATION    C00065 + C00155 <=> C00542 + C00001
+RCLASS      RC00069  C00155_C00542
+            RC00489  C00065_C00542
+ENZYME      4.2.1.22
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.22
+                 R01289  L-Serine + L-Homocysteine <=> Cystathionine + H2O
+///
+
+ENTRY       R01290                      Reaction
+NAME        L-serine hydro-lyase (adding homocysteine; L-cystathionine-forming)
+DEFINITION  L-Serine + L-Homocysteine <=> L-Cystathionine + H2O
+EQUATION    C00065 + C00155 <=> C02291 + C00001
+COMMENT     multi-step reaction (hydro-lyase, L-homocysteine-lyase)
+RCLASS      RC00069  C00155_C02291
+            RC00489  C00065_C02291
+ENZYME      4.2.1.22
+PATHWAY     rn00260  Glycine, serine and threonine metabolism
+            rn00270  Cysteine and methionine metabolism
+            rn00670  One carbon pool by folate
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01230  Biosynthesis of amino acids
+MODULE      M00035  Methionine degradation
+            M00338  Cysteine biosynthesis, homocysteine + serine => cysteine
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.22
+                 R01290  L-Serine + L-Homocysteine <=> L-Cystathionine + H2O
+ORTHOLOGY   K01697  cystathionine beta-synthase [EC:4.2.1.22]
+            K10150  cysteine synthase / O-phosphoserine sulfhydrylase / cystathionine beta-synthase [EC:2.5.1.47 2.5.1.65 4.2.1.22]
+DBLINKS     RHEA: 10115
+///
+
+ENTRY       R01291                      Reaction
+NAME        S-(5-deoxy-D-ribos-5-yl)-L-homocysteine homocysteine-lyase [(4S)-4,5-dihydroxypentan-2,3-dione-forming]
+DEFINITION  S-Ribosyl-L-homocysteine <=> (S)-4,5-Dihydroxypentane-2,3-dione + L-Homocysteine
+EQUATION    C03539 <=> C11838 + C00155
+RCLASS      RC00069  C00155_C03539
+            RC01929  C03539_C11838
+ENZYME      4.4.1.21
+PATHWAY     rn00270  Cysteine and methionine metabolism
+            rn01100  Metabolic pathways
+            rn01230  Biosynthesis of amino acids
+MODULE      M00609  Cysteine biosynthesis, methionine => cysteine
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.4  Carbon-sulfur lyases
+               4.4.1  Carbon-sulfur lyases (only sub-subclass identified to date)
+                4.4.1.21
+                 R01291  S-Ribosyl-L-homocysteine <=> (S)-4,5-Dihydroxypentane-2,3-dione + L-Homocysteine
+ORTHOLOGY   K07173  S-ribosylhomocysteine lyase [EC:4.4.1.21]
+DBLINKS     RHEA: 17756
+///

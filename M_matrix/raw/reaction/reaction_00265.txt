@@ -1,0 +1,226 @@
+ENTRY       R08543                      Reaction
+NAME        (2E,6E)-farnesyl-diphosphate diphosphate-lyase (adding water;acetone-geosmin-forming)
+DEFINITION  trans,trans-Farnesyl diphosphate + 2 H2O <=> Geosmin + Diphosphate + Acetone
+EQUATION    C00448 + 2 C00001 <=> C16286 + C00013 + C00207
+COMMENT     multi-step reaction (see R07647+R09487)
+RCLASS      RC02159  C00207_C00448
+            RC02183  C00448_C16286
+ENZYME      4.1.99.16       4.2.3.22
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.99  Other carbon-carbon lyases
+                4.1.99.16
+                 R08543  trans,trans-Farnesyl diphosphate + 2 H2O <=> Geosmin + Diphosphate + Acetone
+              4.2  Carbon-oxygen lyases
+               4.2.3  Acting on phosphates
+                4.2.3.22
+                 R08543  trans,trans-Farnesyl diphosphate + 2 H2O <=> Geosmin + Diphosphate + Acetone
+ORTHOLOGY   K10187  germacradienol/geosmin synthase [EC:4.2.3.22 4.2.3.75 4.1.99.16]
+///
+
+ENTRY       R08544                      Reaction
+NAME        D-galactose:NAD+ 1-oxidoreductase
+DEFINITION  D-Galactose + NAD+ <=> D-Galactono-1,5-lactone + NADH + H+
+EQUATION    C00124 + C00003 <=> C02669 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00066  C00124_C02669
+ENZYME      1.1.1.48        1.1.1.121       1.1.1.359
+PATHWAY     rn00052  Galactose metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.48
+                 R08544  D-Galactose + NAD+ <=> D-Galactono-1,5-lactone + NADH + H+
+                1.1.1.121
+                 R08544  D-Galactose + NAD+ <=> D-Galactono-1,5-lactone + NADH + H+
+                1.1.1.359
+                 R08544  D-Galactose + NAD+ <=> D-Galactono-1,5-lactone + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.121
+               R02847  D-Aldose <=> D-Aldonolactone
+                R08544  D-Galactose <=> D-Galactono-1,5-lactone
+              1.1.1.359
+               R10428  Aldopyranose <=> Aldono-1,5-lactone
+                R08544  D-Galactose <=> D-Galactono-1,5-lactone
+ORTHOLOGY   K18125  aldose 1-dehydrogenase [NAD(P)+] [EC:1.1.1.359]
+DBLINKS     RHEA: 42395
+///
+
+ENTRY       R08550                      Reaction
+NAME        protein N6-(dihydrolipoyl)lysine:NAD+ oxidoreductase
+DEFINITION  [Protein]-N6-[(R)-dihydrolipoyl]-L-lysine + NAD+ <=> Protein N6-(lipoyl)lysine + NADH + H+
+EQUATION    C16832 + C00003 <=> C16237 + C00004 + C00080
+COMMENT     general reaction (see R03815 and R07618)
+RCLASS      RC00001  C00003_C00004
+            RC00583  C16237_C16832
+ENZYME      1.8.1.4
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.8  Acting on a sulfur group of donors
+               1.8.1  With NAD+ or NADP+ as acceptor
+                1.8.1.4
+                 R08550  [Protein]-N6-[(R)-dihydrolipoyl]-L-lysine + NAD+ <=> Protein N6-(lipoyl)lysine + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.8.1.4
+               R08550  [Protein]-N6-[(R)-dihydrolipoyl]-L-lysine <=> Protein N6-(lipoyl)lysine
+DBLINKS     RHEA: 15048
+///
+
+ENTRY       R08551                      Reaction
+NAME        cytochrome P-450 reductase
+DEFINITION  [Oxidized NADPH---hemoprotein reductase] + NADPH + H+ <=> [Reduced NADPH---hemoprotein reductase] + NADP+
+EQUATION    C03161 + C00005 + C00080 <=> C03024 + C00006
+COMMENT     NADPH---hemoprotein reductase is this enzyme itself.
+            The reduced enzyme serves as electron-donor for heme-containing enzymes (ex. cytochrome P-450;ec 1.14.14.1)
+RCLASS      RC00001  C00005_C00006
+ENZYME      1.6.2.4
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.6  Acting on NADH or NADPH
+               1.6.2  With a heme protein as acceptor
+                1.6.2.4
+                 R08551  [Oxidized NADPH---hemoprotein reductase] + NADPH + H+ <=> [Reduced NADPH---hemoprotein reductase] + NADP+
+///
+
+ENTRY       R08553                      Reaction
+NAME        AMP,sulfite:acceptor oxidoreductase (adenosine-5'-phosphosulfate-forming)
+DEFINITION  AMP + Sulfite + FAD <=> Adenylyl sulfate + FADH2
+EQUATION    C00020 + C00094 + C00016 <=> C00224 + C01352
+RCLASS      RC00007  C00020_C00224
+            RC00126  C00016_C01352
+            RC02862  C00094_C00224
+ENZYME      1.8.99.2
+PATHWAY     rn00920  Sulfur metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01320  Sulfur cycle
+MODULE      M00596  Dissimilatory sulfate reduction, sulfate => H2S
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.8  Acting on a sulfur group of donors
+               1.8.99  With unknown physiological acceptors
+                1.8.99.2
+                 R08553  AMP + Sulfite + FAD <=> Adenylyl sulfate + FADH2
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.8.99.2
+               R00860  Acceptor <=> Reduced acceptor
+                R08553  FAD <=> FADH2
+ORTHOLOGY   K00394  adenylylsulfate reductase, subunit A [EC:1.8.99.2]
+            K00395  adenylylsulfate reductase, subunit B [EC:1.8.99.2]
+///
+
+ENTRY       R08557                      Reaction
+DEFINITION  Choline + NAD+ <=> Betaine aldehyde + NADH + H+
+EQUATION    C00114 + C00003 <=> C00576 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00087  C00114_C00576
+ENZYME      1.1.1.1
+PATHWAY     rn00260  Glycine, serine and threonine metabolism
+            rn00670  One carbon pool by folate
+            rn01100  Metabolic pathways
+MODULE      M00555  Betaine biosynthesis, choline => betaine
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.1
+                 R08557  Choline + NAD+ <=> Betaine aldehyde + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.1
+               R00623  Primary alcohol <=> Aldehyde
+                R08557  Choline <=> Betaine aldehyde
+ORTHOLOGY   K11440  choline dehydrogenase [EC:1.1.1.1]
+DBLINKS     RHEA: 33054
+///
+
+ENTRY       R08558                      Reaction
+DEFINITION  Choline + NADP+ <=> Betaine aldehyde + NADPH + H+
+EQUATION    C00114 + C00006 <=> C00576 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00087  C00114_C00576
+ENZYME      1.1.1.1
+PATHWAY     rn00260  Glycine, serine and threonine metabolism
+            rn01100  Metabolic pathways
+MODULE      M00555  Betaine biosynthesis, choline => betaine
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.1
+                 R08558  Choline + NADP+ <=> Betaine aldehyde + NADPH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.1
+               R00623  Primary alcohol <=> Aldehyde
+                R08558  Choline <=> Betaine aldehyde
+ORTHOLOGY   K11440  choline dehydrogenase [EC:1.1.1.1]
+///
+
+ENTRY       R08559                      Reaction
+NAME        protein-N(pi)-phosphohistidine:N-acetylmuramate 6-phosphotransferase
+DEFINITION  N-Acetylmuramate + Protein N(pi)-phospho-L-histidine <=> N-Acetylmuramic acid 6-phosphate + Protein histidine
+EQUATION    C02713 + C04261 <=> C16698 + C00615
+RCLASS      RC00017  C02713_C16698
+            RC03206  C00615_C04261
+ENZYME      2.7.1.192
+PATHWAY     rn00520  Amino sugar and nucleotide sugar metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.192
+                 R08559  N-Acetylmuramate + Protein N(pi)-phospho-L-histidine <=> N-Acetylmuramic acid 6-phosphate + Protein histidine
+ORTHOLOGY   K02777  sugar PTS system EIIA component [EC:2.7.1.-]
+            K11192  N-acetylmuramic acid PTS system EIICB component [EC:2.7.1.192]
+DBLINKS     RHEA: 33402
+///
+
+ENTRY       R08566                      Reaction
+NAME        4-methyl-2-oxopentanoate:ferredoxin oxidoreductase (decarboxylating; CoA-3-methylbutanoylating)
+DEFINITION  4-Methyl-2-oxopentanoate + CoA + 2 Oxidized ferredoxin <=> 3-Methylbutanoyl-CoA + CO2 + 2 Reduced ferredoxin + H+
+EQUATION    C00233 + C00010 + 2 C00139 <=> C02939 + C00011 + 2 C00138 + C00080
+RCLASS      RC00004  C00010_C02939
+            RC02833  C00233_C02939
+ENZYME      1.2.7.7
+PATHWAY     rn00280  Valine, leucine and isoleucine degradation
+            rn01100  Metabolic pathways
+            rn01210  2-Oxocarboxylic acid metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.7  With an iron-sulfur protein as acceptor
+                1.2.7.7
+                 R08566  4-Methyl-2-oxopentanoate + CoA + 2 Oxidized ferredoxin <=> 3-Methylbutanoyl-CoA + CO2 + 2 Reduced ferredoxin + H+
+ORTHOLOGY   K00186  2-oxoisovalerate ferredoxin oxidoreductase alpha subunit [EC:1.2.7.7]
+            K00187  2-oxoisovalerate ferredoxin oxidoreductase beta subunit [EC:1.2.7.7]
+            K00188  2-oxoisovalerate ferredoxin oxidoreductase delta subunit [EC:1.2.7.7]
+            K00189  2-oxoisovalerate/pyruvate ferredoxin oxidoreductase gamma subunit [EC:1.2.7.7 1.2.7.1]
+///
+
+ENTRY       R08567                      Reaction
+NAME        (S)-3-methyl-2-oxopentanoate:ferredoxin oxidoreductase (decarboxylating; CoA-2-methylbutanoylating)
+DEFINITION  (S)-3-Methyl-2-oxopentanoic acid + CoA + 2 Oxidized ferredoxin <=> (S)-2-Methylbutanoyl-CoA + CO2 + 2 Reduced ferredoxin + H+
+EQUATION    C00671 + C00010 + 2 C00139 <=> C15980 + C00011 + 2 C00138 + C00080
+RCLASS      RC00004  C00010_C15980
+            RC02856  C00671_C15980
+ENZYME      1.2.7.7
+PATHWAY     rn00280  Valine, leucine and isoleucine degradation
+            rn01100  Metabolic pathways
+            rn01210  2-Oxocarboxylic acid metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.7  With an iron-sulfur protein as acceptor
+                1.2.7.7
+                 R08567  (S)-3-Methyl-2-oxopentanoic acid + CoA + 2 Oxidized ferredoxin <=> (S)-2-Methylbutanoyl-CoA + CO2 + 2 Reduced ferredoxin + H+
+ORTHOLOGY   K00186  2-oxoisovalerate ferredoxin oxidoreductase alpha subunit [EC:1.2.7.7]
+            K00187  2-oxoisovalerate ferredoxin oxidoreductase beta subunit [EC:1.2.7.7]
+            K00188  2-oxoisovalerate ferredoxin oxidoreductase delta subunit [EC:1.2.7.7]
+            K00189  2-oxoisovalerate/pyruvate ferredoxin oxidoreductase gamma subunit [EC:1.2.7.7 1.2.7.1]
+///

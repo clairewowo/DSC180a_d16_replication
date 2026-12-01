@@ -1,0 +1,201 @@
+ENTRY       R04118                      Reaction
+NAME        oligoglycosylglucosylceramide glycohydrolase
+DEFINITION  Oligoglycosylglucosylceramide + H2O <=> Oligoglycosylglucose + N-Acylsphingosine
+EQUATION    C03956 + C00001 <=> C03018 + C00195
+REMARK      Same as: R06157
+RCLASS      RC00059  C00195_C03956
+            RC00451  C03018_C03956
+ENZYME      3.2.1.123
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.123
+                 R04118  Oligoglycosylglucosylceramide + H2O <=> Oligoglycosylglucose + N-Acylsphingosine
+DBLINKS     RHEA: 22291
+///
+
+ENTRY       R04120                      Reaction
+NAME        peptide-L-methionine:thioredoxin-disulfide S-oxidoreductase [L-methionine (S)-S-oxide-forming]
+DEFINITION  Peptide-L-methionine + Thioredoxin disulfide + H2O <=> Peptide-L-methionine (S)-S-oxide + Thioredoxin
+EQUATION    C03023 + C00343 + C00001 <=> C03895 + C00342
+RCLASS      RC00013  C00342_C00343
+            RC00639  C03023_C03895
+ENZYME      1.8.4.11
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.8  Acting on a sulfur group of donors
+               1.8.4  With a disulfide as acceptor
+                1.8.4.11
+                 R04120  Peptide-L-methionine + Thioredoxin disulfide + H2O <=> Peptide-L-methionine (S)-S-oxide + Thioredoxin
+DBLINKS     RHEA: 14220
+///
+
+ENTRY       R04121                      Reaction
+NAME        fatty acid,reduced-flaboprotein:oxygen oxidoreductase (RH-hydroxylating or -epoxidizing)
+DEFINITION  [Reduced NADPH---hemoprotein reductase] + Fatty acid + Oxygen <=> alpha-Hydroxy fatty acid + [Oxidized NADPH---hemoprotein reductase] + H2O
+EQUATION    C03024 + C00162 + C00007 <=> C05102 + C03161 + C00001
+ENZYME      1.14.14.1
+PATHWAY     rn00071  Fatty acid degradation
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.1
+                 R04121  [Reduced NADPH---hemoprotein reductase] + Fatty acid + Oxygen <=> alpha-Hydroxy fatty acid + [Oxidized NADPH---hemoprotein reductase] + H2O
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.14.14.1
+               R04122  Alkane <=> ROH
+                R04121  Fatty acid <=> alpha-Hydroxy fatty acid
+ORTHOLOGY   K14338  cytochrome P450 / NADPH-cytochrome P450 reductase [EC:1.14.14.1 1.6.2.4]
+///
+
+ENTRY       R04122                      Reaction
+NAME        alkane,reduced-flavoprotein:oxygen oxidoreductase (RH-hydroxylating)
+DEFINITION  [Reduced NADPH---hemoprotein reductase] + Alkane + Oxygen <=> [Oxidized NADPH---hemoprotein reductase] + ROH + H2O
+EQUATION    C03024 + C01371 + C00007 <=> C03161 + C01335 + C00001
+COMMENT     general reaction
+RCLASS      RC02362  C01335_C01371
+ENZYME      1.14.14.1
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.1
+                 R04122  [Reduced NADPH---hemoprotein reductase] + Alkane + Oxygen <=> [Oxidized NADPH---hemoprotein reductase] + ROH + H2O
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.14.14.1
+               R04122  Alkane <=> ROH
+DBLINKS     RHEA: 17152
+///
+
+ENTRY       R04125                      Reaction
+NAME        [protein]-S8-aminomethyldihydrolipoyllysine:tetrahydrofolate aminomethyltransferase (ammonia-forming)
+DEFINITION  [Protein]-S8-aminomethyldihydrolipoyllysine + Tetrahydrofolate <=> Dihydrolipoylprotein + 5,10-Methylenetetrahydrofolate + Ammonia
+EQUATION    C01242 + C00101 <=> C02972 + C00143 + C00014
+COMMENT     a part step of glycine cleavage system (see R01221, R03425+R04125+R03815)
+RCLASS      RC00022  C00101_C00143
+            RC00069  C01242_C02972
+ENZYME      2.1.2.10
+PATHWAY     rn00260  Glycine, serine and threonine metabolism
+            rn00670  One carbon pool by folate
+            rn00785  Lipoic acid metabolism
+            rn01100  Metabolic pathways
+            rn01200  Carbon metabolism
+MODULE      M00621  Glycine cleavage system
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.2  Hydroxymethyl-, formyl- and related transferases
+                2.1.2.10
+                 R04125  [Protein]-S8-aminomethyldihydrolipoyllysine + Tetrahydrofolate <=> Dihydrolipoylprotein + 5,10-Methylenetetrahydrofolate + Ammonia
+ORTHOLOGY   K00605  glycine cleavage system T protein (aminomethyltransferase) [EC:2.1.2.10]
+DBLINKS     RHEA: 16948
+///
+
+ENTRY       R04133                      Reaction
+NAME        5-oxopent-3-ene-1,2,5-tricarboxylate carboxy-lyase
+DEFINITION  5-Carboxy-2-oxohept-3-enedioate <=> 2-Oxohept-3-enedioate + CO2
+EQUATION    C04052 <=> C03063 + C00011
+RCLASS      RC01084  C03063_C04052
+ENZYME      4.1.1.68
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.1  Carboxy-lyases
+                4.1.1.68
+                 R04133  5-Carboxy-2-oxohept-3-enedioate <=> 2-Oxohept-3-enedioate + CO2
+DBLINKS     RHEA: 14400
+///
+
+ENTRY       R04137                      Reaction
+NAME        3-hydroxyisovaleryl-CoA hydro-lyase
+DEFINITION  3-Hydroxyisovaleryl-CoA <=> 3-Methylcrotonyl-CoA + H2O
+EQUATION    C05998 <=> C03069 + C00001
+RCLASS      RC01086  C03069_C05998
+ENZYME      4.2.1.17
+PATHWAY     rn00280  Valine, leucine and isoleucine degradation
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.17
+                 R04137  3-Hydroxyisovaleryl-CoA <=> 3-Methylcrotonyl-CoA + H2O
+ORTHOLOGY   K01692  enoyl-CoA hydratase [EC:4.2.1.17]
+            K01782  3-hydroxyacyl-CoA dehydrogenase / enoyl-CoA hydratase / 3-hydroxybutyryl-CoA epimerase [EC:1.1.1.35 4.2.1.17 5.1.2.3]
+            K01825  3-hydroxyacyl-CoA dehydrogenase / enoyl-CoA hydratase / 3-hydroxybutyryl-CoA epimerase / enoyl-CoA isomerase [EC:1.1.1.35 4.2.1.17 5.1.2.3 5.3.3.8]
+            K07511  enoyl-CoA hydratase [EC:4.2.1.17]
+            K07514  enoyl-CoA hydratase / 3-hydroxyacyl-CoA dehydrogenase / 3,2-trans-enoyl-CoA isomerase [EC:4.2.1.17 1.1.1.35 5.3.3.8]
+            K07515  enoyl-CoA hydratase / long-chain 3-hydroxyacyl-CoA dehydrogenase [EC:4.2.1.17 1.1.1.211]
+DBLINKS     RHEA: 31082
+///
+
+ENTRY       R04138                      Reaction
+NAME        3-methylcrotonoyl-CoA:carbon-dioxide ligase (ADP-forming)
+DEFINITION  ATP + 3-Methylcrotonyl-CoA + HCO3- <=> ADP + Orthophosphate + 3-Methylglutaconyl-CoA
+EQUATION    C00002 + C03069 + C00288 <=> C00008 + C00009 + C03231
+RCLASS      RC00002  C00002_C00008
+            RC00367  C00288_C03231
+            RC00942  C03069_C03231
+ENZYME      6.4.1.4
+PATHWAY     rn00280  Valine, leucine and isoleucine degradation
+            rn01100  Metabolic pathways
+MODULE      M00036  Leucine degradation, leucine => acetoacetate + acetyl-CoA
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.4  Forming carbon-carbon bonds
+               6.4.1  Ligases that form carbon-carbon bonds (only sub-subclass identified to date)
+                6.4.1.4
+                 R04138  ATP + 3-Methylcrotonyl-CoA + HCO3- <=> ADP + Orthophosphate + 3-Methylglutaconyl-CoA
+ORTHOLOGY   K01968  3-methylcrotonyl-CoA carboxylase alpha subunit [EC:6.4.1.4]
+            K01969  3-methylcrotonyl-CoA carboxylase beta subunit [EC:6.4.1.4]
+DBLINKS     RHEA: 13592
+///
+
+ENTRY       R04143                      Reaction
+NAME        ATP:S5-methyl-5-thio-D-ribose 1-phosphotransferase
+DEFINITION  ATP + 5-Methylthio-D-ribose <=> ADP + S-Methyl-5-thio-D-ribose 1-phosphate
+EQUATION    C00002 + C03089 <=> C00008 + C04188
+RCLASS      RC00002  C00002_C00008
+            RC00078  C03089_C04188
+ENZYME      2.7.1.100
+PATHWAY     rn00270  Cysteine and methionine metabolism
+            rn01100  Metabolic pathways
+MODULE      M00034  Methionine salvage pathway
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.100
+                 R04143  ATP + 5-Methylthio-D-ribose <=> ADP + S-Methyl-5-thio-D-ribose 1-phosphate
+ORTHOLOGY   K00899  5-methylthioribose kinase [EC:2.7.1.100]
+DBLINKS     RHEA: 22315
+///
+
+ENTRY       R04144                      Reaction
+NAME        5-phospho-D-ribosylamine:glycine ligase (ADP-forming)
+DEFINITION  ATP + 5-Phosphoribosylamine + Glycine <=> ADP + Orthophosphate + 5'-Phosphoribosylglycinamide
+EQUATION    C00002 + C03090 + C00037 <=> C00008 + C00009 + C03838
+RCLASS      RC00002  C00002_C00008
+            RC00090  C00037_C03838
+            RC00166  C03090_C03838
+ENZYME      6.3.4.13
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00048  De novo purine biosynthesis, PRPP + glutamine => IMP
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.3  Forming carbon-nitrogen bonds
+               6.3.4  Other carbon-nitrogen ligases
+                6.3.4.13
+                 R04144  ATP + 5-Phosphoribosylamine + Glycine <=> ADP + Orthophosphate + 5'-Phosphoribosylglycinamide
+ORTHOLOGY   K01945  phosphoribosylamine---glycine ligase [EC:6.3.4.13]
+            K11787  phosphoribosylamine--glycine ligase / phosphoribosylglycinamide formyltransferase / phosphoribosylformylglycinamidine cyclo-ligase [EC:6.3.4.13 2.1.2.2 6.3.3.1]
+            K11788  phosphoribosylamine--glycine ligase / phosphoribosylformylglycinamidine cyclo-ligase [EC:6.3.4.13 6.3.3.1]
+            K13713  fusion protein PurCD [EC:6.3.2.6 6.3.4.13]
+DBLINKS     RHEA: 17456
+///

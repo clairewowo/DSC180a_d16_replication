@@ -1,0 +1,260 @@
+ENTRY       R02472                      Reaction
+NAME        (R)-pantoate:NADP+ 2-oxidoreductase
+DEFINITION  (R)-Pantoate + NADP+ <=> 2-Dehydropantoate + NADPH + H+
+EQUATION    C00522 + C00006 <=> C00966 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00726  C00522_C00966
+ENZYME      1.1.1.169
+PATHWAY     rn00770  Pantothenate and CoA biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01240  Biosynthesis of cofactors
+MODULE      M00119  Pantothenate biosynthesis, valine/L-aspartate => pantothenate
+            M00913  Pantothenate biosynthesis, 2-oxoisovalerate/spermine => pantothenate
+            M00914  Coenzyme A biosynthesis, archaea, 2-oxoisovalerate => 4-phosphopantoate => CoA
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.169
+                 R02472  (R)-Pantoate + NADP+ <=> 2-Dehydropantoate + NADPH + H+
+ORTHOLOGY   K00077  2-dehydropantoate 2-reductase [EC:1.1.1.169]
+            K24263  2-dehydropantoate 2-reductase [EC:1.1.1.169]
+DBLINKS     RHEA: 16236
+///
+
+ENTRY       R02473                      Reaction
+NAME        (R)-pantoate:beta-alanine ligase (AMP-forming)
+DEFINITION  ATP + (R)-Pantoate + beta-Alanine <=> AMP + Diphosphate + Pantothenate
+EQUATION    C00002 + C00522 + C00099 <=> C00020 + C00013 + C00864
+RCLASS      RC00096  C00099_C00864
+            RC00141  C00522_C00864
+ENZYME      6.3.2.1
+PATHWAY     rn00410  beta-Alanine metabolism
+            rn00770  Pantothenate and CoA biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01240  Biosynthesis of cofactors
+MODULE      M00119  Pantothenate biosynthesis, valine/L-aspartate => pantothenate
+            M00913  Pantothenate biosynthesis, 2-oxoisovalerate/spermine => pantothenate
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.3  Forming carbon-nitrogen bonds
+               6.3.2  Acid-D-amino-acid ligases (peptide synthases)
+                6.3.2.1
+                 R02473  ATP + (R)-Pantoate + beta-Alanine <=> AMP + Diphosphate + Pantothenate
+ORTHOLOGY   K01918  pantoate--beta-alanine ligase [EC:6.3.2.1]
+            K13799  pantoate ligase / CMP/dCMP kinase [EC:6.3.2.1 2.7.4.25]
+DBLINKS     RHEA: 10915
+///
+
+ENTRY       R02476                      Reaction
+NAME        androsterone:NAD+ oxidoreductase
+DEFINITION  Androsterone + NAD+ <=> 5alpha-Androstane-3,17-dione + NADH + H+
+EQUATION    C00523 + C00003 <=> C00674 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00144  C00523_C00674
+ENZYME      1.1.1.50        1.1.1.209       1.1.1.213       1.1.1.239       
+            1.1.1.357       1.1.1.-
+PATHWAY     rn00140  Steroid hormone biosynthesis
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.50
+                 R02476  Androsterone + NAD+ <=> 5alpha-Androstane-3,17-dione + NADH + H+
+                1.1.1.209
+                 R02476  Androsterone + NAD+ <=> 5alpha-Androstane-3,17-dione + NADH + H+
+                1.1.1.213
+                 R02476  Androsterone + NAD+ <=> 5alpha-Androstane-3,17-dione + NADH + H+
+                1.1.1.239
+                 R02476  Androsterone + NAD+ <=> 5alpha-Androstane-3,17-dione + NADH + H+
+                1.1.1.357
+                 R02476  Androsterone + NAD+ <=> 5alpha-Androstane-3,17-dione + NADH + H+
+                1.1.1.-
+                 R02476  Androsterone + NAD+ <=> 5alpha-Androstane-3,17-dione + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.50
+               R10422  3alpha-Hydroxysteroid <=> 3-Oxosteroid
+                R02476  Androsterone <=> 5alpha-Androstane-3,17-dione
+              1.1.1.213
+               R10422  3alpha-Hydroxysteroid <=> 3-Oxosteroid
+                R02476  Androsterone <=> 5alpha-Androstane-3,17-dione
+              1.1.1.357
+               R10422  3alpha-Hydroxysteroid <=> 3-Oxosteroid
+                R02476  Androsterone <=> 5alpha-Androstane-3,17-dione
+ORTHOLOGY   K00037  3alpha-hydroxysteroid 3-dehydrogenase / chlordecone reductase [EC:1.1.1.50 1.1.1.357 1.1.1.225]
+            K00061  11-cis-retinol dehydrogenase / 3alpha-hydroxysteroid dehydrogenase [EC:1.1.1.315 1.1.1.-]
+            K00089  3alpha-hydroxysteroid 3-dehydrogenase [EC:1.1.1.213 1.1.1.357]
+            K11149  retinol dehydrogenase / 3alpha-hydroxysteroid dehydrogenase [EC:1.1.1.-]
+            K13369  17beta-estradiol 17-dehydrogenase / all-trans-retinol dehydrogenase (NAD+) / 3alpha(17beta)-hydroxysteroid dehydrogenase (NAD+) [EC:1.1.1.62 1.1.1.105 1.1.1.239]
+DBLINKS     RHEA: 20384
+///
+
+ENTRY       R02477                      Reaction
+NAME        androsterone:NADP+ oxidoreductase
+DEFINITION  Androsterone + NADP+ <=> 5alpha-Androstane-3,17-dione + NADPH + H+
+EQUATION    C00523 + C00006 <=> C00674 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00144  C00523_C00674
+ENZYME      1.1.1.50        1.1.1.209       1.1.1.213       1.1.1.357
+PATHWAY     rn00140  Steroid hormone biosynthesis
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.50
+                 R02477  Androsterone + NADP+ <=> 5alpha-Androstane-3,17-dione + NADPH + H+
+                1.1.1.209
+                 R02477  Androsterone + NADP+ <=> 5alpha-Androstane-3,17-dione + NADPH + H+
+                1.1.1.213
+                 R02477  Androsterone + NADP+ <=> 5alpha-Androstane-3,17-dione + NADPH + H+
+                1.1.1.357
+                 R02477  Androsterone + NADP+ <=> 5alpha-Androstane-3,17-dione + NADPH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.50
+               R10423  3alpha-Hydroxysteroid <=> 3-Oxosteroid
+                R02477  Androsterone <=> 5alpha-Androstane-3,17-dione
+              1.1.1.213
+               R10423  3alpha-Hydroxysteroid <=> 3-Oxosteroid
+                R02477  Androsterone <=> 5alpha-Androstane-3,17-dione
+              1.1.1.357
+               R10423  3alpha-Hydroxysteroid <=> 3-Oxosteroid
+                R02477  Androsterone <=> 5alpha-Androstane-3,17-dione
+ORTHOLOGY   K00037  3alpha-hydroxysteroid 3-dehydrogenase / chlordecone reductase [EC:1.1.1.50 1.1.1.357 1.1.1.225]
+            K00089  3alpha-hydroxysteroid 3-dehydrogenase [EC:1.1.1.213 1.1.1.357]
+DBLINKS     RHEA: 20380
+///
+
+ENTRY       R02484                      Reaction
+NAME        deoxyuridine:orthophosphate 2-deoxy-D-ribosyltransferase;
+            deoxyuridine:orthophosphate ribosyltransferase
+DEFINITION  Deoxyuridine + Orthophosphate <=> Uracil + 2-Deoxy-D-ribose 1-phosphate
+EQUATION    C00526 + C00009 <=> C00106 + C00672
+RCLASS      RC00063  C00106_C00526
+ENZYME      2.4.2.2         2.4.2.3         2.4.2.4
+PATHWAY     rn00240  Pyrimidine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.2  Pentosyltransferases
+                2.4.2.2
+                 R02484  Deoxyuridine + Orthophosphate <=> Uracil + 2-Deoxy-D-ribose 1-phosphate
+                2.4.2.3
+                 R02484  Deoxyuridine + Orthophosphate <=> Uracil + 2-Deoxy-D-ribose 1-phosphate
+                2.4.2.4
+                 R02484  Deoxyuridine + Orthophosphate <=> Uracil + 2-Deoxy-D-ribose 1-phosphate
+ORTHOLOGY   K00756  pyrimidine-nucleoside phosphorylase [EC:2.4.2.2]
+            K00757  uridine phosphorylase [EC:2.4.2.3]
+            K00758  thymidine phosphorylase [EC:2.4.2.4]
+DBLINKS     RHEA: 22827
+///
+
+ENTRY       R02485                      Reaction
+NAME        deoxycytidine aminohydrolase
+DEFINITION  Deoxycytidine + H2O <=> Deoxyuridine + Ammonia
+EQUATION    C00881 + C00001 <=> C00526 + C00014
+RCLASS      RC00074  C00526_C00881
+ENZYME      3.5.4.5
+PATHWAY     rn00240  Pyrimidine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.4  In cyclic amidines
+                3.5.4.5
+                 R02485  Deoxycytidine + H2O <=> Deoxyuridine + Ammonia
+ORTHOLOGY   K01489  cytidine deaminase [EC:3.5.4.5]
+            K28865  cytidine deaminase [EC:3.5.4.5]
+DBLINKS     RHEA: 13436
+///
+
+ENTRY       R02493                      Reaction
+NAME        ATP:pyridoxal 5'-phosphotransferase
+DEFINITION  ATP + Pyridoxamine <=> ADP + Pyridoxamine phosphate
+EQUATION    C00002 + C00534 <=> C00008 + C00647
+RCLASS      RC00002  C00002_C00008
+            RC00017  C00534_C00647
+ENZYME      2.7.1.35
+PATHWAY     rn00750  Vitamin B6 metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.35
+                 R02493  ATP + Pyridoxamine <=> ADP + Pyridoxamine phosphate
+ORTHOLOGY   K00868  pyridoxine kinase [EC:2.7.1.35]
+DBLINKS     RHEA: 25107
+///
+
+ENTRY       R02494                      Reaction
+NAME        pyridoxamine-5'-phosphate phosphohydrolase
+DEFINITION  Pyridoxamine + Orthophosphate <=> Pyridoxamine phosphate + H2O
+EQUATION    C00534 + C00009 <=> C00647 + C00001
+RCLASS      RC00017  C00534_C00647
+ENZYME      3.1.3.74
+PATHWAY     rn00750  Vitamin B6 metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.3  Phosphoric-monoester hydrolases
+                3.1.3.74
+                 R02494  Pyridoxamine + Orthophosphate <=> Pyridoxamine phosphate + H2O
+ORTHOLOGY   K07758  pyridoxal phosphatase [EC:3.1.3.74]
+            K13248  pyridoxal phosphate phosphatase PHOSPHO2 [EC:3.1.3.74]
+DBLINKS     RHEA: 25138
+///
+
+ENTRY       R02499                      Reaction
+NAME        testosterone delta5-delat4-isomerase;
+            androst-5-ene-3beta,17beta-diol:NAD+ 3-oxidoreductase
+DEFINITION  Testosterone + H+ + NADH <=> Androstenediol + NAD+
+EQUATION    C00535 + C00080 + C00004 <=> C04295 + C00003
+COMMENT     NADPH (see R02500)
+RCLASS      RC00001  C00003_C00004
+            RC00146  C00535_C04295
+ENZYME      1.1.1.145       5.3.3.1
+PATHWAY     rn00140  Steroid hormone biosynthesis
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.145
+                 R02499  Testosterone + H+ + NADH <=> Androstenediol + NAD+
+             5. Isomerase reactions
+              5.3  Intramolecular oxidoreductases
+               5.3.3  Transposing C=C bonds
+                5.3.3.1
+                 R02499  Testosterone + H+ + NADH <=> Androstenediol + NAD+
+ORTHOLOGY   K00070  3beta-hydroxy-Delta5-steroid dehydrogenase / steroid Delta-isomerase [EC:1.1.1.145 5.3.3.1]
+///
+
+ENTRY       R02503                      Reaction
+NAME        testosterone,NADPH---hemoprotein reductase:oxygen oxidoreductase (7alpha-hydroxylating)
+DEFINITION  Testosterone + [Reduced NADPH---hemoprotein reductase] + Oxygen <=> 7alpha-Hydroxytestosterone + [Oxidized NADPH---hemoprotein reductase] + H2O
+EQUATION    C00535 + C03024 + C00007 <=> C05291 + C03161 + C00001
+RCLASS      RC00661  C00535_C05291
+ENZYME      1.14.14.1
+PATHWAY     rn00140  Steroid hormone biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.1
+                 R02503  Testosterone + [Reduced NADPH---hemoprotein reductase] + Oxygen <=> 7alpha-Hydroxytestosterone + [Oxidized NADPH---hemoprotein reductase] + H2O
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.14.14.1
+               R04122  Alkane <=> ROH
+                R02503  Testosterone <=> 7alpha-Hydroxytestosterone
+///

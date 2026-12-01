@@ -1,0 +1,203 @@
+ENTRY       R02508                      Reaction
+DEFINITION  Cystathionine + Succinate <=> O-Succinyl-L-homoserine + L-Cysteine
+EQUATION    C00542 + C00042 <=> C01118 + C00097
+RCLASS      RC00020  C00042_C01118
+            RC00069  C00097_C00542
+            RC02866  C00542_C01118
+ENZYME      2.5.1.48
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.48
+                 R02508  Cystathionine + Succinate <=> O-Succinyl-L-homoserine + L-Cysteine
+ORTHOLOGY   K01739  cystathionine gamma-synthase [EC:2.5.1.48]
+///
+
+ENTRY       R02511                      Reaction
+NAME        trimethylamine:electron-transferring flavoprotein oxidoreductase(demethylating)
+DEFINITION  Trimethylamine + H2O + Electron-transferring flavoprotein <=> Dimethylamine + Formaldehyde + Reduced electron-transferring flavoprotein
+EQUATION    C00565 + C00001 + C04253 <=> C00543 + C00067 + C04570
+RCLASS      RC00185  C00067_C00565
+            RC00732  C00543_C00565
+ENZYME      1.5.8.2
+PATHWAY     rn00680  Methane metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.5  Acting on the CH-NH group of donors
+               1.5.8  With a flavin or flavoprotein as acceptor
+                1.5.8.2
+                 R02511  Trimethylamine + H2O + Electron-transferring flavoprotein <=> Dimethylamine + Formaldehyde + Reduced electron-transferring flavoprotein
+ORTHOLOGY   K00317  dimethylamine/trimethylamine dehydrogenase [EC:1.5.8.1 1.5.8.2]
+DBLINKS     RHEA: 11867
+///
+
+ENTRY       R02513                      Reaction
+NAME        Nomega,Nomega'-dimethyl-L-arginine dimethylamidohydrolase
+DEFINITION  NG,NG-Dimethyl-L-arginine + H2O <=> Dimethylamine + L-Citrulline
+EQUATION    C03626 + C00001 <=> C00543 + C00327
+RCLASS      RC00735  C00327_C03626
+            RC00736  C00543_C03626
+ENZYME      3.5.3.18
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.3  In linear amidines
+                3.5.3.18
+                 R02513  NG,NG-Dimethyl-L-arginine + H2O <=> Dimethylamine + L-Citrulline
+DBLINKS     RHEA: 17308
+///
+
+ENTRY       R02519                      Reaction
+NAME        homogentisate:oxygen 1,2-oxidoreductase (decyclizing)
+DEFINITION  Homogentisate + Oxygen <=> 4-Maleylacetoacetate
+EQUATION    C00544 + C00007 <=> C01036
+RCLASS      RC00737  C00544_C01036
+ENZYME      1.13.11.5
+PATHWAY     rn00350  Tyrosine metabolism
+            rn00643  Styrene degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+MODULE      M00044  Tyrosine degradation, tyrosine => homogentisate
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.13  Acting on single donors with incorporation of molecular oxygen (oxygenases)
+               1.13.11  With incorporation of two atoms of oxygen
+                1.13.11.5
+                 R02519  Homogentisate + Oxygen <=> 4-Maleylacetoacetate
+ORTHOLOGY   K00451  homogentisate 1,2-dioxygenase [EC:1.13.11.5]
+DBLINKS     RHEA: 15452
+///
+
+ENTRY       R02521                      Reaction
+NAME        4-hydroxyphenylpyruvate:oxygen oxidoreductase (hydroxylating,decarboxylating)
+DEFINITION  3-(4-Hydroxyphenyl)pyruvate + Oxygen <=> Homogentisate + CO2
+EQUATION    C01179 + C00007 <=> C00544 + C00011
+COMMENT     multi-step reaction
+RCLASS      RC00738  C00544_C01179
+ENZYME      1.13.11.27
+PATHWAY     rn00130  Ubiquinone and other terpenoid-quinone biosynthesis
+            rn00350  Tyrosine metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00044  Tyrosine degradation, tyrosine => homogentisate
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.13  Acting on single donors with incorporation of molecular oxygen (oxygenases)
+               1.13.11  With incorporation of two atoms of oxygen
+                1.13.11.27
+                 R02521  3-(4-Hydroxyphenyl)pyruvate + Oxygen <=> Homogentisate + CO2
+ORTHOLOGY   K00457  4-hydroxyphenylpyruvate dioxygenase [EC:1.13.11.27]
+DBLINKS     RHEA: 16192
+///
+
+ENTRY       R02522                      Reaction
+NAME        L-arabinonate hydro-lyase
+DEFINITION  L-Arabinonate <=> 2-Dehydro-3-deoxy-L-arabinonate + H2O
+EQUATION    C00545 <=> C00684 + C00001
+RCLASS      RC00543  C00545_C00684
+ENZYME      4.2.1.25
+PATHWAY     rn00053  Ascorbate and aldarate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.25
+                 R02522  L-Arabinonate <=> 2-Dehydro-3-deoxy-L-arabinonate + H2O
+ORTHOLOGY   K13875  L-arabonate dehydrase [EC:4.2.1.25]
+DBLINKS     RHEA: 20971
+///
+
+ENTRY       R02526                      Reaction
+NAME        L-arabinono-1,4-lactone lactonohydrolase
+DEFINITION  L-Arabinono-1,4-lactone + H2O <=> L-Arabinonate
+EQUATION    C01114 + C00001 <=> C00545
+RCLASS      RC00537  C00545_C01114
+ENZYME      3.1.1.15
+PATHWAY     rn00053  Ascorbate and aldarate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.1  Carboxylic-ester hydrolases
+                3.1.1.15
+                 R02526  L-Arabinono-1,4-lactone + H2O <=> L-Arabinonate
+ORTHOLOGY   K13874  L-arabinonolactonase [EC:3.1.1.15]
+            K24443  D-xylono/L-arabinono-1,4-lactonase [EC:3.1.1.68 3.1.1.15]
+DBLINKS     RHEA: 16220
+///
+
+ENTRY       R02527                      Reaction
+NAME        (R)-lactaldehyde:NAD+ oxidoreductase
+DEFINITION  (R)-Lactaldehyde + NAD+ <=> Methylglyoxal + NADH + H+
+EQUATION    C00937 + C00003 <=> C00546 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00670  C00546_C00937
+ENZYME      1.1.1.78        1.1.1.79
+PATHWAY     rn00620  Pyruvate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.78
+                 R02527  (R)-Lactaldehyde + NAD+ <=> Methylglyoxal + NADH + H+
+                1.1.1.79
+                 R02527  (R)-Lactaldehyde + NAD+ <=> Methylglyoxal + NADH + H+
+ORTHOLOGY   K00049  glyoxylate/hydroxypyruvate reductase [EC:1.1.1.79 1.1.1.81]
+            K12972  glyoxylate/hydroxypyruvate reductase [EC:1.1.1.79 1.1.1.81]
+DBLINKS     RHEA: 24531
+///
+
+ENTRY       R02529                      Reaction
+NAME        aminoacetone:oxygen oxidoreductase(deaminating)
+DEFINITION  Aminoacetone + H2O + Oxygen <=> Methylglyoxal + Ammonia + Hydrogen peroxide
+EQUATION    C01888 + C00001 + C00007 <=> C00546 + C00014 + C00027
+RCLASS      RC00676  C00546_C01888
+            RC02755  C00007_C00027
+ENZYME      1.4.3.4         1.4.3.21
+PATHWAY     rn00260  Glycine, serine and threonine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.3  With oxygen as acceptor
+                1.4.3.4
+                 R02529  Aminoacetone + H2O + Oxygen <=> Methylglyoxal + Ammonia + Hydrogen peroxide
+                1.4.3.21
+                 R02529  Aminoacetone + H2O + Oxygen <=> Methylglyoxal + Ammonia + Hydrogen peroxide
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.4.3.4
+               R11354  RCH2NHR' <=> Aldehyde
+                R02529  Aminoacetone <=> Methylglyoxal
+              1.4.3.21
+               R01853  RCH2NH2 <=> Aldehyde
+                R02529  Aminoacetone <=> Methylglyoxal
+ORTHOLOGY   K00274  monoamine oxidase [EC:1.4.3.4]
+            K00276  primary-amine oxidase [EC:1.4.3.21]
+DBLINKS     RHEA: 28189
+///
+
+ENTRY       R02530                      Reaction
+NAME        (R)-S-lactoylglutathione methylglyoxal-lyase (isomerizing)
+DEFINITION  (R)-S-Lactoylglutathione <=> Glutathione + Methylglyoxal
+EQUATION    C03451 <=> C00051 + C00546
+RCLASS      RC00004  C00051_C03451
+            RC00740  C00546_C03451
+ENZYME      4.4.1.5
+PATHWAY     rn00620  Pyruvate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.4  Carbon-sulfur lyases
+               4.4.1  Carbon-sulfur lyases (only sub-subclass identified to date)
+                4.4.1.5
+                 R02530  (R)-S-Lactoylglutathione <=> Glutathione + Methylglyoxal
+ORTHOLOGY   K01759  lactoylglutathione lyase [EC:4.4.1.5]
+DBLINKS     RHEA: 19072
+///

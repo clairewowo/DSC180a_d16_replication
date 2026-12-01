@@ -1,0 +1,176 @@
+ENTRY       R02797                      Reaction
+NAME        taurocholate amidohydrolase
+DEFINITION  Taurocholate + H2O <=> Cholic acid + Taurine
+EQUATION    C05122 + C00001 <=> C00695 + C00245
+RCLASS      RC00090  C00695_C05122
+            RC00096  C00245_C05122
+ENZYME      3.5.1.24
+PATHWAY     rn00120  Primary bile acid biosynthesis
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.1  In linear amides
+                3.5.1.24
+                 R02797  Taurocholate + H2O <=> Cholic acid + Taurine
+ORTHOLOGY   K01442  choloylglycine hydrolase [EC:3.5.1.24]
+///
+
+ENTRY       R02802                      Reaction
+NAME        reduced ferredoxin:dinitrogen oxidoreductase (ATP-hydrolysing)
+DEFINITION  Nitrogen + 2 e- + 2 H+ <=> Diimine
+EQUATION    C00697 + 2 C05359 + 2 C00080 <=> C05360
+COMMENT     a part of multi-step reaction (see R05185, R00002+R00067+R00153+R02802+R04782)
+ENZYME      1.18.6.1
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.18  Acting on iron-sulfur proteins as donors
+               1.18.6  With dinitrogen as acceptor
+                1.18.6.1
+                 R02802  Nitrogen + 2 e- + 2 H+ <=> Diimine
+///
+
+ENTRY       R02805                      Reaction
+NAME        P1,P4-bis(5'-nucleosyl)-tetraphosphate nucleotidohydrolase
+DEFINITION  P1,P4-Bis(5'-xanthosyl) tetraphosphate + H2O <=> XTP + Xanthosine 5'-phosphate
+EQUATION    C04392 + C00001 <=> C00700 + C00655
+RCLASS      RC00002  C00655_C04392  C00700_C04392
+ENZYME      3.6.1.17
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.6  Acting on acid anhydrides
+               3.6.1  In phosphorus-containing anhydrides
+                3.6.1.17
+                 R02805  P1,P4-Bis(5'-xanthosyl) tetraphosphate + H2O <=> XTP + Xanthosine 5'-phosphate
+ORTHOLOGY   K01518  bis(5'-nucleosidyl)-tetraphosphatase [EC:3.6.1.17]
+            K26955  bis(5'-nucleosidyl)-tetraphosphatase [EC:3.6.1.17]
+///
+
+ENTRY       R02806                      Reaction
+NAME        nucleoside:purine(pyrimidine) deoxy-D-ribosyltransferase
+DEFINITION  Thymidine + Base <=> Deoxynucleoside + Thymine
+EQUATION    C00214 + C00701 <=> C02269 + C00178
+COMMENT     general reaction
+RCLASS      RC00063  C00178_C00214
+ENZYME      2.4.2.6
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.2  Pentosyltransferases
+                2.4.2.6
+                 R02806  Thymidine + Base <=> Deoxynucleoside + Thymine
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.4.2.6
+               R04168  Base
+                R02806  Thymidine <=> Thymine
+///
+
+ENTRY       R02807                      Reaction
+NAME        Hg:NADP+ oxidoreductase
+DEFINITION  Hg + NADP+ + H+ <=> Mercury(2+) + NADPH
+EQUATION    C01319 + C00006 + C00080 <=> C00703 + C00005
+RCLASS      RC00001  C00005_C00006
+ENZYME      1.16.1.1
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.16  Oxidizing metal ions
+               1.16.1  With NAD+ or NADP+ as acceptor
+                1.16.1.1
+                 R02807  Hg + NADP+ + H+ <=> Mercury(2+) + NADPH
+DBLINKS     RHEA: 23859
+///
+
+ENTRY       R02814                      Reaction
+NAME        oleoyl-[acyl-carrier-protein] hydrolase
+DEFINITION  Oleoyl-[acyl-carrier protein] + H2O <=> Acyl-carrier protein + (9Z)-Octadecenoic acid
+EQUATION    C01203 + C00001 <=> C00229 + C00712
+RCLASS      RC00014  C00712_C01203
+            RC00039  C00229_C01203
+ENZYME      3.1.2.14
+PATHWAY     rn00061  Fatty acid biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.2  Thioester hydrolases
+                3.1.2.14
+                 R02814  Oleoyl-[acyl-carrier protein] + H2O <=> Acyl-carrier protein + (9Z)-Octadecenoic acid
+ORTHOLOGY   K10782  fatty acyl-ACP thioesterase A [EC:3.1.2.14]
+DBLINKS     RHEA: 15060
+///
+
+ENTRY       R02821                      Reaction
+NAME        trimethylaminoacetate:L-homosysteine S-methyltransferase
+DEFINITION  Betaine + L-Homocysteine <=> N,N-Dimethylglycine + L-Methionine
+EQUATION    C00719 + C00155 <=> C01026 + C00073
+RCLASS      RC00035  C00073_C00155
+            RC00496  C00719_C01026
+ENZYME      2.1.1.5
+PATHWAY     rn00260  Glycine, serine and threonine metabolism
+            rn00270  Cysteine and methionine metabolism
+            rn00670  One carbon pool by folate
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00974  Betaine metabolism, animals, betaine => glycine
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.5
+                 R02821  Betaine + L-Homocysteine <=> N,N-Dimethylglycine + L-Methionine
+ORTHOLOGY   K00544  betaine-homocysteine S-methyltransferase [EC:2.1.1.5]
+DBLINKS     RHEA: 22339
+///
+
+ENTRY       R02826                      Reaction
+NAME        aliphatic amide hydro-lyase
+DEFINITION  Aliphatic amide <=> Nitrile + H2O
+EQUATION    C02244 <=> C00726 + C00001
+COMMENT     general reaction (see R04020, R05379 and R07854)
+ENZYME      4.2.1.84
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.84
+                 R02826  Aliphatic amide <=> Nitrile + H2O
+            IUBMB reaction hierarchy [BR:br08202]
+             4. Lyase reactions
+              4.2.1.84
+               R02826  Aliphatic amide <=> Nitrile
+DBLINKS     RHEA: 12676
+///
+
+ENTRY       R02827                      Reaction
+NAME        acetaldehyde oxime hydro-lyase
+DEFINITION  Aliphatic aldoxime <=> Aliphatic nitrile + H2O
+EQUATION    C02658 <=> C16072 + C00001
+RCLASS      RC00791  C02658_C16072
+ENZYME      4.8.1.2
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.8  Nitrogen-oxygen lyases
+               4.8.1  Hydro-lyases
+                4.8.1.2
+                 R02827  Aliphatic aldoxime <=> Aliphatic nitrile + H2O
+ORTHOLOGY   K13028  aliphatic aldoxime dehydratase [EC:4.8.1.2]
+DBLINKS     RHEA: 11319
+///
+
+ENTRY       R02828                      Reaction
+NAME        monocarboxylic acid amide hydro-lyase
+DEFINITION  Monocarboxylic acid amide <=> Nitrile + H2O
+EQUATION    C03620 <=> C00726 + C00001
+COMMENT     general reaction (see R04020, R05379, R05596, R07780 and R07854)
+RCLASS      RC00792  C00726_C03620
+ENZYME      4.2.1.84
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.84
+                 R02828  Monocarboxylic acid amide <=> Nitrile + H2O
+ORTHOLOGY   K01721  nitrile hydratase subunit alpha [EC:4.2.1.84]
+///

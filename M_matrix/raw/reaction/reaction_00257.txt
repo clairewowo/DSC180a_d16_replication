@@ -1,0 +1,172 @@
+ENTRY       R08175                      Reaction
+NAME        icosanoyl-CoA hydrolase
+DEFINITION  Eicosanoyl-CoA + H2O <=> CoA + Icosanoic acid
+EQUATION    C02041 + C00001 <=> C00010 + C06425
+RCLASS      RC00004  C00010_C02041
+            RC00014  C02041_C06425
+ENZYME      3.1.2.2
+PATHWAY     rn01040  Biosynthesis of unsaturated fatty acids
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.2  Thioester hydrolases
+                3.1.2.2
+                 R08175  Eicosanoyl-CoA + H2O <=> CoA + Icosanoic acid
+ORTHOLOGY   K01068  acyl-coenzyme A thioesterase 1/2/4 [EC:3.1.2.2]
+///
+
+ENTRY       R08176                      Reaction
+NAME        oleoyl-CoA hydrolase
+DEFINITION  Oleoyl-CoA + H2O <=> CoA + (9Z)-Octadecenoic acid
+EQUATION    C00510 + C00001 <=> C00010 + C00712
+RCLASS      RC00004  C00010_C00510
+            RC00014  C00510_C00712
+ENZYME      3.1.2.2
+PATHWAY     rn01040  Biosynthesis of unsaturated fatty acids
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.2  Thioester hydrolases
+                3.1.2.2
+                 R08176  Oleoyl-CoA + H2O <=> CoA + (9Z)-Octadecenoic acid
+ORTHOLOGY   K01068  acyl-coenzyme A thioesterase 1/2/4 [EC:3.1.2.2]
+            K17360  acyl-coenzyme A thioesterase 7 [EC:3.1.2.2]
+///
+
+ENTRY       R08177                      Reaction
+NAME        linoleoyl-CoA hydrolase
+DEFINITION  Linoleoyl-CoA + H2O <=> CoA + Linoleate
+EQUATION    C02050 + C00001 <=> C00010 + C01595
+RCLASS      RC00004  C00010_C02050
+            RC00014  C01595_C02050
+ENZYME      3.1.2.2
+PATHWAY     rn01040  Biosynthesis of unsaturated fatty acids
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.2  Thioester hydrolases
+                3.1.2.2
+                 R08177  Linoleoyl-CoA + H2O <=> CoA + Linoleate
+ORTHOLOGY   K01068  acyl-coenzyme A thioesterase 1/2/4 [EC:3.1.2.2]
+            K17360  acyl-coenzyme A thioesterase 7 [EC:3.1.2.2]
+///
+
+ENTRY       R08178                      Reaction
+DEFINITION  (9Z,12Z,15Z)-Octadecatrienoyl-CoA + H2O <=> CoA + (9Z,12Z,15Z)-Octadecatrienoic acid
+EQUATION    C16162 + C00001 <=> C00010 + C06427
+RCLASS      RC00004  C00010_C16162
+            RC00014  C06427_C16162
+ENZYME      3.1.2.2
+PATHWAY     rn01040  Biosynthesis of unsaturated fatty acids
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.2  Thioester hydrolases
+                3.1.2.2
+                 R08178  (9Z,12Z,15Z)-Octadecatrienoyl-CoA + H2O <=> CoA + (9Z,12Z,15Z)-Octadecatrienoic acid
+ORTHOLOGY   K01068  acyl-coenzyme A thioesterase 1/2/4 [EC:3.1.2.2]
+            K17360  acyl-coenzyme A thioesterase 7 [EC:3.1.2.2]
+///
+
+ENTRY       R08179                      Reaction
+NAME        (5Z,8Z,11Z,14Z,17Z)-icosapentaenoyl-CoA hydrolase
+DEFINITION  (5Z,8Z,11Z,14Z,17Z)-Icosapentaenoyl-CoA + H2O <=> CoA + (5Z,8Z,11Z,14Z,17Z)-Icosapentaenoic acid
+EQUATION    C16165 + C00001 <=> C00010 + C06428
+RCLASS      RC00004  C00010_C16165
+            RC00014  C06428_C16165
+ENZYME      3.1.2.2
+PATHWAY     rn01040  Biosynthesis of unsaturated fatty acids
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.2  Thioester hydrolases
+                3.1.2.2
+                 R08179  (5Z,8Z,11Z,14Z,17Z)-Icosapentaenoyl-CoA + H2O <=> CoA + (5Z,8Z,11Z,14Z,17Z)-Icosapentaenoic acid
+ORTHOLOGY   K01068  acyl-coenzyme A thioesterase 1/2/4 [EC:3.1.2.2]
+DBLINKS     RHEA: 67715
+///
+
+ENTRY       R08180                      Reaction
+DEFINITION  (4Z,7Z,10Z,13Z,16Z,19Z)-Docosahexaenoyl-CoA + H2O <=> CoA + (4Z,7Z,10Z,13Z,16Z,19Z)-Docosahexaenoic acid
+EQUATION    C16169 + C00001 <=> C00010 + C06429
+RCLASS      RC00004  C00010_C16169
+            RC00014  C06429_C16169
+ENZYME      3.1.2.2
+PATHWAY     rn01040  Biosynthesis of unsaturated fatty acids
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.2  Thioester hydrolases
+                3.1.2.2
+                 R08180  (4Z,7Z,10Z,13Z,16Z,19Z)-Docosahexaenoyl-CoA + H2O <=> CoA + (4Z,7Z,10Z,13Z,16Z,19Z)-Docosahexaenoic acid
+ORTHOLOGY   K01068  acyl-coenzyme A thioesterase 1/2/4 [EC:3.1.2.2]
+DBLINKS     RHEA: 67703
+///
+
+ENTRY       R08181                      Reaction
+DEFINITION  gamma-Linolenoyl-CoA + H2O <=> CoA + (6Z,9Z,12Z)-Octadecatrienoic acid
+EQUATION    C03035 + C00001 <=> C00010 + C06426
+RCLASS      RC00004  C00010_C03035
+            RC00014  C03035_C06426
+ENZYME      3.1.2.2
+PATHWAY     rn01040  Biosynthesis of unsaturated fatty acids
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.2  Thioester hydrolases
+                3.1.2.2
+                 R08181  gamma-Linolenoyl-CoA + H2O <=> CoA + (6Z,9Z,12Z)-Octadecatrienoic acid
+ORTHOLOGY   K01068  acyl-coenzyme A thioesterase 1/2/4 [EC:3.1.2.2]
+            K17360  acyl-coenzyme A thioesterase 7 [EC:3.1.2.2]
+///
+
+ENTRY       R08182                      Reaction
+DEFINITION  8,11,14-Eicosatrienoyl-CoA + H2O <=> CoA + Dihomo-gamma-linolenate
+EQUATION    C03595 + C00001 <=> C00010 + C03242
+RCLASS      RC00004  C00010_C03595
+            RC00014  C03242_C03595
+ENZYME      3.1.2.2
+PATHWAY     rn01040  Biosynthesis of unsaturated fatty acids
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.2  Thioester hydrolases
+                3.1.2.2
+                 R08182  8,11,14-Eicosatrienoyl-CoA + H2O <=> CoA + Dihomo-gamma-linolenate
+ORTHOLOGY   K01068  acyl-coenzyme A thioesterase 1/2/4 [EC:3.1.2.2]
+///
+
+ENTRY       R08183                      Reaction
+DEFINITION  Arachidonyl-CoA + H2O <=> CoA + Arachidonate
+EQUATION    C02249 + C00001 <=> C00010 + C00219
+RCLASS      RC00004  C00010_C02249
+            RC00014  C00219_C02249
+ENZYME      3.1.2.2
+PATHWAY     rn01040  Biosynthesis of unsaturated fatty acids
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.2  Thioester hydrolases
+                3.1.2.2
+                 R08183  Arachidonyl-CoA + H2O <=> CoA + Arachidonate
+ORTHOLOGY   K01068  acyl-coenzyme A thioesterase 1/2/4 [EC:3.1.2.2]
+///
+
+ENTRY       R08197                      Reaction
+NAME        L-arginine:pyruvate aminotransferase
+DEFINITION  L-Arginine + Pyruvate <=> 5-Guanidino-2-oxopentanoate + L-Alanine
+EQUATION    C00062 + C00022 <=> C03771 + C00041
+RCLASS      RC00006  C00062_C03771
+            RC00008  C00022_C00041
+ENZYME      2.6.1.84
+PATHWAY     rn00330  Arginine and proline metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.6  Transferring nitrogenous groups
+               2.6.1  Transaminases
+                2.6.1.84
+                 R08197  L-Arginine + Pyruvate <=> 5-Guanidino-2-oxopentanoate + L-Alanine
+ORTHOLOGY   K12252  arginine:pyruvate transaminase [EC:2.6.1.84]
+DBLINKS     RHEA: 13836
+///

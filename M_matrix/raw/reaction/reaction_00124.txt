@@ -1,0 +1,200 @@
+ENTRY       R02832                      Reaction
+NAME        pseudotropine:NADP+ 3-oxidoreductase
+DEFINITION  Tropine + NADP+ <=> Tropinone + NADPH + H+
+EQUATION    C00729 + C00006 <=> C00783 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00144  C00729_C00783
+ENZYME      1.1.1.206
+PATHWAY     rn00960  Tropane, piperidine and pyridine alkaloid biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.206
+                 R02832  Tropine + NADP+ <=> Tropinone + NADPH + H+
+ORTHOLOGY   K08081  tropinone reductase I [EC:1.1.1.206]
+DBLINKS     RHEA: 18360
+///
+
+ENTRY       R02833                      Reaction
+NAME        chitosan N-acetylglucosaminohydrolase
+DEFINITION  Chitosan + H2O <=> D-Glucosaminide + Chitosan
+EQUATION    C00734 + C00001 <=> C06023 + C00734
+REMARK      Same as: R06175
+ENZYME      3.2.1.132
+PATHWAY     rn00520  Amino sugar and nucleotide sugar metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.132
+                 R02833  Chitosan + H2O <=> D-Glucosaminide + Chitosan
+ORTHOLOGY   K01233  chitosanase [EC:3.2.1.132]
+///
+
+ENTRY       R02840                      Reaction
+NAME        cortisol delta5-delat4-isomerase;
+            11beta,17alpha,21-trihydroxypregnenolone:NAD+ 3-oxidoreductase
+DEFINITION  Cortisol + H+ + NADH <=> 11beta,17alpha,21-Trihydroxypregnenolone + NAD+
+EQUATION    C00735 + C00080 + C00004 <=> C05489 + C00003
+COMMENT     NADPH (see R02842)
+            multi-step reaction (see R03176+R02644)
+RCLASS      RC00001  C00003_C00004
+            RC00146  C00735_C05489
+ENZYME      1.1.1.145       5.3.3.1
+PATHWAY     rn00140  Steroid hormone biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.145
+                 R02840  Cortisol + H+ + NADH <=> 11beta,17alpha,21-Trihydroxypregnenolone + NAD+
+             5. Isomerase reactions
+              5.3  Intramolecular oxidoreductases
+               5.3.3  Transposing C=C bonds
+                5.3.3.1
+                 R02840  Cortisol + H+ + NADH <=> 11beta,17alpha,21-Trihydroxypregnenolone + NAD+
+ORTHOLOGY   K00070  3beta-hydroxy-Delta5-steroid dehydrogenase / steroid Delta-isomerase [EC:1.1.1.145 5.3.3.1]
+///
+
+ENTRY       R02851                      Reaction
+NAME        D-lysine:2-oxocarboxylate aminotransferase
+DEFINITION  D-Lysine + 2-Oxo acid <=> 6-Amino-2-oxohexanoate + D-Amino acid
+EQUATION    C00739 + C00161 <=> C03239 + C00405
+RCLASS      RC00006  C00739_C03239
+            RC00025  C00161_C00405
+ENZYME      2.6.1.21
+PATHWAY     rn00310  Lysine degradation
+            rn00470  D-Amino acid metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.6  Transferring nitrogenous groups
+               2.6.1  Transaminases
+                2.6.1.21
+                 R02851  D-Lysine + 2-Oxo acid <=> 6-Amino-2-oxohexanoate + D-Amino acid
+ORTHOLOGY   K00824  D-alanine transaminase [EC:2.6.1.21]
+///
+
+ENTRY       R02852                      Reaction
+NAME        D-2,6-diaminohexanoic acid 5,6-aminomutase
+DEFINITION  D-Lysine <=> (2R,5S)-2,5-Diaminohexanoate
+EQUATION    C00739 <=> C05161
+RCLASS      RC00719  C00739_C05161
+ENZYME      5.4.3.3
+PATHWAY     rn00310  Lysine degradation
+            rn00470  D-Amino acid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.4  Intramolecular transferases
+               5.4.3  Transferring amino groups
+                5.4.3.3
+                 R02852  D-Lysine <=> (2R,5S)-2,5-Diaminohexanoate
+ORTHOLOGY   K01844  beta-lysine 5,6-aminomutase alpha subunit [EC:5.4.3.3]
+            K18011  beta-lysine 5,6-aminomutase beta subunit [EC:5.4.3.3]
+DBLINKS     RHEA: 18244
+///
+
+ENTRY       R02853                      Reaction
+NAME        D-O-phosphoserine phosphohydrolase
+DEFINITION  O-Phospho-D-serine + H2O <=> D-Serine + Orthophosphate
+EQUATION    C02532 + C00001 <=> C00740 + C00009
+RCLASS      RC00017  C00740_C02532
+ENZYME      3.1.3.3
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.3  Phosphoric-monoester hydrolases
+                3.1.3.3
+                 R02853  O-Phospho-D-serine + H2O <=> D-Serine + Orthophosphate
+DBLINKS     RHEA: 24876
+///
+
+ENTRY       R02857                      Reaction
+DEFINITION  Hydrofluoric acid + Glycolate <=> Fluoroacetate + H2O
+EQUATION    C16487 + C00160 <=> C06108 + C00001
+RCLASS      RC00697  C00160_C06108
+ENZYME      3.8.1.3
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.8  Acting on halide bonds
+               3.8.1  In carbon-halide compounds
+                3.8.1.3
+                 R02857  Hydrofluoric acid + Glycolate <=> Fluoroacetate + H2O
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.8.1.3
+               R02336  Haloacetate <=> Halide
+                R02857  Fluoroacetate <=> Hydrofluoric acid
+DBLINKS     RHEA: 30054
+///
+
+ENTRY       R02863                      Reaction
+NAME        thiamin:beta 2-methyl-4-aminopyrimidine-5-methenyltransferase
+DEFINITION  Thiamine + Pyridine <=> Heteropyrithiamine + 5-(2-Hydroxyethyl)-4-methylthiazole
+EQUATION    C00378 + C00747 <=> C02691 + C04294
+RCLASS      RC00224  C00378_C04294
+            RC00795  C00747_C02691
+ENZYME      2.5.1.2
+PATHWAY     rn00730  Thiamine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.2
+                 R02863  Thiamine + Pyridine <=> Heteropyrithiamine + 5-(2-Hydroxyethyl)-4-methylthiazole
+ORTHOLOGY   K10811  thiamine pyridinylase [EC:2.5.1.2]
+DBLINKS     RHEA: 17700
+///
+
+ENTRY       R02864                      Reaction
+NAME        S-adenosyl-L-methionine:uroporphyrin-III C-methyltransferase
+DEFINITION  Siroheme + 2 H+ <=> Fe2+ + Sirohydrochlorin
+EQUATION    C00748 + 2 C00080 <=> C14818 + C05778
+COMMENT     multifunctional enzyme: siroheme synthase: sirohydrochlorin ferrochelatase (R03194+R03947+R02864)
+            following after R03947
+RCLASS      RC01012  C00748_C05778
+ENZYME      4.99.1.4
+PATHWAY     rn00860  Porphyrin metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01240  Biosynthesis of cofactors
+MODULE      M00846  Siroheme biosynthesis, glutamyl-tRNA => siroheme
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.99  Other lyases
+               4.99.1  Sole sub-subclass for lyases that do not belong in the other subclasses
+                4.99.1.4
+                 R02864  Siroheme + 2 H+ <=> Fe2+ + Sirohydrochlorin
+ORTHOLOGY   K02302  uroporphyrin-III C-methyltransferase / precorrin-2 dehydrogenase / sirohydrochlorin ferrochelatase [EC:2.1.1.107 1.3.1.76 4.99.1.4]
+            K02304  precorrin-2 dehydrogenase / sirohydrochlorin ferrochelatase [EC:1.3.1.76 4.99.1.4]
+            K03794  sirohydrochlorin ferrochelatase [EC:4.99.1.4]
+DBLINKS     RHEA: 24363
+///
+
+ENTRY       R02869                      Reaction
+NAME        S-adenosylmethioninamine:spermidine 3-aminopropyltransferase
+DEFINITION  S-Adenosylmethioninamine + Spermidine <=> 5'-Methylthioadenosine + Spermine
+EQUATION    C01137 + C00315 <=> C00170 + C00750
+RCLASS      RC00021  C00170_C01137
+            RC00053  C00315_C00750
+ENZYME      2.5.1.22
+PATHWAY     rn00270  Cysteine and methionine metabolism
+            rn00330  Arginine and proline metabolism
+            rn00480  Glutathione metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.22
+                 R02869  S-Adenosylmethioninamine + Spermidine <=> 5'-Methylthioadenosine + Spermine
+ORTHOLOGY   K00802  spermine synthase [EC:2.5.1.22]
+DBLINKS     RHEA: 19976
+///

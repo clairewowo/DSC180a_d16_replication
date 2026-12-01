@@ -1,0 +1,89 @@
+ENTRY       EC 1.1.1.158      Obsolete  Enzyme
+NAME        Transferred to 1.3.1.98
+CLASS       Oxidoreductases;
+            Acting on the CH-OH group of donors;
+            With NAD+ or NADP+ as acceptor
+COMMENT     Transferred entry: UDP-N-acetylmuramate dehydrogenase. Now EC 1.3.1.98, UDP-N-acetylmuramate dehydrogenase
+HISTORY     EC 1.1.1.158 created 1976, modified 1983, modified 2002, deleted 2013
+///
+
+ENTRY       EC 1.1.99.10      Obsolete  Enzyme
+NAME        Transferred to 1.1.5.9
+CLASS       Oxidoreductases;
+            Acting on the CH-OH group of donors;
+            With unknown physiological acceptors
+COMMENT     Transferred entry: glucose dehydrogenase (acceptor). Now EC 1.1.5.9, glucose 1-dehydrogenase (FAD, quinone)
+HISTORY     EC 1.1.99.10 created 1972, modified 1976, deleted 2013
+///
+
+ENTRY       EC 1.10.2.2       Obsolete  Enzyme
+NAME        Transferred to 7.1.1.8
+CLASS       Oxidoreductases;
+            Acting on diphenols and related substances as donors;
+            With a cytochrome as acceptor
+COMMENT     Transferred entry: quinol-cytochrome-c reductase. Now EC 7.1.1.8, quinol-cytochrome-c reductase
+HISTORY     EC 1.10.2.2 created 1978, modified 2013, deleted 2018
+///
+
+ENTRY       EC 1.10.99.2      Obsolete  Enzyme
+NAME        Transferred to 1.10.5.1
+CLASS       Oxidoreductases;
+            Acting on diphenols and related substances as donors;
+            With unknown physiological acceptors
+COMMENT     Transferred entry: ribosyldihydronicotinamide dehydrogenase (quinone). Now classified as EC 1.10.5.1, ribosyldihydronicotinamide dehydrogenase (quinone).
+HISTORY     EC 1.10.99.2 created 2005, deleted 2014
+///
+
+ENTRY       EC 1.11.1.15      Obsolete  Enzyme
+NAME        Transferred to 1.11.1.24 and 1.11.1.25 and 1.11.1.26 and 1.11.1.27 and 1.11.1.28 and 1.11.1.29
+CLASS       Oxidoreductases;
+            Acting on a peroxide as acceptor;
+            Peroxidases
+COMMENT     Transferred entry: peroxiredoxin. Now described by EC 1.11.1.24, thioredoxin-dependent peroxiredoxin; EC 1.11.1.25, glutaredoxin-dependent peroxiredoxin; EC 1.11.1.26, NADH-dependent peroxiredoxin; EC 1.11.1.27, glutathione-dependent peroxiredoxin; EC 1.11.1.28, lipoyl-dependent peroxiredoxin; and EC 1.11.1.29, mycoredoxin-dependent peroxiredoxin.
+HISTORY     EC 1.11.1.15 created 2004, deleted 2020
+///
+
+ENTRY       EC 1.14.13.106    Obsolete  Enzyme
+NAME        Transferred to 1.14.15.39
+CLASS       Oxidoreductases;
+            Acting on paired donors, with incorporation or reduction of molecular oxygen;
+            With NADH or NADPH as one donor, and incorporation of one atom of oxygen into the other donor
+COMMENT     Transferred entry: epi-isozizaene 5-monooxygenase, now classified as EC 1.14.15.39, epi-isozizaene 5-monooxygenase.
+HISTORY     EC 1.14.13.106 created 2008, deleted 2021
+///
+
+ENTRY       EC 1.14.13.12     Obsolete  Enzyme
+NAME        Transferred to 1.14.14.92
+CLASS       Oxidoreductases;
+            Acting on paired donors, with incorporation or reduction of molecular oxygen;
+            With NADH or NADPH as one donor, and incorporation of one atom of oxygen into the other donor
+COMMENT     Transferred entry: benzoate 4-monooxygenase. Now EC 1.14.14.92, benzoate 4-monooxygenase
+HISTORY     EC 1.14.13.12 created 1976, deleted 2018
+///
+
+ENTRY       EC 1.14.13.70     Obsolete  Enzyme
+NAME        Transferred to 1.14.14.154
+CLASS       Oxidoreductases;
+            Acting on paired donors, with incorporation or reduction of molecular oxygen;
+            With NADH or NADPH as one donor, and incorporation of one atom of oxygen into the other donor
+COMMENT     Transferred entry: sterol 14alpha-demethylase. Now EC 1.14.14.154, sterol 14alpha-demethylase
+HISTORY     EC 1.14.13.70 created 2001, modified 2013, deleted 2018
+///
+
+ENTRY       EC 1.14.21.6      Obsolete  Enzyme
+NAME        Transferred to 1.14.19.20
+CLASS       Oxidoreductases;
+            Acting on paired donors, with incorporation or reduction of molecular oxygen;
+            With NADH or NADPH as one donor, and the other dehydrogenated
+COMMENT     Transferred entry: lathosterol oxidase. Now EC 1.14.19.20, Delta7-sterol 5(6)-desaturase
+HISTORY     EC 1.14.21.6 created 1972 as EC 1.3.3.2, transferred 2005 to EC 1.14.21.6, deleted 2015
+///
+
+ENTRY       EC 1.14.21.7      Obsolete  Enzyme
+NAME        Transferred to 1.14.19.69
+CLASS       Oxidoreductases;
+            Acting on paired donors, with incorporation or reduction of molecular oxygen;
+            With NADH or NADPH as one donor, and the other dehydrogenated
+COMMENT     Transferred entry: biflaviolin synthase. Now EC 1.14.19.69, biflaviolin synthase
+HISTORY     EC 1.14.21.7 created 2008, deleted 2018
+///

@@ -1,0 +1,222 @@
+ENTRY       R05225                      Reaction
+DEFINITION  Adenosyl cobyrinate a,c diamide + 4 L-Glutamine + 4 ATP + 4 H2O <=> Adenosyl cobyrinate hexaamide + 4 L-Glutamate + 4 Orthophosphate + 4 ADP
+EQUATION    C06506 + 4 C00064 + 4 C00002 + 4 C00001 <=> C06507 + 4 C00025 + 4 C00009 + 4 C00008
+COMMENT     multi-step reaction
+RCLASS      RC00002  C00002_C00008
+            RC00010  C00025_C00064
+            RC01302  C06506_C06507
+ENZYME      6.3.5.10
+PATHWAY     rn00860  Porphyrin metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00122  Cobalamin biosynthesis, cobyrinate a,c-diamide => cobalamin
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.3  Forming carbon-nitrogen bonds
+               6.3.5  Carbon-nitrogen ligases with glutamine as amido-N-donor
+                6.3.5.10
+                 R05225  Adenosyl cobyrinate a,c diamide + 4 L-Glutamine + 4 ATP + 4 H2O <=> Adenosyl cobyrinate hexaamide + 4 L-Glutamate + 4 Orthophosphate + 4 ADP
+ORTHOLOGY   K02232  adenosylcobyric acid synthase [EC:6.3.5.10]
+DBLINKS     RHEA: 23259
+///
+
+ENTRY       R05226                      Reaction
+NAME        adenosylcobinamide amidohydrolase
+DEFINITION  Adenosyl cobyrinate hexaamide + (R)-1-Aminopropan-2-ol <=> Adenosyl cobinamide + H2O
+EQUATION    C06507 + C03194 <=> C06508 + C00001
+RCLASS      RC00090  C06507_C06508
+            RC00096  C03194_C06508
+ENZYME      3.5.1.90
+PATHWAY     rn00860  Porphyrin metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.1  In linear amides
+                3.5.1.90
+                 R05226  Adenosyl cobyrinate hexaamide + (R)-1-Aminopropan-2-ol <=> Adenosyl cobinamide + H2O
+ORTHOLOGY   K08260  adenosylcobinamide hydrolase [EC:3.5.1.90]
+DBLINKS     RHEA: 23507
+///
+
+ENTRY       R05227                      Reaction
+NAME        hydrogenobyrinic-acid-a,c-diamide:cobalt cobalt-ligase (ADP-forming)
+DEFINITION  Hydrogenobyrinate a,c diamide + Cobalt ion + ATP + H2O <=> Cob(II)yrinate a,c diamide + Orthophosphate + ADP + H+
+EQUATION    C06503 + C00175 + C00002 + C00001 <=> C06504 + C00009 + C00008 + C00080
+RCLASS      RC00002  C00002_C00008
+            RC02000  C06503_C06504
+ENZYME      6.6.1.2
+PATHWAY     rn00860  Porphyrin metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00925  Cobalamin biosynthesis, aerobic, uroporphyrinogen III => precorrin 2 => cobyrinate a,c-diamide
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.6  Forming nitrogen-metal bonds
+               6.6.1  Forming coordination complexes
+                6.6.1.2
+                 R05227  Hydrogenobyrinate a,c diamide + Cobalt ion + ATP + H2O <=> Cob(II)yrinate a,c diamide + Orthophosphate + ADP + H+
+ORTHOLOGY   K02230  cobaltochelatase CobN [EC:6.6.1.2]
+            K09882  cobaltochelatase CobS [EC:6.6.1.2]
+            K09883  cobaltochelatase CobT [EC:6.6.1.2]
+DBLINKS     RHEA: 15344
+///
+
+ENTRY       R05231                      Reaction
+NAME        6-hydroxyhexanoate:NADP+ oxidoreductase
+DEFINITION  6-Hydroxyhexanoic acid + NADP+ <=> Adipate semialdehyde + NADPH + H+
+EQUATION    C06103 + C00006 <=> C06102 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00087  C06102_C06103
+ENZYME      1.1.1.2
+PATHWAY     rn00930  Caprolactam degradation
+            rn01120  Microbial metabolism in diverse environments
+            rn01220  Degradation of aromatic compounds
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.2
+                 R05231  6-Hydroxyhexanoic acid + NADP+ <=> Adipate semialdehyde + NADPH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.2
+               R07328  Alcohol <=> Aldehyde
+                R05231  6-Hydroxyhexanoic acid <=> Adipate semialdehyde
+ORTHOLOGY   K00002  alcohol dehydrogenase (NADP+) [EC:1.1.1.2]
+DBLINKS     RHEA: 31270
+///
+
+ENTRY       R05233                      Reaction
+NAME        trans-3-chloro-2-propene-1-ol:NAD+ oxidoreductase
+DEFINITION  trans-3-Chloro-2-propene-1-ol + NAD+ <=> trans-3-Chloroallyl aldehyde + NADH + H+
+EQUATION    C06611 + C00003 <=> C06613 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00649  C06611_C06613
+ENZYME      1.1.1.1
+PATHWAY     rn00625  Chloroalkane and chloroalkene degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.1
+                 R05233  trans-3-Chloro-2-propene-1-ol + NAD+ <=> trans-3-Chloroallyl aldehyde + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.1
+               R00623  Primary alcohol <=> Aldehyde
+                R05233  trans-3-Chloro-2-propene-1-ol <=> trans-3-Chloroallyl aldehyde
+ORTHOLOGY   K00121  S-(hydroxymethyl)glutathione dehydrogenase / alcohol dehydrogenase [EC:1.1.1.284 1.1.1.1]
+            K04072  acetaldehyde dehydrogenase / alcohol dehydrogenase [EC:1.2.1.10 1.1.1.1]
+            K13953  alcohol dehydrogenase, propanol-preferring [EC:1.1.1.1]
+            K13954  alcohol dehydrogenase [EC:1.1.1.1]
+///
+
+ENTRY       R05234                      Reaction
+NAME        cis-3-chloro-2-propene-1-ol:NAD+ oxidoreductase
+DEFINITION  cis-3-Chloro-2-propene-1-ol + NAD+ <=> cis-3-Chloroallyl aldehyde + NADH + H+
+EQUATION    C06612 + C00003 <=> C16348 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00649  C06612_C16348
+ENZYME      1.1.1.1
+PATHWAY     rn00625  Chloroalkane and chloroalkene degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.1
+                 R05234  cis-3-Chloro-2-propene-1-ol + NAD+ <=> cis-3-Chloroallyl aldehyde + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.1
+               R00623  Primary alcohol <=> Aldehyde
+                R05234  cis-3-Chloro-2-propene-1-ol <=> cis-3-Chloroallyl aldehyde
+ORTHOLOGY   K00121  S-(hydroxymethyl)glutathione dehydrogenase / alcohol dehydrogenase [EC:1.1.1.284 1.1.1.1]
+            K04072  acetaldehyde dehydrogenase / alcohol dehydrogenase [EC:1.2.1.10 1.1.1.1]
+            K13953  alcohol dehydrogenase, propanol-preferring [EC:1.1.1.1]
+            K13954  alcohol dehydrogenase [EC:1.1.1.1]
+///
+
+ENTRY       R05237                      Reaction
+DEFINITION  trans-3-Chloroallyl aldehyde + H2O <=> trans-3-Chloroacrylic acid + 2 H+
+EQUATION    C06613 + C00001 <=> C06614 + 2 C00080
+COMMENT     aldehyde dehydrogenase
+RCLASS      RC00218  C06613_C06614
+ENZYME      1.2.1.3
+PATHWAY     rn00625  Chloroalkane and chloroalkene degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.3
+                 R05237  trans-3-Chloroallyl aldehyde + H2O <=> trans-3-Chloroacrylic acid + 2 H+
+ORTHOLOGY   K00128  aldehyde dehydrogenase (NAD+) [EC:1.2.1.3]
+///
+
+ENTRY       R05238                      Reaction
+DEFINITION  cis-3-Chloroallyl aldehyde + H2O <=> cis-3-Chloroacrylic acid + 2 H+
+EQUATION    C16348 + C00001 <=> C06615 + 2 C00080
+COMMENT     aldehyde dehydrogenase
+RCLASS      RC00218  C06615_C16348
+ENZYME      1.2.1.3
+PATHWAY     rn00625  Chloroalkane and chloroalkene degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.3
+                 R05238  cis-3-Chloroallyl aldehyde + H2O <=> cis-3-Chloroacrylic acid + 2 H+
+ORTHOLOGY   K00128  aldehyde dehydrogenase (NAD+) [EC:1.2.1.3]
+///
+
+ENTRY       R05239                      Reaction
+NAME        cis-3-phenylcyclohexa-3,5-diene-1,2-diol:NAD+ oxidoreductase
+DEFINITION  cis-2,3-Dihydro-2,3-dihydroxybiphenyl + NAD+ <=> Biphenyl-2,3-diol + NADH + H+
+EQUATION    C06589 + C00003 <=> C02526 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00534  C02526_C06589
+ENZYME      1.3.1.56
+PATHWAY     rn00621  Dioxin degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01220  Degradation of aromatic compounds
+MODULE      M00543  Biphenyl degradation, biphenyl => 2-oxopent-4-enoate + benzoate
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.1  With NAD+ or NADP+ as acceptor
+                1.3.1.56
+                 R05239  cis-2,3-Dihydro-2,3-dihydroxybiphenyl + NAD+ <=> Biphenyl-2,3-diol + NADH + H+
+ORTHOLOGY   K08690  cis-2,3-dihydrobiphenyl-2,3-diol dehydrogenase [EC:1.3.1.56]
+DBLINKS     RHEA: 17036
+///
+
+ENTRY       R05240                      Reaction
+NAME        cis-2,3-dihydroxy-2,3-dihydro-p-cumate:NAD+ oxidoreductase
+DEFINITION  cis-2,3-Dihydroxy-2,3-dihydro-p-cumate + NAD+ <=> 2,3-Dihydroxy-p-cumate + NADH + H+
+EQUATION    C06579 + C00003 <=> C06580 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00057  C06579_C06580
+ENZYME      1.3.1.58
+PATHWAY     rn00622  Xylene degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01220  Degradation of aromatic compounds
+MODULE      M00539  Cumate degradation, p-cumate => 2-oxopent-4-enoate + 2-methylpropanoate
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.1  With NAD+ or NADP+ as acceptor
+                1.3.1.58
+                 R05240  cis-2,3-Dihydroxy-2,3-dihydro-p-cumate + NAD+ <=> 2,3-Dihydroxy-p-cumate + NADH + H+
+ORTHOLOGY   K10620  2,3-dihydroxy-2,3-dihydro-p-cumate dehydrogenase [EC:1.3.1.58]
+DBLINKS     RHEA: 23775
+///

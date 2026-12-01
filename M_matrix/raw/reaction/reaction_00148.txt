@@ -1,0 +1,194 @@
+ENTRY       R03576                      Reaction
+NAME        ATP:D-allose 6-phosphotransferase
+DEFINITION  ATP + D-Allose <=> ADP + D-Allose 6-phosphate
+EQUATION    C00002 + C01487 <=> C00008 + C02962
+RCLASS      RC00002  C00002_C00008
+            RC00017  C01487_C02962
+ENZYME      2.7.1.55
+PATHWAY     rn00051  Fructose and mannose metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.55
+                 R03576  ATP + D-Allose <=> ADP + D-Allose 6-phosphate
+ORTHOLOGY   K00881  allose kinase [EC:2.7.1.55]
+DBLINKS     RHEA: 14808
+///
+
+ENTRY       R03595                      Reaction
+NAME        ATP:selenide, water phosphotransferase
+DEFINITION  ATP + Hydrogen selenide + H2O <=> AMP + Selenophosphoric acid + Orthophosphate
+EQUATION    C00002 + C01528 + C00001 <=> C00020 + C05172 + C00009
+RCLASS      RC00002  C00002_C00020
+            RC02878  C01528_C05172
+ENZYME      2.7.9.3
+PATHWAY     rn00450  Selenocompound metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.9  Phosphotransferases with paired acceptors
+                2.7.9.3
+                 R03595  ATP + Hydrogen selenide + H2O <=> AMP + Selenophosphoric acid + Orthophosphate
+ORTHOLOGY   K01008  selenide, water dikinase [EC:2.7.9.3]
+DBLINKS     RHEA: 18740
+///
+
+ENTRY       R03596                      Reaction
+NAME        hydrogen selenide:NADP+ oxidoreductase
+DEFINITION  Hydrogen selenide + 3 NADP+ + 3 H2O <=> Selenite + 3 NADPH + 5 H+
+EQUATION    C01528 + 3 C00006 + 3 C00001 <=> C05684 + 3 C00005 + 5 C00080
+RCLASS      RC00001  C00005_C00006
+            RC02873  C01528_C05684
+ENZYME      1.8.1.9
+PATHWAY     rn00450  Selenocompound metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.8  Acting on a sulfur group of donors
+               1.8.1  With NAD+ or NADP+ as acceptor
+                1.8.1.9
+                 R03596  Hydrogen selenide + 3 NADP+ + 3 H2O <=> Selenite + 3 NADPH + 5 H+
+ORTHOLOGY   K00384  thioredoxin reductase (NADPH) [EC:1.8.1.9]
+            K22182  thioredoxin reductase (NADPH) [EC:1.8.1.9]
+///
+
+ENTRY       R03600                      Reaction
+NAME        hydrogen-sulfide:ferredoxin oxidoreductase
+DEFINITION  Hydrogen selenide + 6 Oxidized ferredoxin + 3 H2O <=> Selenite + 6 Reduced ferredoxin + 8 H+
+EQUATION    C01528 + 6 C00139 + 3 C00001 <=> C05684 + 6 C00138 + 8 C00080
+RCLASS      RC02873  C01528_C05684
+ENZYME      1.8.7.1
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.8  Acting on a sulfur group of donors
+               1.8.7  With an iron-sulfur protein as acceptor
+                1.8.7.1
+                 R03600  Hydrogen selenide + 6 Oxidized ferredoxin + 3 H2O <=> Selenite + 6 Reduced ferredoxin + 8 H+
+ORTHOLOGY   K00392  sulfite reductase (ferredoxin) [EC:1.8.7.1]
+///
+
+ENTRY       R03601                      Reaction
+NAME        O3-acetyl-L-serine acetate-lyase (adding hydrogen sulfide)
+DEFINITION  O-Acetyl-L-serine + Hydrogen selenide <=> L-Selenocysteine + Acetate
+EQUATION    C00979 + C01528 <=> C05688 + C00033
+RCLASS      RC00020  C00033_C00979
+ENZYME      2.5.1.47
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.47
+                 R03601  O-Acetyl-L-serine + Hydrogen selenide <=> L-Selenocysteine + Acetate
+ORTHOLOGY   K01738  cysteine synthase [EC:2.5.1.47]
+            K10150  cysteine synthase / O-phosphoserine sulfhydrylase / cystathionine beta-synthase [EC:2.5.1.47 2.5.1.65 4.2.1.22]
+            K13034  L-3-cyanoalanine synthase/ cysteine synthase [EC:2.5.1.47 4.4.1.9]
+///
+
+ENTRY       R03618                      Reaction
+NAME        globotriosylceramide galactohydrolase
+DEFINITION  alpha-D-Galactosyl-(1->4)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1)-ceramide + H2O <=> D-Galactose + Lactosylceramide
+EQUATION    C04737 + C00001 <=> C00124 + C01290
+REMARK      Same as: R05961
+RCLASS      RC00049  C00124_C04737  C01290_C04737
+ENZYME      3.2.1.22
+PATHWAY     rn00600  Sphingolipid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.22
+                 R03618  alpha-D-Galactosyl-(1->4)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1)-ceramide + H2O <=> D-Galactose + Lactosylceramide
+ORTHOLOGY   K01189  alpha-galactosidase [EC:3.2.1.22]
+            K07406  alpha-galactosidase [EC:3.2.1.22]
+            K07407  alpha-galactosidase [EC:3.2.1.22]
+DBLINKS     RHEA: 21115
+///
+
+ENTRY       R03626                      Reaction
+NAME        linoleate:oxygen 13-oxidoreductase
+DEFINITION  Linoleate + Oxygen <=> (9Z,11E)-(13S)-13-Hydroperoxyoctadeca-9,11-dienoic acid
+EQUATION    C01595 + C00007 <=> C04717
+RCLASS      RC00561  C01595_C04717
+ENZYME      1.13.11.12      1.13.11.33
+PATHWAY     rn00591  Linoleic acid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.13  Acting on single donors with incorporation of molecular oxygen (oxygenases)
+               1.13.11  With incorporation of two atoms of oxygen
+                1.13.11.12
+                 R03626  Linoleate + Oxygen <=> (9Z,11E)-(13S)-13-Hydroperoxyoctadeca-9,11-dienoic acid
+                1.13.11.33
+                 R03626  Linoleate + Oxygen <=> (9Z,11E)-(13S)-13-Hydroperoxyoctadeca-9,11-dienoic acid
+ORTHOLOGY   K00454  lipoxygenase [EC:1.13.11.12]
+            K00460  arachidonate 15-lipoxygenase [EC:1.13.11.33]
+DBLINKS     RHEA: 22783
+///
+
+ENTRY       R03628                      Reaction
+NAME        melatonin:oxygen 2,3-dioxygenase (indole-decyclizing)
+DEFINITION  Melatonin + Oxygen <=> Formyl-N-acetyl-5-methoxykynurenamine
+EQUATION    C01598 + C00007 <=> C05642
+RCLASS      RC00356  C01598_C05642
+ENZYME      1.13.11.52
+PATHWAY     rn00380  Tryptophan metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.13  Acting on single donors with incorporation of molecular oxygen (oxygenases)
+               1.13.11  With incorporation of two atoms of oxygen
+                1.13.11.52
+                 R03628  Melatonin + Oxygen <=> Formyl-N-acetyl-5-methoxykynurenamine
+ORTHOLOGY   K00463  indoleamine 2,3-dioxygenase [EC:1.13.11.52]
+///
+
+ENTRY       R03629                      Reaction
+NAME        melatonin,NADPH---hemoprotein reductase:oxygen oxidoreductase
+DEFINITION  Melatonin + [Reduced NADPH---hemoprotein reductase] + Oxygen <=> 6-Hydroxymelatonin + [Oxidized NADPH---hemoprotein reductase] + H2O
+EQUATION    C01598 + C03024 + C00007 <=> C05643 + C03161 + C00001
+COMMENT     see R04122
+RCLASS      RC00046  C01598_C05643
+ENZYME      1.14.14.1
+PATHWAY     rn00380  Tryptophan metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.1
+                 R03629  Melatonin + [Reduced NADPH---hemoprotein reductase] + Oxygen <=> 6-Hydroxymelatonin + [Oxidized NADPH---hemoprotein reductase] + H2O
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.14.14.1
+               R04122  Alkane <=> ROH
+                R03629  Melatonin <=> 6-Hydroxymelatonin
+ORTHOLOGY   K07408  cytochrome P450 family 1 subfamily A1 [EC:1.14.14.1]
+            K07409  cytochrome P450 family 1 subfamily A2 [EC:1.14.14.1]
+            K07410  cytochrome P450 family 1 subfamily B1 [EC:1.14.14.1]
+            K14338  cytochrome P450 / NADPH-cytochrome P450 reductase [EC:1.14.14.1 1.6.2.4]
+///
+
+ENTRY       R03630                      Reaction
+NAME        phthalate,NADH:oxygen oxidoreductase (4,5-hydroxylating)
+DEFINITION  Phthalate + Oxygen + NADH + H+ <=> cis-4,5-Dihydroxycyclohexa-1(6),2-diene-1,2-dicarboxylate + NAD+
+EQUATION    C01606 + C00007 + C00004 + C00080 <=> C04783 + C00003
+RCLASS      RC00001  C00003_C00004
+            RC00951  C01606_C04783
+ENZYME      1.14.12.7
+PATHWAY     rn00624  Polycyclic aromatic hydrocarbon degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01220  Degradation of aromatic compounds
+MODULE      M00623  Phthalate degradation, phthalate => protocatechuate
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.12  With NADH or NADPH as one donor, and incorporation of two atoms of oxygen into the other donor
+                1.14.12.7
+                 R03630  Phthalate + Oxygen + NADH + H+ <=> cis-4,5-Dihydroxycyclohexa-1(6),2-diene-1,2-dicarboxylate + NAD+
+ORTHOLOGY   K18068  phthalate 4,5-dioxygenase [EC:1.14.12.7]
+            K18069  phthalate 4,5-dioxygenase reductase component [EC:1.18.1.-]
+DBLINKS     RHEA: 17492
+///

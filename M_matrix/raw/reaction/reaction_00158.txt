@@ -1,0 +1,214 @@
+ENTRY       R04014                      Reaction
+NAME        dodecanoyl-[acyl-carrier-protein] hydrolase
+DEFINITION  Dodecanoyl-[acyl-carrier protein] + H2O <=> Acyl-carrier protein + Dodecanoic acid
+EQUATION    C05223 + C00001 <=> C00229 + C02679
+RCLASS      RC00014  C02679_C05223
+            RC00039  C00229_C05223
+ENZYME      3.1.2.14        3.1.2.21
+PATHWAY     rn00061  Fatty acid biosynthesis
+            rn00333  Prodigiosin biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00838  Undecylprodigiosin biosynthesis, L-proline => undecylprodigiosin
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.2  Thioester hydrolases
+                3.1.2.14
+                 R04014  Dodecanoyl-[acyl-carrier protein] + H2O <=> Acyl-carrier protein + Dodecanoic acid
+                3.1.2.21
+                 R04014  Dodecanoyl-[acyl-carrier protein] + H2O <=> Acyl-carrier protein + Dodecanoic acid
+ORTHOLOGY   K01071  medium-chain acyl-[acyl-carrier-protein] hydrolase [EC:3.1.2.21]
+            K10781  fatty acyl-ACP thioesterase B [EC:3.1.2.14 3.1.2.21]
+            K21791  thioesterase
+DBLINKS     RHEA: 30122
+///
+
+ENTRY       R04015                      Reaction
+NAME        hydrogen:ferricytochrome-c3 oxidoreductase
+DEFINITION  2 Ferricytochrome c3 + Hydrogen <=> 2 Ferrocytochrome c3 + 2 H+
+EQUATION    2 C02682 + C00282 <=> 2 C02684 + 2 C00080
+ENZYME      1.12.2.1
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.12  Acting on hydrogen as donor
+               1.12.2  With a cytochrome as acceptor
+                1.12.2.1
+                 R04015  2 Ferricytochrome c3 + Hydrogen <=> 2 Ferrocytochrome c3 + 2 H+
+DBLINKS     RHEA: 20628
+///
+
+ENTRY       R04018                      Reaction
+NAME        acylneuraminyl hydrolase
+DEFINITION  Galactosylceramide + N-Acetylneuraminate <=> GM4 + H2O
+EQUATION    C02686 + C00270 <=> C06128 + C00001
+REMARK      Same as: R06147
+RCLASS      RC00028  C00270_C06128
+            RC00077  C02686_C06128
+ENZYME      3.2.1.18
+PATHWAY     rn00600  Sphingolipid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.18
+                 R04018  Galactosylceramide + N-Acetylneuraminate <=> GM4 + H2O
+ORTHOLOGY   K01186  sialidase-1 [EC:3.2.1.18]
+            K12357  sialidase-2/3/4 [EC:3.2.1.18]
+            K23550  sialidase [EC:3.2.1.18]
+///
+
+ENTRY       R04019                      Reaction
+NAME        digalactosylceramide galactohydrolase
+DEFINITION  Digalactosylceramide + H2O <=> Galactosylceramide + D-Galactose
+EQUATION    C06126 + C00001 <=> C02686 + C00124
+REMARK      Same as: R06094
+RCLASS      RC00049  C00124_C06126  C02686_C06126
+ENZYME      3.2.1.22
+PATHWAY     rn00600  Sphingolipid metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.22
+                 R04019  Digalactosylceramide + H2O <=> Galactosylceramide + D-Galactose
+ORTHOLOGY   K01189  alpha-galactosidase [EC:3.2.1.22]
+            K07406  alpha-galactosidase [EC:3.2.1.22]
+            K07407  alpha-galactosidase [EC:3.2.1.22]
+///
+
+ENTRY       R04020                      Reaction
+NAME        indole-3-acetamide hydro-lyase
+DEFINITION  (Indol-3-yl)acetamide <=> 3-Indoleacetonitrile + H2O
+EQUATION    C02693 <=> C02938 + C00001
+RCLASS      RC00483  C02693_C02938
+ENZYME      4.2.1.84
+PATHWAY     rn00380  Tryptophan metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.84
+                 R04020  (Indol-3-yl)acetamide <=> 3-Indoleacetonitrile + H2O
+            IUBMB reaction hierarchy [BR:br08202]
+             4. Lyase reactions
+              4.2.1.84
+               R02826  Aliphatic amide <=> Nitrile
+                R04020  (Indol-3-yl)acetamide <=> 3-Indoleacetonitrile
+ORTHOLOGY   K01721  nitrile hydratase subunit alpha [EC:4.2.1.84]
+            K20807  nitrile hydratase subunit beta [EC:4.2.1.84]
+///
+
+ENTRY       R04024                      Reaction
+NAME        acetyl-CoA:N-hydroxyarylamine O-acetyltransferase
+DEFINITION  Acetyl-CoA + Hydroxylaminobenzene <=> CoA + N-(Acetyloxy)benzenamine
+EQUATION    C00024 + C02720 <=> C00010 + C02709
+RCLASS      RC00004  C00010_C00024
+            RC01050  C02709_C02720
+ENZYME      2.3.1.118
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.118
+                 R04024  Acetyl-CoA + Hydroxylaminobenzene <=> CoA + N-(Acetyloxy)benzenamine
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.3.1.118
+               R08386  N-Hydroxyarylamine <=> N-Acetoxyarylamine
+                R04024  Hydroxylaminobenzene <=> N-(Acetyloxy)benzenamine
+///
+
+ENTRY       R04025                      Reaction
+NAME        N-acetylputrescine:oxygen oxidoreductase(deaminating)(flavin-containing)
+DEFINITION  N-Acetylputrescine + H2O + Oxygen <=> N4-Acetylaminobutanal + Ammonia + Hydrogen peroxide
+EQUATION    C02714 + C00001 + C00007 <=> C05936 + C00014 + C00027
+RCLASS      RC00062  C02714_C05936
+            RC02755  C00007_C00027
+ENZYME      1.4.3.4
+PATHWAY     rn00330  Arginine and proline metabolism
+            rn01100  Metabolic pathways
+MODULE      M00135  GABA biosynthesis, eukaryotes, putrescine => GABA
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.3  With oxygen as acceptor
+                1.4.3.4
+                 R04025  N-Acetylputrescine + H2O + Oxygen <=> N4-Acetylaminobutanal + Ammonia + Hydrogen peroxide
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.4.3.4
+               R11354  RCH2NHR' <=> Aldehyde
+                R04025  N-Acetylputrescine <=> N4-Acetylaminobutanal
+ORTHOLOGY   K00274  monoamine oxidase [EC:1.4.3.4]
+DBLINKS     RHEA: 70286
+///
+
+ENTRY       R04027                      Reaction
+DEFINITION  N-Methylputrescine + Oxygen + H+ <=> 1-Methylpyrrolinium + Hydrogen peroxide + Ammonia
+EQUATION    C02723 + C00007 + C00080 <=> C06178 + C00027 + C00014
+COMMENT     two-step reaction (see R05334 + R05335)
+            see 1.4.3.10
+RCLASS      RC01052  C02723_C06178
+            RC02755  C00007_C00027
+ENZYME      1.4.3.21
+PATHWAY     rn00960  Tropane, piperidine and pyridine alkaloid biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.3  With oxygen as acceptor
+                1.4.3.21
+                 R04027  N-Methylputrescine + Oxygen + H+ <=> 1-Methylpyrrolinium + Hydrogen peroxide + Ammonia
+ORTHOLOGY   K00276  primary-amine oxidase [EC:1.4.3.21]
+///
+
+ENTRY       R04030                      Reaction
+NAME        O-succinylbenzoate:CoA ligase (AMP-forming)
+DEFINITION  ATP + 2-Succinylbenzoate + CoA <=> AMP + Diphosphate + 2-Succinylbenzoyl-CoA
+EQUATION    C00002 + C02730 + C00010 <=> C00020 + C00013 + C03160
+RCLASS      RC00004  C00010_C03160
+            RC00014  C02730_C03160
+ENZYME      6.2.1.26
+PATHWAY     rn00130  Ubiquinone and other terpenoid-quinone biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01240  Biosynthesis of cofactors
+MODULE      M00116  Menaquinone biosynthesis, chorismate (+ polyprenyl-PP) => menaquinol
+            M00932  Phylloquinone biosynthesis, chorismate (+ phytyl-PP) => phylloquinol
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.2  Forming carbon-sulfur bonds
+               6.2.1  Acid-thiol ligases
+                6.2.1.26
+                 R04030  ATP + 2-Succinylbenzoate + CoA <=> AMP + Diphosphate + 2-Succinylbenzoyl-CoA
+ORTHOLOGY   K01911  o-succinylbenzoate---CoA ligase [EC:6.2.1.26]
+            K14760  o-succinylbenzoate---CoA ligase [EC:6.2.1.26]
+DBLINKS     RHEA: 17012
+///
+
+ENTRY       R04031                      Reaction
+NAME        (1R,6R)-6-hydroxy-2-succinylcyclohexa-2,4-diene-1-carboxylate hydrolyase (2-succinylbenzoate-forming)
+DEFINITION  2-Succinylbenzoate + H2O <=> (1R,6R)-6-Hydroxy-2-succinylcyclohexa-2,4-diene-1-carboxylate
+EQUATION    C02730 + C00001 <=> C05817
+RCLASS      RC01053  C02730_C05817
+ENZYME      4.2.1.113
+PATHWAY     rn00130  Ubiquinone and other terpenoid-quinone biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01240  Biosynthesis of cofactors
+MODULE      M00116  Menaquinone biosynthesis, chorismate (+ polyprenyl-PP) => menaquinol
+            M00932  Phylloquinone biosynthesis, chorismate (+ phytyl-PP) => phylloquinol
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.113
+                 R04031  2-Succinylbenzoate + H2O <=> (1R,6R)-6-Hydroxy-2-succinylcyclohexa-2,4-diene-1-carboxylate
+ORTHOLOGY   K02549  o-succinylbenzoate synthase [EC:4.2.1.113]
+            K14759  isochorismate synthase / 2-succinyl-5-enolpyruvyl-6-hydroxy-3-cyclohexene-1-carboxylate synthase / 2-succinyl-6-hydroxy-2,4-cyclohexadiene-1-carboxylate synthase / o-succinylbenzoate synthase [EC:5.4.4.2 2.2.1.9 4.2.99.20 4.2.1.113]
+DBLINKS     RHEA: 10199
+///

@@ -1,0 +1,180 @@
+ENTRY       R08198                      Reaction
+DEFINITION  2-Hydroxyglutarate + NAD+ <=> 2-Oxoglutarate + NADH + H+
+EQUATION    C02630 + C00003 <=> C00026 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00031  C00026_C02630
+ENZYME      1.1.1.95
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.95
+                 R08198  2-Hydroxyglutarate + NAD+ <=> 2-Oxoglutarate + NADH + H+
+DBLINKS     RHEA: 13452
+///
+
+ENTRY       R08210                      Reaction
+NAME        dimethylallyl diphosphate:ferredoxin oxidoreductase
+DEFINITION  Dimethylallyl diphosphate + 2 Oxidized ferredoxin + H2O <=> 1-Hydroxy-2-methyl-2-butenyl 4-diphosphate + 2 Reduced ferredoxin + 2 H+
+EQUATION    C00235 + 2 C00139 + C00001 <=> C11811 + 2 C00138 + 2 C00080
+RCLASS      RC01137  C00235_C11811
+ENZYME      1.17.7.4
+PATHWAY     rn00900  Terpenoid backbone biosynthesis
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.17  Acting on CH or CH2 groups
+               1.17.7  With an iron-sulfur protein as acceptor
+                1.17.7.4
+                 R08210  Dimethylallyl diphosphate + 2 Oxidized ferredoxin + H2O <=> 1-Hydroxy-2-methyl-2-butenyl 4-diphosphate + 2 Reduced ferredoxin + 2 H+
+ORTHOLOGY   K03527  4-hydroxy-3-methylbut-2-en-1-yl diphosphate reductase [EC:1.17.7.4]
+DBLINKS     RHEA: 24828
+///
+
+ENTRY       R08218                      Reaction
+NAME        L-serine:tRNASec ligase (AMP-forming)
+DEFINITION  ATP + L-Serine + tRNA(Sec) <=> AMP + Diphosphate + L-Seryl-tRNA(Sec)
+EQUATION    C00002 + C00065 + C16636 <=> C00020 + C00013 + C06481
+RCLASS      RC00055  C06481_C16636
+            RC00523  C00065_C06481
+ENZYME      6.1.1.11
+PATHWAY     rn00970  Aminoacyl-tRNA biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.1  Forming carbon-oxygen bonds
+               6.1.1  Ligases forming aminoacyl-tRNA and related compounds
+                6.1.1.11
+                 R08218  ATP + L-Serine + tRNA(Sec) <=> AMP + Diphosphate + L-Seryl-tRNA(Sec)
+ORTHOLOGY   K01875  seryl-tRNA synthetase [EC:6.1.1.11]
+DBLINKS     RHEA: 42583
+///
+
+ENTRY       R08219                      Reaction
+NAME        selenophosphate:L-seryl-tRNASec selenium transferase
+DEFINITION  L-Seryl-tRNA(Sec) + Selenophosphoric acid <=> L-Selenocysteinyl-tRNA(Sec) + Orthophosphate
+EQUATION    C06481 + C05172 <=> C06482 + C00009
+RCLASS      RC01246  C06481_C06482
+            RC02965  C05172_C06482
+ENZYME      2.9.1.1
+PATHWAY     rn00450  Selenocompound metabolism
+            rn00970  Aminoacyl-tRNA biosynthesis
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.9  Transferring selenium-containing groups
+               2.9.1  Selenotransferases
+                2.9.1.1
+                 R08219  L-Seryl-tRNA(Sec) + Selenophosphoric acid <=> L-Selenocysteinyl-tRNA(Sec) + Orthophosphate
+ORTHOLOGY   K01042  L-seryl-tRNA(Ser) seleniumtransferase [EC:2.9.1.1]
+DBLINKS     RHEA: 22731
+///
+
+ENTRY       R08220                      Reaction
+NAME        capecitabine hydrolase
+DEFINITION  Capecitabine + H2O <=> 5'-Deoxy-5-fluorocytidine + 1-Pentanol + CO2
+EQUATION    C12650 + C00001 <=> C16635 + C16834 + C00011
+COMMENT     multi-step reaction
+RCLASS      RC00041  C12650_C16834
+            RC02264  C12650_C16635
+ENZYME      3.1.1.1
+PATHWAY     rn00983  Drug metabolism - other enzymes
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.1  Carboxylic-ester hydrolases
+                3.1.1.1
+                 R08220  Capecitabine + H2O <=> 5'-Deoxy-5-fluorocytidine + 1-Pentanol + CO2
+ORTHOLOGY   K01044  carboxylesterase 1 [EC:3.1.1.1]
+            K03927  carboxylesterase 2 [EC:3.1.1.1 3.1.1.84 3.1.1.56]
+///
+
+ENTRY       R08221                      Reaction
+NAME        5'-deoxy-5-fluorocytidine aminohydrolase
+DEFINITION  5'-Deoxy-5-fluorocytidine + H2O <=> 5'-Deoxy-5-fluorouridine + Ammonia
+EQUATION    C16635 + C00001 <=> C12739 + C00014
+RCLASS      RC00514  C12739_C16635
+ENZYME      3.5.4.5
+PATHWAY     rn00983  Drug metabolism - other enzymes
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.4  In cyclic amidines
+                3.5.4.5
+                 R08221  5'-Deoxy-5-fluorocytidine + H2O <=> 5'-Deoxy-5-fluorouridine + Ammonia
+ORTHOLOGY   K01489  cytidine deaminase [EC:3.5.4.5]
+            K28865  cytidine deaminase [EC:3.5.4.5]
+///
+
+ENTRY       R08222                      Reaction
+NAME        5'-deoxy-5-fluorouridine:phosphate deoxy-alpha-D-ribosyltransferase
+DEFINITION  5'-Deoxy-5-fluorouridine + Orthophosphate <=> 5-FU + 5-Deoxyribose-1-phosphate
+EQUATION    C12739 + C00009 <=> C07649 + C16637
+RCLASS      RC00063  C07649_C12739
+ENZYME      2.4.2.4
+PATHWAY     rn00983  Drug metabolism - other enzymes
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.2  Pentosyltransferases
+                2.4.2.4
+                 R08222  5'-Deoxy-5-fluorouridine + Orthophosphate <=> 5-FU + 5-Deoxyribose-1-phosphate
+ORTHOLOGY   K00758  thymidine phosphorylase [EC:2.4.2.4]
+///
+
+ENTRY       R08223                      Reaction
+NAME        L-seryl-tRNA(Sec) kinase
+DEFINITION  L-Seryl-tRNA(Sec) + ATP <=> O-Phosphoseryl-tRNA(Sec) + ADP
+EQUATION    C06481 + C00002 <=> C16638 + C00008
+RCLASS      RC00002  C00002_C00008
+            RC00017  C06481_C16638
+ENZYME      2.7.1.164
+PATHWAY     rn00450  Selenocompound metabolism
+            rn00970  Aminoacyl-tRNA biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.164
+                 R08223  L-Seryl-tRNA(Sec) + ATP <=> O-Phosphoseryl-tRNA(Sec) + ADP
+ORTHOLOGY   K10837  O-phosphoseryl-tRNA(Sec) kinase [EC:2.7.1.164]
+DBLINKS     RHEA: 25040
+///
+
+ENTRY       R08224                      Reaction
+NAME        selenophosphate:O-phospho-L-seryl-tRNA(Sec) selenium transferase
+DEFINITION  O-Phosphoseryl-tRNA(Sec) + Selenophosphoric acid + H2O <=> L-Selenocysteinyl-tRNA(Sec) + 2 Orthophosphate
+EQUATION    C16638 + C05172 + C00001 <=> C06482 + 2 C00009
+COMMENT     O-Phosphoseryl-tRNA:selenocysteinyl-tRNA synthase
+            multi-step reaction
+RCLASS      RC02965  C05172_C06482
+            RC02966  C06482_C16638
+ENZYME      2.9.1.2
+PATHWAY     rn00450  Selenocompound metabolism
+            rn00970  Aminoacyl-tRNA biosynthesis
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.9  Transferring selenium-containing groups
+               2.9.1  Selenotransferases
+                2.9.1.2
+                 R08224  O-Phosphoseryl-tRNA(Sec) + Selenophosphoric acid + H2O <=> L-Selenocysteinyl-tRNA(Sec) + 2 Orthophosphate
+ORTHOLOGY   K03341  O-phospho-L-seryl-tRNASec:L-selenocysteinyl-tRNA synthase [EC:2.9.1.2]
+DBLINKS     RHEA: 25044
+///
+
+ENTRY       R08226                      Reaction
+NAME        5,6-dihydro-5-fluorouracil:NADP+ 5-oxidoreductase
+DEFINITION  5-FU + NADPH + H+ <=> 5,6-Dihydro-5-fluorouracil + NADP+
+EQUATION    C07649 + C00005 + C00080 <=> C16630 + C00006
+RCLASS      RC00001  C00005_C00006
+            RC02245  C07649_C16630
+ENZYME      1.3.1.2
+PATHWAY     rn00983  Drug metabolism - other enzymes
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.1  With NAD+ or NADP+ as acceptor
+                1.3.1.2
+                 R08226  5-FU + NADPH + H+ <=> 5,6-Dihydro-5-fluorouracil + NADP+
+ORTHOLOGY   K00207  dihydropyrimidine dehydrogenase (NADP+) [EC:1.3.1.2]
+///

@@ -1,0 +1,89 @@
+ENTRY       EC 3.6.1.3        Obsolete  Enzyme
+NAME        Deleted entry
+CLASS       Hydrolases;
+            Acting on acid anhydrides;
+            In phosphorus-containing anhydrides
+COMMENT     Deleted entry: adenosinetriphosphatase. Enzymes previously listed under this number are now listed separately under EC 5.6 and EC 7.
+HISTORY     EC 3.6.1.3 created 1961 (EC 3.6.1.4 created 1961, incorporated 1965), deleted 2020
+///
+
+ENTRY       EC 3.6.3.10       Obsolete  Enzyme
+NAME        Transferred to 7.2.2.19
+CLASS       Hydrolases;
+            Acting on acid anhydrides;
+            Acting on acid anhydrides to catalyse transmembrane movement of substances
+COMMENT     Transferred entry: H+/K+-exchanging ATPase. Now EC 7.2.2.19, H+/K+-exchanging ATPase
+HISTORY     EC 3.6.3.10 created 1984 as EC 3.6.1.36, transferred 2000 to EC 3.6.3.10, deleted 2018
+///
+
+ENTRY       EC 3.6.3.12       Obsolete  Enzyme
+NAME        Transferred to 7.2.2.6
+CLASS       Hydrolases;
+            Acting on acid anhydrides;
+            Acting on acid anhydrides to catalyse transmembrane movement of substances
+COMMENT     Transferred entry: K+-transporting ATPase. Now EC 7.2.2.6, K+-transporting ATPase
+HISTORY     EC 3.6.3.12 created 2000, deleted 2018
+///
+
+ENTRY       EC 3.6.3.14       Obsolete  Enzyme
+NAME        Transferred to 7.1.2.2
+CLASS       Hydrolases;
+            Acting on acid anhydrides;
+            Acting on acid anhydrides to catalyse transmembrane movement of substances
+COMMENT     Transferred entry: H+-transporting two-sector ATPase. Now EC 7.1.2.2, H+-transporting two-sector ATPase
+HISTORY     EC 3.6.3.14 created 1984 as EC 3.6.1.34, transferred 2000 to EC 3.6.3.14, deleted 2018
+///
+
+ENTRY       EC 3.6.3.16       Obsolete  Enzyme
+NAME        Transferred to 7.3.2.7
+CLASS       Hydrolases;
+            Acting on acid anhydrides;
+            Acting on acid anhydrides to catalyse transmembrane movement of substances
+COMMENT     Transferred entry: arsenite-transporting ATPase. Now EC 7.3.2.7, arsenite-transporting ATPase
+HISTORY     EC 3.6.3.16 created 2000, deleted 2019
+///
+
+ENTRY       EC 3.6.3.17       Obsolete  Enzyme
+NAME        Transferred to 
+CLASS       Hydrolases;
+            Acting on acid anhydrides;
+            Acting on acid anhydrides to catalyse transmembrane movement of substances
+COMMENT     Transferred entry: monosaccharide-transporting ATPase. Now covered by various ABC-type monosaccharide transporters in sub-subclass EC 7.5.2.
+HISTORY     EC 3.6.3.17 created 2000, deleted 2019
+///
+
+ENTRY       EC 3.6.3.19       Obsolete  Enzyme
+NAME        Transferred to 7.5.2.1
+CLASS       Hydrolases;
+            Acting on acid anhydrides;
+            Acting on acid anhydrides to catalyse transmembrane movement of substances
+COMMENT     Transferred entry: maltose-transporting ATPase. Now EC 7.5.2.1, ABC-type maltose transporter
+HISTORY     EC 3.6.3.19 created 2000, deleted 2018
+///
+
+ENTRY       EC 3.6.3.2        Obsolete  Enzyme
+NAME        Transferred to 7.2.2.14
+CLASS       Hydrolases;
+            Acting on acid anhydrides;
+            Acting on acid anhydrides to catalyse transmembrane movement of substances
+COMMENT     Transferred entry: Mg2+-importing ATPase. Now EC 7.2.2.14, P-type Mg2+ transporter
+HISTORY     EC 3.6.3.2 created 2000, modified 2001, deleted 2018
+///
+
+ENTRY       EC 3.6.3.20       Obsolete  Enzyme
+NAME        Transferred to 7.6.2.10
+CLASS       Hydrolases;
+            Acting on acid anhydrides;
+            Acting on acid anhydrides to catalyse transmembrane movement of substances
+COMMENT     Transferred entry: glycerol-3-phosphate-transporting ATPase. Now EC 7.6.2.10, glycerol-3-phosphate-transporting ATPase
+HISTORY     EC 3.6.3.20 created 2000, deleted 2018
+///
+
+ENTRY       EC 3.6.3.21       Obsolete  Enzyme
+NAME        Transferred to 7.4.2.1
+CLASS       Hydrolases;
+            Acting on acid anhydrides;
+            Acting on acid anhydrides to catalyse transmembrane movement of substances
+COMMENT     Transferred entry: polar-amino-acid-transporting ATPase. Now EC 7.4.2.1, ABC-type polar-amino-acid transporter
+HISTORY     EC 3.6.3.21 created 2000, deleted 2018
+///

@@ -1,0 +1,292 @@
+ENTRY       R07045                      Reaction
+DEFINITION  11H-14,15-EETA + H2O <=> 11,14,15-THETA
+EQUATION    C14813 + C00001 <=> C14814
+COMMENT     CYP2J2/5/9
+RCLASS      RC01184  C14813_C14814
+ENZYME      1.14.14.1
+PATHWAY     rn00590  Arachidonic acid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.1
+                 R07045  11H-14,15-EETA + H2O <=> 11,14,15-THETA
+ORTHOLOGY   K07418  cytochrome P450 family 2 subfamily J [EC:1.14.14.1 1.14.14.73 1.14.14.74 1.14.14.75]
+///
+
+ENTRY       R07046                      Reaction
+DEFINITION  Arachidonate + [Reduced NADPH---hemoprotein reductase] + Oxygen <=> 19(S)-HETE + [Oxidized NADPH---hemoprotein reductase] + H2O
+EQUATION    C00219 + C03024 + C00007 <=> C14749 + C03161 + C00001
+COMMENT     CYP2E1, CYP2J9, CYP2U1, CYP1A2, CYP2C19, CYP3A5, CYP4A11, CYP4F8
+RCLASS      RC01710  C00219_C14749
+ENZYME      1.14.14.1       1.14.14.80      1.14.14.-
+PATHWAY     rn00590  Arachidonic acid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.1
+                 R07046  Arachidonate + [Reduced NADPH---hemoprotein reductase] + Oxygen <=> 19(S)-HETE + [Oxidized NADPH---hemoprotein reductase] + H2O
+                1.14.14.80
+                 R07046  Arachidonate + [Reduced NADPH---hemoprotein reductase] + Oxygen <=> 19(S)-HETE + [Oxidized NADPH---hemoprotein reductase] + H2O
+                1.14.14.-
+                 R07046  Arachidonate + [Reduced NADPH---hemoprotein reductase] + Oxygen <=> 19(S)-HETE + [Oxidized NADPH---hemoprotein reductase] + H2O
+ORTHOLOGY   K07415  cytochrome P450 family 2 subfamily E1 [EC:1.14.14.-]
+            K07418  cytochrome P450 family 2 subfamily J [EC:1.14.14.1 1.14.14.73 1.14.14.74 1.14.14.75]
+            K07422  long-chain fatty acid omega-monooxygenase [EC:1.14.14.80]
+            K07425  long-chain fatty acid omega-monooxygenase [EC:1.14.14.80]
+            K17721  cytochrome P450 family 2 subfamily C19 [EC:1.14.14.51 1.14.14.52 1.14.14.53 1.14.14.75 1.14.14.-]
+            K17728  cytochrome P450 family 4 subfamily F8 [EC:1.14.14.1]
+///
+
+ENTRY       R07048                      Reaction
+DEFINITION  Arachidonate + Oxygen + NADPH + H+ <=> 14,15-EET + NADP+ + H2O
+EQUATION    C00219 + C00007 + C00005 + C00080 <=> C14771 + C00006 + C00001
+COMMENT     CYP2C8/9/10/11/23/34/40, CYP2B, CYP2J2/4
+RCLASS      RC00001  C00005_C00006
+            RC01711  C00219_C14771
+ENZYME      1.14.14.1       1.14.14.-
+PATHWAY     rn00590  Arachidonic acid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.1
+                 R07048  Arachidonate + Oxygen + NADPH + H+ <=> 14,15-EET + NADP+ + H2O
+                1.14.14.-
+                 R07048  Arachidonate + Oxygen + NADPH + H+ <=> 14,15-EET + NADP+ + H2O
+ORTHOLOGY   K07412  cytochrome P450 family 2 subfamily B [EC:1.14.14.1]
+            K07413  cytochrome P450 family 2 subfamily C [EC:1.14.14.1]
+            K07418  cytochrome P450 family 2 subfamily J [EC:1.14.14.1 1.14.14.73 1.14.14.74 1.14.14.75]
+            K17709  cytochrome P450 family 2 subfamily B6 [EC:1.14.14.-]
+            K17718  cytochrome P450 family 2 subfamily C8 [EC:1.14.14.1]
+            K17719  cytochrome P450 family 2 subfamily C9 [EC:1.14.14.51 1.14.14.52 1.14.14.53 1.14.14.-]
+REFERENCE   1  [PMID:23362865]
+  AUTHORS   Knights KM, Rowland A, Miners JO.
+  TITLE     Renal drug metabolism in humans: the potential for drug-endobiotic interactions involving cytochrome P450 (CYP) and UDP-glucuronosyltransferase (UGT).
+  JOURNAL   Br J Clin Pharmacol 76:587-602 (2013)
+            DOI:10.1111/bcp.12086
+REFERENCE   2  [PMID:11679404]
+  AUTHORS   Fleming I.
+  TITLE     Cytochrome p450 and vascular homeostasis.
+  JOURNAL   Circ Res 89:753-62 (2001)
+            DOI:10.1161/hh2101.099268
+REFERENCE   3  [PMID:10908295]
+  AUTHORS   Tsao CC, Foley J, Coulter SJ, Maronpot R, Zeldin DC, Goldstein JA.
+  TITLE     CYP2C40, a unique arachidonic acid 16-hydroxylase, is the major CYP2C in murine intestinal tract.
+  JOURNAL   Mol Pharmacol 58:279-87 (2000)
+            DOI:10.1124/mol.58.2.279
+///
+
+ENTRY       R07050                      Reaction
+DEFINITION  Arachidonate + Oxygen + NADPH + H+ <=> 11,12-EET + NADP+ + H2O
+EQUATION    C00219 + C00007 + C00005 + C00080 <=> C14770 + C00006 + C00001
+COMMENT     CYP2C8/9/10/11/23/34/40, CYP2B, CYP2J2/4, CYP4A2/3
+RCLASS      RC00001  C00005_C00006
+            RC01711  C00219_C14770
+ENZYME      1.14.14.1       1.14.14.-
+PATHWAY     rn00590  Arachidonic acid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.1
+                 R07050  Arachidonate + Oxygen + NADPH + H+ <=> 11,12-EET + NADP+ + H2O
+                1.14.14.-
+                 R07050  Arachidonate + Oxygen + NADPH + H+ <=> 11,12-EET + NADP+ + H2O
+ORTHOLOGY   K07412  cytochrome P450 family 2 subfamily B [EC:1.14.14.1]
+            K07413  cytochrome P450 family 2 subfamily C [EC:1.14.14.1]
+            K07418  cytochrome P450 family 2 subfamily J [EC:1.14.14.1 1.14.14.73 1.14.14.74 1.14.14.75]
+            K07425  long-chain fatty acid omega-monooxygenase [EC:1.14.14.80]
+            K17709  cytochrome P450 family 2 subfamily B6 [EC:1.14.14.-]
+            K17718  cytochrome P450 family 2 subfamily C8 [EC:1.14.14.1]
+            K17719  cytochrome P450 family 2 subfamily C9 [EC:1.14.14.51 1.14.14.52 1.14.14.53 1.14.14.-]
+REFERENCE   1  [PMID:23362865]
+  AUTHORS   Knights KM, Rowland A, Miners JO.
+  TITLE     Renal drug metabolism in humans: the potential for drug-endobiotic interactions involving cytochrome P450 (CYP) and UDP-glucuronosyltransferase (UGT).
+  JOURNAL   Br J Clin Pharmacol 76:587-602 (2013)
+            DOI:10.1111/bcp.12086
+REFERENCE   2  [PMID:11679404]
+  AUTHORS   Fleming I.
+  TITLE     Cytochrome p450 and vascular homeostasis.
+  JOURNAL   Circ Res 89:753-62 (2001)
+            DOI:10.1161/hh2101.099268
+REFERENCE   3  [PMID:10908295]
+  AUTHORS   Tsao CC, Foley J, Coulter SJ, Maronpot R, Zeldin DC, Goldstein JA.
+  TITLE     CYP2C40, a unique arachidonic acid 16-hydroxylase, is the major CYP2C in murine intestinal tract.
+  JOURNAL   Mol Pharmacol 58:279-87 (2000)
+            DOI:10.1124/mol.58.2.279
+///
+
+ENTRY       R07051                      Reaction
+DEFINITION  Arachidonate + Oxygen + NADPH + H+ <=> 8,9-EET + NADP+ + H2O
+EQUATION    C00219 + C00007 + C00005 + C00080 <=> C14769 + C00006 + C00001
+COMMENT     CYP2C9/10/11/23/34/40, CYP2B, CYP2J2/4
+RCLASS      RC00001  C00005_C00006
+            RC01711  C00219_C14769
+ENZYME      1.14.14.1       1.14.14.-
+PATHWAY     rn00590  Arachidonic acid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.1
+                 R07051  Arachidonate + Oxygen + NADPH + H+ <=> 8,9-EET + NADP+ + H2O
+                1.14.14.-
+                 R07051  Arachidonate + Oxygen + NADPH + H+ <=> 8,9-EET + NADP+ + H2O
+ORTHOLOGY   K07412  cytochrome P450 family 2 subfamily B [EC:1.14.14.1]
+            K07413  cytochrome P450 family 2 subfamily C [EC:1.14.14.1]
+            K07418  cytochrome P450 family 2 subfamily J [EC:1.14.14.1 1.14.14.73 1.14.14.74 1.14.14.75]
+            K17709  cytochrome P450 family 2 subfamily B6 [EC:1.14.14.-]
+            K17719  cytochrome P450 family 2 subfamily C9 [EC:1.14.14.51 1.14.14.52 1.14.14.53 1.14.14.-]
+REFERENCE   1  [PMID:23362865]
+  AUTHORS   Knights KM, Rowland A, Miners JO.
+  TITLE     Renal drug metabolism in humans: the potential for drug-endobiotic interactions involving cytochrome P450 (CYP) and UDP-glucuronosyltransferase (UGT).
+  JOURNAL   Br J Clin Pharmacol 76:587-602 (2013)
+            DOI:10.1111/bcp.12086
+REFERENCE   2  [PMID:11679404]
+  AUTHORS   Fleming I.
+  TITLE     Cytochrome p450 and vascular homeostasis.
+  JOURNAL   Circ Res 89:753-62 (2001)
+            DOI:10.1161/hh2101.099268
+REFERENCE   3  [PMID:10908295]
+  AUTHORS   Tsao CC, Foley J, Coulter SJ, Maronpot R, Zeldin DC, Goldstein JA.
+  TITLE     CYP2C40, a unique arachidonic acid 16-hydroxylase, is the major CYP2C in murine intestinal tract.
+  JOURNAL   Mol Pharmacol 58:279-87 (2000)
+            DOI:10.1124/mol.58.2.279
+///
+
+ENTRY       R07052                      Reaction
+DEFINITION  Arachidonate + Oxygen + NADPH + H+ <=> 5,6-EET + NADP+ + H2O
+EQUATION    C00219 + C00007 + C00005 + C00080 <=> C14768 + C00006 + C00001
+COMMENT     CYP2C10/11/23/34/40, CYP2B, CYP2J2/4
+RCLASS      RC00001  C00005_C00006
+            RC01711  C00219_C14768
+ENZYME      1.14.14.1       1.14.14.-
+PATHWAY     rn00590  Arachidonic acid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.1
+                 R07052  Arachidonate + Oxygen + NADPH + H+ <=> 5,6-EET + NADP+ + H2O
+                1.14.14.-
+                 R07052  Arachidonate + Oxygen + NADPH + H+ <=> 5,6-EET + NADP+ + H2O
+ORTHOLOGY   K07412  cytochrome P450 family 2 subfamily B [EC:1.14.14.1]
+            K07413  cytochrome P450 family 2 subfamily C [EC:1.14.14.1]
+            K07418  cytochrome P450 family 2 subfamily J [EC:1.14.14.1 1.14.14.73 1.14.14.74 1.14.14.75]
+            K17709  cytochrome P450 family 2 subfamily B6 [EC:1.14.14.-]
+REFERENCE   1  [PMID:23362865]
+  AUTHORS   Knights KM, Rowland A, Miners JO.
+  TITLE     Renal drug metabolism in humans: the potential for drug-endobiotic interactions involving cytochrome P450 (CYP) and UDP-glucuronosyltransferase (UGT).
+  JOURNAL   Br J Clin Pharmacol 76:587-602 (2013)
+            DOI:10.1111/bcp.12086
+REFERENCE   2  [PMID:11679404]
+  AUTHORS   Fleming I.
+  TITLE     Cytochrome p450 and vascular homeostasis.
+  JOURNAL   Circ Res 89:753-62 (2001)
+            DOI:10.1161/hh2101.099268
+REFERENCE   3  [PMID:10908295]
+  AUTHORS   Tsao CC, Foley J, Coulter SJ, Maronpot R, Zeldin DC, Goldstein JA.
+  TITLE     CYP2C40, a unique arachidonic acid 16-hydroxylase, is the major CYP2C in murine intestinal tract.
+  JOURNAL   Mol Pharmacol 58:279-87 (2000)
+            DOI:10.1124/mol.58.2.279
+///
+
+ENTRY       R07054                      Reaction
+DEFINITION  Arachidonate + Oxygen + NADPH + H+ <=> 16(R)-HETE + NADP+ + H2O
+EQUATION    C00219 + C00007 + C00005 + C00080 <=> C14778 + C00006 + C00001
+RCLASS      RC00001  C00005_C00006
+            RC01712  C00219_C14778
+ENZYME      1.14.14.1
+PATHWAY     rn00590  Arachidonic acid metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.1
+                 R07054  Arachidonate + Oxygen + NADPH + H+ <=> 16(R)-HETE + NADP+ + H2O
+ORTHOLOGY   K07413  cytochrome P450 family 2 subfamily C [EC:1.14.14.1]
+///
+
+ENTRY       R07055                      Reaction
+DEFINITION  Linoleate + Oxygen + NADPH + H+ <=> 9(10)-EpOME + NADP+ + H2O
+EQUATION    C01595 + C00007 + C00005 + C00080 <=> C14825 + C00006 + C00001
+COMMENT     CYP1A2, CYP2C2/8/9/19, CYP2J2/3/5/9, CYP2E1, CYP3A4
+RCLASS      RC00001  C00005_C00006
+            RC01711  C01595_C14825
+ENZYME      1.14.14.1       1.14.14.-
+PATHWAY     rn00591  Linoleic acid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.1
+                 R07055  Linoleate + Oxygen + NADPH + H+ <=> 9(10)-EpOME + NADP+ + H2O
+                1.14.14.-
+                 R07055  Linoleate + Oxygen + NADPH + H+ <=> 9(10)-EpOME + NADP+ + H2O
+ORTHOLOGY   K07409  cytochrome P450 family 1 subfamily A2 [EC:1.14.14.1]
+            K07413  cytochrome P450 family 2 subfamily C [EC:1.14.14.1]
+            K07415  cytochrome P450 family 2 subfamily E1 [EC:1.14.14.-]
+            K07418  cytochrome P450 family 2 subfamily J [EC:1.14.14.1 1.14.14.73 1.14.14.74 1.14.14.75]
+            K07424  cytochrome P450 family 3 subfamily A [EC:1.14.14.1]
+            K17689  cytochrome P450 family 3 subfamily A4 [EC:1.14.13.32 1.14.14.55 1.14.14.56 1.14.14.57 1.14.14.73 1.14.14.-]
+            K17718  cytochrome P450 family 2 subfamily C8 [EC:1.14.14.1]
+            K17719  cytochrome P450 family 2 subfamily C9 [EC:1.14.14.51 1.14.14.52 1.14.14.53 1.14.14.-]
+            K17721  cytochrome P450 family 2 subfamily C19 [EC:1.14.14.51 1.14.14.52 1.14.14.53 1.14.14.75 1.14.14.-]
+///
+
+ENTRY       R07056                      Reaction
+DEFINITION  Linoleate + Oxygen + NADPH + H+ <=> 12(13)-EpOME + NADP+ + H2O
+EQUATION    C01595 + C00007 + C00005 + C00080 <=> C14826 + C00006 + C00001
+COMMENT     CYP1A2, CYP2C2/8/9/19, CYP2J2/3/5/9, CYP2E1, CYP3A4
+RCLASS      RC00001  C00005_C00006
+            RC01711  C01595_C14826
+ENZYME      1.14.14.1       1.14.14.-
+PATHWAY     rn00591  Linoleic acid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.1
+                 R07056  Linoleate + Oxygen + NADPH + H+ <=> 12(13)-EpOME + NADP+ + H2O
+                1.14.14.-
+                 R07056  Linoleate + Oxygen + NADPH + H+ <=> 12(13)-EpOME + NADP+ + H2O
+ORTHOLOGY   K07409  cytochrome P450 family 1 subfamily A2 [EC:1.14.14.1]
+            K07413  cytochrome P450 family 2 subfamily C [EC:1.14.14.1]
+            K07415  cytochrome P450 family 2 subfamily E1 [EC:1.14.14.-]
+            K07418  cytochrome P450 family 2 subfamily J [EC:1.14.14.1 1.14.14.73 1.14.14.74 1.14.14.75]
+            K07424  cytochrome P450 family 3 subfamily A [EC:1.14.14.1]
+            K17689  cytochrome P450 family 3 subfamily A4 [EC:1.14.13.32 1.14.14.55 1.14.14.56 1.14.14.57 1.14.14.73 1.14.14.-]
+            K17718  cytochrome P450 family 2 subfamily C8 [EC:1.14.14.1]
+            K17719  cytochrome P450 family 2 subfamily C9 [EC:1.14.14.51 1.14.14.52 1.14.14.53 1.14.14.-]
+            K17721  cytochrome P450 family 2 subfamily C19 [EC:1.14.14.51 1.14.14.52 1.14.14.53 1.14.14.75 1.14.14.-]
+///
+
+ENTRY       R07059                      Reaction
+DEFINITION  GDP-4-dehydro-6-deoxy-D-mannose <=> GDP-4-keto-6-L-deoxygalactose
+EQUATION    C01222 <=> C14830
+COMMENT     epimerization by GDP-L-fucose synthase (see R05692), subsequently R07060
+            Ref.: 1. J Bacteriol 180:998-1001 (1998)
+RCLASS      RC01531  C01222_C14830
+ENZYME      1.1.1.271
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.271
+                 R07059  GDP-4-dehydro-6-deoxy-D-mannose <=> GDP-4-keto-6-L-deoxygalactose
+REFERENCE   1  [PMID:9473059]
+  AUTHORS   Andrianopoulos K, Wang L, Reeves PR
+  TITLE     Identification of the fucose synthetase gene in the colanic acid gene cluster of Escherichia coli K-12.
+  JOURNAL   J Bacteriol 180:998-1001 (1998)
+            DOI:10.1128/JB.180.4.998-1001.1998
+///

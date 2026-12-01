@@ -1,0 +1,214 @@
+ENTRY       R02035                      Reaction
+NAME        6-phospho-D-glucono-1,5-lactone lactonohydrolase
+DEFINITION  D-Glucono-1,5-lactone 6-phosphate + H2O <=> 6-Phospho-D-gluconate
+EQUATION    C01236 + C00001 <=> C00345
+RCLASS      RC00537  C00345_C01236
+ENZYME      3.1.1.31
+PATHWAY     rn00030  Pentose phosphate pathway
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+MODULE      M00004  Pentose phosphate pathway (Pentose phosphate cycle)
+            M00006  Pentose phosphate pathway, oxidative phase, glucose-6P => ribulose-5P
+            M00008  Entner-Doudoroff pathway, glucose-6P => glyceraldehyde-3P + pyruvate
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.1  Carboxylic-ester hydrolases
+                3.1.1.31
+                 R02035  D-Glucono-1,5-lactone 6-phosphate + H2O <=> 6-Phospho-D-gluconate
+ORTHOLOGY   K01057  6-phosphogluconolactonase [EC:3.1.1.31]
+            K07404  6-phosphogluconolactonase [EC:3.1.1.31]
+            K13937  hexose-6-phosphate dehydrogenase [EC:1.1.1.47 3.1.1.31]
+DBLINKS     RHEA: 12559
+///
+
+ENTRY       R02036                      Reaction
+NAME        6-phospho-D-gluconate hydro-lyase (2-dehydro-3-deoxy-6-phospho-D-gluconate-forming)
+DEFINITION  6-Phospho-D-gluconate <=> 2-Dehydro-3-deoxy-6-phospho-D-gluconate + H2O
+EQUATION    C00345 <=> C04442 + C00001
+RCLASS      RC00543  C00345_C04442
+ENZYME      4.2.1.12
+PATHWAY     rn00030  Pentose phosphate pathway
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+MODULE      M00008  Entner-Doudoroff pathway, glucose-6P => glyceraldehyde-3P + pyruvate
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.12
+                 R02036  6-Phospho-D-gluconate <=> 2-Dehydro-3-deoxy-6-phospho-D-gluconate + H2O
+ORTHOLOGY   K01690  phosphogluconate dehydratase [EC:4.2.1.12]
+DBLINKS     RHEA: 17280
+///
+
+ENTRY       R02037                      Reaction
+NAME        S-adenosyl-L-methionine:ethanolamine-phosphate N-methyltransferase
+DEFINITION  S-Adenosyl-L-methionine + Ethanolamine phosphate <=> S-Adenosyl-L-homocysteine + N-Methylethanolamine phosphate
+EQUATION    C00019 + C00346 <=> C00021 + C01210
+RCLASS      RC00003  C00019_C00021
+            RC00060  C00346_C01210
+ENZYME      2.1.1.103
+PATHWAY     rn00564  Glycerophospholipid metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.103
+                 R02037  S-Adenosyl-L-methionine + Ethanolamine phosphate <=> S-Adenosyl-L-homocysteine + N-Methylethanolamine phosphate
+ORTHOLOGY   K05929  phosphoethanolamine N-methyltransferase [EC:2.1.1.103]
+DBLINKS     RHEA: 20368
+///
+
+ENTRY       R02047                      Reaction
+NAME        3-hydroxy-2-methylpropanoate:NAD+ oxidoreductase
+DEFINITION  3-Hydroxy-2-methylpropanoate + NAD+ <=> 2-Methyl-3-oxopropanoate + NADH + H+
+EQUATION    C01188 + C00003 <=> C00349 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00099  C00349_C01188
+ENZYME      1.1.1.31
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.31
+                 R02047  3-Hydroxy-2-methylpropanoate + NAD+ <=> 2-Methyl-3-oxopropanoate + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.31
+               R02047  3-Hydroxy-2-methylpropanoate <=> 2-Methyl-3-oxopropanoate
+DBLINKS     RHEA: 17684
+///
+
+ENTRY       R02051                      Reaction
+NAME        phosphatidylethanolamine phosphatidohydrolase
+DEFINITION  Phosphatidylethanolamine + H2O <=> Ethanolamine + Phosphatidate
+EQUATION    C00350 + C00001 <=> C00189 + C00416
+RCLASS      RC00017  C00189_C00350
+            RC00425  C00350_C00416
+ENZYME      3.1.4.4
+PATHWAY     rn00564  Glycerophospholipid metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.4  Phosphoric-diester hydrolases
+                3.1.4.4
+                 R02051  Phosphatidylethanolamine + H2O <=> Ethanolamine + Phosphatidate
+ORTHOLOGY   K01115  phospholipase D1/2 [EC:3.1.4.4]
+            K16860  phospholipase D3/4 [EC:3.1.4.4]
+            K17717  phospholipase D [EC:3.1.4.4]
+///
+
+ENTRY       R02052                      Reaction
+NAME        phosphatidylethanolamine ethanolaminephosphohydrolase
+DEFINITION  Phosphatidylethanolamine + H2O <=> 1,2-Diacyl-sn-glycerol + Ethanolamine phosphate
+EQUATION    C00350 + C00001 <=> C00641 + C00346
+RCLASS      RC00017  C00350_C00641
+            RC00425  C00346_C00350
+ENZYME      3.1.4.3         3.1.4.62
+PATHWAY     rn00564  Glycerophospholipid metabolism
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.4  Phosphoric-diester hydrolases
+                3.1.4.3
+                 R02052  Phosphatidylethanolamine + H2O <=> 1,2-Diacyl-sn-glycerol + Ethanolamine phosphate
+                3.1.4.62
+                 R02052  Phosphatidylethanolamine + H2O <=> 1,2-Diacyl-sn-glycerol + Ethanolamine phosphate
+ORTHOLOGY   K01114  phospholipase C [EC:3.1.4.3]
+            K04714  sphingomyelin synthase / ceramide phosphoethanolamine synthase / phosphatidylethanolamine phospholipase C [EC:2.7.8.27 2.7.8.48 3.1.4.62]
+            K16619  phospholipase C / alpha-toxin [EC:3.1.4.3]
+            K22697  ceramide phosphoethanolamine synthase / phosphatidylethanolamine phospholipase C [EC:2.7.8.48 3.1.4.62]
+DBLINKS     RHEA: 78954
+///
+
+ENTRY       R02054                      Reaction
+NAME        phosphatidylethanolamine 1-acylhydrolase
+DEFINITION  Phosphatidylethanolamine + H2O <=> 2-Acyl-sn-glycero-3-phosphoethanolamine + Fatty acid
+EQUATION    C00350 + C00001 <=> C05973 + C00162
+RCLASS      RC00020  C00162_C00350
+            RC00041  C00350_C05973
+ENZYME      3.1.1.32
+PATHWAY     rn00564  Glycerophospholipid metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.1  Carboxylic-ester hydrolases
+                3.1.1.32
+                 R02054  Phosphatidylethanolamine + H2O <=> 2-Acyl-sn-glycero-3-phosphoethanolamine + Fatty acid
+ORTHOLOGY   K01058  phospholipase A1/A2 [EC:3.1.1.32 3.1.1.4]
+            K06900  cGAMP-activated phospholipase [EC:3.1.1.32 3.1.1.-]
+            K16817  HRAS-like suppressor 3 [EC:3.1.1.32 3.1.1.4]
+            K16818  phospholipase A1 [EC:3.1.1.32]
+            K22389  phospholipase A1 [EC:3.1.1.32]
+///
+
+ENTRY       R02055                      Reaction
+NAME        phsophatidyl-L-serine carboxy-lyase
+DEFINITION  Phosphatidylserine <=> Phosphatidylethanolamine + CO2
+EQUATION    C02737 <=> C00350 + C00011
+RCLASS      RC00299  C00350_C02737
+ENZYME      4.1.1.65
+PATHWAY     rn00564  Glycerophospholipid metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00093  Phosphatidylethanolamine (PE) biosynthesis, PA => PS => PE
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.1  Carboxy-lyases
+                4.1.1.65
+                 R02055  Phosphatidylserine <=> Phosphatidylethanolamine + CO2
+ORTHOLOGY   K01613  phosphatidylserine decarboxylase [EC:4.1.1.65]
+DBLINKS     RHEA: 20831
+///
+
+ENTRY       R02056                      Reaction
+NAME        S-adenosyl-L-methionine:phosphatidylethanolamine N-methyltransferase
+DEFINITION  S-Adenosyl-L-methionine + Phosphatidylethanolamine <=> S-Adenosyl-L-homocysteine + Phosphatidyl-N-methylethanolamine
+EQUATION    C00019 + C00350 <=> C00021 + C01241
+RCLASS      RC00003  C00019_C00021
+            RC00060  C00350_C01241
+ENZYME      2.1.1.17
+PATHWAY     rn00564  Glycerophospholipid metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00091  Phosphatidylcholine (PC) biosynthesis, PE => PC
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.17
+                 R02056  S-Adenosyl-L-methionine + Phosphatidylethanolamine <=> S-Adenosyl-L-homocysteine + Phosphatidyl-N-methylethanolamine
+ORTHOLOGY   K00551  phosphatidylethanolamine/phosphatidyl-N-methylethanolamine N-methyltransferase [EC:2.1.1.17 2.1.1.71]
+            K00570  phosphatidylethanolamine/phosphatidyl-N-methylethanolamine N-methyltransferase [EC:2.1.1.17 2.1.1.71]
+            K16369  phosphatidylethanolamine N-methyltransferase [EC:2.1.1.17]
+DBLINKS     RHEA: 11167
+///
+
+ENTRY       R02058                      Reaction
+NAME        acetyl-CoA:D-glucosamine-6-phosphate N-acetyltransferase
+DEFINITION  Acetyl-CoA + D-Glucosamine 6-phosphate <=> CoA + N-Acetyl-D-glucosamine 6-phosphate
+EQUATION    C00024 + C00352 <=> C00010 + C00357
+RCLASS      RC00004  C00010_C00024
+            RC00166  C00352_C00357
+ENZYME      2.3.1.4
+PATHWAY     rn00520  Amino sugar and nucleotide sugar metabolism
+            rn01100  Metabolic pathways
+            rn01250  Biosynthesis of nucleotide sugars
+MODULE      M00892  UDP-GlcNAc biosynthesis, eukaryotes, Fru-6P => UDP-GlcNAc
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.4
+                 R02058  Acetyl-CoA + D-Glucosamine 6-phosphate <=> CoA + N-Acetyl-D-glucosamine 6-phosphate
+ORTHOLOGY   K00621  glucosamine-phosphate N-acetyltransferase [EC:2.3.1.4]
+DBLINKS     RHEA: 10295
+///

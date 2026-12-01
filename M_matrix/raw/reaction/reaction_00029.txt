@@ -1,0 +1,235 @@
+ENTRY       R00594                      Reaction
+NAME        S-adenosyl-L-methionine:tRNA uracil 5-methyltransferase;
+            S-adenosyl-L-methionine:tRNA (uracil-5-)-methyltransferase
+DEFINITION  S-Adenosyl-L-methionine + tRNA containing uridine at position 54 <=> S-Adenosyl-L-homocysteine + tRNA containing ribothymidine at position 54
+EQUATION    C00019 + C01764 <=> C00021 + C03446
+RCLASS      RC00003  C00019_C00021
+            RC00332  C01764_C03446
+ENZYME      2.1.1.35
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.35
+                 R00594  S-Adenosyl-L-methionine + tRNA containing uridine at position 54 <=> S-Adenosyl-L-homocysteine + tRNA containing ribothymidine at position 54
+DBLINKS     RHEA: 42715
+///
+
+ENTRY       R00600                      Reaction
+NAME        S-adenosyl-L-methionine:tRNA guanine N7-methyltransferase;
+            S-adenosyl-L-methionine:tRNA (guanine-N7-)-methyltransferase
+DEFINITION  S-Adenosyl-L-methionine + tRNA guanine <=> S-Adenosyl-L-homocysteine + tRNA containing N7-methylguanine
+EQUATION    C00019 + C01977 <=> C00021 + C04160
+RCLASS      RC00003  C00019_C00021
+            RC00336  C01977_C04160
+ENZYME      2.1.1.33
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.33
+                 R00600  S-Adenosyl-L-methionine + tRNA guanine <=> S-Adenosyl-L-homocysteine + tRNA containing N7-methylguanine
+DBLINKS     RHEA: 42711
+///
+
+ENTRY       R00602                      Reaction
+NAME        methanol:hydrogen-peroxide oxidoreductase
+DEFINITION  Methanol + Hydrogen peroxide <=> Formaldehyde + 2 H2O
+EQUATION    C00132 + C00027 <=> C00067 + 2 C00001
+RCLASS      RC00034  C00067_C00132
+ENZYME      1.11.1.6        1.11.1.7        1.11.1.21
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.11  Acting on a peroxide as acceptor
+               1.11.1  Peroxidases
+                1.11.1.6
+                 R00602  Methanol + Hydrogen peroxide <=> Formaldehyde + 2 H2O
+                1.11.1.7
+                 R00602  Methanol + Hydrogen peroxide <=> Formaldehyde + 2 H2O
+                1.11.1.21
+                 R00602  Methanol + Hydrogen peroxide <=> Formaldehyde + 2 H2O
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.11.1.7
+               R03532  Reduced acceptor <=> Acceptor
+                R00602  Methanol <=> Formaldehyde
+ORTHOLOGY   K00430  peroxidase [EC:1.11.1.7]
+            K03781  catalase [EC:1.11.1.6]
+            K03782  catalase-peroxidase [EC:1.11.1.21]
+            K11188  peroxiredoxin 6 [EC:1.11.1.7 1.11.1.27 3.1.1.-]
+DBLINKS     RHEA: 30694
+///
+
+ENTRY       R00604                      Reaction
+NAME        formaldehyde:NAD+ oxidoreductase
+DEFINITION  Formaldehyde + NAD+ + H2O <=> Formate + NADH + H+
+EQUATION    C00067 + C00003 + C00001 <=> C00058 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00188  C00058_C00067
+ENZYME      1.2.1.46
+PATHWAY     rn00625  Chloroalkane and chloroalkene degradation
+            rn00680  Methane metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.46
+                 R00604  Formaldehyde + NAD+ + H2O <=> Formate + NADH + H+
+ORTHOLOGY   K00148  glutathione-independent formaldehyde dehydrogenase [EC:1.2.1.46]
+DBLINKS     RHEA: 16428
+///
+
+ENTRY       R00610                      Reaction
+NAME        sarcosine:oxygen oxidoreductase (demethylating)
+DEFINITION  Sarcosine + H2O + Oxygen <=> Glycine + Formaldehyde + Hydrogen peroxide
+EQUATION    C00213 + C00001 + C00007 <=> C00037 + C00067 + C00027
+RCLASS      RC00060  C00037_C00213
+            RC00557  C00067_C00213
+            RC02755  C00007_C00027
+ENZYME      1.5.3.1
+PATHWAY     rn00260  Glycine, serine and threonine metabolism
+            rn01100  Metabolic pathways
+MODULE      M00974  Betaine metabolism, animals, betaine => glycine
+            M00975  Betaine degradation, bacteria, betaine => pyruvate
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.5  Acting on the CH-NH group of donors
+               1.5.3  With oxygen as acceptor
+                1.5.3.1
+                 R00610  Sarcosine + H2O + Oxygen <=> Glycine + Formaldehyde + Hydrogen peroxide
+ORTHOLOGY   K00301  sarcosine oxidase [EC:1.5.3.1]
+            K00302  sarcosine oxidase, subunit alpha [EC:1.5.3.24 1.5.3.1]
+            K00303  sarcosine oxidase, subunit beta [EC:1.5.3.24 1.5.3.1]
+            K00304  sarcosine oxidase, subunit delta [EC:1.5.3.24 1.5.3.1]
+            K00305  sarcosine oxidase, subunit gamma [EC:1.5.3.24 1.5.3.1]
+            K00306  sarcosine oxidase / L-pipecolate oxidase [EC:1.5.3.1 1.5.3.7]
+DBLINKS     RHEA: 13316
+///
+
+ENTRY       R00615                      Reaction
+NAME        thiamin diphosphate phosphohydrolase
+DEFINITION  Thiamin diphosphate + H2O <=> Thiamin monophosphate + Orthophosphate
+EQUATION    C00068 + C00001 <=> C01081 + C00009
+RCLASS      RC00002  C00068_C01081
+ENZYME      3.6.1.15        3.6.1.-
+PATHWAY     rn00730  Thiamine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.6  Acting on acid anhydrides
+               3.6.1  In phosphorus-containing anhydrides
+                3.6.1.15
+                 R00615  Thiamin diphosphate + H2O <=> Thiamin monophosphate + Orthophosphate
+                3.6.1.-
+                 R00615  Thiamin diphosphate + H2O <=> Thiamin monophosphate + Orthophosphate
+ORTHOLOGY   K06928  nucleoside-triphosphatase [EC:3.6.1.15]
+            K06949  ribosome biogenesis GTPase / thiamine phosphate phosphatase [EC:3.6.1.- 3.1.3.100]
+DBLINKS     RHEA: 28001
+///
+
+ENTRY       R00617                      Reaction
+NAME        ATP:thiamin-phosphate phosphotransferase
+DEFINITION  ATP + Thiamin monophosphate <=> ADP + Thiamin diphosphate
+EQUATION    C00002 + C01081 <=> C00008 + C00068
+RCLASS      RC00002  C00002_C00008  C00068_C01081
+ENZYME      2.7.4.16
+PATHWAY     rn00730  Thiamine metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00127  Thiamine biosynthesis, prokaryotes, AIR (+ DXP/tyrosine) => TMP/TPP
+            M00895  Thiamine biosynthesis, prokaryotes, AIR (+ DXP/glycine) => TMP/TPP
+            M00896  Thiamine biosynthesis, archaea, AIR (+ NAD+) => TMP/TPP
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.4  Phosphotransferases with a phosphate group as acceptor
+                2.7.4.16
+                 R00617  ATP + Thiamin monophosphate <=> ADP + Thiamin diphosphate
+ORTHOLOGY   K00946  thiamine-monophosphate kinase [EC:2.7.4.16]
+DBLINKS     RHEA: 15916
+///
+
+ENTRY       R00619                      Reaction
+NAME        ATP:thiamine diphosphotransferase
+DEFINITION  ATP + Thiamine <=> AMP + Thiamin diphosphate
+EQUATION    C00002 + C00378 <=> C00020 + C00068
+RCLASS      RC00002  C00002_C00020
+            RC00017  C00068_C00378
+ENZYME      2.7.6.2
+PATHWAY     rn00730  Thiamine metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00897  Thiamine biosynthesis, plants, AIR (+ NAD+) => TMP/thiamine/TPP
+            M00898  Thiamine biosynthesis, pyridoxal-5P => TMP/thiamine/TPP
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.6  Diphosphotransferases
+                2.7.6.2
+                 R00619  ATP + Thiamine <=> AMP + Thiamin diphosphate
+ORTHOLOGY   K00949  thiamine pyrophosphokinase [EC:2.7.6.2]
+DBLINKS     RHEA: 11579
+///
+
+ENTRY       R00621                      Reaction
+DEFINITION  2-Oxoglutarate + Thiamin diphosphate <=> 3-Carboxy-1-hydroxypropyl-ThPP + CO2
+EQUATION    C00026 + C00068 <=> C05381 + C00011
+COMMENT     2-oxoglutarate dehydrogenase complex: 2-oxoglutarate dehydrogenase (see R01700)
+            TPP-dependent enzymatic reaction (see R00621+R03316)
+            subsequently R03316
+RCLASS      RC00027  C00068_C05381
+            RC02743  C00026_C05381
+ENZYME      1.2.4.2
+PATHWAY     rn00020  Citrate cycle (TCA cycle)
+            rn00785  Lipoic acid metabolism
+MODULE      M00009  Citrate cycle (TCA cycle, Krebs cycle)
+            M00011  Citrate cycle, second carbon oxidation, 2-oxoglutarate => oxaloacetate
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.4  With a disulfide as acceptor
+                1.2.4.2
+                 R00621  2-Oxoglutarate + Thiamin diphosphate <=> 3-Carboxy-1-hydroxypropyl-ThPP + CO2
+ORTHOLOGY   K00164  2-oxoglutarate dehydrogenase E1 component [EC:1.2.4.2]
+            K01616  multifunctional 2-oxoglutarate metabolism enzyme [EC:2.2.1.5 4.1.1.71 1.2.4.2 2.3.1.61]
+///
+
+ENTRY       R00623                      Reaction
+NAME        primary_alcohol:NAD+ oxidoreductase
+DEFINITION  Primary alcohol + NAD+ <=> Aldehyde + NADH + H+
+EQUATION    C00226 + C00003 <=> C00071 + C00004 + C00080
+COMMENT     general reaction
+            NADP+ (ec 1.1.1.71, see R00625)
+RCLASS      RC00001  C00003_C00004
+            RC00050  C00071_C00226
+ENZYME      1.1.1.1         1.1.1.71
+PATHWAY     rn00071  Fatty acid degradation
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.1
+                 R00623  Primary alcohol + NAD+ <=> Aldehyde + NADH + H+
+                1.1.1.71
+                 R00623  Primary alcohol + NAD+ <=> Aldehyde + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.1
+               R00623  Primary alcohol <=> Aldehyde
+              1.1.1.71
+               R07326  Alcohol <=> Aldehyde
+                R00623  Primary alcohol
+ORTHOLOGY   K00001  alcohol dehydrogenase [EC:1.1.1.1]
+            K00121  S-(hydroxymethyl)glutathione dehydrogenase / alcohol dehydrogenase [EC:1.1.1.284 1.1.1.1]
+            K04072  acetaldehyde dehydrogenase / alcohol dehydrogenase [EC:1.2.1.10 1.1.1.1]
+            K13951  alcohol dehydrogenase 1/7 [EC:1.1.1.1]
+            K13952  alcohol dehydrogenase 6 [EC:1.1.1.1]
+            K13953  alcohol dehydrogenase, propanol-preferring [EC:1.1.1.1]
+            K13954  alcohol dehydrogenase [EC:1.1.1.1]
+            K13980  alcohol dehydrogenase 4 [EC:1.1.1.1]
+            K18857  alcohol dehydrogenase class-P [EC:1.1.1.1]
+DBLINKS     RHEA: 10739
+///

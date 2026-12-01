@@ -1,0 +1,163 @@
+ENTRY       R06177                      Reaction
+DEFINITION  G10555 + G10557(n) <=> di-trans,poly-cis-Undecaprenyl diphosphate + G10557(n+1)
+EQUATION    G10555 + G10557(n) <=> C04574 + G10557(n+1)
+REMARK      Same as: R04519
+ENZYME      2.4.99.28
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.99  Transferring other glycosyl groups
+                2.4.99.28
+                 R06177  G10555 + G10557(n) <=> di-trans,poly-cis-Undecaprenyl diphosphate + G10557(n+1)
+            Glycosyltransferase reactions [br08203.html]
+             Other reactions
+              R06177
+ORTHOLOGY   K05364  penicillin-binding protein A
+            K05365  penicillin-binding protein 1B [EC:2.4.99.28 3.4.16.4]
+///
+
+ENTRY       R06178                      Reaction
+NAME        [poly-N-acetyl-D-glucosaminyl-(1->4)-(N-acetyl-D-muramoylpentapeptide)]-diphosphoundecaprenol:[N-acetyl-D-glucosaminyl-(1->4)-N-acetyl-D-muramoylpentapeptide]-diphosphoundecaprenol polysaccharidetransferase
+DEFINITION  Undecaprenyl-diphospho-N-acetylmuramoyl-(N-acetylglucosamine)-L-alanyl-gamma-D-glutamyl-L-lysyl-D-alanyl-D-alanine + [GlcNAc-(1->4)-Mur2Ac(oyl-L-Ala-g-D-Glu-L-Lys-D-Ala-D-Ala)]n-diphosphoundecaprenol <=> di-trans,poly-cis-Undecaprenyl diphosphate + [GlcNAc-(1->4)-Mur2Ac(oyl-L-Ala-g-D-Glu-L-Lys-D-Ala-D-Ala)]n-diphosphoundecaprenol
+EQUATION    C05893 + C11826 <=> C04574 + C11826
+REMARK      Same as: R06179
+RCLASS      RC00005  C04574_C11826
+            RC00049  C05893_C11826
+ENZYME      2.4.99.28
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.99  Transferring other glycosyl groups
+                2.4.99.28
+                 R06178  Undecaprenyl-diphospho-N-acetylmuramoyl-(N-acetylglucosamine)-L-alanyl-gamma-D-glutamyl-L-lysyl-D-alanyl-D-alanine + [GlcNAc-(1->4)-Mur2Ac(oyl-L-Ala-g-D-Glu-L-Lys-D-Ala-D-Ala)]n-diphosphoundecaprenol <=> di-trans,poly-cis-Undecaprenyl diphosphate + [GlcNAc-(1->4)-Mur2Ac(oyl-L-Ala-g-D-Glu-L-Lys-D-Ala-D-Ala)]n-diphosphoundecaprenol
+DBLINKS     RHEA: 23711
+///
+
+ENTRY       R06179                      Reaction
+DEFINITION  G10553 + G10554(n) <=> di-trans,poly-cis-Undecaprenyl diphosphate + G10554(n+1)
+EQUATION    G10553 + G10554(n) <=> C04574 + G10554(n+1)
+REMARK      Same as: R06178
+ENZYME      2.4.99.28
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.99  Transferring other glycosyl groups
+                2.4.99.28
+                 R06179  G10553 + G10554(n) <=> di-trans,poly-cis-Undecaprenyl diphosphate + G10554(n+1)
+            Glycosyltransferase reactions [br08203.html]
+             Other reactions
+              R06179
+///
+
+ENTRY       R06180                      Reaction
+DEFINITION  (R,R)-Tartaric acid + NAD+ <=> 2-Hydroxy-3-oxosuccinate + NADH + H+
+EQUATION    C00898 + C00003 <=> C03459 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00084  C00898_C03459
+ENZYME      1.1.1.93
+PATHWAY     rn00630  Glyoxylate and dicarboxylate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.93
+                 R06180  (R,R)-Tartaric acid + NAD+ <=> 2-Hydroxy-3-oxosuccinate + NADH + H+
+ORTHOLOGY   K07246  tartrate dehydrogenase/decarboxylase / D-malate dehydrogenase [EC:1.1.1.93 4.1.1.73 1.1.1.83]
+DBLINKS     RHEA: 15212
+///
+
+ENTRY       R06185                      Reaction
+DEFINITION  Starch + Orthophosphate <=> 1,4-alpha-D-Glucan + D-Glucose 1-phosphate
+EQUATION    G10545 + C00009 <=> G10495 + C00103
+REMARK      Same as: R02111
+ENZYME      2.4.1.1
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.1
+                 R06185  Starch + Orthophosphate <=> 1,4-alpha-D-Glucan + D-Glucose 1-phosphate
+///
+
+ENTRY       R06186                      Reaction
+DEFINITION  1,4-alpha-D-Glucan <=> Starch
+EQUATION    G10495 <=> G10545
+REMARK      Same as: R02110
+ENZYME      2.4.1.18
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.18
+                 R06186  1,4-alpha-D-Glucan <=> Starch
+///
+
+ENTRY       R06188                      Reaction
+NAME        CMP-N-acetylneuraminate:beta-D-galactosyl-1,4-N-acetyl-beta-D-glucosamine alpha-2,6-N-acetylneuraminyltransferase
+DEFINITION  N-Acetyllactosamine + CMP-N-acetylneuraminate <=> 6'-Sialyllactosamine + CMP
+EQUATION    G00246 + G10616 <=> G00255 + G10621
+REMARK      Same as: R04532
+ENZYME      2.4.3.1
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.3  Sialyltransferases
+                2.4.3.1
+                 R06188  N-Acetyllactosamine + CMP-N-acetylneuraminate <=> 6'-Sialyllactosamine + CMP
+            Glycosyltransferase reactions [br08203.html]
+             Sialyltransferase reactions
+              R06188
+ORTHOLOGY   K00779  beta-galactoside alpha-2,6-sialyltransferase (sialyltransferase 2) [EC:2.4.3.1]
+///
+
+ENTRY       R06199                      Reaction
+DEFINITION  Starch(n+1) + H2O <=> alpha-D-Glucose + Starch(n)
+EQUATION    G10545(n+1) + C00001 <=> C00267 + G10545(n)
+REMARK      Same as: R01790 R01791
+ENZYME      3.2.1.3         3.2.1.10
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.3
+                 R06199  Starch(n+1) + H2O <=> alpha-D-Glucose + Starch(n)
+                3.2.1.10
+                 R06199  Starch(n+1) + H2O <=> alpha-D-Glucose + Starch(n)
+ORTHOLOGY   K01178  glucoamylase [EC:3.2.1.3]
+            K01182  oligo-1,6-glucosidase [EC:3.2.1.10]
+            K01203  sucrase-isomaltase [EC:3.2.1.48 3.2.1.10]
+            K12047  maltase-glucoamylase [EC:3.2.1.20 3.2.1.3]
+///
+
+ENTRY       R06200                      Reaction
+DEFINITION  1,4-beta-D-Glucan(n+2) + H2O <=> 1,4-beta-D-Glucan(n) + Cellobiose
+EQUATION    G10481(n+2) + C00001 <=> G10481(n) + G00289
+REMARK      Same as: R02886
+ENZYME      3.2.1.4         3.2.1.91
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.4
+                 R06200  1,4-beta-D-Glucan(n+2) + H2O <=> 1,4-beta-D-Glucan(n) + Cellobiose
+                3.2.1.91
+                 R06200  1,4-beta-D-Glucan(n+2) + H2O <=> 1,4-beta-D-Glucan(n) + Cellobiose
+ORTHOLOGY   K01179  endoglucanase [EC:3.2.1.4]
+            K01225  cellulose 1,4-beta-cellobiosidase [EC:3.2.1.91]
+///
+
+ENTRY       R06201                      Reaction
+DEFINITION  Pectic acid(n+1) + H2O <=> D-Galacturonate + Pectic acid(n)
+EQUATION    G10506(n+1) + C00001 <=> C00333 + G10506(n)
+REMARK      Same as: R01982 R04320
+ENZYME      3.2.1.15        3.2.1.67
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.15
+                 R06201  Pectic acid(n+1) + H2O <=> D-Galacturonate + Pectic acid(n)
+                3.2.1.67
+                 R06201  Pectic acid(n+1) + H2O <=> D-Galacturonate + Pectic acid(n)
+///

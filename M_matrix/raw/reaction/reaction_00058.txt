@@ -1,0 +1,279 @@
+ENTRY       R01185                      Reaction
+NAME        1D-myo-inositol 1-phosphate phosphohydrolase
+DEFINITION  Inositol 1-phosphate + H2O <=> myo-Inositol + Orthophosphate
+EQUATION    C01177 + C00001 <=> C00137 + C00009
+RCLASS      RC00078  C00137_C01177
+ENZYME      3.1.3.25
+PATHWAY     rn00562  Inositol phosphate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.3  Phosphoric-monoester hydrolases
+                3.1.3.25
+                 R01185  Inositol 1-phosphate + H2O <=> myo-Inositol + Orthophosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.1.3.25
+               R07343  myo-Inositol phosphate
+                R01185  Inositol 1-phosphate
+ORTHOLOGY   K01092  myo-inositol-1(or 4)-monophosphatase [EC:3.1.3.25]
+            K10047  inositol-phosphate phosphatase / L-galactose 1-phosphate phosphatase [EC:3.1.3.25 3.1.3.93]
+            K18649  inositol-phosphate phosphatase / L-galactose 1-phosphate phosphatase / histidinol-phosphatase [EC:3.1.3.25 3.1.3.93 3.1.3.15]
+DBLINKS     RHEA: 27673
+///
+
+ENTRY       R01186                      Reaction
+NAME        1D-myo-inositol 4-phosphate phosphohydrolase
+DEFINITION  myo-Inositol 4-phosphate + H2O <=> myo-Inositol + Orthophosphate
+EQUATION    C03546 + C00001 <=> C00137 + C00009
+RCLASS      RC00078  C00137_C03546
+ENZYME      3.1.3.25
+PATHWAY     rn00562  Inositol phosphate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.3  Phosphoric-monoester hydrolases
+                3.1.3.25
+                 R01186  myo-Inositol 4-phosphate + H2O <=> myo-Inositol + Orthophosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.1.3.25
+               R07343  myo-Inositol phosphate
+                R01186  myo-Inositol 4-phosphate
+ORTHOLOGY   K01092  myo-inositol-1(or 4)-monophosphatase [EC:3.1.3.25]
+            K10047  inositol-phosphate phosphatase / L-galactose 1-phosphate phosphatase [EC:3.1.3.25 3.1.3.93]
+            K18649  inositol-phosphate phosphatase / L-galactose 1-phosphate phosphatase / histidinol-phosphatase [EC:3.1.3.25 3.1.3.93 3.1.3.15]
+DBLINKS     RHEA: 30738
+///
+
+ENTRY       R01187                      Reaction
+NAME        1D-myo-inositol 3-phosphate phosphohydrolase
+DEFINITION  1D-myo-Inositol 3-phosphate + H2O <=> myo-Inositol + Orthophosphate
+EQUATION    C04006 + C00001 <=> C00137 + C00009
+RCLASS      RC00078  C00137_C04006
+ENZYME      3.1.3.25
+PATHWAY     rn00521  Streptomycin biosynthesis
+            rn00562  Inositol phosphate metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00131  Inositol phosphate metabolism, Ins(1,3,4,5)P4 => Ins(1,3,4)P3 => myo-inositol
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.3  Phosphoric-monoester hydrolases
+                3.1.3.25
+                 R01187  1D-myo-Inositol 3-phosphate + H2O <=> myo-Inositol + Orthophosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.1.3.25
+               R07343  myo-Inositol phosphate
+                R01187  1D-myo-Inositol 3-phosphate
+ORTHOLOGY   K01092  myo-inositol-1(or 4)-monophosphatase [EC:3.1.3.25]
+            K10047  inositol-phosphate phosphatase / L-galactose 1-phosphate phosphatase [EC:3.1.3.25 3.1.3.93]
+            K18649  inositol-phosphate phosphatase / L-galactose 1-phosphate phosphatase / histidinol-phosphatase [EC:3.1.3.25 3.1.3.93 3.1.3.15]
+DBLINKS     RHEA: 30742
+///
+
+ENTRY       R01194                      Reaction
+NAME        3-O-alpha-D-galactosyl-1D-myo-inositol galactohydrolase;
+            1-alpha-D-galactosyl-myo-inositol galactohydrolase
+DEFINITION  alpha-D-Galactosyl-(1->3)-1D-myo-inositol + H2O <=> myo-Inositol + D-Galactose
+EQUATION    C01235 + C00001 <=> C00137 + C00124
+REMARK      Same as: R06093
+RCLASS      RC00049  C00124_C01235  C00137_C01235
+ENZYME      3.2.1.22
+PATHWAY     rn00052  Galactose metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.22
+                 R01194  alpha-D-Galactosyl-(1->3)-1D-myo-inositol + H2O <=> myo-Inositol + D-Galactose
+ORTHOLOGY   K01189  alpha-galactosidase [EC:3.2.1.22]
+            K07406  alpha-galactosidase [EC:3.2.1.22]
+            K07407  alpha-galactosidase [EC:3.2.1.22]
+///
+
+ENTRY       R01195                      Reaction
+NAME        ferredoxin:NADP+ oxidoreductase
+DEFINITION  2 Reduced ferredoxin + NADP+ + H+ <=> 2 Oxidized ferredoxin + NADPH
+EQUATION    2 C00138 + C00006 + C00080 <=> 2 C00139 + C00005
+RCLASS      RC00001  C00005_C00006
+ENZYME      1.18.1.2
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.18  Acting on iron-sulfur proteins as donors
+               1.18.1  With NAD+ or NADP+ as acceptor
+                1.18.1.2
+                 R01195  2 Reduced ferredoxin + NADP+ + H+ <=> 2 Oxidized ferredoxin + NADPH
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.18.1.2
+               R01195  Reduced ferredoxin <=> Oxidized ferredoxin
+            Overall reaction [br08210.html]
+             Oxygenic photosynthesis
+              R01195
+DBLINKS     RHEA: 20128
+///
+
+ENTRY       R01196                      Reaction
+NAME        pyruvate:ferredoxin 2-oxidoreductase (CoA-acetylating)
+DEFINITION  2 Reduced ferredoxin + Acetyl-CoA + CO2 + 2 H+ <=> 2 Oxidized ferredoxin + Pyruvate + CoA
+EQUATION    2 C00138 + C00024 + C00011 + 2 C00080 <=> 2 C00139 + C00022 + C00010
+RCLASS      RC00004  C00010_C00024
+            RC02742  C00022_C00024
+ENZYME      1.2.7.1         1.2.7.11
+PATHWAY     rn00010  Glycolysis / Gluconeogenesis
+            rn00020  Citrate cycle (TCA cycle)
+            rn00620  Pyruvate metabolism
+            rn00650  Butanoate metabolism
+            rn00680  Methane metabolism
+            rn00720  Other carbon fixation pathways
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+            rn01210  2-Oxocarboxylic acid metabolism
+MODULE      M00173  Reductive citrate cycle (Arnon-Buchanan cycle)
+            M00307  Pyruvate oxidation, pyruvate => acetyl-CoA
+            M00374  Dicarboxylate-hydroxybutyrate cycle
+            M00620  Incomplete reductive citrate cycle, acetyl-CoA => oxoglutarate
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.7  With an iron-sulfur protein as acceptor
+                1.2.7.1
+                 R01196  2 Reduced ferredoxin + Acetyl-CoA + CO2 + 2 H+ <=> 2 Oxidized ferredoxin + Pyruvate + CoA
+                1.2.7.11
+                 R01196  2 Reduced ferredoxin + Acetyl-CoA + CO2 + 2 H+ <=> 2 Oxidized ferredoxin + Pyruvate + CoA
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.2.7.11
+               R10516
+                R01196  Pyruvate <=> Acetyl-CoA
+            Overall reaction [br08210.html]
+             Carbon fixation
+              R01196
+ORTHOLOGY   K00169  pyruvate ferredoxin oxidoreductase alpha subunit [EC:1.2.7.1]
+            K00170  pyruvate ferredoxin oxidoreductase beta subunit [EC:1.2.7.1]
+            K00171  pyruvate ferredoxin oxidoreductase delta subunit [EC:1.2.7.1]
+            K00172  pyruvate ferredoxin oxidoreductase gamma subunit [EC:1.2.7.1]
+            K00174  2-oxoglutarate/2-oxoacid ferredoxin oxidoreductase subunit alpha [EC:1.2.7.3 1.2.7.11]
+            K00175  2-oxoglutarate/2-oxoacid ferredoxin oxidoreductase subunit beta [EC:1.2.7.3 1.2.7.11]
+            K00189  2-oxoisovalerate/pyruvate ferredoxin oxidoreductase gamma subunit [EC:1.2.7.7 1.2.7.1]
+            K03737  pyruvate-ferredoxin/flavodoxin oxidoreductase [EC:1.2.7.1 1.2.8.1]
+DBLINKS     RHEA: 12768 44143
+///
+
+ENTRY       R01197                      Reaction
+NAME        2-oxoglutarate:ferredoxin oxidoreductase (decarboxylating)
+DEFINITION  2 Reduced ferredoxin + Succinyl-CoA + CO2 + 2 H+ <=> 2 Oxidized ferredoxin + 2-Oxoglutarate + CoA
+EQUATION    2 C00138 + C00091 + C00011 + 2 C00080 <=> 2 C00139 + C00026 + C00010
+RCLASS      RC00004  C00010_C00091
+            RC02833  C00026_C00091
+ENZYME      1.2.7.3         1.2.7.11
+PATHWAY     rn00020  Citrate cycle (TCA cycle)
+            rn00720  Other carbon fixation pathways
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+            rn01210  2-Oxocarboxylic acid metabolism
+MODULE      M00009  Citrate cycle (TCA cycle, Krebs cycle)
+            M00011  Citrate cycle, second carbon oxidation, 2-oxoglutarate => oxaloacetate
+            M00173  Reductive citrate cycle (Arnon-Buchanan cycle)
+            M00620  Incomplete reductive citrate cycle, acetyl-CoA => oxoglutarate
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.7  With an iron-sulfur protein as acceptor
+                1.2.7.3
+                 R01197  2 Reduced ferredoxin + Succinyl-CoA + CO2 + 2 H+ <=> 2 Oxidized ferredoxin + 2-Oxoglutarate + CoA
+                1.2.7.11
+                 R01197  2 Reduced ferredoxin + Succinyl-CoA + CO2 + 2 H+ <=> 2 Oxidized ferredoxin + 2-Oxoglutarate + CoA
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.2.7.11
+               R10516
+                R01197  2-Oxoglutarate <=> Succinyl-CoA
+            Overall reaction [br08210.html]
+             Carbon fixation
+              R01197
+ORTHOLOGY   K00174  2-oxoglutarate/2-oxoacid ferredoxin oxidoreductase subunit alpha [EC:1.2.7.3 1.2.7.11]
+            K00175  2-oxoglutarate/2-oxoacid ferredoxin oxidoreductase subunit beta [EC:1.2.7.3 1.2.7.11]
+            K00176  2-oxoglutarate ferredoxin oxidoreductase subunit delta [EC:1.2.7.3]
+            K00177  2-oxoglutarate ferredoxin oxidoreductase subunit gamma [EC:1.2.7.3]
+DBLINKS     RHEA: 17300
+///
+
+ENTRY       R01199                      Reaction
+NAME        2-oxobutanoate:ferredoxin 2-oxidoreductase (CoA-propanoylating)
+DEFINITION  2 Oxidized ferredoxin + 2-Oxobutanoate + CoA <=> 2 Reduced ferredoxin + Propanoyl-CoA + CO2 + 2 H+
+EQUATION    2 C00139 + C00109 + C00010 <=> 2 C00138 + C00100 + C00011 + 2 C00080
+RCLASS      RC00004  C00010_C00100
+            RC02833  C00100_C00109
+ENZYME      1.2.7.1
+PATHWAY     rn00640  Propanoate metabolism
+            rn01100  Metabolic pathways
+            rn01210  2-Oxocarboxylic acid metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.7  With an iron-sulfur protein as acceptor
+                1.2.7.1
+                 R01199  2 Oxidized ferredoxin + 2-Oxobutanoate + CoA <=> 2 Reduced ferredoxin + Propanoyl-CoA + CO2 + 2 H+
+ORTHOLOGY   K00169  pyruvate ferredoxin oxidoreductase alpha subunit [EC:1.2.7.1]
+            K00170  pyruvate ferredoxin oxidoreductase beta subunit [EC:1.2.7.1]
+            K00171  pyruvate ferredoxin oxidoreductase delta subunit [EC:1.2.7.1]
+            K00172  pyruvate ferredoxin oxidoreductase gamma subunit [EC:1.2.7.1]
+            K00189  2-oxoisovalerate/pyruvate ferredoxin oxidoreductase gamma subunit [EC:1.2.7.7 1.2.7.1]
+DBLINKS     RHEA: 32138
+///
+
+ENTRY       R01201                      Reaction
+NAME        ATP:N-acetyl-D-glucosamine 6-phosphotransferase
+DEFINITION  ATP + N-Acetyl-D-glucosamine <=> ADP + N-Acetyl-D-glucosamine 6-phosphate
+EQUATION    C00002 + C00140 <=> C00008 + C00357
+RCLASS      RC00002  C00002_C00008
+            RC00017  C00140_C00357
+ENZYME      2.7.1.59
+PATHWAY     rn00520  Amino sugar and nucleotide sugar metabolism
+            rn01100  Metabolic pathways
+            rn01250  Biosynthesis of nucleotide sugars
+MODULE      M01003  UDP-GlcNAc biosynthesis, GlcNAc => UDP-GlcNAc
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.59
+                 R01201  ATP + N-Acetyl-D-glucosamine <=> ADP + N-Acetyl-D-glucosamine 6-phosphate
+ORTHOLOGY   K00884  N-acetylglucosamine kinase [EC:2.7.1.59]
+            K28207  N-acetylglucosamine kinase [EC:2.7.1.59]
+            K28208  N-acetylmuramate/N-acetylglucosamine kinase [EC:2.7.1.- 2.7.1.59]
+DBLINKS     RHEA: 17420
+///
+
+ENTRY       R01206                      Reaction
+NAME        [1,4-(N-acetyl-beta-D-glucosaminyl)]n glycanohydrolase
+DEFINITION  Chitin + H2O <=> N-Acetyl-D-glucosamine + Chitin
+EQUATION    C00461 + C00001 <=> C00140 + C00461
+REMARK      Same as: R06081
+RCLASS      RC00467  C00140_C00461
+ENZYME      3.2.1.14        3.2.1.231
+PATHWAY     rn00520  Amino sugar and nucleotide sugar metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.14
+                 R01206  Chitin + H2O <=> N-Acetyl-D-glucosamine + Chitin
+                3.2.1.231
+                 R01206  Chitin + H2O <=> N-Acetyl-D-glucosamine + Chitin
+ORTHOLOGY   K01183  chitinase [EC:3.2.1.14]
+            K13381  bifunctional chitinase/lysozyme [EC:3.2.1.14 3.2.1.17]
+            K20547  basic endochitinase B [EC:3.2.1.14]
+            K29107  exo-chitodextrinase (reducing end) [EC:3.2.1.231]
+///

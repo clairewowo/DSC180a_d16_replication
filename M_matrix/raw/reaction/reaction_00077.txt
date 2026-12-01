@@ -1,0 +1,218 @@
+ENTRY       R01666                      Reaction
+NAME        ATP:deoxycitidine 5'-phosphotransferase
+DEFINITION  ATP + Deoxycytidine <=> ADP + dCMP
+EQUATION    C00002 + C00881 <=> C00008 + C00239
+RCLASS      RC00002  C00002_C00008
+            RC00017  C00239_C00881
+ENZYME      2.7.1.74        2.7.1.145       2.7.1.213
+PATHWAY     rn00240  Pyrimidine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.74
+                 R01666  ATP + Deoxycytidine <=> ADP + dCMP
+                2.7.1.145
+                 R01666  ATP + Deoxycytidine <=> ADP + dCMP
+                2.7.1.213
+                 R01666  ATP + Deoxycytidine <=> ADP + dCMP
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.7.1.74
+               R02321  Nucleoside triphosphate <=> NDP
+                R01666  ATP <=> ADP
+              2.7.1.145
+               R05806  Deoxynucleoside <=> Deoxynucleoside 5'-phosphate
+                R01666  Deoxycytidine <=> dCMP
+ORTHOLOGY   K00893  deoxycitidine/deoxyadenosine/deoxyguanosine kinase [EC:2.7.1.74 2.7.1.76 2.7.1.113]
+            K05961  deoxynucleoside kinase [EC:2.7.1.145]
+            K15519  deoxyadenosine/deoxycytidine kinase [EC:2.7.1.76 2.7.1.74]
+DBLINKS     RHEA: 46043
+///
+
+ENTRY       R01676                      Reaction
+NAME        guanine aminohydrolase
+DEFINITION  Guanine + H2O <=> Xanthine + Ammonia
+EQUATION    C00242 + C00001 <=> C00385 + C00014
+RCLASS      RC00204  C00242_C00385
+ENZYME      3.5.4.3
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+MODULE      M00959  Guanine ribonucleotide degradation, GMP => Urate
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.4  In cyclic amidines
+                3.5.4.3
+                 R01676  Guanine + H2O <=> Xanthine + Ammonia
+ORTHOLOGY   K01487  guanine deaminase [EC:3.5.4.3]
+DBLINKS     RHEA: 14668
+///
+
+ENTRY       R01677                      Reaction
+NAME        guanosine ribohydrolase
+DEFINITION  Guanosine + H2O <=> Guanine + D-Ribose
+EQUATION    C00387 + C00001 <=> C00242 + C00121
+RCLASS      RC00063  C00242_C00387
+            RC00318  C00121_C00387
+ENZYME      3.2.2.1
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.2  Hydrolysing N-glycosyl compounds
+                3.2.2.1
+                 R01677  Guanosine + H2O <=> Guanine + D-Ribose
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.2.2.1
+               R02341  N-D-Ribosylpurine <=> Purine
+                R01677  Guanosine <=> Guanine
+ORTHOLOGY   K01239  purine nucleosidase [EC:3.2.2.1]
+DBLINKS     RHEA: 30774
+///
+
+ENTRY       R01678                      Reaction
+NAME        lactose galactohydrolase
+DEFINITION  Lactose + H2O <=> alpha-D-Glucose + D-Galactose
+EQUATION    C00243 + C00001 <=> C00267 + C00124
+REMARK      Same as: R06098
+RCLASS      RC00049  C00124_C00243  C00243_C00267
+ENZYME      3.2.1.23        3.2.1.108
+PATHWAY     rn00052  Galactose metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.23
+                 R01678  Lactose + H2O <=> alpha-D-Glucose + D-Galactose
+                3.2.1.108
+                 R01678  Lactose + H2O <=> alpha-D-Glucose + D-Galactose
+ORTHOLOGY   K01190  beta-galactosidase [EC:3.2.1.23]
+            K01229  lactase-phlorizin hydrolase [EC:3.2.1.108 3.2.1.62]
+            K12111  evolved beta-galactosidase subunit alpha [EC:3.2.1.23]
+            K12112  evolved beta-galactosidase subunit beta
+            K12309  beta-galactosidase [EC:3.2.1.23]
+///
+
+ENTRY       R01682                      Reaction
+NAME        3-sulfo-L-alanine carboxy-lyase (taurine-forming)
+DEFINITION  L-Cysteate <=> Taurine + CO2
+EQUATION    C00506 <=> C00245 + C00011
+RCLASS      RC00299  C00245_C00506
+ENZYME      4.1.1.15        4.1.1.29        4.1.1.122
+PATHWAY     rn00430  Taurine and hypotaurine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.1  Carboxy-lyases
+                4.1.1.15
+                 R01682  L-Cysteate <=> Taurine + CO2
+                4.1.1.29
+                 R01682  L-Cysteate <=> Taurine + CO2
+                4.1.1.122
+                 R01682  L-Cysteate <=> Taurine + CO2
+ORTHOLOGY   K01580  glutamate decarboxylase [EC:4.1.1.15]
+            K18966  sulfinoalanine decarboxylase / aspartate 1-decarboxylase [EC:4.1.1.29 4.1.1.11]
+DBLINKS     RHEA: 25224
+///
+
+ENTRY       R01686                      Reaction
+NAME        L-arginine:taurine amidinotransferase
+DEFINITION  Taurine + L-Arginine <=> Taurocyamine + L-Ornithine
+EQUATION    C00245 + C00062 <=> C01959 + C00077
+RCLASS      RC00024  C00062_C00077  C00245_C01959
+ENZYME      2.1.4.1
+PATHWAY     rn00430  Taurine and hypotaurine metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.4  Amidinotransferases
+                2.1.4.1
+                 R01686  Taurine + L-Arginine <=> Taurocyamine + L-Ornithine
+DBLINKS     RHEA: 75950
+///
+
+ENTRY       R01687                      Reaction
+NAME        (5-L-glutamyl)-peptide:taurine 5-glutamyltransferase
+DEFINITION  (5-L-Glutamyl)-peptide + Taurine <=> Peptide + 5-L-Glutamyl-taurine
+EQUATION    C03193 + C00245 <=> C00012 + C05844
+RCLASS      RC00064  C00012_C03193
+            RC00096  C00245_C05844
+ENZYME      2.3.2.2
+PATHWAY     rn00430  Taurine and hypotaurine metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.2  Aminoacyltransferases
+                2.3.2.2
+                 R01687  (5-L-Glutamyl)-peptide + Taurine <=> Peptide + 5-L-Glutamyl-taurine
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.3.2.2
+               R04159  (5-L-Glutamyl)-peptide <=> Peptide
+                R01687  Taurine <=> 5-L-Glutamyl-taurine
+ORTHOLOGY   K00681  gamma-glutamyltranspeptidase / glutathione hydrolase [EC:2.3.2.2 3.4.19.13]
+            K18592  gamma-glutamyltranspeptidase / glutathione hydrolase / leukotriene-C4 hydrolase [EC:2.3.2.2 3.4.19.13 3.4.19.14]
+///
+
+ENTRY       R01688                      Reaction
+NAME        ATP:butanoate 1-phosphotransferase
+DEFINITION  ATP + Butanoic acid <=> ADP + Butanoylphosphate
+EQUATION    C00002 + C00246 <=> C00008 + C02527
+RCLASS      RC00002  C00002_C00008
+            RC00043  C00246_C02527
+ENZYME      2.7.2.7
+PATHWAY     rn00650  Butanoate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.2  Phosphotransferases with a carboxy group as acceptor
+                2.7.2.7
+                 R01688  ATP + Butanoic acid <=> ADP + Butanoylphosphate
+ORTHOLOGY   K00929  butyrate kinase [EC:2.7.2.7]
+DBLINKS     RHEA: 13588
+///
+
+ENTRY       R01689                      Reaction
+NAME        butanoate:NAD+ delta2-oxidoreductase
+DEFINITION  Butanoic acid + NAD+ <=> 2-Butenoate + NADH + H+
+EQUATION    C00246 + C00003 <=> C01771 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00582  C00246_C01771
+ENZYME      1.3.1.31
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.1  With NAD+ or NADP+ as acceptor
+                1.3.1.31
+                 R01689  Butanoic acid + NAD+ <=> 2-Butenoate + NADH + H+
+DBLINKS     RHEA: 10203
+///
+
+ENTRY       R01697                      Reaction
+NAME        D-sorbitol:(acceptor) 1-oxidoreductase
+DEFINITION  D-Sorbitol + Acceptor <=> L-Sorbose + Reduced acceptor
+EQUATION    C00794 + C00028 <=> C00247 + C00030
+RCLASS      RC00102  C00247_C00794
+ENZYME      1.1.99.21
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.99  With unknown physiological acceptors
+                1.1.99.21
+                 R01697  D-Sorbitol + Acceptor <=> L-Sorbose + Reduced acceptor
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.99.21
+               R01697  Acceptor <=> Reduced acceptor
+DBLINKS     RHEA: 21323
+///

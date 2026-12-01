@@ -1,0 +1,208 @@
+ENTRY       R08613                      Reaction
+NAME        beta-D-mannoside mannohydrolase
+DEFINITION  beta-D-Mannoside + H2O <=> ROH + D-Mannose
+EQUATION    C02478 + C00001 <=> C01335 + C00159
+RCLASS      RC00529  C01335_C02478
+            RC00530  C00159_C02478
+ENZYME      3.2.1.25
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.25
+                 R08613  beta-D-Mannoside + H2O <=> ROH + D-Mannose
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.2.1.25
+               R08613  beta-D-Mannoside <=> ROH
+///
+
+ENTRY       R08614                      Reaction
+NAME        1,4-beta-D-mannooligosaccharide mannohydrolase
+DEFINITION  1,4-beta-D-Mannooligosaccharide + H2O <=> D-Mannose + 1,4-beta-D-Mannooligosaccharide
+EQUATION    C17207 + C00001 <=> C00159 + C17207
+REMARK      Same as: R06207
+ENZYME      3.2.1.25
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.25
+                 R08614  1,4-beta-D-Mannooligosaccharide + H2O <=> D-Mannose + 1,4-beta-D-Mannooligosaccharide
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.2.1.25
+               R08613  beta-D-Mannoside <=> ROH
+                R08614  1,4-beta-D-Mannooligosaccharide <=> 1,4-beta-D-Mannooligosaccharide
+///
+
+ENTRY       R08622                      Reaction
+NAME        homomethionine:2-oxo-acid aminotransferase
+DEFINITION  2-Oxo-5-methylthiopentanoic acid + L-Amino acid <=> Homomethionine + 2-Oxo acid
+EQUATION    C17211 + C00151 <=> C17213 + C00161
+RCLASS      RC00006  C17211_C17213
+            RC00025  C00151_C00161
+ENZYME      2.6.1.42
+PATHWAY     rn00966  Glucosinolate metabolism
+            rn01110  Biosynthesis of secondary metabolites
+            rn01210  2-Oxocarboxylic acid metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.6  Transferring nitrogenous groups
+               2.6.1  Transaminases
+                2.6.1.42
+                 R08622  2-Oxo-5-methylthiopentanoic acid + L-Amino acid <=> Homomethionine + 2-Oxo acid
+ORTHOLOGY   K00826  branched-chain amino acid aminotransferase [EC:2.6.1.42]
+///
+
+ENTRY       R08626                      Reaction
+NAME        dihomomethionine:2-oxo-acid aminotransferase
+DEFINITION  2-Oxo-6-methylthiohexanoic acid + L-Amino acid <=> Dihomomethionine + 2-Oxo acid
+EQUATION    C17216 + C00151 <=> C17217 + C00161
+RCLASS      RC00006  C17216_C17217
+            RC00025  C00151_C00161
+ENZYME      2.6.1.42
+PATHWAY     rn00966  Glucosinolate metabolism
+            rn01110  Biosynthesis of secondary metabolites
+            rn01210  2-Oxocarboxylic acid metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.6  Transferring nitrogenous groups
+               2.6.1  Transaminases
+                2.6.1.42
+                 R08626  2-Oxo-6-methylthiohexanoic acid + L-Amino acid <=> Dihomomethionine + 2-Oxo acid
+ORTHOLOGY   K00826  branched-chain amino acid aminotransferase [EC:2.6.1.42]
+///
+
+ENTRY       R08632                      Reaction
+NAME        L-cystathionine cysteine-lyase
+DEFINITION  L-Cystathionine <=> L-Cysteine + 2-Aminobut-2-enoate
+EQUATION    C02291 <=> C00097 + C17234
+COMMENT     a part of multi-step reaction (R01001, R08632+R08637)
+            subsequently R08637
+RCLASS      RC00069  C00097_C02291
+            RC02309  C02291_C17234
+ENZYME      4.4.1.1
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.4  Carbon-sulfur lyases
+               4.4.1  Carbon-sulfur lyases (only sub-subclass identified to date)
+                4.4.1.1
+                 R08632  L-Cystathionine <=> L-Cysteine + 2-Aminobut-2-enoate
+DBLINKS     RHEA: 24913
+///
+
+ENTRY       R08635                      Reaction
+NAME        L-methionine methanethiol-lyase
+DEFINITION  L-Methionine <=> Methanethiol + 2-Aminobut-2-enoate
+EQUATION    C00073 <=> C00409 + C17234
+COMMENT     a part of multi-step reaction (R00654, R08635+R08637)
+            subsequently R08637
+RCLASS      RC00196  C00073_C00409
+            RC02309  C00073_C17234
+ENZYME      4.4.1.11
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.4  Carbon-sulfur lyases
+               4.4.1  Carbon-sulfur lyases (only sub-subclass identified to date)
+                4.4.1.11
+                 R08635  L-Methionine <=> Methanethiol + 2-Aminobut-2-enoate
+DBLINKS     RHEA: 24749
+///
+
+ENTRY       R08639                      Reaction
+NAME        alpha-D-glucose 1,6-phosphomutase
+DEFINITION  D-Glucose 1-phosphate <=> D-Glucose 6-phosphate
+EQUATION    C00103 <=> C00092
+RCLASS      RC00408  C00092_C00103
+ENZYME      5.4.2.2         5.4.2.5
+PATHWAY     rn00500  Starch and sucrose metabolism
+            rn00521  Streptomycin biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00855  Glycogen degradation, glycogen => glucose-6P
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.4  Intramolecular transferases
+               5.4.2  Phosphotransferases (phosphomutases)
+                5.4.2.2
+                 R08639  D-Glucose 1-phosphate <=> D-Glucose 6-phosphate
+                5.4.2.5
+                 R08639  D-Glucose 1-phosphate <=> D-Glucose 6-phosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             5. Isomerase reactions
+              5.4.2.2
+               R08639  D-Glucose 1-phosphate <=> D-Glucose 6-phosphate
+              5.4.2.5
+               R08639  D-Glucose 6-phosphate
+ORTHOLOGY   K01835  phosphoglucomutase [EC:5.4.2.2]
+            K15778  phosphomannomutase / phosphoglucomutase [EC:5.4.2.8 5.4.2.2]
+///
+
+ENTRY       R08648                      Reaction
+NAME        pyruvate:2-oxobutanoate acetaldehydetransferase (decarboxylating)
+DEFINITION  Pyruvate + 2-Oxobutanoate <=> (S)-2-Aceto-2-hydroxybutanoate + CO2
+EQUATION    C00022 + C00109 <=> C06006 + C00011
+COMMENT     TPP-dependent enzymatic reaction (R00014+R04673)
+RCLASS      RC01192  C00109_C06006
+ENZYME      2.2.1.6
+PATHWAY     rn00290  Valine, leucine and isoleucine biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01210  2-Oxocarboxylic acid metabolism
+            rn01230  Biosynthesis of amino acids
+MODULE      M00019  Valine/isoleucine biosynthesis, pyruvate => valine / 2-oxobutanoate => isoleucine
+            M00570  Isoleucine biosynthesis, threonine => 2-oxobutanoate => isoleucine
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.2  Transferring aldehyde or ketonic groups
+               2.2.1  Transketolases and transaldolases
+                2.2.1.6
+                 R08648  Pyruvate + 2-Oxobutanoate <=> (S)-2-Aceto-2-hydroxybutanoate + CO2
+ORTHOLOGY   K01652  acetolactate synthase I/II/III large subunit [EC:2.2.1.6]
+            K01653  acetolactate synthase I/III small subunit [EC:2.2.1.6]
+            K11258  acetolactate synthase II small subunit [EC:2.2.1.6]
+DBLINKS     RHEA: 27657
+///
+
+ENTRY       R08657                      Reaction
+NAME        sn-glycerol 3-phosphate:ubiquinone oxidoreductase
+DEFINITION  sn-Glycerol 3-phosphate + Ubiquinone <=> Glycerone phosphate + Ubiquinol
+EQUATION    C00093 + C00399 <=> C00111 + C00390
+RCLASS      RC00029  C00093_C00111
+            RC00061  C00390_C00399
+ENZYME      1.1.5.3
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.5  With a quinone or similar compound as acceptor
+                1.1.5.3
+                 R08657  sn-Glycerol 3-phosphate + Ubiquinone <=> Glycerone phosphate + Ubiquinol
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.5.3
+               R00849  Quinone <=> Hydroquinone
+                R08657  Ubiquinone <=> Ubiquinol
+DBLINKS     RHEA: 28758
+///
+
+ENTRY       R08676                      Reaction
+NAME        ADP-glucose:D-fructose 2-alpha-D-glucosyltransferase
+DEFINITION  ADP + Sucrose <=> ADP-glucose + D-Fructose
+EQUATION    C00008 + C00089 <=> C00498 + C00095
+RCLASS      RC00005  C00008_C00498
+            RC00028  C00089_C00095
+ENZYME      2.4.1.13
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.13
+                 R08676  ADP + Sucrose <=> ADP-glucose + D-Fructose
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.4.1.13
+               R07256  NDP-glucose <=> NDP
+                R08676  ADP-glucose <=> ADP
+DBLINKS     RHEA: 55083
+///

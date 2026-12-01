@@ -1,0 +1,194 @@
+ENTRY       R00036                      Reaction
+NAME        5-aminolevulinate hydro-lyase (adding 5-aminolevulinate and cyclizing; porphobilinogen-forming)
+DEFINITION  2 5-Aminolevulinate <=> Porphobilinogen + 2 H2O
+EQUATION    2 C00430 <=> C00931 + 2 C00001
+RCLASS      RC00918  C00430_C00931
+            RC01781  C00430_C00931
+ENZYME      4.2.1.24
+PATHWAY     rn00860  Porphyrin metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01240  Biosynthesis of cofactors
+MODULE      M00121  Heme biosynthesis, plants and bacteria, glutamate => heme
+            M00846  Siroheme biosynthesis, glutamyl-tRNA => siroheme
+            M00868  Heme biosynthesis, animals and fungi, glycine => heme
+            M00926  Heme biosynthesis, bacteria, glutamyl-tRNA => coproporphyrin III => heme
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.24
+                 R00036  2 5-Aminolevulinate <=> Porphobilinogen + 2 H2O
+ORTHOLOGY   K01698  porphobilinogen synthase [EC:4.2.1.24]
+DBLINKS     RHEA: 24067
+///
+
+ENTRY       R00045                      Reaction
+NAME        3,4-dihydroxy-L-phenylalanine:oxygen oxidoreductase
+DEFINITION  Oxygen + 2 3,4-Dihydroxy-L-phenylalanine <=> 2 Dopaquinone + 2 H2O
+EQUATION    C00007 + 2 C00355 <=> 2 C00822 + 2 C00001
+RCLASS      RC00180  C00355_C00822
+ENZYME      1.10.3.1        1.14.18.1
+PATHWAY     rn00350  Tyrosine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.10  Acting on diphenols and related substances as donors
+               1.10.3  With oxygen as acceptor
+                1.10.3.1
+                 R00045  Oxygen + 2 3,4-Dihydroxy-L-phenylalanine <=> 2 Dopaquinone + 2 H2O
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.18  With another compound as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.18.1
+                 R00045  Oxygen + 2 3,4-Dihydroxy-L-phenylalanine <=> 2 Dopaquinone + 2 H2O
+ORTHOLOGY   K00422  polyphenol oxidase [EC:1.10.3.1]
+DBLINKS     RHEA: 34290
+///
+
+ENTRY       R00048                      Reaction
+NAME        (R)-3-((R)-3-hydroxybutanoyloxy)-butanoate hydroxybutanoylhydrolase
+DEFINITION  (R)-3-((R)-3-Hydroxybutanoyloxy)butanoate + H2O <=> 2 (R)-3-Hydroxybutanoate
+EQUATION    C04546 + C00001 <=> 2 C01089
+RCLASS      RC00037  C01089_C04546
+            RC00094  C01089_C04546
+ENZYME      3.1.1.22
+PATHWAY     rn00650  Butanoate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.1  Carboxylic-ester hydrolases
+                3.1.1.22
+                 R00048  (R)-3-((R)-3-Hydroxybutanoyloxy)butanoate + H2O <=> 2 (R)-3-Hydroxybutanoate
+ORTHOLOGY   K07518  hydroxybutyrate-dimer hydrolase [EC:3.1.1.22]
+DBLINKS     RHEA: 10175
+///
+
+ENTRY       R00052                      Reaction
+NAME        chloride:hydrogen-peroxide oxidoreductase
+DEFINITION  Hydrogen peroxide + Alkane + Hydrochloric acid <=> RCl + 2 H2O
+EQUATION    C00027 + C01371 + C01327 <=> C01334 + 2 C00001
+RCLASS      RC02324  C01334_C01371
+ENZYME      1.11.1.10
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.11  Acting on a peroxide as acceptor
+               1.11.1  Peroxidases
+                1.11.1.10
+                 R00052  Hydrogen peroxide + Alkane + Hydrochloric acid <=> RCl + 2 H2O
+///
+
+ENTRY       R00058                      Reaction
+NAME        catechol:oxygen oxidoreductase;
+            1,2-benzenediol:oxygen oxidoreductase
+DEFINITION  Oxygen + 2 Catechol <=> 2 o-Benzoquinone + 2 H2O
+EQUATION    C00007 + 2 C00090 <=> 2 C02351 + 2 C00001
+RCLASS      RC00180  C00090_C02351
+ENZYME      1.10.3.1        1.14.18.1
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.10  Acting on diphenols and related substances as donors
+               1.10.3  With oxygen as acceptor
+                1.10.3.1
+                 R00058  Oxygen + 2 Catechol <=> 2 o-Benzoquinone + 2 H2O
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.18  With another compound as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.18.1
+                 R00058  Oxygen + 2 Catechol <=> 2 o-Benzoquinone + 2 H2O
+DBLINKS     RHEA: 21635
+///
+
+ENTRY       R00059                      Reaction
+NAME        N-(6-aminohexanoyl)-6-aminohexanoate amidohydrolase
+DEFINITION  N-(6-Aminohexanoyl)-6-aminohexanoate + H2O <=> 2 6-Aminohexanoate
+EQUATION    C01255 + C00001 <=> 2 C02378
+RCLASS      RC00090  C01255_C02378
+            RC00096  C01255_C02378
+ENZYME      3.5.1.46
+PATHWAY     rn00930  Caprolactam degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.1  In linear amides
+                3.5.1.46
+                 R00059  N-(6-Aminohexanoyl)-6-aminohexanoate + H2O <=> 2 6-Aminohexanoate
+ORTHOLOGY   K01453  6-aminohexanoate-oligomer exohydrolase [EC:3.5.1.46]
+DBLINKS     RHEA: 21367
+///
+
+ENTRY       R00066                      Reaction
+NAME        6,7-dimethyl-8-(1-D-ribityl)lumazine:6,7-dimethyl-8-(1-D-ribityl)lumazine 2,3-butanediyltransferase
+DEFINITION  2 6,7-Dimethyl-8-(D-ribityl)lumazine <=> Riboflavin + 5-Amino-6-(1-D-ribitylamino)uracil
+EQUATION    2 C04332 <=> C00255 + C04732
+RCLASS      RC00958  C00255_C04332
+            RC00960  C04332_C04732
+ENZYME      2.5.1.9
+PATHWAY     rn00740  Riboflavin metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01240  Biosynthesis of cofactors
+MODULE      M00125  Riboflavin biosynthesis, plants and bacteria, GTP => riboflavin/FMN/FAD
+            M00911  Riboflavin biosynthesis, fungi, GTP => riboflavin/FMN/FAD
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.9
+                 R00066  2 6,7-Dimethyl-8-(D-ribityl)lumazine <=> Riboflavin + 5-Amino-6-(1-D-ribitylamino)uracil
+ORTHOLOGY   K00793  riboflavin synthase [EC:2.5.1.9]
+DBLINKS     RHEA: 20775
+///
+
+ENTRY       R00067                      Reaction
+NAME        reduced ferredoxin:dinitrogen oxidoreductase (ATP-hydrolysing)
+DEFINITION  2 e- + 2 H+ <=> Hydrogen
+EQUATION    2 C05359 + 2 C00080 <=> C00282
+COMMENT     a part of multi-step reaction (see R05185, R00002+R00067+R00153+R02802+R04782)
+ENZYME      1.18.6.1
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.18  Acting on iron-sulfur proteins as donors
+               1.18.6  With dinitrogen as acceptor
+                1.18.6.1
+                 R00067  2 e- + 2 H+ <=> Hydrogen
+///
+
+ENTRY       R00068                      Reaction
+NAME        L-ascorbate:oxygen oxidoreductase
+DEFINITION  Oxygen + 2 Ascorbate <=> 2 Dehydroascorbate + 2 H2O
+EQUATION    C00007 + 2 C00072 <=> 2 C05422 + 2 C00001
+RCLASS      RC00092  C00072_C05422
+ENZYME      1.10.3.3
+PATHWAY     rn00053  Ascorbate and aldarate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.10  Acting on diphenols and related substances as donors
+               1.10.3  With oxygen as acceptor
+                1.10.3.3
+                 R00068  Oxygen + 2 Ascorbate <=> 2 Dehydroascorbate + 2 H2O
+ORTHOLOGY   K00423  L-ascorbate oxidase [EC:1.10.3.3]
+DBLINKS     RHEA: 30246
+///
+
+ENTRY       R00073                      Reaction
+NAME        reduced acceptor:prostaglandin G2 oxidoreductase
+DEFINITION  Prostaglandin H2 + Acceptor + H2O <=> Prostaglandin G2 + Reduced acceptor
+EQUATION    C00427 + C00028 + C00001 <=> C05956 + C00030
+COMMENT     the latter part (peroxidase) of multi-step reaction (see R01599, R01590+R00073)
+            following after R01590
+RCLASS      RC00982  C00427_C05956
+ENZYME      1.14.99.1
+PATHWAY     rn00590  Arachidonic acid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.99  Miscellaneous
+                1.14.99.1
+                 R00073  Prostaglandin H2 + Acceptor + H2O <=> Prostaglandin G2 + Reduced acceptor
+ORTHOLOGY   K00509  prostaglandin-endoperoxide synthase 1 [EC:1.14.99.1]
+            K11987  prostaglandin-endoperoxide synthase 2 [EC:1.14.99.1]
+///

@@ -1,0 +1,233 @@
+ENTRY       R00546                      Reaction
+NAME        N-acyl-L-aspartate amidohydrolase
+DEFINITION  N-Acyl-L-aspartate + H2O <=> Carboxylate + L-Aspartate
+EQUATION    C02715 + C00001 <=> C00060 + C00049
+RCLASS      RC00064  C00049_C02715
+            RC00328  C00060_C02715
+ENZYME      3.5.1.15
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.1  In linear amides
+                3.5.1.15
+                 R00546  N-Acyl-L-aspartate + H2O <=> Carboxylate + L-Aspartate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.5.1.15
+               R00546  N-Acyl-L-aspartate <=> Carboxylate
+DBLINKS     RHEA: 10875
+///
+
+ENTRY       R00548                      Reaction
+NAME        riboflavin-5-phosphate phosphohydrolase
+DEFINITION  FMN + H2O <=> Riboflavin + Orthophosphate
+EQUATION    C00061 + C00001 <=> C00255 + C00009
+RCLASS      RC00017  C00061_C00255
+ENZYME      3.1.3.2         3.1.3.102
+PATHWAY     rn00740  Riboflavin metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.3  Phosphoric-monoester hydrolases
+                3.1.3.2
+                 R00548  FMN + H2O <=> Riboflavin + Orthophosphate
+                3.1.3.102
+                 R00548  FMN + H2O <=> Riboflavin + Orthophosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.1.3.2
+               R00626  Orthophosphoric monoester <=> Alcohol
+                R00548  FMN <=> Riboflavin
+ORTHOLOGY   K01078  acid phosphatase [EC:3.1.3.2]
+            K01093  4-phytase / acid phosphatase [EC:3.1.3.26 3.1.3.2]
+            K03788  acid phosphatase (class B) [EC:3.1.3.2]
+            K09474  acid phosphatase (class A) [EC:3.1.3.2]
+            K14379  tartrate-resistant acid phosphatase type 5 [EC:3.1.3.2]
+            K14394  low molecular weight phosphotyrosine protein phosphatase [EC:3.1.3.2 3.1.3.48]
+            K14410  lysosomal acid phosphatase [EC:3.1.3.2]
+            K20860  FMN hydrolase / 5-amino-6-(5-phospho-D-ribitylamino)uracil phosphatase [EC:3.1.3.102 3.1.3.104]
+            K20861  FMN hydrolase / 5-amino-6-(5-phospho-D-ribitylamino)uracil phosphatase [EC:3.1.3.102 3.1.3.104]
+            K20862  FMN hydrolase / 5-amino-6-(5-phospho-D-ribitylamino)uracil phosphatase [EC:3.1.3.102 3.1.3.104]
+            K20884  riboflavin kinase / FMN hydrolase [EC:2.7.1.26 3.1.3.102]
+            K23458  repressible acid phosphatase [EC:3.1.3.2]
+DBLINKS     RHEA: 35590
+///
+
+ENTRY       R00549                      Reaction
+NAME        ATP:riboflavin 5'-phosphotransferase
+DEFINITION  ATP + Riboflavin <=> ADP + FMN
+EQUATION    C00002 + C00255 <=> C00008 + C00061
+RCLASS      RC00002  C00002_C00008
+            RC00017  C00061_C00255
+ENZYME      2.7.1.26
+PATHWAY     rn00740  Riboflavin metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01240  Biosynthesis of cofactors
+MODULE      M00125  Riboflavin biosynthesis, plants and bacteria, GTP => riboflavin/FMN/FAD
+            M00911  Riboflavin biosynthesis, fungi, GTP => riboflavin/FMN/FAD
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.26
+                 R00549  ATP + Riboflavin <=> ADP + FMN
+ORTHOLOGY   K00861  riboflavin kinase [EC:2.7.1.26]
+            K11753  riboflavin kinase / FMN adenylyltransferase [EC:2.7.1.26 2.7.7.2]
+            K20884  riboflavin kinase / FMN hydrolase [EC:2.7.1.26 3.1.3.102]
+DBLINKS     RHEA: 14360
+///
+
+ENTRY       R00551                      Reaction
+NAME        L-arginine amidinohydrolase
+DEFINITION  L-Arginine + H2O <=> L-Ornithine + Urea
+EQUATION    C00062 + C00001 <=> C00077 + C00086
+RCLASS      RC00024  C00062_C00077
+            RC00329  C00062_C00086
+ENZYME      3.5.3.1
+PATHWAY     rn00220  Arginine biosynthesis
+            rn00330  Arginine and proline metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01230  Biosynthesis of amino acids
+MODULE      M00029  Urea cycle
+            M00134  Polyamine biosynthesis, arginine => ornithine => putrescine
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.3  In linear amidines
+                3.5.3.1
+                 R00551  L-Arginine + H2O <=> L-Ornithine + Urea
+ORTHOLOGY   K01476  arginase [EC:3.5.3.1]
+DBLINKS     RHEA: 20572
+///
+
+ENTRY       R00552                      Reaction
+NAME        L-arginine iminohydrolase
+DEFINITION  L-Arginine + H2O <=> L-Citrulline + Ammonia
+EQUATION    C00062 + C00001 <=> C00327 + C00014
+RCLASS      RC00177  C00062_C00327
+ENZYME      3.5.3.6
+PATHWAY     rn00220  Arginine biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.3  In linear amidines
+                3.5.3.6
+                 R00552  L-Arginine + H2O <=> L-Citrulline + Ammonia
+ORTHOLOGY   K01478  arginine deiminase [EC:3.5.3.6]
+DBLINKS     RHEA: 19600
+///
+
+ENTRY       R00554                      Reaction
+NAME        ATP:L-arginine Nomega-phosphotransferase
+DEFINITION  ATP + L-Arginine <=> ADP + L-Arginine phosphate
+EQUATION    C00002 + C00062 <=> C00008 + C05945
+RCLASS      RC00002  C00002_C00008
+            RC00203  C00062_C05945
+ENZYME      2.7.3.3
+PATHWAY     rn00330  Arginine and proline metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.3  Phosphotransferases with a nitrogenous group as acceptor
+                2.7.3.3
+                 R00554  ATP + L-Arginine <=> ADP + L-Arginine phosphate
+ORTHOLOGY   K00934  arginine kinase [EC:2.7.3.3]
+DBLINKS     RHEA: 22943
+///
+
+ENTRY       R00557                      Reaction
+NAME        L-arginine,NADPH:oxygen oxidoreductase (nitric-oxide-forming)
+DEFINITION  2 L-Arginine + 4 Oxygen + 3 NADPH + 3 H+ <=> 2 Nitric oxide + 2 L-Citrulline + 3 NADP+ + 4 H2O
+EQUATION    2 C00062 + 4 C00007 + 3 C00005 + 3 C00080 <=> 2 C00533 + 2 C00327 + 3 C00006 + 4 C00001
+COMMENT     multi-step reaction (see R00558+R00111)
+            NADH (see R10106)
+RCLASS      RC00001  C00005_C00006
+            RC00177  C00062_C00327
+ENZYME      1.14.13.39
+PATHWAY     rn00220  Arginine biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.13  With NADH or NADPH as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.13.39
+                 R00557  2 L-Arginine + 4 Oxygen + 3 NADPH + 3 H+ <=> 2 Nitric oxide + 2 L-Citrulline + 3 NADP+ + 4 H2O
+ORTHOLOGY   K13240  nitric-oxide synthase, brain [EC:1.14.13.39]
+            K13241  nitric-oxide synthase, inducible [EC:1.14.13.39]
+            K13242  nitric-oxide synthase, endothelial [EC:1.14.13.39]
+DBLINKS     RHEA: 19900
+///
+
+ENTRY       R00558                      Reaction
+NAME        L-arginine,NADPH:oxygen oxidoreductase (N-(omega)-hydroxyarginine-forming)
+DEFINITION  L-Arginine + Oxygen + NADPH + H+ <=> N(omega)-Hydroxyarginine + NADP+ + H2O
+EQUATION    C00062 + C00007 + C00005 + C00080 <=> C05933 + C00006 + C00001
+COMMENT     the former part of multi-step reaction (see R00557, R00558+R00111)
+            subsequently R00111
+            NADH (see R10107)
+RCLASS      RC00001  C00005_C00006
+            RC00330  C00062_C05933
+ENZYME      1.14.13.39
+PATHWAY     rn00330  Arginine and proline metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.13  With NADH or NADPH as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.13.39
+                 R00558  L-Arginine + Oxygen + NADPH + H+ <=> N(omega)-Hydroxyarginine + NADP+ + H2O
+ORTHOLOGY   K13240  nitric-oxide synthase, brain [EC:1.14.13.39]
+            K13241  nitric-oxide synthase, inducible [EC:1.14.13.39]
+            K13242  nitric-oxide synthase, endothelial [EC:1.14.13.39]
+DBLINKS     RHEA: 24663
+///
+
+ENTRY       R00565                      Reaction
+NAME        L-arginine:glycine amidinotransferase
+DEFINITION  L-Arginine + Glycine <=> L-Ornithine + Guanidinoacetate
+EQUATION    C00062 + C00037 <=> C00077 + C00581
+RCLASS      RC00024  C00037_C00581  C00062_C00077
+            RC02749  C00062_C00581
+ENZYME      2.1.4.1
+PATHWAY     rn00260  Glycine, serine and threonine metabolism
+            rn00330  Arginine and proline metabolism
+            rn01100  Metabolic pathways
+MODULE      M00047  Creatine pathway
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.4  Amidinotransferases
+                2.1.4.1
+                 R00565  L-Arginine + Glycine <=> L-Ornithine + Guanidinoacetate
+ORTHOLOGY   K00613  glycine amidinotransferase [EC:2.1.4.1]
+DBLINKS     RHEA: 13204
+///
+
+ENTRY       R00566                      Reaction
+NAME        L-arginine carboxy-lyase (agmatine-forming)
+DEFINITION  L-Arginine <=> Agmatine + CO2
+EQUATION    C00062 <=> C00179 + C00011
+RCLASS      RC00299  C00062_C00179
+ENZYME      4.1.1.19
+PATHWAY     rn00330  Arginine and proline metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00133  Polyamine biosynthesis, arginine => agmatine => putrescine => spermidine
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.1  Carboxy-lyases
+                4.1.1.19
+                 R00566  L-Arginine <=> Agmatine + CO2
+ORTHOLOGY   K01583  arginine decarboxylase [EC:4.1.1.19]
+            K01584  arginine decarboxylase [EC:4.1.1.19]
+            K01585  arginine decarboxylase [EC:4.1.1.19]
+            K02626  arginine decarboxylase [EC:4.1.1.19]
+DBLINKS     RHEA: 17644
+///

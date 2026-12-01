@@ -1,0 +1,202 @@
+ENTRY       R05112                      Reaction
+NAME        Gal-beta1->3GalNAc-beta1->4Gal-beta1->4Glc-beta1->1'Cer (GA1) galactohydrolase
+DEFINITION  GA1 + H2O <=> GA2 + D-Galactose
+EQUATION    C06136 + C00001 <=> C06135 + C00124
+REMARK      Same as: R05994
+RCLASS      RC00049  C00124_C06136  C06135_C06136
+ENZYME      3.2.1.23
+PATHWAY     rn00600  Sphingolipid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.23
+                 R05112  GA1 + H2O <=> GA2 + D-Galactose
+ORTHOLOGY   K12309  beta-galactosidase [EC:3.2.1.23]
+///
+
+ENTRY       R05115                      Reaction
+NAME        acylneuraminyl hydrolase
+DEFINITION  GT1b + N-Acetylneuraminate <=> GQ1 + H2O
+EQUATION    C06140 + C00270 <=> C06139 + C00001
+REMARK      Same as: R05996
+RCLASS      RC00265  C06139_C06140
+            RC01268  C00270_C06139
+ENZYME      3.2.1.18
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.18
+                 R05115  GT1b + N-Acetylneuraminate <=> GQ1 + H2O
+///
+
+ENTRY       R05117                      Reaction
+DEFINITION  GT1b + H2O <=> GD1b + N-Acetylneuraminate
+EQUATION    C06140 + C00001 <=> C06141 + C00270
+REMARK      Same as: R05998
+RCLASS      RC00028  C00270_C06140
+            RC00077  C06140_C06141
+ENZYME      3.2.1.18
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.18
+                 R05117  GT1b + H2O <=> GD1b + N-Acetylneuraminate
+///
+
+ENTRY       R05118                      Reaction
+DEFINITION  Poly-beta-hydroxybutyrate + H2O <=> Poly[(R)-3-hydroxybutanoate]x + (R)-3-((R)-3-Hydroxybutanoyloxy)butanoate
+EQUATION    C06143 + C00001 <=> C11552 + C04546
+ENZYME      3.1.1.75
+PATHWAY     rn00650  Butanoate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.1  Carboxylic-ester hydrolases
+                3.1.1.75
+                 R05118  Poly-beta-hydroxybutyrate + H2O <=> Poly[(R)-3-hydroxybutanoate]x + (R)-3-((R)-3-Hydroxybutanoyloxy)butanoate
+ORTHOLOGY   K05973  poly(3-hydroxybutyrate) depolymerase [EC:3.1.1.75]
+DBLINKS     RHEA: 56395
+///
+
+ENTRY       R05133                      Reaction
+NAME        arbutin 6-phosphate glucohydrolase
+DEFINITION  Arbutin 6-phosphate + H2O <=> Hydroquinone + beta-D-Glucose 6-phosphate
+EQUATION    C06187 + C00001 <=> C00530 + C01172
+RCLASS      RC00171  C00530_C06187
+            RC00714  C01172_C06187
+ENZYME      3.2.1.86
+PATHWAY     rn00010  Glycolysis / Gluconeogenesis
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.86
+                 R05133  Arbutin 6-phosphate + H2O <=> Hydroquinone + beta-D-Glucose 6-phosphate
+ORTHOLOGY   K01222  6-phospho-beta-glucosidase [EC:3.2.1.86]
+            K01223  6-phospho-beta-glucosidase [EC:3.2.1.86]
+DBLINKS     RHEA: 28513
+///
+
+ENTRY       R05134                      Reaction
+NAME        salicin 6-phosphate glucohydrolase
+DEFINITION  Salicin 6-phosphate + H2O <=> Salicyl alcohol + beta-D-Glucose 6-phosphate
+EQUATION    C06188 + C00001 <=> C02323 + C01172
+RCLASS      RC00171  C02323_C06188
+            RC00714  C01172_C06188
+ENZYME      3.2.1.86
+PATHWAY     rn00010  Glycolysis / Gluconeogenesis
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.86
+                 R05134  Salicin 6-phosphate + H2O <=> Salicyl alcohol + beta-D-Glucose 6-phosphate
+ORTHOLOGY   K01222  6-phospho-beta-glucosidase [EC:3.2.1.86]
+            K01223  6-phospho-beta-glucosidase [EC:3.2.1.86]
+DBLINKS     RHEA: 33130
+///
+
+ENTRY       R05135                      Reaction
+NAME        2',3'-cyclic GMP 3'-nucleotidohydrolase
+DEFINITION  2',3'-Cyclic GMP + H2O <=> Guanosine 3'-phosphate
+EQUATION    C06194 + C00001 <=> C06193
+RCLASS      RC00296  C06193_C06194
+ENZYME      3.1.4.16
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.4  Phosphoric-diester hydrolases
+                3.1.4.16
+                 R05135  2',3'-Cyclic GMP + H2O <=> Guanosine 3'-phosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.1.4.16
+               R03423  2',3'-Cyclic nucleotide <=> Nucleoside 3'-phosphate
+                R05135  2',3'-Cyclic GMP <=> Guanosine 3'-phosphate
+ORTHOLOGY   K01119  2',3'-cyclic-nucleotide 2'-phosphodiesterase / 3'-nucleotidase [EC:3.1.4.16 3.1.3.6]
+            K08693  2',3'-cyclic-nucleotide 2'-phosphodiesterase / 3'-nucleotidase / 5'-nucleotidase [EC:3.1.4.16 3.1.3.6 3.1.3.5]
+            K09769  2',3'-cyclic-nucleotide 2'-phosphodiesterase [EC:3.1.4.16]
+            K24670  2',3'-cyclic-nucleotide 2'-phosphodiesterase / phosphoenolpyruvate phosphatase [EC:3.1.4.16 3.1.3.60]
+DBLINKS     RHEA: 27861
+///
+
+ENTRY       R05140                      Reaction
+NAME        sucrose:2,6-beta-D-fructan 6-beta-D-fructosyltransferase
+DEFINITION  D-Glucose + Levan <=> Sucrose + Levan
+EQUATION    C00031 + C06215 <=> C00089 + C06215
+REMARK      Same as: R06079
+RCLASS      RC00077  C00031_C00089
+ENZYME      2.4.1.10
+PATHWAY     rn00500  Starch and sucrose metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.10
+                 R05140  D-Glucose + Levan <=> Sucrose + Levan
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.4.1.10
+               R05140  D-Glucose
+ORTHOLOGY   K00692  levansucrase [EC:2.4.1.10]
+DBLINKS     RHEA: 13656
+///
+
+ENTRY       R05145                      Reaction
+NAME        biotinyl-5'-AMP:apo-[carboxylase] ligase (AMP-forming)
+DEFINITION  Biotinyl-5'-AMP + Apo-[carboxylase] <=> AMP + Holo-[carboxylase]
+EQUATION    C05921 + C06249 <=> C00020 + C06250
+COMMENT     general reaction (see R04562, R04563, R04582 and R04604)
+            following after R01074
+RCLASS      RC00070  C00020_C05921
+            RC00096  C06249_C06250
+            RC02896  C05921_C06250
+ENZYME      6.3.4.9         6.3.4.10        6.3.4.11        6.3.4.15
+PATHWAY     rn00780  Biotin metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.3  Forming carbon-nitrogen bonds
+               6.3.4  Other carbon-nitrogen ligases
+                6.3.4.9
+                 R05145  Biotinyl-5'-AMP + Apo-[carboxylase] <=> AMP + Holo-[carboxylase]
+                6.3.4.10
+                 R05145  Biotinyl-5'-AMP + Apo-[carboxylase] <=> AMP + Holo-[carboxylase]
+                6.3.4.11
+                 R05145  Biotinyl-5'-AMP + Apo-[carboxylase] <=> AMP + Holo-[carboxylase]
+                6.3.4.15
+                 R05145  Biotinyl-5'-AMP + Apo-[carboxylase] <=> AMP + Holo-[carboxylase]
+ORTHOLOGY   K01942  biotin---protein ligase [EC:6.3.4.9 6.3.4.10 6.3.4.11 6.3.4.15]
+            K01947  biotin---[acetyl-CoA-carboxylase] ligase / type III pantothenate kinase [EC:6.3.4.15 2.7.1.33]
+            K03524  BirA family transcriptional regulator, biotin operon repressor / biotin---[acetyl-CoA-carboxylase] ligase [EC:6.3.4.15]
+DBLINKS     RHEA: 59735
+///
+
+ENTRY       R05149                      Reaction
+NAME        S-adenosyl-L-methionine:1-precorrin-6Y C5,15-methyltransferase (C-12-decarboxylating)
+DEFINITION  2 S-Adenosyl-L-methionine + Precorrin 6Y <=> 2 S-Adenosyl-L-homocysteine + Precorrin 8X + CO2
+EQUATION    2 C00019 + C06319 <=> 2 C00021 + C06408 + C00011
+RCLASS      RC00003  C00019_C00021
+            RC01279  C06319_C06408
+ENZYME      2.1.1.132
+PATHWAY     rn00860  Porphyrin metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00925  Cobalamin biosynthesis, aerobic, uroporphyrinogen III => precorrin 2 => cobyrinate a,c-diamide
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.132
+                 R05149  2 S-Adenosyl-L-methionine + Precorrin 6Y <=> 2 S-Adenosyl-L-homocysteine + Precorrin 8X + CO2
+ORTHOLOGY   K00595  precorrin-6B C5,15-methyltransferase / cobalt-precorrin-6B C5,C15-methyltransferase [EC:2.1.1.132 2.1.1.289 2.1.1.196]
+DBLINKS     RHEA: 17480
+///

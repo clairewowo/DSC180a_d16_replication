@@ -1,0 +1,203 @@
+ENTRY       R04452                      Reaction
+NAME        1-alkyl-2-acetyl-sn-glycero-3-phosphocholine acetohydrolase
+DEFINITION  2-Acetyl-1-alkyl-sn-glycero-3-phosphocholine + H2O <=> 1-Organyl-2-lyso-sn-glycero-3-phosphocholine + Acetate
+EQUATION    C04598 + C00001 <=> C04317 + C00033
+RCLASS      RC00037  C04317_C04598
+            RC00094  C00033_C04598
+ENZYME      3.1.1.47
+PATHWAY     rn00565  Ether lipid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.1  Carboxylic-ester hydrolases
+                3.1.1.47
+                 R04452  2-Acetyl-1-alkyl-sn-glycero-3-phosphocholine + H2O <=> 1-Organyl-2-lyso-sn-glycero-3-phosphocholine + Acetate
+ORTHOLOGY   K01062  platelet-activating factor acetylhydrolase [EC:3.1.1.47]
+            K16794  platelet-activating factor acetylhydrolase IB subunit alpha
+            K16795  platelet-activating factor acetylhydrolase IB subunit beta/gamma [EC:3.1.1.47]
+DBLINKS     RHEA: 17780
+///
+
+ENTRY       R04455                      Reaction
+NAME        hydrogen:N5,N10-methenyltetraydromethanopterin oxidoreductase
+DEFINITION  5,10-Methenyltetrahydromethanopterin + Hydrogen <=> 5,10-Methylenetetrahydromethanopterin + H+
+EQUATION    C04330 + C00282 <=> C04377 + C00080
+RCLASS      RC00202  C04330_C04377
+ENZYME      1.12.98.2
+PATHWAY     rn00680  Methane metabolism
+            rn01100  Metabolic pathways
+            rn01200  Carbon metabolism
+MODULE      M00567  Methanogenesis, CO2 => methane
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.12  Acting on hydrogen as donor
+               1.12.98  With other, known, physiological acceptors
+                1.12.98.2
+                 R04455  5,10-Methenyltetrahydromethanopterin + Hydrogen <=> 5,10-Methylenetetrahydromethanopterin + H+
+ORTHOLOGY   K13942  5,10-methenyltetrahydromethanopterin hydrogenase [EC:1.12.98.2]
+DBLINKS     RHEA: 20020
+///
+
+ENTRY       R04456                      Reaction
+NAME        5,10-methylenetetrahydromethanopterin:coenzyme-F420 oxidoreductase
+DEFINITION  5,10-Methylenetetrahydromethanopterin + Coenzyme F420 + H+ <=> 5,10-Methenyltetrahydromethanopterin + Reduced coenzyme F420
+EQUATION    C04377 + C00876 + C00080 <=> C04330 + C01080
+RCLASS      RC00202  C04330_C04377
+            RC02628  C00876_C01080
+ENZYME      1.5.98.1
+PATHWAY     rn00680  Methane metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+MODULE      M00567  Methanogenesis, CO2 => methane
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.5  Acting on the CH-NH group of donors
+               1.5.98  With other, known, physiological acceptors
+                1.5.98.1
+                 R04456  5,10-Methylenetetrahydromethanopterin + Coenzyme F420 + H+ <=> 5,10-Methenyltetrahydromethanopterin + Reduced coenzyme F420
+ORTHOLOGY   K00319  methylenetetrahydromethanopterin dehydrogenase [EC:1.5.98.1]
+DBLINKS     RHEA: 16724
+///
+
+ENTRY       R04463                      Reaction
+NAME        5'-phosphoribosylformylglycinamide:L-glutamine amido-ligase (ADP-forming)
+DEFINITION  ATP + 5'-Phosphoribosyl-N-formylglycinamide + L-Glutamine + H2O <=> ADP + Orthophosphate + 2-(Formamido)-N1-(5'-phosphoribosyl)acetamidine + L-Glutamate
+EQUATION    C00002 + C04376 + C00064 + C00001 <=> C00008 + C00009 + C04640 + C00025
+RCLASS      RC00002  C00002_C00008
+            RC00010  C00025_C00064
+            RC01160  C04376_C04640
+ENZYME      6.3.5.3
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00048  De novo purine biosynthesis, PRPP + glutamine => IMP
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.3  Forming carbon-nitrogen bonds
+               6.3.5  Carbon-nitrogen ligases with glutamine as amido-N-donor
+                6.3.5.3
+                 R04463  ATP + 5'-Phosphoribosyl-N-formylglycinamide + L-Glutamine + H2O <=> ADP + Orthophosphate + 2-(Formamido)-N1-(5'-phosphoribosyl)acetamidine + L-Glutamate
+ORTHOLOGY   K01952  phosphoribosylformylglycinamidine synthase [EC:6.3.5.3]
+            K23264  phosphoribosylformylglycinamidine synthase subunit PurS [EC:6.3.5.3]
+            K23265  phosphoribosylformylglycinamidine synthase subunit PurQ / glutaminase [EC:6.3.5.3 3.5.1.2]
+            K23269  phosphoribosylformylglycinamidine synthase subunit PurL [EC:6.3.5.3]
+            K23270  phosphoribosylformylglycinamidine synthase subunit PurSL [EC:6.3.5.3]
+DBLINKS     RHEA: 17132
+///
+
+ENTRY       R04464                      Reaction
+NAME        5,10-methylenetetrahydromethanopterin:coenzyme-F420 oxidoreductase
+DEFINITION  5,10-Methylenetetrahydromethanopterin + Reduced coenzyme F420 <=> 5-Methyl-5,6,7,8-tetrahydromethanopterin + Coenzyme F420
+EQUATION    C04377 + C01080 <=> C04488 + C00876
+RCLASS      RC01607  C04377_C04488
+            RC02628  C00876_C01080
+ENZYME      1.5.98.2
+PATHWAY     rn00680  Methane metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+MODULE      M00567  Methanogenesis, CO2 => methane
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.5  Acting on the CH-NH group of donors
+               1.5.98  With other, known, physiological acceptors
+                1.5.98.2
+                 R04464  5,10-Methylenetetrahydromethanopterin + Reduced coenzyme F420 <=> 5-Methyl-5,6,7,8-tetrahydromethanopterin + Coenzyme F420
+ORTHOLOGY   K00320  5,10-methylenetetrahydromethanopterin reductase [EC:1.5.98.2]
+DBLINKS     RHEA: 21147
+///
+
+ENTRY       R04470                      Reaction
+NAME        digalactosyl-diacylglycerol galactohydrolase
+DEFINITION  Digalactosyl-diacylglycerol + H2O <=> 1,2-Diacyl-3-beta-D-galactosyl-sn-glycerol + D-Galactose
+EQUATION    C06037 + C00001 <=> C03692 + C00124
+RCLASS      RC00059  C03692_C06037
+            RC00451  C00124_C06037
+ENZYME      3.2.1.22
+PATHWAY     rn00561  Glycerolipid metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.22
+                 R04470  Digalactosyl-diacylglycerol + H2O <=> 1,2-Diacyl-3-beta-D-galactosyl-sn-glycerol + D-Galactose
+ORTHOLOGY   K01189  alpha-galactosidase [EC:3.2.1.22]
+            K07406  alpha-galactosidase [EC:3.2.1.22]
+            K07407  alpha-galactosidase [EC:3.2.1.22]
+///
+
+ENTRY       R04475                      Reaction
+NAME        N-succinyl-L-2,6-diaminoheptanedioate:2-oxoglutarate amino-transferase
+DEFINITION  N-Succinyl-LL-2,6-diaminoheptanedioate + 2-Oxoglutarate <=> N-Succinyl-2-L-amino-6-oxoheptanedioate + L-Glutamate
+EQUATION    C04421 + C00026 <=> C04462 + C00025
+RCLASS      RC00006  C00025_C00026  C04421_C04462
+ENZYME      2.6.1.17
+PATHWAY     rn00300  Lysine biosynthesis
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01230  Biosynthesis of amino acids
+MODULE      M00016  Lysine biosynthesis, succinyl-DAP pathway, aspartate => lysine
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.6  Transferring nitrogenous groups
+               2.6.1  Transaminases
+                2.6.1.17
+                 R04475  N-Succinyl-LL-2,6-diaminoheptanedioate + 2-Oxoglutarate <=> N-Succinyl-2-L-amino-6-oxoheptanedioate + L-Glutamate
+ORTHOLOGY   K00821  acetylornithine/N-succinyldiaminopimelate aminotransferase [EC:2.6.1.11 2.6.1.17]
+            K14267  N-succinyldiaminopimelate aminotransferase [EC:2.6.1.17]
+DBLINKS     RHEA: 11963
+///
+
+ENTRY       R04478                      Reaction
+NAME        2-hydroxy-4-oxobutane-1,2,4-tricarboxylate 2,3-hydro-lyase
+DEFINITION  4-Carboxy-4-hydroxy-2-oxoadipate <=> (1E)-4-Oxobut-1-ene-1,2,4-tricarboxylate + H2O
+EQUATION    C04115 <=> C04434 + C00001
+RCLASS      RC00498  C04115_C04434
+ENZYME      4.2.1.83
+PATHWAY     rn00362  Benzoate degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.83
+                 R04478  4-Carboxy-4-hydroxy-2-oxoadipate <=> (1E)-4-Oxobut-1-ene-1,2,4-tricarboxylate + H2O
+ORTHOLOGY   K10220  4-oxalmesaconate hydratase [EC:4.2.1.83]
+            K16515  4-oxalomesaconate hydratase [EC:4.2.1.83]
+///
+
+ENTRY       R04481                      Reaction
+NAME        S-adenosyl-L-methionine:2-(3-carboxy-3-aminopropyl)-L-histidine methyltransferase
+DEFINITION  S-Adenosyl-L-methionine + Peptide 2-(3-carboxy-3-aminopropyl)-L-histidine <=> S-Adenosyl-L-homocysteine + Peptide 2-[3-carboxy-3-(methylammonio)propyl]-L-histidine
+EQUATION    C00019 + C04441 <=> C00021 + C04692
+COMMENT     subsequently R08468
+RCLASS      RC00003  C00019_C00021
+            RC00190  C04441_C04692
+ENZYME      2.1.1.98
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.98
+                 R04481  S-Adenosyl-L-methionine + Peptide 2-(3-carboxy-3-aminopropyl)-L-histidine <=> S-Adenosyl-L-homocysteine + Peptide 2-[3-carboxy-3-(methylammonio)propyl]-L-histidine
+ORTHOLOGY   K20215  diphthine synthase [EC:2.1.1.98]
+DBLINKS     RHEA: 36422
+///
+
+ENTRY       R04482                      Reaction
+NAME        4-carboxy-2-oxo-3-hexenedioate delta2,delta4-2-oxo,delta3-isomerase
+DEFINITION  4-Carboxy-2-oxo-3-hexenedioate <=> (1E,3E)-4-Hydroxybuta-1,3-diene-1,2,4-tricarboxylate
+EQUATION    C05364 <=> C04324
+RCLASS      RC01162  C04324_C05364
+ENZYME      5.3.3.10
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.3  Intramolecular oxidoreductases
+               5.3.3  Transposing C=C bonds
+                5.3.3.10
+                 R04482  4-Carboxy-2-oxo-3-hexenedioate <=> (1E,3E)-4-Hydroxybuta-1,3-diene-1,2,4-tricarboxylate
+ORTHOLOGY   K01826  5-carboxymethyl-2-hydroxymuconate isomerase [EC:5.3.3.10]
+///

@@ -1,0 +1,249 @@
+ENTRY       R01361                      Reaction
+NAME        (R)-3-hydroxybutanoate:NAD+ oxidoreductase
+DEFINITION  (R)-3-Hydroxybutanoate + NAD+ <=> Acetoacetate + NADH + H+
+EQUATION    C01089 + C00003 <=> C00164 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00117  C00164_C01089
+ENZYME      1.1.1.30
+PATHWAY     rn00650  Butanoate metabolism
+            rn01100  Metabolic pathways
+MODULE      M00088  Ketone body biosynthesis, acetyl-CoA => acetoacetate/3-hydroxybutyrate/acetone
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.30
+                 R01361  (R)-3-Hydroxybutanoate + NAD+ <=> Acetoacetate + NADH + H+
+ORTHOLOGY   K00019  3-hydroxybutyrate dehydrogenase [EC:1.1.1.30]
+DBLINKS     RHEA: 20524
+///
+
+ENTRY       R01364                      Reaction
+NAME        4-fumarylacetoacetate fumarylhydrolase
+DEFINITION  Acetoacetate + Fumarate <=> 4-Fumarylacetoacetate + H2O
+EQUATION    C00164 + C00122 <=> C01061 + C00001
+RCLASS      RC00326  C00164_C01061
+            RC00446  C00122_C01061
+ENZYME      3.7.1.2
+PATHWAY     rn00350  Tyrosine metabolism
+            rn00643  Styrene degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+MODULE      M00044  Tyrosine degradation, tyrosine => homogentisate
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.7  Acting on carbon-carbon bonds
+               3.7.1  In ketonic substances
+                3.7.1.2
+                 R01364  Acetoacetate + Fumarate <=> 4-Fumarylacetoacetate + H2O
+ORTHOLOGY   K01555  fumarylacetoacetase [EC:3.7.1.2]
+            K16171  fumarylacetoacetate (FAA) hydrolase [EC:3.7.1.2]
+DBLINKS     RHEA: 10247
+///
+
+ENTRY       R01366                      Reaction
+NAME        acetoacetate carboxy-lyase (acetone-forming)
+DEFINITION  Acetoacetate <=> Acetone + CO2
+EQUATION    C00164 <=> C00207 + C00011
+RCLASS      RC00040  C00164_C00207
+ENZYME      4.1.1.4
+PATHWAY     rn00650  Butanoate metabolism
+            rn01100  Metabolic pathways
+MODULE      M00088  Ketone body biosynthesis, acetyl-CoA => acetoacetate/3-hydroxybutyrate/acetone
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.1  Carboxy-lyases
+                4.1.1.4
+                 R01366  Acetoacetate <=> Acetone + CO2
+ORTHOLOGY   K01574  acetoacetate decarboxylase [EC:4.1.1.4]
+DBLINKS     RHEA: 19732
+///
+
+ENTRY       R01369                      Reaction
+NAME        triacylglycerol acylhydrolase
+DEFINITION  Triacylglycerol + H2O <=> Diacylglycerol + Carboxylate
+EQUATION    C00422 + C00001 <=> C00165 + C00060
+COMMENT     general reaction
+            also hydrolyzing at sn-1 position
+RCLASS      RC00020  C00060_C00422
+            RC00041  C00165_C00422
+ENZYME      3.1.1.3         3.1.1.34        3.1.1.79
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.1  Carboxylic-ester hydrolases
+                3.1.1.3
+                 R01369  Triacylglycerol + H2O <=> Diacylglycerol + Carboxylate
+                3.1.1.34
+                 R01369  Triacylglycerol + H2O <=> Diacylglycerol + Carboxylate
+                3.1.1.79
+                 R01369  Triacylglycerol + H2O <=> Diacylglycerol + Carboxylate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.1.1.3
+               R01369  Diacylglycerol <=> Carboxylate
+DBLINKS     RHEA: 12047 33274
+///
+
+ENTRY       R01372                      Reaction
+NAME        phenylpyruvate:oxygen oxidoreductase (hydroxylating,decarboxylating)
+DEFINITION  Phenylpyruvate + Oxygen <=> 2-Hydroxyphenylacetate + CO2
+EQUATION    C00166 + C00007 <=> C05852 + C00011
+RCLASS      RC00505  C00166_C05852
+ENZYME      1.13.11.27
+PATHWAY     rn00360  Phenylalanine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.13  Acting on single donors with incorporation of molecular oxygen (oxygenases)
+               1.13.11  With incorporation of two atoms of oxygen
+                1.13.11.27
+                 R01372  Phenylpyruvate + Oxygen <=> 2-Hydroxyphenylacetate + CO2
+ORTHOLOGY   K00457  4-hydroxyphenylpyruvate dioxygenase [EC:1.13.11.27]
+DBLINKS     RHEA: 31110
+///
+
+ENTRY       R01373                      Reaction
+NAME        prephenate hydro-lyase (decarboxylating; phenylpyruvate-forming)
+DEFINITION  Prephenate <=> Phenylpyruvate + H2O + CO2
+EQUATION    C00254 <=> C00166 + C00001 + C00011
+RCLASS      RC00360  C00166_C00254
+ENZYME      4.2.1.51        4.2.1.91
+PATHWAY     rn00400  Phenylalanine, tyrosine and tryptophan biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01230  Biosynthesis of amino acids
+MODULE      M00024  Phenylalanine biosynthesis, chorismate => phenylpyruvate => phenylalanine
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.51
+                 R01373  Prephenate <=> Phenylpyruvate + H2O + CO2
+                4.2.1.91
+                 R01373  Prephenate <=> Phenylpyruvate + H2O + CO2
+ORTHOLOGY   K01713  cyclohexadienyl dehydratase [EC:4.2.1.51 4.2.1.91]
+            K04518  prephenate dehydratase [EC:4.2.1.51]
+            K05359  arogenate/prephenate dehydratase [EC:4.2.1.91 4.2.1.51]
+            K14170  chorismate mutase / prephenate dehydratase [EC:5.4.99.5 4.2.1.51]
+DBLINKS     RHEA: 21651
+///
+
+ENTRY       R01388                      Reaction
+NAME        D-glycerate:NAD+ 2-oxidoreductase
+DEFINITION  D-Glycerate + NAD+ <=> Hydroxypyruvate + NADH + H+
+EQUATION    C00258 + C00003 <=> C00168 + C00004 + C00080
+COMMENT     NADP+ (see R01392)
+RCLASS      RC00001  C00003_C00004
+            RC00031  C00168_C00258
+ENZYME      1.1.1.26        1.1.1.29        1.1.1.81
+PATHWAY     rn00260  Glycine, serine and threonine metabolism
+            rn00630  Glyoxylate and dicarboxylate metabolism
+            rn00680  Methane metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+MODULE      M00346  Formaldehyde assimilation, serine pathway
+            M00532  Photorespiration
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.26
+                 R01388  D-Glycerate + NAD+ <=> Hydroxypyruvate + NADH + H+
+                1.1.1.29
+                 R01388  D-Glycerate + NAD+ <=> Hydroxypyruvate + NADH + H+
+                1.1.1.81
+                 R01388  D-Glycerate + NAD+ <=> Hydroxypyruvate + NADH + H+
+ORTHOLOGY   K00015  glyoxylate reductase [EC:1.1.1.26]
+            K00018  glycerate dehydrogenase [EC:1.1.1.29]
+            K00049  glyoxylate/hydroxypyruvate reductase [EC:1.1.1.79 1.1.1.81]
+            K00090  glyoxylate/hydroxypyruvate/2-ketogluconate reductase [EC:1.1.1.79 1.1.1.81 1.1.1.215]
+            K12972  glyoxylate/hydroxypyruvate reductase [EC:1.1.1.79 1.1.1.81]
+            K15893  glycerate dehydrogenase [EC:1.1.1.29]
+            K15919  glyoxylate/hydroxypyruvate reductase [EC:1.1.1.79 1.1.1.81]
+            K22982  hydroxypyruvate reductase [EC:1.1.1.81]
+DBLINKS     RHEA: 17908
+///
+
+ENTRY       R01392                      Reaction
+NAME        D-glycerate:NADP+ 2-oxidoreductase
+DEFINITION  D-Glycerate + NADP+ <=> Hydroxypyruvate + NADPH + H+
+EQUATION    C00258 + C00006 <=> C00168 + C00005 + C00080
+COMMENT     NAD+ (see R01388)
+RCLASS      RC00001  C00005_C00006
+            RC00031  C00168_C00258
+ENZYME      1.1.1.79        1.1.1.81
+PATHWAY     rn00260  Glycine, serine and threonine metabolism
+            rn00630  Glyoxylate and dicarboxylate metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01200  Carbon metabolism
+MODULE      M00532  Photorespiration
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.79
+                 R01392  D-Glycerate + NADP+ <=> Hydroxypyruvate + NADPH + H+
+                1.1.1.81
+                 R01392  D-Glycerate + NADP+ <=> Hydroxypyruvate + NADPH + H+
+ORTHOLOGY   K00049  glyoxylate/hydroxypyruvate reductase [EC:1.1.1.79 1.1.1.81]
+            K00090  glyoxylate/hydroxypyruvate/2-ketogluconate reductase [EC:1.1.1.79 1.1.1.81 1.1.1.215]
+            K12972  glyoxylate/hydroxypyruvate reductase [EC:1.1.1.79 1.1.1.81]
+            K15919  glyoxylate/hydroxypyruvate reductase [EC:1.1.1.79 1.1.1.81]
+            K18121  glyoxylate/succinic semialdehyde reductase [EC:1.1.1.79 1.1.1.-]
+            K22982  hydroxypyruvate reductase [EC:1.1.1.81]
+DBLINKS     RHEA: 18660
+///
+
+ENTRY       R01394                      Reaction
+NAME        hydroxypyruvate aldose-ketose-isomerase
+DEFINITION  Hydroxypyruvate <=> 2-Hydroxy-3-oxopropanoate
+EQUATION    C00168 <=> C01146
+RCLASS      RC00511  C00168_C01146
+ENZYME      5.3.1.22
+PATHWAY     rn00630  Glyoxylate and dicarboxylate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.3  Intramolecular oxidoreductases
+               5.3.1  Interconverting aldoses and ketoses, and related compounds
+                5.3.1.22
+                 R01394  Hydroxypyruvate <=> 2-Hydroxy-3-oxopropanoate
+ORTHOLOGY   K01816  hydroxypyruvate isomerase [EC:5.3.1.22]
+DBLINKS     RHEA: 11955
+///
+
+ENTRY       R01395                      Reaction
+NAME        ATP:carbamate phosphotransferase
+DEFINITION  ATP + Carbamate <=> ADP + Carbamoyl phosphate
+EQUATION    C00002 + C01563 <=> C00008 + C00169
+COMMENT     the first step of the two-step reaction (see R00150, R01395+R12185)
+            the last step of the multi-step reaction (see R00575, R00256+R10948+R10949+R01395)
+RCLASS      RC00002  C00002_C00008
+            RC00043  C00169_C01563
+ENZYME      2.7.2.2         6.3.5.5
+PATHWAY     rn00910  Nitrogen metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.2  Phosphotransferases with a carboxy group as acceptor
+                2.7.2.2
+                 R01395  ATP + Carbamate <=> ADP + Carbamoyl phosphate
+             6. Ligase reactions
+              6.3  Forming carbon-nitrogen bonds
+               6.3.5  Carbon-nitrogen ligases with glutamine as amido-N-donor
+                6.3.5.5
+                 R01395  ATP + Carbamate <=> ADP + Carbamoyl phosphate
+ORTHOLOGY   K00926  carbamate kinase [EC:2.7.2.2]
+            K01954  carbamoyl-phosphate synthase [EC:6.3.5.5]
+            K01955  carbamoyl-phosphate synthase large subunit [EC:6.3.5.5]
+            K01956  carbamoyl-phosphate synthase small subunit [EC:6.3.5.5]
+            K11540  carbamoyl-phosphate synthase / aspartate carbamoyltransferase / dihydroorotase [EC:6.3.5.5 2.1.3.2 3.5.2.3]
+            K11541  carbamoyl-phosphate synthase / aspartate carbamoyltransferase [EC:6.3.5.5 2.1.3.2]
+DBLINKS     RHEA: 30758
+///

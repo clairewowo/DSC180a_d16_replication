@@ -1,0 +1,173 @@
+ENTRY       R12578                      Reaction
+NAME        glutathione:hydroperoxide oxidoreductase
+DEFINITION  2 Glutathione + ROOH <=> Glutathione disulfide + H2O + ROH
+EQUATION    2 C00051 + C15498 <=> C00127 + C00001 + C01335
+RCLASS      RC00011  C00051_C00127
+ENZYME      1.11.1.27
+PATHWAY     rn00480  Glutathione metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.11  Acting on a peroxide as acceptor
+               1.11.1  Peroxidases
+                1.11.1.27
+                 R12578  2 Glutathione + ROOH <=> Glutathione disulfide + H2O + ROH
+ORTHOLOGY   K11188  peroxiredoxin 6 [EC:1.11.1.7 1.11.1.27 3.1.1.-]
+            K24136  glutathione-dependent peroxiredoxin [EC:1.11.1.27]
+            K24137  glutaredoxin/glutathione-dependent peroxiredoxin [EC:1.11.1.25 1.11.1.27]
+            K24138  glutaredoxin/glutathione-dependent peroxiredoxin [EC:1.11.1.25 1.11.1.27]
+///
+
+ENTRY       R12579                      Reaction
+NAME        NADH:hydroperoxide oxidoreductase
+DEFINITION  NADH + ROOH + H+ <=> NAD+ + H2O + ROH
+EQUATION    C00004 + C15498 + C00080 <=> C00003 + C00001 + C01335
+RCLASS      RC00001  C00003_C00004
+ENZYME      1.11.1.26
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.11  Acting on a peroxide as acceptor
+               1.11.1  Peroxidases
+                1.11.1.26
+                 R12579  NADH + ROOH + H+ <=> NAD+ + H2O + ROH
+///
+
+ENTRY       R12594                      Reaction
+NAME        ADP:D-glucosamine 6-phosphotransferase
+DEFINITION  ADP + D-Glucosamine <=> AMP + D-Glucosamine 6-phosphate
+EQUATION    C00008 + C00329 <=> C00020 + C00352
+RCLASS      RC00002  C00008_C00020
+            RC00017  C00329_C00352
+ENZYME      2.7.1.147
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.147
+                 R12594  ADP + D-Glucosamine <=> AMP + D-Glucosamine 6-phosphate
+ORTHOLOGY   K08074  ADP-dependent glucokinase [EC:2.7.1.147]
+///
+
+ENTRY       R12602                      Reaction
+NAME        lipoyl:hydroperoxide oxidoreductase
+DEFINITION  [Protein]-N6-[(R)-dihydrolipoyl]-L-lysine + ROOH <=> Protein N6-(lipoyl)lysine + H2O + ROH
+EQUATION    C16832 + C15498 <=> C16237 + C00001 + C01335
+RCLASS      RC00583  C16237_C16832
+ENZYME      1.11.1.28
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.11  Acting on a peroxide as acceptor
+               1.11.1  Peroxidases
+                1.11.1.28
+                 R12602  [Protein]-N6-[(R)-dihydrolipoyl]-L-lysine + ROOH <=> Protein N6-(lipoyl)lysine + H2O + ROH
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.11.1.28
+               R12602  [Protein]-N6-[(R)-dihydrolipoyl]-L-lysine <=> Protein N6-(lipoyl)lysine
+///
+
+ENTRY       R12603                      Reaction
+NAME        lipoyl:hydroperoxide oxidoreductase
+DEFINITION  Enzyme N6-(dihydrolipoyl)lysine + ROOH <=> Enzyme N6-(lipoyl)lysine + H2O + ROH
+EQUATION    C15973 + C15498 <=> C15972 + C00001 + C01335
+RCLASS      RC00583  C15972_C15973
+ENZYME      1.11.1.28
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.11  Acting on a peroxide as acceptor
+               1.11.1  Peroxidases
+                1.11.1.28
+                 R12603  Enzyme N6-(dihydrolipoyl)lysine + ROOH <=> Enzyme N6-(lipoyl)lysine + H2O + ROH
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.11.1.28
+               R12602  [Protein]-N6-[(R)-dihydrolipoyl]-L-lysine <=> Protein N6-(lipoyl)lysine
+                R12603  Enzyme N6-(dihydrolipoyl)lysine <=> Enzyme N6-(lipoyl)lysine
+///
+
+ENTRY       R12620                      Reaction
+NAME        (2E)-2-enoyl-CoA:NADP+ 4-oxidoreductase
+DEFINITION  trans-2,3-Dehydroacyl-CoA + NADP+ <=> (2E,4Z)-2,4-Dienoyl-CoA + NADPH + H+
+EQUATION    C00658 + C00006 <=> C22258 + C00005 + C00080
+ENZYME      1.3.1.34
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.1  With NAD+ or NADP+ as acceptor
+                1.3.1.34
+                 R12620  trans-2,3-Dehydroacyl-CoA + NADP+ <=> (2E,4Z)-2,4-Dienoyl-CoA + NADPH + H+
+///
+
+ENTRY       R12621                      Reaction
+NAME        5'-deoxyadenosine ribohydrolase
+DEFINITION  5'-Deoxyadenosine + H2O <=> 5-Deoxy-D-ribose + Adenine
+EQUATION    C05198 + C00001 <=> C22288 + C00147
+RCLASS      RC00318  C05198_C22288
+ENZYME      3.2.2.9
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.2  Hydrolysing N-glycosyl compounds
+                3.2.2.9
+                 R12621  5'-Deoxyadenosine + H2O <=> 5-Deoxy-D-ribose + Adenine
+DBLINKS     RHEA: 29862
+///
+
+ENTRY       R12644                      Reaction
+NAME        7,8-dihydrobiopterin:NADP+ oxidoreductase
+DEFINITION  7,8-Dihydrobiopterin + NADP+ <=> Biopterin + NADPH + H+
+EQUATION    C02953 + C00006 <=> C06313 + C00005 + C00080
+RCLASS      RC00158  C02953_C06313
+ENZYME      1.5.1.33
+PATHWAY     rn00790  Folate biosynthesis
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.5  Acting on the CH-NH group of donors
+               1.5.1  With NAD+ or NADP+ as acceptor
+                1.5.1.33
+                 R12644  7,8-Dihydrobiopterin + NADP+ <=> Biopterin + NADPH + H+
+ORTHOLOGY   K03793  pteridine reductase [EC:1.5.1.33]
+///
+
+ENTRY       R12695                      Reaction
+NAME        ATP:D-ribulose 1-phosphotransferase
+DEFINITION  ATP + D-Ribulose <=> ADP + D-Ribulose 1-phosphate
+EQUATION    C00002 + C00309 <=> C00008 + C22337
+RCLASS      RC00002  C00002_C00008
+            RC01069  C00309_C22337
+ENZYME      2.7.1.51
+PATHWAY     rn00040  Pentose and glucuronate interconversions
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.51
+                 R12695  ATP + D-Ribulose <=> ADP + D-Ribulose 1-phosphate
+ORTHOLOGY   K00879  L-fuculokinase [EC:2.7.1.51]
+///
+
+ENTRY       R12696                      Reaction
+NAME        D-ribulose 1-phosphate glycolaldehyde-lyase (glycerone-phosphate-forming)
+DEFINITION  D-Ribulose 1-phosphate <=> Glycerone phosphate + Glycolaldehyde
+EQUATION    C22337 <=> C00111 + C00266
+RCLASS      RC00603  C00111_C22337
+            RC00721  C00266_C22337
+ENZYME      4.1.2.17        4.1.2.-
+PATHWAY     rn00040  Pentose and glucuronate interconversions
+            rn00630  Glyoxylate and dicarboxylate metabolism
+            rn01100  Metabolic pathways
+MODULE      M00968  Pentose bisphosphate pathway (nucleoside degradation), archaea, nucleoside/NMP => 3-PGA/glycerone phosphate
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.2  Aldehyde-lyases
+                4.1.2.17
+                 R12696  D-Ribulose 1-phosphate <=> Glycerone phosphate + Glycolaldehyde
+                4.1.2.-
+                 R12696  D-Ribulose 1-phosphate <=> Glycerone phosphate + Glycolaldehyde
+ORTHOLOGY   K01628  L-fuculose-phosphate aldolase [EC:4.1.2.17]
+            K01636  ribulose 1-phosphate aldolase [EC:4.1.2.-]
+DBLINKS     RHEA: 64875
+///

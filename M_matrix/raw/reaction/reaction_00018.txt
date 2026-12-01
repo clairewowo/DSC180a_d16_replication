@@ -1,0 +1,229 @@
+ENTRY       R00366                      Reaction
+NAME        glycine:oxygen oxidoreductase (deaminating);
+            aminoacetic acid:oxygen oxidoreductase (deaminating)
+DEFINITION  Glycine + H2O + Oxygen <=> Glyoxylate + Ammonia + Hydrogen peroxide
+EQUATION    C00037 + C00001 + C00007 <=> C00048 + C00014 + C00027
+RCLASS      RC00018  C00037_C00048
+            RC02755  C00007_C00027
+            RC02834  C00014_C00037
+ENZYME      1.4.3.3         1.4.3.19
+PATHWAY     rn00260  Glycine, serine and threonine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.3  With oxygen as acceptor
+                1.4.3.3
+                 R00366  Glycine + H2O + Oxygen <=> Glyoxylate + Ammonia + Hydrogen peroxide
+                1.4.3.19
+                 R00366  Glycine + H2O + Oxygen <=> Glyoxylate + Ammonia + Hydrogen peroxide
+ORTHOLOGY   K00273  D-amino-acid oxidase [EC:1.4.3.3]
+DBLINKS     RHEA: 11535
+///
+
+ENTRY       R00369                      Reaction
+NAME        L-alanine:glyoxylate aminotransferase
+DEFINITION  L-Alanine + Glyoxylate <=> Pyruvate + Glycine
+EQUATION    C00041 + C00048 <=> C00022 + C00037
+RCLASS      RC00008  C00022_C00041
+            RC00018  C00037_C00048
+ENZYME      2.6.1.44        2.6.1.-
+PATHWAY     rn00250  Alanine, aspartate and glutamate metabolism
+            rn00630  Glyoxylate and dicarboxylate metabolism
+            rn01100  Metabolic pathways
+            rn01200  Carbon metabolism
+            rn01210  2-Oxocarboxylic acid metabolism
+MODULE      M00532  Photorespiration
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.6  Transferring nitrogenous groups
+               2.6.1  Transaminases
+                2.6.1.44
+                 R00369  L-Alanine + Glyoxylate <=> Pyruvate + Glycine
+                2.6.1.-
+                 R00369  L-Alanine + Glyoxylate <=> Pyruvate + Glycine
+ORTHOLOGY   K00827  alanine-glyoxylate transaminase / (R)-3-amino-2-methylpropionate-pyruvate transaminase [EC:2.6.1.44 2.6.1.40]
+            K00830  alanine-glyoxylate transaminase / serine-glyoxylate transaminase / serine-pyruvate transaminase [EC:2.6.1.44 2.6.1.45 2.6.1.51]
+            K05825  2-aminoadipate transaminase [EC:2.6.1.-]
+            K14272  glutamate--glyoxylate aminotransferase [EC:2.6.1.4 2.6.1.2 2.6.1.44]
+            K28204  glyoxylate aminotransferase [EC:2.6.1.-]
+DBLINKS     RHEA: 24251
+///
+
+ENTRY       R00371                      Reaction
+NAME        acetyl-CoA:glycine C-acetyltransferase
+DEFINITION  Acetyl-CoA + Glycine <=> CoA + L-2-Amino-3-oxobutanoic acid
+EQUATION    C00024 + C00037 <=> C00010 + C03508
+RCLASS      RC00004  C00010_C00024
+            RC00394  C00037_C03508
+ENZYME      2.3.1.29
+PATHWAY     rn00260  Glycine, serine and threonine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.29
+                 R00371  Acetyl-CoA + Glycine <=> CoA + L-2-Amino-3-oxobutanoic acid
+ORTHOLOGY   K00639  glycine C-acetyltransferase [EC:2.3.1.29]
+DBLINKS     RHEA: 20739
+///
+
+ENTRY       R00372                      Reaction
+NAME        glycine:2-oxoglutarate aminotransferase
+DEFINITION  Glycine + 2-Oxoglutarate <=> Glyoxylate + L-Glutamate
+EQUATION    C00037 + C00026 <=> C00048 + C00025
+RCLASS      RC00006  C00025_C00026
+            RC00018  C00037_C00048
+ENZYME      2.6.1.4         2.6.1.44        2.6.1.-
+PATHWAY     rn00260  Glycine, serine and threonine metabolism
+            rn00630  Glyoxylate and dicarboxylate metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01200  Carbon metabolism
+MODULE      M00532  Photorespiration
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.6  Transferring nitrogenous groups
+               2.6.1  Transaminases
+                2.6.1.4
+                 R00372  Glycine + 2-Oxoglutarate <=> Glyoxylate + L-Glutamate
+                2.6.1.44
+                 R00372  Glycine + 2-Oxoglutarate <=> Glyoxylate + L-Glutamate
+                2.6.1.-
+                 R00372  Glycine + 2-Oxoglutarate <=> Glyoxylate + L-Glutamate
+ORTHOLOGY   K00827  alanine-glyoxylate transaminase / (R)-3-amino-2-methylpropionate-pyruvate transaminase [EC:2.6.1.44 2.6.1.40]
+            K00830  alanine-glyoxylate transaminase / serine-glyoxylate transaminase / serine-pyruvate transaminase [EC:2.6.1.44 2.6.1.45 2.6.1.51]
+            K05825  2-aminoadipate transaminase [EC:2.6.1.-]
+            K14272  glutamate--glyoxylate aminotransferase [EC:2.6.1.4 2.6.1.2 2.6.1.44]
+            K28204  glyoxylate aminotransferase [EC:2.6.1.-]
+DBLINKS     RHEA: 14092
+///
+
+ENTRY       R00374                      Reaction
+NAME        glycine:acceptor oxidoreductase (cyanide-forming)
+DEFINITION  Glycine + 2 Acceptor <=> Cyanide ion + CO2 + 2 Reduced acceptor + H+
+EQUATION    C00037 + 2 C00028 <=> C00177 + C00011 + 2 C00030 + C00080
+RCLASS      RC02808  C00037_C00177
+ENZYME      1.4.99.5
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.99  With unknown physiological acceptors
+                1.4.99.5
+                 R00374  Glycine + 2 Acceptor <=> Cyanide ion + CO2 + 2 Reduced acceptor + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.4.99.5
+               R05704  Hydrogen cyanide
+                R00374  Cyanide ion
+ORTHOLOGY   K10814  hydrogen cyanide synthase HcnA [EC:1.4.99.5]
+            K10815  hydrogen cyanide synthase HcnB [EC:1.4.99.5]
+            K10816  hydrogen cyanide synthase HcnC [EC:1.4.99.5]
+REFERENCE   1  [PMID:9620970]
+  AUTHORS   Laville J, Blumer C, Von Schroetter C, Gaia V, Defago G, Keel C, Haas D
+  TITLE     Characterization of the hcnABC gene cluster encoding hydrogen cyanide synthase and anaerobic regulation by ANR in the strictly aerobic biocontrol agent Pseudomonas fluorescens CHA0.
+  JOURNAL   J Bacteriol 180:3187-96 (1998)
+            DOI:10.1128/JB.180.12.3187-3196.1998
+///
+
+ENTRY       R00375                      Reaction
+NAME        deoxyadenosine 5'-triphosphate:DNA deoxynucleotidyltransferase (DNA-directed)
+DEFINITION  dATP + DNA <=> Diphosphate + DNA
+EQUATION    C00131 + C00039 <=> C00013 + C00039
+RCLASS      RC02795  C00039_C00131
+ENZYME      2.7.7.7
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.7  Nucleotidyltransferases
+                2.7.7.7
+                 R00375  dATP + DNA <=> Diphosphate + DNA
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.7.7.7
+               R00379  Deoxynucleoside triphosphate
+                R00375  dATP
+///
+
+ENTRY       R00376                      Reaction
+NAME        deoxyguanosine 5'-triphosphate:DNA deoxynucleotidyltransferase (DNA-directed)
+DEFINITION  dGTP + DNA <=> Diphosphate + DNA
+EQUATION    C00286 + C00039 <=> C00013 + C00039
+RCLASS      RC02795  C00039_C00286
+ENZYME      2.7.7.7
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.7  Nucleotidyltransferases
+                2.7.7.7
+                 R00376  dGTP + DNA <=> Diphosphate + DNA
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.7.7.7
+               R00379  Deoxynucleoside triphosphate
+                R00376  dGTP
+///
+
+ENTRY       R00377                      Reaction
+NAME        deoxycytidine triphosphate:DNA deoxynucleotidyltransferase (DNA-directed)
+DEFINITION  dCTP + DNA <=> Diphosphate + DNA
+EQUATION    C00458 + C00039 <=> C00013 + C00039
+RCLASS      RC02795  C00039_C00458
+ENZYME      2.7.7.7
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.7  Nucleotidyltransferases
+                2.7.7.7
+                 R00377  dCTP + DNA <=> Diphosphate + DNA
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.7.7.7
+               R00379  Deoxynucleoside triphosphate
+                R00377  dCTP
+///
+
+ENTRY       R00378                      Reaction
+NAME        deoxythymidine triphosphate:DNA deoxynucleotidyltransferase (DNA-directed)
+DEFINITION  dTTP + DNA <=> Diphosphate + DNA
+EQUATION    C00459 + C00039 <=> C00013 + C00039
+RCLASS      RC02795  C00039_C00459
+ENZYME      2.7.7.7
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.7  Nucleotidyltransferases
+                2.7.7.7
+                 R00378  dTTP + DNA <=> Diphosphate + DNA
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.7.7.7
+               R00379  Deoxynucleoside triphosphate
+                R00378  dTTP
+///
+
+ENTRY       R00379                      Reaction
+NAME        deoxynucleoside triphosphate:DNA deoxynucleotidyltransferase
+DEFINITION  Deoxynucleoside triphosphate + DNA(n) <=> Diphosphate + DNA(n+1)
+EQUATION    C00677 + C00039(n) <=> C00013 + C00039(n+1)
+COMMENT     DNA-directed (ec 2.7.7.7)
+            RNA-directed (ec 2.7.7.49)
+            non-template (ec 2.7.7.31)
+ENZYME      2.7.7.7         2.7.7.31        2.7.7.49
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.7  Nucleotidyltransferases
+                2.7.7.7
+                 R00379  Deoxynucleoside triphosphate + DNA(n) <=> Diphosphate + DNA(n+1)
+                2.7.7.31
+                 R00379  Deoxynucleoside triphosphate + DNA(n) <=> Diphosphate + DNA(n+1)
+                2.7.7.49
+                 R00379  Deoxynucleoside triphosphate + DNA(n) <=> Diphosphate + DNA(n+1)
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.7.7.7
+               R00379  Deoxynucleoside triphosphate
+DBLINKS     RHEA: 22511
+///

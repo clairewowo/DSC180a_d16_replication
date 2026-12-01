@@ -1,0 +1,220 @@
+ENTRY       R06942                      Reaction
+NAME        (3S)-3-hydroxyacyl-CoA hydro-lyase
+DEFINITION  5-Carboxy-2-pentenoyl-CoA + H2O <=> (3S)-3-Hydroxyadipyl-CoA
+EQUATION    C14144 + C00001 <=> C14145
+RCLASS      RC01095  C14144_C14145
+ENZYME      4.2.1.17
+PATHWAY     rn00360  Phenylalanine metabolism
+            rn00930  Caprolactam degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+MODULE      M00878  Phenylacetate degradation, phenylaxetate => acetyl-CoA/succinyl-CoA
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.17
+                 R06942  5-Carboxy-2-pentenoyl-CoA + H2O <=> (3S)-3-Hydroxyadipyl-CoA
+ORTHOLOGY   K01692  enoyl-CoA hydratase [EC:4.2.1.17]
+            K01782  3-hydroxyacyl-CoA dehydrogenase / enoyl-CoA hydratase / 3-hydroxybutyryl-CoA epimerase [EC:1.1.1.35 4.2.1.17 5.1.2.3]
+            K01825  3-hydroxyacyl-CoA dehydrogenase / enoyl-CoA hydratase / 3-hydroxybutyryl-CoA epimerase / enoyl-CoA isomerase [EC:1.1.1.35 4.2.1.17 5.1.2.3 5.3.3.8]
+            K07511  enoyl-CoA hydratase [EC:4.2.1.17]
+            K07514  enoyl-CoA hydratase / 3-hydroxyacyl-CoA dehydrogenase / 3,2-trans-enoyl-CoA isomerase [EC:4.2.1.17 1.1.1.35 5.3.3.8]
+            K07515  enoyl-CoA hydratase / long-chain 3-hydroxyacyl-CoA dehydrogenase [EC:4.2.1.17 1.1.1.211]
+DBLINKS     RHEA: 76650
+///
+
+ENTRY       R06945                      Reaction
+DEFINITION  Cyclohexane + Oxygen + NADH + H+ <=> Cyclohexanol + NAD+ + H2O
+EQUATION    C11249 + C00007 + C00004 + C00080 <=> C00854 + C00003 + C00001
+COMMENT     Alkane monooxygenase (K00496) requires rubredoxin and rubredoxin reductase.
+RCLASS      RC00001  C00003_C00004
+            RC00478  C00854_C11249
+ENZYME      1.14.13.-       1.14.15.3
+PATHWAY     rn00930  Caprolactam degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.13  With NADH or NADPH as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.13.-
+                 R06945  Cyclohexane + Oxygen + NADH + H+ <=> Cyclohexanol + NAD+ + H2O
+               1.14.15  With reduced iron-sulfur protein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.15.3
+                 R06945  Cyclohexane + Oxygen + NADH + H+ <=> Cyclohexanol + NAD+ + H2O
+ORTHOLOGY   K00496  alkane 1-monooxygenase [EC:1.14.15.3]
+///
+
+ENTRY       R06966                      Reaction
+NAME        4-(ethylamino)-2-hydroxy-6-(isopropylamino)-1,3,5-triazine ethylaminohydrolase
+DEFINITION  2-Chloro-4-hydroxy-6-amino-1,3,5-triazine + H2O <=> Ammelide + Hydrochloric acid
+EQUATION    C08735 + C00001 <=> C08734 + C01327
+RCLASS      RC01420  C08734_C08735
+ENZYME      3.5.4.43
+PATHWAY     rn00791  Atrazine degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.4  In cyclic amidines
+                3.5.4.43
+                 R06966  2-Chloro-4-hydroxy-6-amino-1,3,5-triazine + H2O <=> Ammelide + Hydrochloric acid
+ORTHOLOGY   K03382  hydroxydechloroatrazine ethylaminohydrolase [EC:3.5.4.43]
+///
+
+ENTRY       R06967                      Reaction
+NAME        N-isopropylammelide isopropylaminohydrolase
+DEFINITION  Ammelide + H2O <=> Cyanuric acid + Ammonia
+EQUATION    C08734 + C00001 <=> C06554 + C00014
+RCLASS      RC01427  C06554_C08734
+ENZYME      3.5.4.42
+PATHWAY     rn00791  Atrazine degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.4  In cyclic amidines
+                3.5.4.42
+                 R06967  Ammelide + H2O <=> Cyanuric acid + Ammonia
+ORTHOLOGY   K08710  N-isopropylammelide isopropylaminohydrolase [EC:3.5.4.42]
+///
+
+ENTRY       R06968                      Reaction
+DEFINITION  Melamine + H2O <=> Ammeline + Ammonia
+EQUATION    C08737 + C00001 <=> C08733 + C00014
+COMMENT     melamine aminohydrolase, TriA
+RCLASS      RC01427  C08733_C08737
+ENZYME      3.5.4.45        3.8.1.8
+PATHWAY     rn00791  Atrazine degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.4  In cyclic amidines
+                3.5.4.45
+                 R06968  Melamine + H2O <=> Ammeline + Ammonia
+              3.8  Acting on halide bonds
+               3.8.1  In carbon-halide compounds
+                3.8.1.8
+                 R06968  Melamine + H2O <=> Ammeline + Ammonia
+ORTHOLOGY   K05394  atrazine chlorohydrolase [EC:3.8.1.8]
+            K21593  melamine deaminase [EC:3.5.4.45]
+DBLINKS     RHEA: 26200
+///
+
+ENTRY       R06977                      Reaction
+NAME        L-2,4-diaminobutyrate:2-oxoglutarate 4-aminotransferase
+DEFINITION  L-Glutamate + L-Aspartate 4-semialdehyde <=> 2-Oxoglutarate + L-2,4-Diaminobutanoate
+EQUATION    C00025 + C00441 <=> C00026 + C03283
+COMMENT     Ectoine biosynthesis reaction step1, EctB
+RCLASS      RC00006  C00025_C00026
+            RC00062  C00441_C03283
+ENZYME      2.6.1.76
+PATHWAY     rn00260  Glycine, serine and threonine metabolism
+            rn00975  Biosynthesis of various siderophores
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01210  2-Oxocarboxylic acid metabolism
+            rn01230  Biosynthesis of amino acids
+MODULE      M00033  Ectoine biosynthesis, aspartate => ectoine
+            M00919  Ectoine degradation, ectoine => aspartate
+            M01054  Schizokinen biosynthesis, glutamate => schizokinen
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.6  Transferring nitrogenous groups
+               2.6.1  Transaminases
+                2.6.1.76
+                 R06977  L-Glutamate + L-Aspartate 4-semialdehyde <=> 2-Oxoglutarate + L-2,4-Diaminobutanoate
+ORTHOLOGY   K00836  diaminobutyrate-2-oxoglutarate transaminase [EC:2.6.1.76]
+            K15785  L-2,4-diaminobutyrate transaminase [EC:2.6.1.76]
+DBLINKS     RHEA: 11163
+///
+
+ENTRY       R06978                      Reaction
+NAME        acetyl-CoA:L-2,4-diaminobutanoate N4-acetyltransferase
+DEFINITION  L-2,4-Diaminobutanoate + Acetyl-CoA <=> N(gamma)-Acetyldiaminobutyrate + CoA
+EQUATION    C03283 + C00024 <=> C06442 + C00010
+COMMENT     Ectoine biosynthesis reaction step2, EctA
+RCLASS      RC00004  C00010_C00024
+            RC00096  C03283_C06442
+ENZYME      2.3.1.178
+PATHWAY     rn00260  Glycine, serine and threonine metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+MODULE      M00033  Ectoine biosynthesis, aspartate => ectoine
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.178
+                 R06978  L-2,4-Diaminobutanoate + Acetyl-CoA <=> N(gamma)-Acetyldiaminobutyrate + CoA
+ORTHOLOGY   K06718  L-2,4-diaminobutyric acid acetyltransferase [EC:2.3.1.178]
+DBLINKS     RHEA: 16904
+///
+
+ENTRY       R06979                      Reaction
+NAME        ectoine hydro-lyase
+DEFINITION  N(gamma)-Acetyldiaminobutyrate <=> H2O + Ectoine
+EQUATION    C06442 <=> C00001 + C06231
+COMMENT     Ectoine biosynthesis reaction step3, EctC
+RCLASS      RC01729  C06231_C06442
+ENZYME      4.2.1.108
+PATHWAY     rn00260  Glycine, serine and threonine metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+MODULE      M00033  Ectoine biosynthesis, aspartate => ectoine
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.108
+                 R06979  N(gamma)-Acetyldiaminobutyrate <=> H2O + Ectoine
+ORTHOLOGY   K06720  L-ectoine synthase [EC:4.2.1.108]
+DBLINKS     RHEA: 17284
+///
+
+ENTRY       R06982                      Reaction
+NAME        S-(hydroxymethyl)glutathione formaldehyde-lyase (glutathione-forming);
+            S-(hydroxymethyl)glutathione synthase
+DEFINITION  Glutathione + Formaldehyde <=> S-(Hydroxymethyl)glutathione
+EQUATION    C00051 + C00067 <=> C14180
+COMMENT     spontaneous
+            This reaction is accelerated by enzyme ec 4.4.1.22.
+RCLASS      RC00069  C00051_C14180
+            RC01707  C00067_C14180
+ENZYME      4.4.1.22
+PATHWAY     rn00680  Methane metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.4  Carbon-sulfur lyases
+               4.4.1  Carbon-sulfur lyases (only sub-subclass identified to date)
+                4.4.1.22
+                 R06982  Glutathione + Formaldehyde <=> S-(Hydroxymethyl)glutathione
+ORTHOLOGY   K03396  S-(hydroxymethyl)glutathione synthase [EC:4.4.1.22]
+DBLINKS     RHEA: 22491
+///
+
+ENTRY       R06983                      Reaction
+NAME        S-(hydroxymethyl)glutathione dehydrogenase
+DEFINITION  S-(Hydroxymethyl)glutathione + NAD+ <=> S-Formylglutathione + NADH + H+
+EQUATION    C14180 + C00003 <=> C01031 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC01715  C01031_C14180
+ENZYME      1.1.1.284
+PATHWAY     rn00680  Methane metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.284
+                 R06983  S-(Hydroxymethyl)glutathione + NAD+ <=> S-Formylglutathione + NADH + H+
+ORTHOLOGY   K00121  S-(hydroxymethyl)glutathione dehydrogenase / alcohol dehydrogenase [EC:1.1.1.284 1.1.1.1]
+DBLINKS     RHEA: 19988
+///

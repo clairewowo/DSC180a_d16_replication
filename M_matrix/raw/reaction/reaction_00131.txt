@@ -1,0 +1,200 @@
+ENTRY       R03038                      Reaction
+NAME        L-alanine:tRNA(Ala) ligase (AMP-forming)
+DEFINITION  ATP + L-Alanine + tRNA(Ala) <=> AMP + Diphosphate + L-Alanyl-tRNA
+EQUATION    C00002 + C00041 + C01635 <=> C00020 + C00013 + C00886
+RCLASS      RC00055  C00886_C01635
+            RC00523  C00041_C00886
+ENZYME      6.1.1.7
+PATHWAY     rn00970  Aminoacyl-tRNA biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.1  Forming carbon-oxygen bonds
+               6.1.1  Ligases forming aminoacyl-tRNA and related compounds
+                6.1.1.7
+                 R03038  ATP + L-Alanine + tRNA(Ala) <=> AMP + Diphosphate + L-Alanyl-tRNA
+ORTHOLOGY   K01872  alanyl-tRNA synthetase [EC:6.1.1.7]
+DBLINKS     RHEA: 12543
+///
+
+ENTRY       R03042                      Reaction
+NAME        polyphosphate phosphohydrolase
+DEFINITION  Polyphosphate(n) + H2O <=> Polyphosphate(n-1) + Orthophosphate
+EQUATION    C00404(n) + C00001 <=> C00404(n-1) + C00009
+ENZYME      3.6.1.11
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.6  Acting on acid anhydrides
+               3.6.1  In phosphorus-containing anhydrides
+                3.6.1.11
+                 R03042  Polyphosphate(n) + H2O <=> Polyphosphate(n-1) + Orthophosphate
+DBLINKS     RHEA: 21531
+///
+
+ENTRY       R03045                      Reaction
+NAME        3-hydroxypropionyl-CoA hydro-lyase
+DEFINITION  3-Hydroxypropionyl-CoA <=> Propenoyl-CoA + H2O
+EQUATION    C05668 <=> C00894 + C00001
+RCLASS      RC00834  C00894_C05668
+ENZYME      4.2.1.17        4.2.1.116       4.2.1.-
+PATHWAY     rn00410  beta-Alanine metabolism
+            rn00640  Propanoate metabolism
+            rn00720  Other carbon fixation pathways
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+MODULE      M00013  Malonate semialdehyde pathway, propanoyl-CoA => acetyl-CoA
+            M00375  Hydroxypropionate-hydroxybutylate cycle
+            M00376  3-Hydroxypropionate bi-cycle
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.17
+                 R03045  3-Hydroxypropionyl-CoA <=> Propenoyl-CoA + H2O
+                4.2.1.116
+                 R03045  3-Hydroxypropionyl-CoA <=> Propenoyl-CoA + H2O
+                4.2.1.-
+                 R03045  3-Hydroxypropionyl-CoA <=> Propenoyl-CoA + H2O
+            IUBMB reaction hierarchy [BR:br08202]
+             4. Lyase reactions
+              4.2.1.17
+               R02685  (3S)-3-Hydroxyacyl-CoA <=> trans-2,3-Dehydroacyl-CoA
+                R03045  3-Hydroxypropionyl-CoA <=> Propenoyl-CoA
+            Overall reaction [br08210.html]
+             Carbon fixation
+              R03045
+ORTHOLOGY   K01692  enoyl-CoA hydratase [EC:4.2.1.17]
+            K01782  3-hydroxyacyl-CoA dehydrogenase / enoyl-CoA hydratase / 3-hydroxybutyryl-CoA epimerase [EC:1.1.1.35 4.2.1.17 5.1.2.3]
+            K01825  3-hydroxyacyl-CoA dehydrogenase / enoyl-CoA hydratase / 3-hydroxybutyryl-CoA epimerase / enoyl-CoA isomerase [EC:1.1.1.35 4.2.1.17 5.1.2.3 5.3.3.8]
+            K07511  enoyl-CoA hydratase [EC:4.2.1.17]
+            K07514  enoyl-CoA hydratase / 3-hydroxyacyl-CoA dehydrogenase / 3,2-trans-enoyl-CoA isomerase [EC:4.2.1.17 1.1.1.35 5.3.3.8]
+            K07515  enoyl-CoA hydratase / long-chain 3-hydroxyacyl-CoA dehydrogenase [EC:4.2.1.17 1.1.1.211]
+            K14469  acrylyl-CoA reductase (NADPH) / 3-hydroxypropionyl-CoA dehydratase / 3-hydroxypropionyl-CoA synthetase [EC:1.3.1.84 4.2.1.116 6.2.1.36]
+            K14729  multifunctional beta-oxidation protein [EC:4.2.1.- 1.1.1.-]
+            K15019  3-hydroxypropionyl-coenzyme A dehydratase [EC:4.2.1.116]
+DBLINKS     RHEA: 26521
+///
+
+ENTRY       R03050                      Reaction
+NAME        2-acetolactate pyruvate-lyase (carboxylating)
+DEFINITION  2-Acetolactate + Thiamin diphosphate <=> 2-(alpha-Hydroxyethyl)thiamine diphosphate + Pyruvate
+EQUATION    C00900 + C00068 <=> C05125 + C00022
+COMMENT     TPP-dependent enzymatic reaction (see R00006), following after R00014
+RCLASS      RC00027  C00068_C05125
+            RC00106  C00022_C00900
+ENZYME      2.2.1.6
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.2  Transferring aldehyde or ketonic groups
+               2.2.1  Transketolases and transaldolases
+                2.2.1.6
+                 R03050  2-Acetolactate + Thiamin diphosphate <=> 2-(alpha-Hydroxyethyl)thiamine diphosphate + Pyruvate
+ORTHOLOGY   K01652  acetolactate synthase I/II/III large subunit [EC:2.2.1.6]
+            K01653  acetolactate synthase I/III small subunit [EC:2.2.1.6]
+///
+
+ENTRY       R03051                      Reaction
+NAME        2,3-dihydroxy-3-methylbutanoate:NADP+ oxidoreductase (isomerizing)
+DEFINITION  2-Acetolactate + NADPH + H+ <=> 2,3-Dihydroxy-3-methylbutanoate + NADP+
+EQUATION    C00900 + C00005 + C00080 <=> C04039 + C00006
+RCLASS      RC00001  C00005_C00006
+            RC00836  C00900_C04039
+ENZYME      1.1.1.86
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.86
+                 R03051  2-Acetolactate + NADPH + H+ <=> 2,3-Dihydroxy-3-methylbutanoate + NADP+
+ORTHOLOGY   K00053  ketol-acid reductoisomerase [EC:1.1.1.86]
+///
+
+ENTRY       R03054                      Reaction
+NAME        cinnamyl-alcohol:NADP+ oxidoreductase
+DEFINITION  Cinnamaldehyde + NADPH + H+ <=> Cinnamyl alcohol + NADP+
+EQUATION    C00903 + C00005 + C00080 <=> C02394 + C00006
+RCLASS      RC00001  C00005_C00006
+            RC00649  C00903_C02394
+ENZYME      1.1.1.195
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.195
+                 R03054  Cinnamaldehyde + NADPH + H+ <=> Cinnamyl alcohol + NADP+
+DBLINKS     RHEA: 10395
+///
+
+ENTRY       R03055                      Reaction
+NAME        (R)-5,6-dihydrothymine amidohydrolase
+DEFINITION  (R)-5,6-Dihydrothymine + H2O <=> (R)-3-Ureidoisobutyrate
+EQUATION    C21028 + C00001 <=> C21029
+RCLASS      RC00680  C21028_C21029
+ENZYME      3.5.2.2
+PATHWAY     rn00240  Pyrimidine metabolism
+            rn01100  Metabolic pathways
+MODULE      M00046  Pyrimidine degradation, uracil => beta-alanine, thymine => 3-aminoisobutanoate
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.2  In cyclic amides
+                3.5.2.2
+                 R03055  (R)-5,6-Dihydrothymine + H2O <=> (R)-3-Ureidoisobutyrate
+ORTHOLOGY   K01464  dihydropyrimidinase [EC:3.5.2.2]
+///
+
+ENTRY       R03060                      Reaction
+NAME        3'-ribonucleotide phosphohydrolase
+DEFINITION  3'-Ribonucleotide + H2O <=> Ribonucleoside + Orthophosphate
+EQUATION    C02508 + C00001 <=> C00911 + C00009
+COMMENT     general reaction
+RCLASS      RC00078  C00911_C02508
+ENZYME      3.1.3.6
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.3  Phosphoric-monoester hydrolases
+                3.1.3.6
+                 R03060  3'-Ribonucleotide + H2O <=> Ribonucleoside + Orthophosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.1.3.6
+               R03060  3'-Ribonucleotide <=> Ribonucleoside
+DBLINKS     RHEA: 10147
+///
+
+ENTRY       R03062                      Reaction
+NAME        cephalosporin-C acetylhdrolase
+DEFINITION  Cephalosporin C + H2O <=> Deacetylcephalosporin C + Acetate
+EQUATION    C00916 + C00001 <=> C03112 + C00033
+COMMENT     Ref.1 : Appl. Environ. Microbiol. June 1995, Vol61, No6, p2224-2229
+RCLASS      RC00020  C00033_C00916
+            RC00041  C00916_C03112
+ENZYME      3.1.1.41
+PATHWAY     rn00311  Penicillin and cephalosporin biosynthesis
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.1  Carboxylic-ester hydrolases
+                3.1.1.41
+                 R03062  Cephalosporin C + H2O <=> Deacetylcephalosporin C + Acetate
+ORTHOLOGY   K01060  cephalosporin-C deacetylase [EC:3.1.1.41]
+DBLINKS     RHEA: 22599
+///
+
+ENTRY       R03065                      Reaction
+NAME        acetyl-CoA:chloramphenicol O3-acetyltransferase
+DEFINITION  Acetyl-CoA + Chloramphenicol <=> CoA + Chloramphenicol 3-acetate
+EQUATION    C00024 + C00918 <=> C00010 + C03601
+RCLASS      RC00004  C00010_C00024
+            RC00041  C00918_C03601
+ENZYME      2.3.1.28
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.28
+                 R03065  Acetyl-CoA + Chloramphenicol <=> CoA + Chloramphenicol 3-acetate
+DBLINKS     RHEA: 18424
+///

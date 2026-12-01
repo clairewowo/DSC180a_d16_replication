@@ -1,0 +1,199 @@
+ENTRY       R04893                      Reaction
+NAME        L-normetanephrine:oxygen oxidoreductase (deaminating) (copper-containing)
+DEFINITION  L-Normetanephrine + H2O + Oxygen <=> 3-Methoxy-4-hydroxyphenylglycolaldehyde + Ammonia + Hydrogen peroxide
+EQUATION    C05589 + C00001 + C00007 <=> C05583 + C00014 + C00027
+RCLASS      RC00160  C05583_C05589
+            RC02755  C00007_C00027
+ENZYME      1.4.3.4
+PATHWAY     rn00350  Tyrosine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.3  With oxygen as acceptor
+                1.4.3.4
+                 R04893  L-Normetanephrine + H2O + Oxygen <=> 3-Methoxy-4-hydroxyphenylglycolaldehyde + Ammonia + Hydrogen peroxide
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.4.3.4
+               R11354  RCH2NHR' <=> Aldehyde
+                R04893  L-Normetanephrine <=> 3-Methoxy-4-hydroxyphenylglycolaldehyde
+ORTHOLOGY   K00274  monoamine oxidase [EC:1.4.3.4]
+///
+
+ENTRY       R04894                      Reaction
+NAME        L-metanephrine:oxygen oxidoreductase (deaminating) (flavin-containing)
+DEFINITION  L-Metanephrine + H2O + Oxygen <=> 3-Methoxy-4-hydroxyphenylglycolaldehyde + Hydrogen peroxide + Methylamine
+EQUATION    C05588 + C00001 + C00007 <=> C05583 + C00027 + C00218
+RCLASS      RC00807  C00218_C05588
+            RC00808  C05583_C05588
+            RC02755  C00007_C00027
+ENZYME      1.4.3.4
+PATHWAY     rn00350  Tyrosine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.3  With oxygen as acceptor
+                1.4.3.4
+                 R04894  L-Metanephrine + H2O + Oxygen <=> 3-Methoxy-4-hydroxyphenylglycolaldehyde + Hydrogen peroxide + Methylamine
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.4.3.4
+               R11354  RCH2NHR' <=> Aldehyde
+                R04894  L-Metanephrine <=> 3-Methoxy-4-hydroxyphenylglycolaldehyde
+ORTHOLOGY   K00274  monoamine oxidase [EC:1.4.3.4]
+///
+
+ENTRY       R04903                      Reaction
+NAME        5-hydroxyindoleacetaldehyde:NAD+ oxidoreductase
+DEFINITION  5-Hydroxyindoleacetaldehyde + NAD+ + H2O <=> 5-Hydroxyindoleacetate + H+ + NADH
+EQUATION    C05634 + C00003 + C00001 <=> C05635 + C00080 + C00004
+RCLASS      RC00001  C00003_C00004
+            RC00080  C05634_C05635
+ENZYME      1.2.1.3
+PATHWAY     rn00380  Tryptophan metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.3
+                 R04903  5-Hydroxyindoleacetaldehyde + NAD+ + H2O <=> 5-Hydroxyindoleacetate + H+ + NADH
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.2.1.3
+               R00538  Aldehyde <=> Carboxylate
+                R04903  5-Hydroxyindoleacetaldehyde <=> 5-Hydroxyindoleacetate
+ORTHOLOGY   K00128  aldehyde dehydrogenase (NAD+) [EC:1.2.1.3]
+            K00149  aldehyde dehydrogenase family 9 member A1 [EC:1.2.1.47 1.2.1.3]
+            K14085  aldehyde dehydrogenase family 7 member A1 [EC:1.2.1.31 1.2.1.8 1.2.1.3]
+DBLINKS     RHEA: 31218
+///
+
+ENTRY       R04905                      Reaction
+NAME        S-adenosyl-L-methionine:N-acetylserotonin O-methyltransferase
+DEFINITION  S-Adenosyl-L-methionine + 5-Hydroxyindoleacetate <=> S-Adenosyl-L-homocysteine + 5-Methoxyindoleacetate
+EQUATION    C00019 + C05635 <=> C00021 + C05660
+RCLASS      RC00003  C00019_C00021
+            RC00392  C05635_C05660
+ENZYME      2.1.1.4
+PATHWAY     rn00380  Tryptophan metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.4
+                 R04905  S-Adenosyl-L-methionine + 5-Hydroxyindoleacetate <=> S-Adenosyl-L-homocysteine + 5-Methoxyindoleacetate
+ORTHOLOGY   K00543  acetylserotonin O-methyltransferase [EC:2.1.1.4]
+///
+
+ENTRY       R04907                      Reaction
+NAME        3-hydroxykynurenamine:oxygen oxidoreductase(deaminating)(flavin-containing)
+DEFINITION  3-Hydroxykynurenamine + Oxygen <=> 4,8-Dihydroxyquinoline + Ammonia + Hydrogen peroxide
+EQUATION    C05636 + C00007 <=> C05637 + C00014 + C00027
+COMMENT     possibly intermediate
+RCLASS      RC02713  C05636_C05637
+            RC02755  C00007_C00027
+ENZYME      1.4.3.4
+PATHWAY     rn00380  Tryptophan metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.3  With oxygen as acceptor
+                1.4.3.4
+                 R04907  3-Hydroxykynurenamine + Oxygen <=> 4,8-Dihydroxyquinoline + Ammonia + Hydrogen peroxide
+ORTHOLOGY   K00274  monoamine oxidase [EC:1.4.3.4]
+///
+
+ENTRY       R04908                      Reaction
+NAME        5-hydroxykynurenamine:oxygen oxidoreductase(deaminating)(flavin-containing)
+DEFINITION  5-Hydroxykynurenamine + H2O + Oxygen <=> 4,6-Dihydroxyquinoline + Ammonia + Hydrogen peroxide + H2O
+EQUATION    C05638 + C00001 + C00007 <=> C05639 + C00014 + C00027 + C00001
+COMMENT     multi-step reaction
+RCLASS      RC02713  C05638_C05639
+            RC02755  C00007_C00027
+ENZYME      1.4.3.4
+PATHWAY     rn00380  Tryptophan metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.3  With oxygen as acceptor
+                1.4.3.4
+                 R04908  5-Hydroxykynurenamine + H2O + Oxygen <=> 4,6-Dihydroxyquinoline + Ammonia + Hydrogen peroxide + H2O
+ORTHOLOGY   K00274  monoamine oxidase [EC:1.4.3.4]
+///
+
+ENTRY       R04909                      Reaction
+NAME        5-hydroxykynurenamine decarboxy-lyase
+DEFINITION  5-Hydroxykynurenamine + CO2 <=> 5-Hydroxykynurenine
+EQUATION    C05638 + C00011 <=> C05651
+RCLASS      RC00299  C05638_C05651
+ENZYME      4.1.1.28
+PATHWAY     rn00380  Tryptophan metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.1  Carboxy-lyases
+                4.1.1.28
+                 R04909  5-Hydroxykynurenamine + CO2 <=> 5-Hydroxykynurenine
+ORTHOLOGY   K01593  aromatic-L-amino-acid/L-tryptophan decarboxylase [EC:4.1.1.28 4.1.1.105]
+DBLINKS     RHEA: 31222
+///
+
+ENTRY       R04927                      Reaction
+NAME        AMP,sulfite:(acceptor) oxidoreductase
+DEFINITION  2 Ferricytochrome c + Selenite + AMP <=> 2 Ferrocytochrome c + Adenylyl selenate
+EQUATION    2 C00125 + C05684 + C00020 <=> 2 C00126 + C05686
+RCLASS      RC00016  C00125_C00126
+            RC01239  C00020_C05686
+ENZYME      1.8.99.2
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.8  Acting on a sulfur group of donors
+               1.8.99  With unknown physiological acceptors
+                1.8.99.2
+                 R04927  2 Ferricytochrome c + Selenite + AMP <=> 2 Ferrocytochrome c + Adenylyl selenate
+ORTHOLOGY   K00394  adenylylsulfate reductase, subunit A [EC:1.8.99.2]
+            K00395  adenylylsulfate reductase, subunit B [EC:1.8.99.2]
+///
+
+ENTRY       R04928                      Reaction
+NAME        ATP:adenylylsulfate 3'-phosphotransferase
+DEFINITION  ATP + Adenylyl selenate <=> ADP + 3'-Phosphoadenylyl selenate
+EQUATION    C00002 + C05686 <=> C00008 + C05696
+RCLASS      RC00002  C00002_C00008
+            RC00078  C05686_C05696
+ENZYME      2.7.1.25
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.25
+                 R04928  ATP + Adenylyl selenate <=> ADP + 3'-Phosphoadenylyl selenate
+ORTHOLOGY   K00860  adenylylsulfate kinase [EC:2.7.1.25]
+            K00955  bifunctional enzyme CysN/CysC [EC:2.7.7.4 2.7.1.25]
+            K13811  3'-phosphoadenosine 5'-phosphosulfate synthase [EC:2.7.7.4 2.7.1.25]
+///
+
+ENTRY       R04929                      Reaction
+NAME        ATP:selenate adenylyltransferase
+DEFINITION  ATP + Selenate <=> Diphosphate + Adenylyl selenate
+EQUATION    C00002 + C05697 <=> C00013 + C05686
+RCLASS      RC02889  C05686_C05697
+ENZYME      2.7.7.4
+PATHWAY     rn00450  Selenocompound metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.7  Nucleotidyltransferases
+                2.7.7.4
+                 R04929  ATP + Selenate <=> Diphosphate + Adenylyl selenate
+ORTHOLOGY   K00955  bifunctional enzyme CysN/CysC [EC:2.7.7.4 2.7.1.25]
+            K00956  sulfate adenylyltransferase subunit 1 [EC:2.7.7.4]
+            K00957  sulfate adenylyltransferase subunit 2 [EC:2.7.7.4]
+            K00958  sulfate adenylyltransferase [EC:2.7.7.4]
+            K13811  3'-phosphoadenosine 5'-phosphosulfate synthase [EC:2.7.7.4 2.7.1.25]
+///

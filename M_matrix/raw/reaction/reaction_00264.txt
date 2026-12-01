@@ -1,0 +1,213 @@
+ENTRY       R08386                      Reaction
+NAME        acetyl-CoA:N-hydroxyarylamine O-acetyltransferase
+DEFINITION  Acetyl-CoA + N-Hydroxyarylamine <=> CoA + N-Acetoxyarylamine
+EQUATION    C00024 + C16685 <=> C00010 + C16684
+COMMENT     general reaction (see R04024)
+ENZYME      2.3.1.118
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.118
+                 R08386  Acetyl-CoA + N-Hydroxyarylamine <=> CoA + N-Acetoxyarylamine
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.3.1.118
+               R08386  N-Hydroxyarylamine <=> N-Acetoxyarylamine
+DBLINKS     RHEA: 20280
+///
+
+ENTRY       R08390                      Reaction
+DEFINITION  Retinoate + [Reduced NADPH---hemoprotein reductase] + Oxygen <=> all-trans-18-Hydroxyretinoic acid + [Oxidized NADPH---hemoprotein reductase] + H2O
+EQUATION    C00777 + C03024 + C00007 <=> C16679 + C03161 + C00001
+COMMENT     CYP1A1, CYP2A6, CYP2B6, CYP2C8/9/18, CYP3A4/5/7, CYP26, CYP4A11
+RCLASS      RC00724  C00777_C16679
+ENZYME      1.14.14.1       1.14.14.-
+PATHWAY     rn00830  Retinol metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.1
+                 R08390  Retinoate + [Reduced NADPH---hemoprotein reductase] + Oxygen <=> all-trans-18-Hydroxyretinoic acid + [Oxidized NADPH---hemoprotein reductase] + H2O
+                1.14.14.-
+                 R08390  Retinoate + [Reduced NADPH---hemoprotein reductase] + Oxygen <=> all-trans-18-Hydroxyretinoic acid + [Oxidized NADPH---hemoprotein reductase] + H2O
+ORTHOLOGY   K07408  cytochrome P450 family 1 subfamily A1 [EC:1.14.14.1]
+            K07411  cytochrome P450 family 2 subfamily A [EC:1.14.14.1]
+            K07412  cytochrome P450 family 2 subfamily B [EC:1.14.14.1]
+            K07413  cytochrome P450 family 2 subfamily C [EC:1.14.14.1]
+            K07424  cytochrome P450 family 3 subfamily A [EC:1.14.14.1]
+            K07425  long-chain fatty acid omega-monooxygenase [EC:1.14.14.80]
+            K07437  cytochrome P450 family 26 subfamily A [EC:1.14.14.-]
+            K12664  cytochrome P450 family 26 subfamily B [EC:1.14.14.-]
+            K12665  cytochrome P450 family 26 subfamily C [EC:1.14.14.-]
+            K17683  cytochrome P450 family 2 subfamily A6 [EC:1.14.14.-]
+            K17689  cytochrome P450 family 3 subfamily A4 [EC:1.14.13.32 1.14.14.55 1.14.14.56 1.14.14.57 1.14.14.73 1.14.14.-]
+            K17690  cytochrome P450 family 3 subfamily A5 [EC:1.14.14.1]
+            K17691  cytochrome P450 family 3 subfamily A7 [EC:1.14.14.1]
+            K17709  cytochrome P450 family 2 subfamily B6 [EC:1.14.14.-]
+            K17718  cytochrome P450 family 2 subfamily C8 [EC:1.14.14.1]
+            K17719  cytochrome P450 family 2 subfamily C9 [EC:1.14.14.51 1.14.14.52 1.14.14.53 1.14.14.-]
+            K17720  cytochrome P450 family 2 subfamily C18 [EC:1.14.14.1]
+///
+
+ENTRY       R08391                      Reaction
+DEFINITION  Retinoate + NADPH + H+ + Oxygen <=> all-trans-5,6-Epoxyretinoic acid + NADP+ + H2O
+EQUATION    C00777 + C00005 + C00080 + C00007 <=> C16680 + C00006 + C00001
+COMMENT     CYP2A6, CYP2B6, CYP3A4/5, CYP2S1, CYP26
+RCLASS      RC00001  C00005_C00006
+            RC01624  C00777_C16680
+ENZYME      1.14.14.1       1.14.14.-
+PATHWAY     rn00830  Retinol metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.1
+                 R08391  Retinoate + NADPH + H+ + Oxygen <=> all-trans-5,6-Epoxyretinoic acid + NADP+ + H2O
+                1.14.14.-
+                 R08391  Retinoate + NADPH + H+ + Oxygen <=> all-trans-5,6-Epoxyretinoic acid + NADP+ + H2O
+ORTHOLOGY   K07411  cytochrome P450 family 2 subfamily A [EC:1.14.14.1]
+            K07412  cytochrome P450 family 2 subfamily B [EC:1.14.14.1]
+            K07420  cytochrome P450 family 2 subfamily S1 [EC:1.14.14.1]
+            K07424  cytochrome P450 family 3 subfamily A [EC:1.14.14.1]
+            K17683  cytochrome P450 family 2 subfamily A6 [EC:1.14.14.-]
+            K17689  cytochrome P450 family 3 subfamily A4 [EC:1.14.13.32 1.14.14.55 1.14.14.56 1.14.14.57 1.14.14.73 1.14.14.-]
+            K17690  cytochrome P450 family 3 subfamily A5 [EC:1.14.14.1]
+            K17709  cytochrome P450 family 2 subfamily B6 [EC:1.14.14.-]
+///
+
+ENTRY       R08392                      Reaction
+DEFINITION  Retinoate + [Reduced NADPH---hemoprotein reductase] + Oxygen <=> all-trans-4-Hydroxyretinoic acid + [Oxidized NADPH---hemoprotein reductase] + H2O
+EQUATION    C00777 + C03024 + C00007 <=> C16677 + C03161 + C00001
+COMMENT     CYP1A1/2, CYP2A6, CYP2B6, CYP2C8/9/18, CYP3A4/5/7, CYP26, CYP2S1
+RCLASS      RC00723  C00777_C16677
+ENZYME      1.14.14.1       1.14.14.-
+PATHWAY     rn00830  Retinol metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.1
+                 R08392  Retinoate + [Reduced NADPH---hemoprotein reductase] + Oxygen <=> all-trans-4-Hydroxyretinoic acid + [Oxidized NADPH---hemoprotein reductase] + H2O
+                1.14.14.-
+                 R08392  Retinoate + [Reduced NADPH---hemoprotein reductase] + Oxygen <=> all-trans-4-Hydroxyretinoic acid + [Oxidized NADPH---hemoprotein reductase] + H2O
+ORTHOLOGY   K07408  cytochrome P450 family 1 subfamily A1 [EC:1.14.14.1]
+            K07409  cytochrome P450 family 1 subfamily A2 [EC:1.14.14.1]
+            K07411  cytochrome P450 family 2 subfamily A [EC:1.14.14.1]
+            K07412  cytochrome P450 family 2 subfamily B [EC:1.14.14.1]
+            K07413  cytochrome P450 family 2 subfamily C [EC:1.14.14.1]
+            K07420  cytochrome P450 family 2 subfamily S1 [EC:1.14.14.1]
+            K07423  cytochrome P450 family 2 subfamily W1 [EC:1.14.14.-]
+            K07424  cytochrome P450 family 3 subfamily A [EC:1.14.14.1]
+            K07437  cytochrome P450 family 26 subfamily A [EC:1.14.14.-]
+            K12664  cytochrome P450 family 26 subfamily B [EC:1.14.14.-]
+            K12665  cytochrome P450 family 26 subfamily C [EC:1.14.14.-]
+            K17683  cytochrome P450 family 2 subfamily A6 [EC:1.14.14.-]
+            K17689  cytochrome P450 family 3 subfamily A4 [EC:1.14.13.32 1.14.14.55 1.14.14.56 1.14.14.57 1.14.14.73 1.14.14.-]
+            K17690  cytochrome P450 family 3 subfamily A5 [EC:1.14.14.1]
+            K17691  cytochrome P450 family 3 subfamily A7 [EC:1.14.14.1]
+            K17709  cytochrome P450 family 2 subfamily B6 [EC:1.14.14.-]
+            K17718  cytochrome P450 family 2 subfamily C8 [EC:1.14.14.1]
+            K17719  cytochrome P450 family 2 subfamily C9 [EC:1.14.14.51 1.14.14.52 1.14.14.53 1.14.14.-]
+            K17720  cytochrome P450 family 2 subfamily C18 [EC:1.14.14.1]
+///
+
+ENTRY       R08468                      Reaction
+NAME        S-adenosyl-L-methionine:2-(3-carboxy-3-aminopropyl)-L-histidine methyltransferase
+DEFINITION  S-Adenosyl-L-methionine + Peptide 2-[3-carboxy-3-(methylammonio)propyl]-L-histidine <=> S-Adenosyl-L-homocysteine + Peptide 2-[3-carboxy-3-(dimethylammonio)propyl]-L-histidine
+EQUATION    C00019 + C04692 <=> C00021 + C16720
+COMMENT     following after R04481, subsequently R08469
+RCLASS      RC00003  C00019_C00021
+            RC02136  C04692_C16720
+ENZYME      2.1.1.98
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.98
+                 R08468  S-Adenosyl-L-methionine + Peptide 2-[3-carboxy-3-(methylammonio)propyl]-L-histidine <=> S-Adenosyl-L-homocysteine + Peptide 2-[3-carboxy-3-(dimethylammonio)propyl]-L-histidine
+ORTHOLOGY   K20215  diphthine synthase [EC:2.1.1.98]
+DBLINKS     RHEA: 36426
+///
+
+ENTRY       R08469                      Reaction
+NAME        S-adenosyl-L-methionine:2-(3-carboxy-3-aminopropyl)-L-histidine methyltransferase
+DEFINITION  S-Adenosyl-L-methionine + Peptide 2-[3-carboxy-3-(dimethylammonio)propyl]-L-histidine <=> S-Adenosyl-L-homocysteine + Peptide diphthine
+EQUATION    C00019 + C16720 <=> C00021 + C01573
+COMMENT     following after R08468
+RCLASS      RC00003  C00019_C00021
+            RC01155  C01573_C16720
+ENZYME      2.1.1.98
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.98
+                 R08469  S-Adenosyl-L-methionine + Peptide 2-[3-carboxy-3-(dimethylammonio)propyl]-L-histidine <=> S-Adenosyl-L-homocysteine + Peptide diphthine
+ORTHOLOGY   K20215  diphthine synthase [EC:2.1.1.98]
+DBLINKS     RHEA: 36430
+///
+
+ENTRY       R08511                      Reaction
+NAME        R-nitrile:glutathione R-transferase
+DEFINITION  Nitrile + Glutathione <=> Hydrogen cyanide + R-S-Glutathione
+EQUATION    C00726 + C00051 <=> C01326 + C02320
+COMMENT     glutathione S-transferase
+RCLASS      RC00948  C00051_C02320
+ENZYME      2.5.1.18
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.18
+                 R08511  Nitrile + Glutathione <=> Hydrogen cyanide + R-S-Glutathione
+///
+
+ENTRY       R08512                      Reaction
+NAME        R-sulfate-ester:glutathione R-transferase
+DEFINITION  Sulfuric monoester + Glutathione <=> Sulfate + R-S-Glutathione
+EQUATION    C16738 + C00051 <=> C00059 + C02320
+COMMENT     glutathione S-transferase
+RCLASS      RC00948  C00051_C02320
+ENZYME      2.5.1.18
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.18
+                 R08512  Sulfuric monoester + Glutathione <=> Sulfate + R-S-Glutathione
+///
+
+ENTRY       R08528                      Reaction
+NAME        Z-farnesyl diphosphate synthase
+DEFINITION  Geranyl diphosphate + Isopentenyl diphosphate <=> 2-cis,6-trans-Farnesyl diphosphate + Diphosphate
+EQUATION    C00341 + C00129 <=> C16826 + C00013
+RCLASS      RC00279  C00129_C16826
+ENZYME      2.5.1.68
+PATHWAY     rn00900  Terpenoid backbone biosynthesis
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.68
+                 R08528  Geranyl diphosphate + Isopentenyl diphosphate <=> 2-cis,6-trans-Farnesyl diphosphate + Diphosphate
+ORTHOLOGY   K12503  short-chain Z-isoprenyl diphosphate synthase [EC:2.5.1.68]
+DBLINKS     RHEA: 23303
+///
+
+ENTRY       R08539                      Reaction
+NAME        NADPH:ferricytochrome-b5 oxidoreductase
+DEFINITION  NADPH + 2 Ferricytochrome b5 <=> NADP+ + 2 Ferrocytochrome b5
+EQUATION    C00005 + 2 C00996 <=> C00006 + 2 C00999
+RCLASS      RC00001  C00005_C00006
+ENZYME      1.6.2.4
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.6  Acting on NADH or NADPH
+               1.6.2  With a heme protein as acceptor
+                1.6.2.4
+                 R08539  NADPH + 2 Ferricytochrome b5 <=> NADP+ + 2 Ferrocytochrome b5
+///

@@ -1,0 +1,212 @@
+ENTRY       R00100                      Reaction
+NAME        NADH:ferricytochrome-b5 oxidoreductase
+DEFINITION  NADH + 2 Ferricytochrome b5 <=> NAD+ + 2 Ferrocytochrome b5 + H+
+EQUATION    C00004 + 2 C00996 <=> C00003 + 2 C00999 + C00080
+RCLASS      RC00001  C00003_C00004
+ENZYME      1.6.2.2
+PATHWAY     rn00541  Biosynthesis of various nucleotide sugars
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.6  Acting on NADH or NADPH
+               1.6.2  With a heme protein as acceptor
+                1.6.2.2
+                 R00100  NADH + 2 Ferricytochrome b5 <=> NAD+ + 2 Ferrocytochrome b5 + H+
+ORTHOLOGY   K00326  cytochrome-b5 reductase [EC:1.6.2.2]
+DBLINKS     RHEA: 46683
+///
+
+ENTRY       R00103                      Reaction
+NAME        NAD+ phosphohydrolase
+DEFINITION  NAD+ + H2O <=> AMP + Nicotinamide D-ribonucleotide
+EQUATION    C00003 + C00001 <=> C00020 + C00455
+RCLASS      RC00002  C00003_C00020  C00003_C00455
+ENZYME      3.6.1.9         3.6.1.22
+PATHWAY     rn00760  Nicotinate and nicotinamide metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.6  Acting on acid anhydrides
+               3.6.1  In phosphorus-containing anhydrides
+                3.6.1.9
+                 R00103  NAD+ + H2O <=> AMP + Nicotinamide D-ribonucleotide
+                3.6.1.22
+                 R00103  NAD+ + H2O <=> AMP + Nicotinamide D-ribonucleotide
+ORTHOLOGY   K01513  ectonucleotide pyrophosphatase/phosphodiesterase family member 1/3 [EC:3.1.4.1 3.6.1.9]
+            K03426  NAD+ diphosphatase [EC:3.6.1.22]
+            K04765  nucleoside triphosphate diphosphatase [EC:3.6.1.9]
+            K26956  ADP-ribose/NAD+ diphosphatase [EC:3.6.1.13 3.6.1.22]
+DBLINKS     RHEA: 11803
+///
+
+ENTRY       R00104                      Reaction
+NAME        ATP:NAD+ 2'-phosphotransferase
+DEFINITION  ATP + NAD+ <=> ADP + NADP+
+EQUATION    C00002 + C00003 <=> C00008 + C00006
+RCLASS      RC00002  C00002_C00008
+            RC00078  C00003_C00006
+ENZYME      2.7.1.23
+PATHWAY     rn00760  Nicotinate and nicotinamide metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.23
+                 R00104  ATP + NAD+ <=> ADP + NADP+
+ORTHOLOGY   K00858  NAD+ kinase [EC:2.7.1.23]
+DBLINKS     RHEA: 18632
+///
+
+ENTRY       R00106                      Reaction
+NAME        NADPH:ferricytochrome oxidoreductase
+DEFINITION  NADPH + 2 Ferricytochrome <=> NADP+ + 2 Ferrocytochrome + H+
+EQUATION    C00005 + 2 C00923 <=> C00006 + 2 C00924 + C00080
+RCLASS      RC00001  C00005_C00006
+ENZYME      1.6.2.4
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.6  Acting on NADH or NADPH
+               1.6.2  With a heme protein as acceptor
+                1.6.2.4
+                 R00106  NADPH + 2 Ferricytochrome <=> NADP+ + 2 Ferrocytochrome + H+
+///
+
+ENTRY       R00111                      Reaction
+NAME        N-(omega)-hydroxyarginine,NADPH:oxygen oxidoreductase (nitric-oxide-forming)
+DEFINITION  NADPH + 2 N(omega)-Hydroxyarginine + 2 Oxygen + H+ <=> NADP+ + 2 Nitric oxide + 2 L-Citrulline + 2 H2O
+EQUATION    C00005 + 2 C05933 + 2 C00007 + C00080 <=> C00006 + 2 C00533 + 2 C00327 + 2 C00001
+COMMENT     the latter part of multi-step reaction (see R00557, R00558+R00111)
+            following after R00558
+            NADH (see R10108)
+RCLASS      RC00001  C00005_C00006
+            RC01044  C00327_C05933
+            RC02757  C00533_C05933
+ENZYME      1.14.13.39
+PATHWAY     rn00330  Arginine and proline metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.13  With NADH or NADPH as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.13.39
+                 R00111  NADPH + 2 N(omega)-Hydroxyarginine + 2 Oxygen + H+ <=> NADP+ + 2 Nitric oxide + 2 L-Citrulline + 2 H2O
+ORTHOLOGY   K13240  nitric-oxide synthase, brain [EC:1.14.13.39]
+            K13241  nitric-oxide synthase, inducible [EC:1.14.13.39]
+            K13242  nitric-oxide synthase, endothelial [EC:1.14.13.39]
+DBLINKS     RHEA: 24667
+///
+
+ENTRY       R00112                      Reaction
+NAME        NADPH:NAD+ oxidoreductase
+DEFINITION  NADPH + NAD+ <=> NADP+ + NADH
+EQUATION    C00005 + C00003 <=> C00006 + C00004
+COMMENT     specific for the B-faces of both NADP+ and NAD+ (ec 1.6.1.1)
+RCLASS      RC00001  C00003_C00004  C00005_C00006
+ENZYME      1.6.1.1         1.6.1.3
+PATHWAY     rn00760  Nicotinate and nicotinamide metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.6  Acting on NADH or NADPH
+               1.6.1  With NAD+ or NADP+ as acceptor
+                1.6.1.1
+                 R00112  NADPH + NAD+ <=> NADP+ + NADH
+                1.6.1.3
+                 R00112  NADPH + NAD+ <=> NADP+ + NADH
+ORTHOLOGY   K00322  NAD(P) transhydrogenase [EC:1.6.1.1]
+DBLINKS     RHEA: 11695
+///
+
+ENTRY       R00114                      Reaction
+NAME        L-glutamate:NADP+ oxidoreductase (transaminating)
+DEFINITION  2 L-Glutamate + NADP+ <=> L-Glutamine + 2-Oxoglutarate + NADPH + H+
+EQUATION    2 C00025 + C00006 <=> C00064 + C00026 + C00005 + C00080
+COMMENT     two-step reaction (see R00256+R00248)
+RCLASS      RC00001  C00005_C00006
+            RC00006  C00025_C00026
+            RC00010  C00025_C00064
+ENZYME      1.4.1.13
+PATHWAY     rn00250  Alanine, aspartate and glutamate metabolism
+            rn00910  Nitrogen metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01230  Biosynthesis of amino acids
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.1  With NAD+ or NADP+ as acceptor
+                1.4.1.13
+                 R00114  2 L-Glutamate + NADP+ <=> L-Glutamine + 2-Oxoglutarate + NADPH + H+
+ORTHOLOGY   K00265  glutamate synthase (NADPH) large chain [EC:1.4.1.13]
+            K00266  glutamate synthase (NADPH) small chain [EC:1.4.1.13]
+DBLINKS     RHEA: 15504
+///
+
+ENTRY       R00115                      Reaction
+NAME        glutathione:NADP+ oxidoreductase
+DEFINITION  2 Glutathione + NADP+ <=> Glutathione disulfide + NADPH + H+
+EQUATION    2 C00051 + C00006 <=> C00127 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00011  C00051_C00127
+ENZYME      1.8.1.7
+PATHWAY     rn00480  Glutathione metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.8  Acting on a sulfur group of donors
+               1.8.1  With NAD+ or NADP+ as acceptor
+                1.8.1.7
+                 R00115  2 Glutathione + NADP+ <=> Glutathione disulfide + NADPH + H+
+ORTHOLOGY   K00383  glutathione reductase (NADPH) [EC:1.8.1.7]
+DBLINKS     RHEA: 11743
+///
+
+ENTRY       R00122                      Reaction
+NAME        ADP phosphohydrolase
+DEFINITION  ADP + H2O <=> AMP + Orthophosphate
+EQUATION    C00008 + C00001 <=> C00020 + C00009
+RCLASS      RC00002  C00008_C00020
+ENZYME      3.6.1.5
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01232  Nucleotide metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.6  Acting on acid anhydrides
+               3.6.1  In phosphorus-containing anhydrides
+                3.6.1.5
+                 R00122  ADP + H2O <=> AMP + Orthophosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.6.1.5
+               R10442  NDP <=> Nucleoside 5'-phosphate
+                R00122  ADP <=> AMP
+ORTHOLOGY   K01510  apyrase [EC:3.6.1.5]
+            K14641  apyrase [EC:3.6.1.5]
+            K14642  Golgi apyrase [EC:3.6.1.5]
+DBLINKS     RHEA: 61439
+///
+
+ENTRY       R00124                      Reaction
+NAME        ATP:ADP phosphatransferase
+DEFINITION  ATP + ADP <=> ADP + ATP
+EQUATION    C00002 + C00008 <=> C00008 + C00002
+RCLASS      RC00002  C00002_C00008
+ENZYME      2.7.4.6
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.4  Phosphotransferases with a phosphate group as acceptor
+                2.7.4.6
+                 R00124  ATP + ADP <=> ADP + ATP
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.7.4.6
+               R00331  NDP <=> Nucleoside triphosphate
+                R00124  ADP <=> ATP
+ORTHOLOGY   K00940  nucleoside-diphosphate kinase [EC:2.7.4.6]
+            K18533  adenylate/nucleoside-diphosphate kinase [EC:2.7.4.3 2.7.4.6]
+///

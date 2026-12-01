@@ -1,0 +1,20 @@
+step,n,detail
+input ECs,1715,
+  status=deleted,10,
+  status=incomplete_ec,147,
+  status=no_reaction_in_kegg,122,
+  status=ok,1343,
+  status=transferred,93,
+ECs with >=1 KEGG reaction,1401,
+"(EC, reaction) pairs",3244,
+  dropped,886,not on a Metabolism map
+  used,209,irreversible (backward)
+  used,1523,irreversible (forward)
+  zero,10,irreversible (forward)
+  zero,35,irreversible but maps disagree or KGML compounds not in equation -> reversible
+  zero,581,reversible on >=1 map
+used reactions containing glycan IDs (kept as own rows),45,
+ECs dropped: all reactions zero/dropped,494,
+M rows (metabolites),1878,78 glycan IDs
+M columns (ECs),907,
+M non-zero entries,4027,

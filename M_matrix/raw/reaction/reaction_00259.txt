@@ -1,0 +1,168 @@
+ENTRY       R08227                      Reaction
+NAME        5,6-dihydro-5-fluorouracil amidohydrolase
+DEFINITION  5,6-Dihydro-5-fluorouracil + H2O <=> alpha-Fluoro-beta-ureidopropionic acid
+EQUATION    C16630 + C00001 <=> C16631
+RCLASS      RC00680  C16630_C16631
+ENZYME      3.5.2.2
+PATHWAY     rn00983  Drug metabolism - other enzymes
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.2  In cyclic amides
+                3.5.2.2
+                 R08227  5,6-Dihydro-5-fluorouracil + H2O <=> alpha-Fluoro-beta-ureidopropionic acid
+ORTHOLOGY   K01464  dihydropyrimidinase [EC:3.5.2.2]
+///
+
+ENTRY       R08228                      Reaction
+NAME        alpha-fluoro-beta-ureidopropionic acid amidohydrolase
+DEFINITION  alpha-Fluoro-beta-ureidopropionic acid + H2O <=> alpha-Fluoro-beta-alanine + CO2 + Ammonia
+EQUATION    C16631 + C00001 <=> C16632 + C00011 + C00014
+RCLASS      RC00096  C16631_C16632
+ENZYME      3.5.1.6
+PATHWAY     rn00983  Drug metabolism - other enzymes
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.1  In linear amides
+                3.5.1.6
+                 R08228  alpha-Fluoro-beta-ureidopropionic acid + H2O <=> alpha-Fluoro-beta-alanine + CO2 + Ammonia
+ORTHOLOGY   K01431  beta-ureidopropionase [EC:3.5.1.6]
+///
+
+ENTRY       R08229                      Reaction
+NAME        5-fluorouridine:phosphate alpha-D-ribosyltransferase
+DEFINITION  5-FU + alpha-D-Ribose 1-phosphate <=> 5-Fluorouridine + Orthophosphate
+EQUATION    C07649 + C00620 <=> C16633 + C00009
+RCLASS      RC00063  C07649_C16633
+ENZYME      2.4.2.3
+PATHWAY     rn00983  Drug metabolism - other enzymes
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.2  Pentosyltransferases
+                2.4.2.3
+                 R08229  5-FU + alpha-D-Ribose 1-phosphate <=> 5-Fluorouridine + Orthophosphate
+ORTHOLOGY   K00757  uridine phosphorylase [EC:2.4.2.3]
+///
+
+ENTRY       R08230                      Reaction
+NAME        5-fluorodeoxyuridine:phosphate deoxy-alpha-D-ribosyltransferase
+DEFINITION  5-FU + 2-Deoxy-D-ribose 1-phosphate <=> 5-Fluorodeoxyuridine + Orthophosphate
+EQUATION    C07649 + C00672 <=> C11736 + C00009
+RCLASS      RC00063  C07649_C11736
+ENZYME      2.4.2.4
+PATHWAY     rn00983  Drug metabolism - other enzymes
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.2  Pentosyltransferases
+                2.4.2.4
+                 R08230  5-FU + 2-Deoxy-D-ribose 1-phosphate <=> 5-Fluorodeoxyuridine + Orthophosphate
+ORTHOLOGY   K00758  thymidine phosphorylase [EC:2.4.2.4]
+///
+
+ENTRY       R08231                      Reaction
+NAME        5-fluorouridine monophosphate:diphosphate phospho-alpha-D-ribosyl-transferase
+DEFINITION  5-FU + 5-Phospho-alpha-D-ribose 1-diphosphate <=> 5-Fluorouridine monophosphate + Diphosphate
+EQUATION    C07649 + C00119 <=> C16634 + C00013
+RCLASS      RC00063  C07649_C16634
+ENZYME      2.4.2.10
+PATHWAY     rn00983  Drug metabolism - other enzymes
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.2  Pentosyltransferases
+                2.4.2.10
+                 R08231  5-FU + 5-Phospho-alpha-D-ribose 1-diphosphate <=> 5-Fluorouridine monophosphate + Diphosphate
+ORTHOLOGY   K13421  uridine monophosphate synthetase [EC:2.4.2.10 4.1.1.23]
+///
+
+ENTRY       R08232                      Reaction
+NAME        ATP:5-fluorouridine 5'-phosphotransferase
+DEFINITION  5-Fluorouridine + ATP <=> 5-Fluorouridine monophosphate + ADP
+EQUATION    C16633 + C00002 <=> C16634 + C00008
+RCLASS      RC00002  C00002_C00008
+            RC00017  C16633_C16634
+ENZYME      2.7.1.48
+PATHWAY     rn00983  Drug metabolism - other enzymes
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.48
+                 R08232  5-Fluorouridine + ATP <=> 5-Fluorouridine monophosphate + ADP
+ORTHOLOGY   K00876  uridine kinase [EC:2.7.1.48]
+///
+
+ENTRY       R08233                      Reaction
+NAME        ATP:5-fluorodeoxyuridine 5'-phosphotransferase
+DEFINITION  5-Fluorodeoxyuridine + ATP <=> 5-Fluorodeoxyuridine monophosphate + ADP
+EQUATION    C11736 + C00002 <=> C04242 + C00008
+RCLASS      RC00002  C00002_C00008
+            RC00017  C04242_C11736
+ENZYME      2.7.1.21
+PATHWAY     rn00983  Drug metabolism - other enzymes
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.21
+                 R08233  5-Fluorodeoxyuridine + ATP <=> 5-Fluorodeoxyuridine monophosphate + ADP
+ORTHOLOGY   K00857  thymidine kinase [EC:2.7.1.21]
+///
+
+ENTRY       R08236                      Reaction
+NAME        S-adenosyl-L-methionine:6-mercaptopurin S-methyltransferase
+DEFINITION  6-Mercaptopurine + S-Adenosyl-L-methionine <=> 6-Methylmercaptopurine + S-Adenosyl-L-homocysteine
+EQUATION    C02380 + C00019 <=> C16614 + C00021
+RCLASS      RC00003  C00019_C00021
+            RC02277  C02380_C16614
+ENZYME      2.1.1.67
+PATHWAY     rn00983  Drug metabolism - other enzymes
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.67
+                 R08236  6-Mercaptopurine + S-Adenosyl-L-methionine <=> 6-Methylmercaptopurine + S-Adenosyl-L-homocysteine
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.1.1.67
+               R03701  Thiopurine
+                R08236  6-Mercaptopurine <=> 6-Methylmercaptopurine
+ORTHOLOGY   K00569  thiopurine S-methyltransferase [EC:2.1.1.67]
+DBLINKS     RHEA: 12612
+///
+
+ENTRY       R08237                      Reaction
+NAME        6-thioinosine 5'-monophosphate:diphosphate phospho-D-ribosyltransferase
+DEFINITION  6-Mercaptopurine + 5-Phospho-alpha-D-ribose 1-diphosphate <=> 6-Thioinosine-5'-monophosphate + Diphosphate
+EQUATION    C02380 + C00119 <=> C04646 + C00013
+RCLASS      RC00122  C02380_C04646
+ENZYME      2.4.2.8
+PATHWAY     rn00983  Drug metabolism - other enzymes
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.2  Pentosyltransferases
+                2.4.2.8
+                 R08237  6-Mercaptopurine + 5-Phospho-alpha-D-ribose 1-diphosphate <=> 6-Thioinosine-5'-monophosphate + Diphosphate
+ORTHOLOGY   K00760  hypoxanthine phosphoribosyltransferase [EC:2.4.2.8]
+///
+
+ENTRY       R08238                      Reaction
+NAME        6-methylthiopurine 5'-monophosphate ribonucleotide:diphosphate phospho-D-ribosyltransferase
+DEFINITION  6-Methylmercaptopurine + 5-Phospho-alpha-D-ribose 1-diphosphate <=> 6-Methylthiopurine 5'-monophosphate ribonucleotide + Diphosphate
+EQUATION    C16614 + C00119 <=> C16615 + C00013
+RCLASS      RC00122  C16614_C16615
+ENZYME      2.4.2.8
+PATHWAY     rn00983  Drug metabolism - other enzymes
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.2  Pentosyltransferases
+                2.4.2.8
+                 R08238  6-Methylmercaptopurine + 5-Phospho-alpha-D-ribose 1-diphosphate <=> 6-Methylthiopurine 5'-monophosphate ribonucleotide + Diphosphate
+ORTHOLOGY   K00760  hypoxanthine phosphoribosyltransferase [EC:2.4.2.8]
+///

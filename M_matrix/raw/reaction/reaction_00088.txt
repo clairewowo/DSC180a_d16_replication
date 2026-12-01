@@ -1,0 +1,222 @@
+ENTRY       R01908                      Reaction
+NAME        oxalyl-CoA carboxy-lyase (formyl-CoA-forming)
+DEFINITION  Oxalyl-CoA <=> Formyl-CoA + CO2
+EQUATION    C00313 <=> C00798 + C00011
+RCLASS      RC00620  C00313_C00798
+ENZYME      4.1.1.8
+PATHWAY     rn00630  Glyoxylate and dicarboxylate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.1  Carboxy-lyases
+                4.1.1.8
+                 R01908  Oxalyl-CoA <=> Formyl-CoA + CO2
+ORTHOLOGY   K01577  oxalyl-CoA decarboxylase [EC:4.1.1.8]
+DBLINKS     RHEA: 19336
+///
+
+ENTRY       R01909                      Reaction
+NAME        ATP:pyridoxine 5'-phosphotransferase
+DEFINITION  ATP + Pyridoxine <=> ADP + Pyridoxine phosphate
+EQUATION    C00002 + C00314 <=> C00008 + C00627
+RCLASS      RC00002  C00002_C00008
+            RC00017  C00314_C00627
+ENZYME      2.7.1.35
+PATHWAY     rn00750  Vitamin B6 metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.35
+                 R01909  ATP + Pyridoxine <=> ADP + Pyridoxine phosphate
+ORTHOLOGY   K00868  pyridoxine kinase [EC:2.7.1.35]
+DBLINKS     RHEA: 25111
+///
+
+ENTRY       R01911                      Reaction
+NAME        pyridoxine-5'-phosphate phosphohydrolase
+DEFINITION  Pyridoxine + Orthophosphate <=> Pyridoxine phosphate + H2O
+EQUATION    C00314 + C00009 <=> C00627 + C00001
+RCLASS      RC00017  C00314_C00627
+ENZYME      3.1.3.74
+PATHWAY     rn00750  Vitamin B6 metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.3  Phosphoric-monoester hydrolases
+                3.1.3.74
+                 R01911  Pyridoxine + Orthophosphate <=> Pyridoxine phosphate + H2O
+ORTHOLOGY   K07758  pyridoxal phosphatase [EC:3.1.3.74]
+            K13248  pyridoxal phosphate phosphatase PHOSPHO2 [EC:3.1.3.74]
+            K28854  sugar-phosphatase / pyridoxal phosphatase [EC:3.1.3.23 3.1.3.74]
+DBLINKS     RHEA: 25115
+///
+
+ENTRY       R01914                      Reaction
+NAME        spermidine:(acceptor) oxidoreductase
+DEFINITION  Spermidine + Oxygen + H2O <=> 1,3-Diaminopropane + 4-Aminobutyraldehyde + Hydrogen peroxide
+EQUATION    C00315 + C00007 + C00001 <=> C00986 + C00555 + C00027
+RCLASS      RC00053  C00315_C00986
+            RC00225  C00315_C00555
+            RC02755  C00007_C00027
+ENZYME      1.5.3.14        1.5.99.6
+PATHWAY     rn00330  Arginine and proline metabolism
+            rn00410  beta-Alanine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.5  Acting on the CH-NH group of donors
+               1.5.3  With oxygen as acceptor
+                1.5.3.14
+                 R01914  Spermidine + Oxygen + H2O <=> 1,3-Diaminopropane + 4-Aminobutyraldehyde + Hydrogen peroxide
+               1.5.99  With unknown physiological acceptors
+                1.5.99.6
+                 R01914  Spermidine + Oxygen + H2O <=> 1,3-Diaminopropane + 4-Aminobutyraldehyde + Hydrogen peroxide
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.5.99.6
+               R01915  Acceptor <=> Reduced acceptor
+                R01914  Oxygen <=> Hydrogen peroxide
+ORTHOLOGY   K00316  spermidine dehydrogenase [EC:1.5.99.6]
+            K13366  polyamine oxidase [EC:1.5.3.14 1.5.3.16 1.5.3.-]
+DBLINKS     RHEA: 25823
+///
+
+ENTRY       R01915                      Reaction
+NAME        spermidine:(acceptor) oxidoreductase
+DEFINITION  Spermidine + Acceptor + H2O <=> 1,3-Diaminopropane + 4-Aminobutyraldehyde + Reduced acceptor
+EQUATION    C00315 + C00028 + C00001 <=> C00986 + C00555 + C00030
+RCLASS      RC00053  C00315_C00986
+            RC00225  C00315_C00555
+ENZYME      1.5.99.6
+PATHWAY     rn00330  Arginine and proline metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.5  Acting on the CH-NH group of donors
+               1.5.99  With unknown physiological acceptors
+                1.5.99.6
+                 R01915  Spermidine + Acceptor + H2O <=> 1,3-Diaminopropane + 4-Aminobutyraldehyde + Reduced acceptor
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.5.99.6
+               R01915  Acceptor <=> Reduced acceptor
+ORTHOLOGY   K00316  spermidine dehydrogenase [EC:1.5.99.6]
+DBLINKS     RHEA: 14276
+///
+
+ENTRY       R01917                      Reaction
+NAME        gamma-L-glutamyl-L-cysteinyl-glycine:spermidine ligase (ADP-forming)
+DEFINITION  ATP + Glutathione + Spermidine <=> ADP + Orthophosphate + Glutathionylspermidine
+EQUATION    C00002 + C00051 + C00315 <=> C00008 + C00009 + C05730
+RCLASS      RC00002  C00002_C00008
+            RC00090  C00051_C05730
+            RC00096  C00315_C05730
+ENZYME      6.3.1.8         6.3.1.9
+PATHWAY     rn00480  Glutathione metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.3  Forming carbon-nitrogen bonds
+               6.3.1  Acid-D-ammonia (or amine) ligases (amide synthases)
+                6.3.1.8
+                 R01917  ATP + Glutathione + Spermidine <=> ADP + Orthophosphate + Glutathionylspermidine
+                6.3.1.9
+                 R01917  ATP + Glutathione + Spermidine <=> ADP + Orthophosphate + Glutathionylspermidine
+ORTHOLOGY   K01460  glutathionylspermidine amidase/synthetase [EC:3.5.1.78 6.3.1.8]
+            K01833  trypanothione synthetase/amidase [EC:6.3.1.9 3.5.1.-]
+            K01917  glutathionylspermidine synthase [EC:6.3.1.8]
+DBLINKS     RHEA: 21275
+///
+
+ENTRY       R01918                      Reaction
+NAME        gamma-L-glutamyl-L-cysteinyl-glycine:spermidine amidase
+DEFINITION  Glutathionylspermidine + H2O <=> Glutathione + Spermidine
+EQUATION    C05730 + C00001 <=> C00051 + C00315
+RCLASS      RC00090  C00051_C05730
+            RC00096  C00315_C05730
+ENZYME      3.5.1.78        3.5.1.-
+PATHWAY     rn00480  Glutathione metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.1  In linear amides
+                3.5.1.78
+                 R01918  Glutathionylspermidine + H2O <=> Glutathione + Spermidine
+                3.5.1.-
+                 R01918  Glutathionylspermidine + H2O <=> Glutathione + Spermidine
+ORTHOLOGY   K01460  glutathionylspermidine amidase/synthetase [EC:3.5.1.78 6.3.1.8]
+            K01833  trypanothione synthetase/amidase [EC:6.3.1.9 3.5.1.-]
+DBLINKS     RHEA: 17176
+///
+
+ENTRY       R01919                      Reaction
+NAME        spermidine:putrescine 4-aminobutyltransferase (propane-1,3-diamine-forming)
+DEFINITION  Putrescine + Spermidine <=> sym-Homospermidine + 1,3-Diaminopropane
+EQUATION    C00134 + C00315 <=> C06366 + C00986
+RCLASS      RC00053  C00134_C06366  C00315_C00986
+ENZYME      2.5.1.44        2.5.1.45
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.44
+                 R01919  Putrescine + Spermidine <=> sym-Homospermidine + 1,3-Diaminopropane
+                2.5.1.45
+                 R01919  Putrescine + Spermidine <=> sym-Homospermidine + 1,3-Diaminopropane
+DBLINKS     RHEA: 11239
+///
+
+ENTRY       R01920                      Reaction
+NAME        S-adenosylmethioninamine:putrescine 3-aminopropyltransferase
+DEFINITION  S-Adenosylmethioninamine + Putrescine <=> 5'-Methylthioadenosine + Spermidine
+EQUATION    C01137 + C00134 <=> C00170 + C00315
+RCLASS      RC00021  C00170_C01137
+            RC00053  C00134_C00315
+ENZYME      2.5.1.16
+PATHWAY     rn00270  Cysteine and methionine metabolism
+            rn00330  Arginine and proline metabolism
+            rn00480  Glutathione metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00034  Methionine salvage pathway
+            M00133  Polyamine biosynthesis, arginine => agmatine => putrescine => spermidine
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.16
+                 R01920  S-Adenosylmethioninamine + Putrescine <=> 5'-Methylthioadenosine + Spermidine
+ORTHOLOGY   K00797  spermidine synthase [EC:2.5.1.16]
+            K24034  spermidine synthase / saccharopine dehydrogenase (NADP+, L-glutamate-forming) [EC:2.5.1.16 1.5.1.10]
+DBLINKS     RHEA: 12724
+///
+
+ENTRY       R01923                      Reaction
+NAME        palmitoyl-CoA:L-carnitine O-palmitoyltransferase
+DEFINITION  Palmitoyl-CoA + L-Carnitine <=> CoA + L-Palmitoylcarnitine
+EQUATION    C00154 + C00318 <=> C00010 + C02990
+RCLASS      RC00004  C00010_C00154
+            RC00037  C00318_C02990
+            RC02816  C00154_C02990
+ENZYME      2.3.1.21
+PATHWAY     rn00071  Fatty acid degradation
+            rn01212  Fatty acid metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.21
+                 R01923  Palmitoyl-CoA + L-Carnitine <=> CoA + L-Palmitoylcarnitine
+ORTHOLOGY   K08765  carnitine O-palmitoyltransferase 1, liver isoform [EC:2.3.1.21]
+            K08766  carnitine O-palmitoyltransferase 2 [EC:2.3.1.21]
+            K19523  carnitine O-palmitoyltransferase 1, muscle isoform [EC:2.3.1.21]
+            K19524  carnitine O-palmitoyltransferase 1, brain isoform [EC:2.3.1.21]
+DBLINKS     RHEA: 12664
+///

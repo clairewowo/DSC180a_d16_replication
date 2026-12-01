@@ -1,0 +1,252 @@
+ENTRY       R00457                      Reaction
+NAME        L-lysine:2-oxoglutarate 6-aminotransferase
+DEFINITION  L-Lysine + 2-Oxoglutarate <=> L-2-Aminoadipate 6-semialdehyde + L-Glutamate
+EQUATION    C00047 + C00026 <=> C04076 + C00025
+RCLASS      RC00006  C00025_C00026
+            RC00062  C00047_C04076
+ENZYME      2.6.1.36
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.6  Transferring nitrogenous groups
+               2.6.1  Transaminases
+                2.6.1.36
+                 R00457  L-Lysine + 2-Oxoglutarate <=> L-2-Aminoadipate 6-semialdehyde + L-Glutamate
+ORTHOLOGY   K03918  L-lysine 6-transaminase [EC:2.6.1.36]
+DBLINKS     RHEA: 21203
+///
+
+ENTRY       R00461                      Reaction
+NAME        L-lysine 2,3-aminomutase
+DEFINITION  L-Lysine <=> (3S)-3,6-Diaminohexanoate
+EQUATION    C00047 <=> C01142
+COMMENT     radical intermediate
+RCLASS      RC00303  C00047_C01142
+ENZYME      5.4.3.2
+PATHWAY     rn00310  Lysine degradation
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.4  Intramolecular transferases
+               5.4.3  Transferring amino groups
+                5.4.3.2
+                 R00461  L-Lysine <=> (3S)-3,6-Diaminohexanoate
+ORTHOLOGY   K01843  lysine 2,3-aminomutase [EC:5.4.3.2]
+DBLINKS     RHEA: 19180
+///
+
+ENTRY       R00462                      Reaction
+NAME        L-lysine carboxy-lyase (cadaverine-forming)
+DEFINITION  L-Lysine <=> Cadaverine + CO2
+EQUATION    C00047 <=> C01672 + C00011
+RCLASS      RC00299  C00047_C01672
+ENZYME      4.1.1.18
+PATHWAY     rn00310  Lysine degradation
+            rn00960  Tropane, piperidine and pyridine alkaloid biosynthesis
+            rn00975  Biosynthesis of various siderophores
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+MODULE      M00956  Lysine degradation, bacteria, L-lysine => succinate
+            M01053  Deferoxamine biosynthesis, lysine => deferoxamine E/B
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.1  Carboxy-lyases
+                4.1.1.18
+                 R00462  L-Lysine <=> Cadaverine + CO2
+ORTHOLOGY   K01582  lysine decarboxylase [EC:4.1.1.18]
+            K28682  lysine decarboxylase [EC:4.1.1.18]
+DBLINKS     RHEA: 22355
+///
+
+ENTRY       R00465                      Reaction
+NAME        glycolate:NADP+ oxidoreductase
+DEFINITION  Glycolate + NADP+ <=> Glyoxylate + NADPH + H+
+EQUATION    C00160 + C00006 <=> C00048 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00042  C00048_C00160
+ENZYME      1.1.1.79
+PATHWAY     rn00630  Glyoxylate and dicarboxylate metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.79
+                 R00465  Glycolate + NADP+ <=> Glyoxylate + NADPH + H+
+ORTHOLOGY   K00049  glyoxylate/hydroxypyruvate reductase [EC:1.1.1.79 1.1.1.81]
+            K00090  glyoxylate/hydroxypyruvate/2-ketogluconate reductase [EC:1.1.1.79 1.1.1.81 1.1.1.215]
+            K12972  glyoxylate/hydroxypyruvate reductase [EC:1.1.1.79 1.1.1.81]
+            K15919  glyoxylate/hydroxypyruvate reductase [EC:1.1.1.79 1.1.1.81]
+            K18121  glyoxylate/succinic semialdehyde reductase [EC:1.1.1.79 1.1.1.-]
+DBLINKS     RHEA: 10995
+///
+
+ENTRY       R00469                      Reaction
+NAME        (S)-ureidoglycolate amidohydrolase (decarboxylating)
+DEFINITION  (S)-Ureidoglycolate + H2O <=> Glyoxylate + 2 Ammonia + CO2
+EQUATION    C00603 + C00001 <=> C00048 + 2 C00014 + C00011
+RCLASS      RC00153  C00048_C00603
+            RC02805  C00011_C00603
+ENZYME      3.5.1.116
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.1  In linear amides
+                3.5.1.116
+                 R00469  (S)-Ureidoglycolate + H2O <=> Glyoxylate + 2 Ammonia + CO2
+ORTHOLOGY   K18151  ureidoglycolate amidohydrolase [EC:3.5.1.116]
+DBLINKS     RHEA: 19812
+///
+
+ENTRY       R00472                      Reaction
+NAME        acetyl-CoA:glyoxylate C-acetyltransferase (thioester-hydrolysing, carboxymethyl-forming);
+            L-malate glyoxylate-lyase (CoA-acetylating)
+DEFINITION  (S)-Malate + CoA <=> Acetyl-CoA + H2O + Glyoxylate
+EQUATION    C00149 + C00010 <=> C00024 + C00001 + C00048
+RCLASS      RC00004  C00010_C00024
+            RC00308  C00048_C00149
+            RC02747  C00024_C00149
+ENZYME      2.3.3.9
+PATHWAY     rn00620  Pyruvate metabolism
+            rn00630  Glyoxylate and dicarboxylate metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+MODULE      M00012  Glyoxylate cycle
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.3  Acyl groups converted into alkyl groups on transfer
+                2.3.3.9
+                 R00472  (S)-Malate + CoA <=> Acetyl-CoA + H2O + Glyoxylate
+ORTHOLOGY   K01638  malate synthase [EC:2.3.3.9]
+DBLINKS     RHEA: 18184
+///
+
+ENTRY       R00473                      Reaction
+NAME        L-malyl-CoA glyoxylate-lyase (acetyl-CoA-forming)
+DEFINITION  L-Malyl-CoA <=> Acetyl-CoA + Glyoxylate
+EQUATION    C04348 <=> C00024 + C00048
+RCLASS      RC00307  C00024_C04348
+            RC00308  C00048_C04348
+ENZYME      4.1.3.24
+PATHWAY     rn00630  Glyoxylate and dicarboxylate metabolism
+            rn00680  Methane metabolism
+            rn00720  Other carbon fixation pathways
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+MODULE      M00012  Glyoxylate cycle
+            M00346  Formaldehyde assimilation, serine pathway
+            M00373  Ethylmalonyl pathway
+            M00376  3-Hydroxypropionate bi-cycle
+            M00740  Methylaspartate cycle
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.3  Oxo-acid-lyases
+                4.1.3.24
+                 R00473  L-Malyl-CoA <=> Acetyl-CoA + Glyoxylate
+            Overall reaction [br08210.html]
+             Carbon fixation
+              R00473
+ORTHOLOGY   K08691  malyl-CoA/(S)-citramalyl-CoA lyase [EC:4.1.3.24 4.1.3.25]
+            K19282  bifunctional (S)-malyl-CoA lyase/thioesterase [EC:4.1.3.24 3.1.2.30]
+DBLINKS     RHEA: 16632
+///
+
+ENTRY       R00475                      Reaction
+NAME        glycolate:oxygen 2-oxidoreductase
+DEFINITION  Glycolate + Oxygen <=> Glyoxylate + Hydrogen peroxide
+EQUATION    C00160 + C00007 <=> C00048 + C00027
+RCLASS      RC00042  C00048_C00160
+            RC02755  C00007_C00027
+ENZYME      1.1.3.15
+PATHWAY     rn00630  Glyoxylate and dicarboxylate metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+MODULE      M00532  Photorespiration
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.3  With oxygen as acceptor
+                1.1.3.15
+                 R00475  Glycolate + Oxygen <=> Glyoxylate + Hydrogen peroxide
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.3.15
+               R01341  2-Oxo acid
+                R00475  Glycolate <=> Glyoxylate
+ORTHOLOGY   K00104  glycolate dehydrogenase FAD-linked subunit [EC:1.1.99.14]
+            K11472  glycolate dehydrogenase FAD-binding subunit [EC:1.1.99.14]
+            K11473  glycolate dehydrogenase iron-sulfur subunit [EC:1.1.99.14]
+            K11517  (S)-2-hydroxy-acid oxidase [EC:1.1.3.15]
+DBLINKS     RHEA: 25314
+///
+
+ENTRY       R00479                      Reaction
+NAME        isocitrate glyoxylate-lyase (succinate-forming)
+DEFINITION  Isocitrate <=> Succinate + Glyoxylate
+EQUATION    C00311 <=> C00042 + C00048
+RCLASS      RC00311  C00048_C00311
+            RC00313  C00042_C00311
+ENZYME      4.1.3.1
+PATHWAY     rn00630  Glyoxylate and dicarboxylate metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+MODULE      M00012  Glyoxylate cycle
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.3  Oxo-acid-lyases
+                4.1.3.1
+                 R00479  Isocitrate <=> Succinate + Glyoxylate
+ORTHOLOGY   K01637  isocitrate/methylisocitrate lyase [EC:4.1.3.1 4.1.3.30]
+DBLINKS     RHEA: 13248
+///
+
+ENTRY       R00480                      Reaction
+NAME        ATP:L-aspartate 4-phosphotransferase
+DEFINITION  ATP + L-Aspartate <=> ADP + 4-Phospho-L-aspartate
+EQUATION    C00002 + C00049 <=> C00008 + C03082
+RCLASS      RC00002  C00002_C00008
+            RC00043  C00049_C03082
+ENZYME      2.7.2.4
+PATHWAY     rn00260  Glycine, serine and threonine metabolism
+            rn00261  Monobactam biosynthesis
+            rn00270  Cysteine and methionine metabolism
+            rn00300  Lysine biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01210  2-Oxocarboxylic acid metabolism
+            rn01230  Biosynthesis of amino acids
+MODULE      M00016  Lysine biosynthesis, succinyl-DAP pathway, aspartate => lysine
+            M00017  Methionine biosynthesis, aspartate => homoserine => methionine
+            M00018  Threonine biosynthesis, aspartate => homoserine => threonine
+            M00033  Ectoine biosynthesis, aspartate => ectoine
+            M00525  Lysine biosynthesis, acetyl-DAP pathway, aspartate => lysine
+            M00526  Lysine biosynthesis, DAP dehydrogenase pathway, aspartate => lysine
+            M00527  Lysine biosynthesis, DAP aminotransferase pathway, aspartate => lysine
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.2  Phosphotransferases with a carboxy group as acceptor
+                2.7.2.4
+                 R00480  ATP + L-Aspartate <=> ADP + 4-Phospho-L-aspartate
+ORTHOLOGY   K00928  aspartate kinase [EC:2.7.2.4]
+            K12524  bifunctional aspartokinase / homoserine dehydrogenase 1 [EC:2.7.2.4 1.1.1.3]
+            K12525  bifunctional aspartokinase / homoserine dehydrogenase 2 [EC:2.7.2.4 1.1.1.3]
+            K12526  bifunctional diaminopimelate decarboxylase / aspartate kinase [EC:4.1.1.20 2.7.2.4]
+DBLINKS     RHEA: 23779
+///

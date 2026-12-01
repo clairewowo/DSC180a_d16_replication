@@ -1,0 +1,186 @@
+ENTRY       R10992                      Reaction
+NAME        L-alanine:2-oxobutanoate aminotransferase
+DEFINITION  L-Alanine + 2-Oxobutanoate <=> Pyruvate + (S)-2-Aminobutanoate
+EQUATION    C00041 + C00109 <=> C00022 + C02356
+RCLASS      RC00006  C00109_C02356
+            RC00008  C00022_C00041
+ENZYME      2.6.1.44
+PATHWAY     rn00270  Cysteine and methionine metabolism
+            rn01100  Metabolic pathways
+            rn01210  2-Oxocarboxylic acid metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.6  Transferring nitrogenous groups
+               2.6.1  Transaminases
+                2.6.1.44
+                 R10992  L-Alanine + 2-Oxobutanoate <=> Pyruvate + (S)-2-Aminobutanoate
+ORTHOLOGY   K00827  alanine-glyoxylate transaminase / (R)-3-amino-2-methylpropionate-pyruvate transaminase [EC:2.6.1.44 2.6.1.40]
+DBLINKS     RHEA: 77358
+///
+
+ENTRY       R10993                      Reaction
+NAME        L-glutamate:2-aminobutanoate gamma-ligase (ADP-forming)
+DEFINITION  ATP + L-Glutamate + (S)-2-Aminobutanoate <=> ADP + Orthophosphate + gamma-L-Glutamyl-L-2-aminobutyrate
+EQUATION    C00002 + C00025 + C02356 <=> C00008 + C00009 + C21015
+RCLASS      RC00002  C00002_C00008
+            RC00064  C02356_C21015
+            RC00090  C00025_C21015
+ENZYME      6.3.2.2
+PATHWAY     rn00270  Cysteine and methionine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.3  Forming carbon-nitrogen bonds
+               6.3.2  Acid-D-amino-acid ligases (peptide synthases)
+                6.3.2.2
+                 R10993  ATP + L-Glutamate + (S)-2-Aminobutanoate <=> ADP + Orthophosphate + gamma-L-Glutamyl-L-2-aminobutyrate
+ORTHOLOGY   K01919  glutamate---cysteine ligase [EC:6.3.2.2]
+            K11204  glutamate---cysteine ligase catalytic subunit [EC:6.3.2.2]
+            K11205  glutamate---cysteine ligase regulatory subunit
+DBLINKS     RHEA: 72070
+///
+
+ENTRY       R10994                      Reaction
+NAME        gamma-L-glutamyl-L-2-aminobutyrate:glycine ligase (ADP-forming)
+DEFINITION  ATP + gamma-L-Glutamyl-L-2-aminobutyrate + Glycine <=> ADP + Orthophosphate + Ophthalmate
+EQUATION    C00002 + C21015 + C00037 <=> C00008 + C00009 + C21016
+RCLASS      RC00002  C00002_C00008
+            RC00096  C00037_C21016
+            RC00141  C21015_C21016
+ENZYME      6.3.2.3
+PATHWAY     rn00270  Cysteine and methionine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.3  Forming carbon-nitrogen bonds
+               6.3.2  Acid-D-amino-acid ligases (peptide synthases)
+                6.3.2.3
+                 R10994  ATP + gamma-L-Glutamyl-L-2-aminobutyrate + Glycine <=> ADP + Orthophosphate + Ophthalmate
+ORTHOLOGY   K21456  glutathione synthase [EC:6.3.2.3]
+DBLINKS     RHEA: 72078
+///
+
+ENTRY       R10996                      Reaction
+DEFINITION  2-Oxobutanoate + Thiamin diphosphate <=> 2-(alpha-Hydroxypropyl)thiamine diphosphate + CO2
+EQUATION    C00109 + C00068 <=> C21017 + C00011
+COMMENT     Oxo-acid dehydrogenase complexes, subsequently R10997
+RCLASS      RC00027  C00068_C21017
+            RC02743  C00109_C21017
+ENZYME      1.2.4.4
+PATHWAY     rn00640  Propanoate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.4  With a disulfide as acceptor
+                1.2.4.4
+                 R10996  2-Oxobutanoate + Thiamin diphosphate <=> 2-(alpha-Hydroxypropyl)thiamine diphosphate + CO2
+ORTHOLOGY   K00166  2-oxoisovalerate dehydrogenase E1 component subunit alpha [EC:1.2.4.4]
+            K00167  2-oxoisovalerate dehydrogenase E1 component subunit beta [EC:1.2.4.4]
+            K11381  2-oxoisovalerate dehydrogenase E1 component [EC:1.2.4.4]
+///
+
+ENTRY       R10997                      Reaction
+DEFINITION  2-(alpha-Hydroxypropyl)thiamine diphosphate + Enzyme N6-(lipoyl)lysine <=> Enzyme N6-(S-propyldihydrolipoyl)lysine + Thiamin diphosphate
+EQUATION    C21017 + C15972 <=> C21018 + C00068
+COMMENT     Oxo-acid dehydrogenase complexes, following after R10996
+RCLASS      RC00027  C00068_C21017
+            RC00627  C15972_C21018
+            RC02883  C21017_C21018
+ENZYME      1.2.4.4
+PATHWAY     rn00640  Propanoate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.4  With a disulfide as acceptor
+                1.2.4.4
+                 R10997  2-(alpha-Hydroxypropyl)thiamine diphosphate + Enzyme N6-(lipoyl)lysine <=> Enzyme N6-(S-propyldihydrolipoyl)lysine + Thiamin diphosphate
+ORTHOLOGY   K00166  2-oxoisovalerate dehydrogenase E1 component subunit alpha [EC:1.2.4.4]
+            K00167  2-oxoisovalerate dehydrogenase E1 component subunit beta [EC:1.2.4.4]
+            K11381  2-oxoisovalerate dehydrogenase E1 component [EC:1.2.4.4]
+///
+
+ENTRY       R10998                      Reaction
+NAME        propanoyl-CoA:enzyme N6-(dihydrolipoyl)lysine S-propanoyltransferase
+DEFINITION  Propanoyl-CoA + Enzyme N6-(dihydrolipoyl)lysine <=> CoA + Enzyme N6-(S-propyldihydrolipoyl)lysine
+EQUATION    C00100 + C15973 <=> C00010 + C21018
+RCLASS      RC00004  C00010_C00100  C15973_C21018
+            RC02727  C00100_C21018
+ENZYME      2.3.1.168
+PATHWAY     rn00640  Propanoate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.168
+                 R10998  Propanoyl-CoA + Enzyme N6-(dihydrolipoyl)lysine <=> CoA + Enzyme N6-(S-propyldihydrolipoyl)lysine
+ORTHOLOGY   K09699  2-oxoisovalerate dehydrogenase E2 component (dihydrolipoyl transacylase) [EC:2.3.1.168]
+///
+
+ENTRY       R11016                      Reaction
+DEFINITION  D-Arginine + Acceptor <=> Iminoarginine + Reduced acceptor
+EQUATION    C00792 + C00028 <=> C21026 + C00030
+COMMENT     the first step of two-step reaction (see R11018, R11016+R11017)
+RCLASS      RC02566  C00792_C21026
+ENZYME      1.4.99.6
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.99  With unknown physiological acceptors
+                1.4.99.6
+                 R11016  D-Arginine + Acceptor <=> Iminoarginine + Reduced acceptor
+DBLINKS     RHEA: 43583
+///
+
+ENTRY       R11017                      Reaction
+DEFINITION  Iminoarginine + H2O <=> 5-Guanidino-2-oxopentanoate + Ammonia
+EQUATION    C21026 + C00001 <=> C03771 + C00014
+COMMENT     spontaneous
+            the second step of two-step reaction (see R11018, R11016+R11017)
+RCLASS      RC03275  C03771_C21026
+ENZYME      1.4.99.6
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.99  With unknown physiological acceptors
+                1.4.99.6
+                 R11017  Iminoarginine + H2O <=> 5-Guanidino-2-oxopentanoate + Ammonia
+DBLINKS     RHEA: 43587
+///
+
+ENTRY       R11018                      Reaction
+NAME        D-arginine:acceptor oxidoreductase (deaminating)
+DEFINITION  D-Arginine + Acceptor + H2O <=> 5-Guanidino-2-oxopentanoate + Ammonia + Reduced acceptor
+EQUATION    C00792 + C00028 + C00001 <=> C03771 + C00014 + C00030
+COMMENT     two-step reaction (see R11016+R11017)
+RCLASS      RC00006  C00792_C03771
+ENZYME      1.4.99.6
+PATHWAY     rn00470  D-Amino acid metabolism
+            rn01100  Metabolic pathways
+MODULE      M00947  D-Arginine racemization, D-arginine => L-arginine
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.99  With unknown physiological acceptors
+                1.4.99.6
+                 R11018  D-Arginine + Acceptor + H2O <=> 5-Guanidino-2-oxopentanoate + Ammonia + Reduced acceptor
+ORTHOLOGY   K19746  D-arginine dehydrogenase [EC:1.4.99.6]
+DBLINKS     RHEA: 43575
+///
+
+ENTRY       R11029                      Reaction
+DEFINITION  2'-Deoxy-5-hydroxymethylcytidine-5'-triphosphate <=> 5-Hydroxymethylcytosine in DNA
+EQUATION    C11039 <=> C21031
+COMMENT     incomplete reaction
+RCLASS      RC03332  C11039_C21031
+ENZYME      2.7.7.7
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.7  Nucleotidyltransferases
+                2.7.7.7
+                 R11029  2'-Deoxy-5-hydroxymethylcytidine-5'-triphosphate <=> 5-Hydroxymethylcytosine in DNA
+ORTHOLOGY   K18942  Straboviridae DNA polymerase [EC:2.7.7.7]
+///

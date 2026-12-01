@@ -1,0 +1,195 @@
+ENTRY       R08689                      Reaction
+NAME        (E)-4-hydroxy-3-methylbut-2-en-1-yl-diphosphate:oxidized ferredoxin oxidoreductase (hydrating)
+DEFINITION  2-C-Methyl-D-erythritol 2,4-cyclodiphosphate + 2 Reduced ferredoxin <=> 1-Hydroxy-2-methyl-2-butenyl 4-diphosphate + H2O + 2 Oxidized ferredoxin
+EQUATION    C11453 + 2 C00138 <=> C11811 + C00001 + 2 C00139
+RCLASS      RC01486  C11453_C11811
+ENZYME      1.17.7.1
+PATHWAY     rn00900  Terpenoid backbone biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00096  C5 isoprenoid biosynthesis, non-mevalonate pathway
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.17  Acting on CH or CH2 groups
+               1.17.7  With an iron-sulfur protein as acceptor
+                1.17.7.1
+                 R08689  2-C-Methyl-D-erythritol 2,4-cyclodiphosphate + 2 Reduced ferredoxin <=> 1-Hydroxy-2-methyl-2-butenyl 4-diphosphate + H2O + 2 Oxidized ferredoxin
+ORTHOLOGY   K03526  (E)-4-hydroxy-3-methylbut-2-enyl-diphosphate synthase [EC:1.17.7.1 1.17.7.3]
+DBLINKS     RHEA: 26122
+///
+
+ENTRY       R08694                      Reaction
+NAME        (1->4)-alpha-D-galacturonan lyase;
+            poly(1,4-alpha-D-galacturonate)lyase
+DEFINITION  Pectate <=> Oligosaccharide with 4-deoxy-alpha-D-gluc-4-enuronosyl group + Pectate
+EQUATION    C00470 <=> C04810 + C00470
+RCLASS      RC00049  C00470_C00470
+            RC00705  C00470_C04810
+ENZYME      4.2.2.2
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.2  Acting on polysaccharides
+                4.2.2.2
+                 R08694  Pectate <=> Oligosaccharide with 4-deoxy-alpha-D-gluc-4-enuronosyl group + Pectate
+            IUBMB reaction hierarchy [BR:br08202]
+             4. Lyase reactions
+              4.2.2.2
+               R08694  Oligosaccharide with 4-deoxy-alpha-D-gluc-4-enuronosyl group
+///
+
+ENTRY       R08717                      Reaction
+DEFINITION  G00309 + H2O <=> G00319 + D-Mannose
+EQUATION    G00309 + C00001 <=> G00319 + C00159
+ENZYME      3.2.1.24
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.24
+                 R08717  G00309 + H2O <=> G00319 + D-Mannose
+ORTHOLOGY   K12311  lysosomal alpha-mannosidase [EC:3.2.1.24]
+            K12312  epididymis-specific alpha-mannosidase [EC:3.2.1.24]
+///
+
+ENTRY       R08718                      Reaction
+DEFINITION  G00595 + H2O <=> G00971 + D-Mannose
+EQUATION    G00595 + C00001 <=> G00971 + C00159
+ENZYME      3.2.1.24
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.24
+                 R08718  G00595 + H2O <=> G00971 + D-Mannose
+ORTHOLOGY   K12311  lysosomal alpha-mannosidase [EC:3.2.1.24]
+            K12312  epididymis-specific alpha-mannosidase [EC:3.2.1.24]
+///
+
+ENTRY       R08734                      Reaction
+NAME        3alpha,7alpha,12alpha-trihydroxy-5beta-cholestan-26-oyl-CoA 25-epimerase
+DEFINITION  (25R)-3alpha,7alpha,12alpha-Trihydroxy-5beta-cholestan-26-oyl-CoA <=> (25S)-3alpha,7alpha,12alpha-Trihydroxy-5beta-cholestan-26-oyl-CoA
+EQUATION    C15613 <=> C17343
+RCLASS      RC02345  C15613_C17343
+ENZYME      5.1.99.4
+PATHWAY     rn00120  Primary bile acid biosynthesis
+            rn01100  Metabolic pathways
+MODULE      M00104  Bile acid biosynthesis, cholesterol => cholate/chenodeoxycholate
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.1  Racemases and epimerases
+               5.1.99  Acting on other compounds
+                5.1.99.4
+                 R08734  (25R)-3alpha,7alpha,12alpha-Trihydroxy-5beta-cholestan-26-oyl-CoA <=> (25S)-3alpha,7alpha,12alpha-Trihydroxy-5beta-cholestan-26-oyl-CoA
+            IUBMB reaction hierarchy [BR:br08202]
+             5. Isomerase reactions
+              5.1.99.4
+               R04729  (2S)-2-Methylacyl-CoA <=> (2R)-2-Methylacyl-CoA
+                R08734  (25S)-3alpha,7alpha,12alpha-Trihydroxy-5beta-cholestan-26-oyl-CoA <=> (25R)-3alpha,7alpha,12alpha-Trihydroxy-5beta-cholestan-26-oyl-CoA
+ORTHOLOGY   K01796  alpha-methylacyl-CoA racemase [EC:5.1.99.4]
+///
+
+ENTRY       R08739                      Reaction
+NAME        3alpha,7alpha-dihydroxy-5beta-cholestanoyl-CoA 25-epimerase
+DEFINITION  (25R)-3alpha,7alpha-Dihydroxy-5beta-cholestanoyl-CoA <=> (25S)-3alpha,7alpha-Dihydroxy-5beta-cholestanoyl-CoA
+EQUATION    C17345 <=> C17346
+RCLASS      RC02345  C17345_C17346
+ENZYME      5.1.99.4
+PATHWAY     rn00120  Primary bile acid biosynthesis
+            rn01100  Metabolic pathways
+MODULE      M00104  Bile acid biosynthesis, cholesterol => cholate/chenodeoxycholate
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.1  Racemases and epimerases
+               5.1.99  Acting on other compounds
+                5.1.99.4
+                 R08739  (25R)-3alpha,7alpha-Dihydroxy-5beta-cholestanoyl-CoA <=> (25S)-3alpha,7alpha-Dihydroxy-5beta-cholestanoyl-CoA
+            IUBMB reaction hierarchy [BR:br08202]
+             5. Isomerase reactions
+              5.1.99.4
+               R04729  (2S)-2-Methylacyl-CoA <=> (2R)-2-Methylacyl-CoA
+                R08739  (25S)-3alpha,7alpha-Dihydroxy-5beta-cholestanoyl-CoA <=> (25R)-3alpha,7alpha-Dihydroxy-5beta-cholestanoyl-CoA
+ORTHOLOGY   K01796  alpha-methylacyl-CoA racemase [EC:5.1.99.4]
+///
+
+ENTRY       R08765                      Reaction
+NAME        deoxyribocyclobutadithymine thymine-lyase
+DEFINITION  Thymine dimer <=> Two thymine residues (in DNA)
+EQUATION    C17509 <=> C17510
+COMMENT     requiring visible light for lyase-reaction (ec 4.1.99.3)
+            requiring UV-radiation for dimerization (non-enzymatic)
+RCLASS      RC02326  C17509_C17510
+ENZYME      4.1.99.3
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.99  Other carbon-carbon lyases
+                4.1.99.3
+                 R08765  Thymine dimer <=> Two thymine residues (in DNA)
+            IUBMB reaction hierarchy [BR:br08202]
+             4. Lyase reactions
+              4.1.99.3
+               R00034  Cyclobutadipyrimidine <=> Pyrimidine 5'-deoxynucleotide
+                R08765  Thymine dimer <=> Two thymine residues (in DNA)
+DBLINKS     RHEA: 10675
+///
+
+ENTRY       R08851                      Reaction
+NAME        (+)-epi-isozizaene,reduced-ferredoxin:oxygen oxidoreductase (5S-hydroxylating)
+DEFINITION  (+)-epi-Isozizaene + 2 Reduced [2Fe-2S] ferredoxin + 2 H+ + Oxygen <=> (5S)-Albaflavenol + 2 Oxidized [2Fe-2S] ferredoxin + H2O
+EQUATION    C16269 + 2 C22150 + 2 C00080 + C00007 <=> C17953 + 2 C22151 + C00001
+COMMENT     the first step of two-step reaction (see R10072, R08851+R08852)
+            (R)-form (see R08853+R08854)
+RCLASS      RC00723  C16269_C17953
+ENZYME      1.14.15.39
+PATHWAY     rn00909  Sesquiterpenoid and triterpenoid biosynthesis
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.15  With reduced iron-sulfur protein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.15.39
+                 R08851  (+)-epi-Isozizaene + 2 Reduced [2Fe-2S] ferredoxin + 2 H+ + Oxygen <=> (5S)-Albaflavenol + 2 Oxidized [2Fe-2S] ferredoxin + H2O
+ORTHOLOGY   K12645  epi-isozizaene 5-monooxygenase / beta-farnesene synthase [EC:1.14.15.39 4.2.3.47]
+DBLINKS     RHEA: 25979
+///
+
+ENTRY       R08852                      Reaction
+NAME        (5S)-albaflavenol,reduced-ferredoxin:oxygen oxidoreductase
+DEFINITION  (5S)-Albaflavenol + 2 Reduced [2Fe-2S] ferredoxin + 2 H+ + Oxygen <=> Albaflavenone + 2 Oxidized [2Fe-2S] ferredoxin + 2 H2O
+EQUATION    C17953 + 2 C22150 + 2 C00080 + C00007 <=> C17954 + 2 C22151 + 2 C00001
+COMMENT     the second step of two-step reaction (see R10072, R08851+R08852)
+            (R)-form (see R08853+R08854)
+RCLASS      RC00850  C17953_C17954
+ENZYME      1.14.15.39
+PATHWAY     rn00909  Sesquiterpenoid and triterpenoid biosynthesis
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.15  With reduced iron-sulfur protein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.15.39
+                 R08852  (5S)-Albaflavenol + 2 Reduced [2Fe-2S] ferredoxin + 2 H+ + Oxygen <=> Albaflavenone + 2 Oxidized [2Fe-2S] ferredoxin + 2 H2O
+ORTHOLOGY   K12645  epi-isozizaene 5-monooxygenase / beta-farnesene synthase [EC:1.14.15.39 4.2.3.47]
+DBLINKS     RHEA: 25983
+///
+
+ENTRY       R08853                      Reaction
+NAME        (+)-epi-isozizaene,reduced-ferredoxin:oxygen oxidoreductase (5R-hydroxylating)
+DEFINITION  (+)-epi-Isozizaene + 2 Reduced [2Fe-2S] ferredoxin + 2 H+ + Oxygen <=> (5R)-Albaflavenol + 2 Oxidized [2Fe-2S] ferredoxin + H2O
+EQUATION    C16269 + 2 C22150 + 2 C00080 + C00007 <=> C17955 + 2 C22151 + C00001
+COMMENT     the first step of two-step reaction (see R10072, R08853+R08854)
+            (S)-form (see R08851+R08852)
+RCLASS      RC00723  C16269_C17955
+ENZYME      1.14.15.39
+PATHWAY     rn00909  Sesquiterpenoid and triterpenoid biosynthesis
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.15  With reduced iron-sulfur protein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.15.39
+                 R08853  (+)-epi-Isozizaene + 2 Reduced [2Fe-2S] ferredoxin + 2 H+ + Oxygen <=> (5R)-Albaflavenol + 2 Oxidized [2Fe-2S] ferredoxin + H2O
+ORTHOLOGY   K12645  epi-isozizaene 5-monooxygenase / beta-farnesene synthase [EC:1.14.15.39 4.2.3.47]
+DBLINKS     RHEA: 25987
+///

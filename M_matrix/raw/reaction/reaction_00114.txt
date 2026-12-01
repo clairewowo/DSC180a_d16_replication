@@ -1,0 +1,230 @@
+ENTRY       R02581                      Reaction
+NAME        (5Z,13E)-(15S)-9alpha,11alpha,15-trihydroxyprosta-5,13-dienoate:NADP+ 9-oxidoreductase;
+            prostaglandin F2alpha:NADP+ oxidoreductase
+DEFINITION  Prostaglandin F2alpha + NADP+ <=> Prostaglandin E2 + NADPH + H+
+EQUATION    C00639 + C00006 <=> C00584 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00154  C00584_C00639
+ENZYME      1.1.1.184       1.1.1.189
+PATHWAY     rn00590  Arachidonic acid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.184
+                 R02581  Prostaglandin F2alpha + NADP+ <=> Prostaglandin E2 + NADPH + H+
+                1.1.1.189
+                 R02581  Prostaglandin F2alpha + NADP+ <=> Prostaglandin E2 + NADPH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.184
+               R03557  Secondary alcohol <=> Ketone
+                R02581  Prostaglandin F2alpha <=> Prostaglandin E2
+ORTHOLOGY   K00079  carbonyl reductase 1 [EC:1.1.1.184 1.1.1.189 1.1.1.197]
+            K00081  carbonyl reductase 2 [EC:1.1.1.184]
+            K00084  carbonyl reductase 3 [EC:1.1.1.184]
+DBLINKS     RHEA: 24511
+///
+
+ENTRY       R02584                      Reaction
+NAME        ATP:[protein]-L-tyrosine O-phosphotransferase
+DEFINITION  ATP + Protein tyrosine <=> ADP + Protein tyrosine phosphate
+EQUATION    C00002 + C00585 <=> C00008 + C01167
+RCLASS      RC00002  C00002_C00008
+            RC00151  C00585_C01167
+ENZYME      2.7.10.1        2.7.10.2        2.7.10.3        2.7.12.1        
+            2.7.12.2
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.10  Protein-tyrosine kinases
+                2.7.10.1
+                 R02584  ATP + Protein tyrosine <=> ADP + Protein tyrosine phosphate
+                2.7.10.2
+                 R02584  ATP + Protein tyrosine <=> ADP + Protein tyrosine phosphate
+                2.7.10.3
+                 R02584  ATP + Protein tyrosine <=> ADP + Protein tyrosine phosphate
+               2.7.12  Dual-specificity kinases (those acting on Ser/Thr and Tyr residues)
+                2.7.12.1
+                 R02584  ATP + Protein tyrosine <=> ADP + Protein tyrosine phosphate
+                2.7.12.2
+                 R02584  ATP + Protein tyrosine <=> ADP + Protein tyrosine phosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.7.12.1
+               R00162  Protein <=> Phosphoprotein
+                R02584  Protein tyrosine <=> Protein tyrosine phosphate
+              2.7.12.2
+               R00162  Protein <=> Phosphoprotein
+                R02584  Protein tyrosine <=> Protein tyrosine phosphate
+DBLINKS     RHEA: 10599
+///
+
+ENTRY       R02585                      Reaction
+NAME        protein-tyrosine-phosphate phosphohydrolase
+DEFINITION  Protein tyrosine phosphate + H2O <=> Protein tyrosine + Orthophosphate
+EQUATION    C01167 + C00001 <=> C00585 + C00009
+RCLASS      RC00151  C00585_C01167
+ENZYME      3.1.3.48
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.3  Phosphoric-monoester hydrolases
+                3.1.3.48
+                 R02585  Protein tyrosine phosphate + H2O <=> Protein tyrosine + Orthophosphate
+DBLINKS     RHEA: 10687
+///
+
+ENTRY       R02590                      Reaction
+NAME        CTP:choline-phosphate cytidylyltransferase
+DEFINITION  CTP + N-Trimethyl-2-aminoethylphosphonate <=> Diphosphate + CMP-N-trimethyl-2-aminoethylphosphonate
+EQUATION    C00063 + C06459 <=> C00013 + C05674
+RCLASS      RC00002  C05674_C06459
+ENZYME      2.7.7.15
+PATHWAY     rn00440  Phosphonate and phosphinate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.7  Nucleotidyltransferases
+                2.7.7.15
+                 R02590  CTP + N-Trimethyl-2-aminoethylphosphonate <=> Diphosphate + CMP-N-trimethyl-2-aminoethylphosphonate
+ORTHOLOGY   K00968  choline-phosphate cytidylyltransferase [EC:2.7.7.15]
+///
+
+ENTRY       R02593                      Reaction
+NAME        coniferyl alcohol:NADP+ oxidoreductase
+DEFINITION  Coniferyl alcohol + NADP+ <=> Coniferyl aldehyde + NADPH + H+
+EQUATION    C00590 + C00006 <=> C02666 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00649  C00590_C02666
+ENZYME      1.1.1.194       1.1.1.195
+PATHWAY     rn00940  Phenylpropanoid biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00039  Monolignol biosynthesis, phenylalanine/tyrosine => monolignol
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.194
+                 R02593  Coniferyl alcohol + NADP+ <=> Coniferyl aldehyde + NADPH + H+
+                1.1.1.195
+                 R02593  Coniferyl alcohol + NADP+ <=> Coniferyl aldehyde + NADPH + H+
+ORTHOLOGY   K00083  cinnamyl-alcohol dehydrogenase [EC:1.1.1.195]
+            K22395  cinnamyl-alcohol dehydrogenase [EC:1.1.1.195]
+DBLINKS     RHEA: 22447
+///
+
+ENTRY       R02596                      Reaction
+NAME        donor:hydrogen-peroxide oxidoreductase
+DEFINITION  Coniferyl alcohol <=> Guaiacyl lignin
+EQUATION    C00590 <=> C15805
+COMMENT     oxidative polymerization (see R03919 R04007 R07443)
+ENZYME      1.11.1.7        1.11.1.21
+PATHWAY     rn00940  Phenylpropanoid biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.11  Acting on a peroxide as acceptor
+               1.11.1  Peroxidases
+                1.11.1.7
+                 R02596  Coniferyl alcohol <=> Guaiacyl lignin
+                1.11.1.21
+                 R02596  Coniferyl alcohol <=> Guaiacyl lignin
+ORTHOLOGY   K00430  peroxidase [EC:1.11.1.7]
+            K03782  catalase-peroxidase [EC:1.11.1.21]
+            K11188  peroxiredoxin 6 [EC:1.11.1.7 1.11.1.27 3.1.1.-]
+///
+
+ENTRY       R02599                      Reaction
+NAME        CTP:N-acylneuraminate cytidylyltransferase
+DEFINITION  CTP + N-Acylneuraminate <=> Diphosphate + CMP-N-acylneuraminate
+EQUATION    C00063 + C00591 <=> C00013 + C01064
+COMMENT     R= -CH3 or -CH2OH (see R01117 and R04215)
+RCLASS      RC00152  C00591_C01064
+ENZYME      2.7.7.43
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.7  Nucleotidyltransferases
+                2.7.7.43
+                 R02599  CTP + N-Acylneuraminate <=> Diphosphate + CMP-N-acylneuraminate
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.7.7.43
+               R02599  N-Acylneuraminate <=> CMP-N-acylneuraminate
+DBLINKS     RHEA: 11347
+///
+
+ENTRY       R02601                      Reaction
+NAME        4-hydroxy-2-oxopentanoate hydro-lyase (2-oxopent-4-enoate-forming)
+DEFINITION  2-Hydroxy-2,4-pentadienoate + H2O <=> 4-Hydroxy-2-oxopentanoate
+EQUATION    C00596 + C00001 <=> C03589
+RCLASS      RC00750  C00596_C03589
+ENZYME      4.2.1.80
+PATHWAY     rn00360  Phenylalanine metabolism
+            rn00362  Benzoate degradation
+            rn00621  Dioxin degradation
+            rn00622  Xylene degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01220  Degradation of aromatic compounds
+MODULE      M00545  Trans-cinnamate degradation, trans-cinnamate => acetyl-CoA
+            M00569  Catechol meta-cleavage, catechol => acetyl-CoA / 4-methylcatechol => propanoyl-CoA
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.80
+                 R02601  2-Hydroxy-2,4-pentadienoate + H2O <=> 4-Hydroxy-2-oxopentanoate
+ORTHOLOGY   K02554  2-keto-4-pentenoate hydratase [EC:4.2.1.80]
+            K18364  2-oxopent-4-enoate/cis-2-oxohex-4-enoate hydratase [EC:4.2.1.80 4.2.1.132]
+DBLINKS     RHEA: 22583
+///
+
+ENTRY       R02602                      Reaction
+NAME        4-oxalocrotonate carboxy-lyase
+DEFINITION  gamma-Oxalocrotonate <=> 2-Hydroxy-2,4-pentadienoate + CO2
+EQUATION    C03453 <=> C00596 + C00011
+RCLASS      RC00751  C00596_C03453
+ENZYME      4.1.1.77
+PATHWAY     rn00362  Benzoate degradation
+            rn00621  Dioxin degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01220  Degradation of aromatic compounds
+MODULE      M00569  Catechol meta-cleavage, catechol => acetyl-CoA / 4-methylcatechol => propanoyl-CoA
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.1  Carboxy-lyases
+                4.1.1.77
+                 R02602  gamma-Oxalocrotonate <=> 2-Hydroxy-2,4-pentadienoate + CO2
+ORTHOLOGY   K01617  2-oxo-3-hexenedioate decarboxylase [EC:4.1.1.77]
+DBLINKS     RHEA: 24263
+///
+
+ENTRY       R02606                      Reaction
+NAME        2,6-dioxo-6-phenylhexa-3-enoate benzoylhydrolase
+DEFINITION  2-Hydroxy-6-oxo-6-phenylhexa-2,4-dienoate + H2O <=> Benzoate + 2-Hydroxy-2,4-pentadienoate
+EQUATION    C01273 + C00001 <=> C00180 + C00596
+RCLASS      RC00753  C00596_C01273
+            RC00757  C00180_C01273
+ENZYME      3.7.1.8
+PATHWAY     rn00621  Dioxin degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01220  Degradation of aromatic compounds
+MODULE      M00543  Biphenyl degradation, biphenyl => 2-oxopent-4-enoate + benzoate
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.7  Acting on carbon-carbon bonds
+               3.7.1  In ketonic substances
+                3.7.1.8
+                 R02606  2-Hydroxy-6-oxo-6-phenylhexa-2,4-dienoate + H2O <=> Benzoate + 2-Hydroxy-2,4-pentadienoate
+ORTHOLOGY   K10222  2,6-dioxo-6-phenylhexa-3-enoate hydrolase [EC:3.7.1.8]
+DBLINKS     RHEA: 17164
+///

@@ -1,0 +1,210 @@
+ENTRY       R11905                      Reaction
+DEFINITION  Hepatotoxins + Glutathione <=> R-S-Glutathione
+EQUATION    C21758 + C00051 <=> C02320
+COMMENT     detoxification
+            unclear reaction
+RCLASS      RC00948  C00051_C02320
+ENZYME      2.5.1.18
+PATHWAY     rn00983  Drug metabolism - other enzymes
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.18
+                 R11905  Hepatotoxins + Glutathione <=> R-S-Glutathione
+ORTHOLOGY   K00799  glutathione S-transferase [EC:2.5.1.18]
+            K23790  glutathione S-transferase P [EC:2.5.1.18]
+///
+
+ENTRY       R11930                      Reaction
+DEFINITION  1-(4-Methoxyphenyl)-N-methyl-N-[(3-methyloxetan-3-yl)methyl]methanamine + H2O <=> 2-({[(4-Methoxyphenyl)methyl](methyl)amino}methyl)-2-methylpropane-1,3-diol
+EQUATION    C21775 + C00001 <=> C21776
+COMMENT     oxetane hydrolase
+RCLASS      RC03509  C21775_C21776
+ENZYME      3.3.2.9
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.3  Acting on ether bonds
+               3.3.2  Ether hydrolases
+                3.3.2.9
+                 R11930  1-(4-Methoxyphenyl)-N-methyl-N-[(3-methyloxetan-3-yl)methyl]methanamine + H2O <=> 2-({[(4-Methoxyphenyl)methyl](methyl)amino}methyl)-2-methylpropane-1,3-diol
+DBLINKS     RHEA: 55767
+///
+
+ENTRY       R11945                      Reaction
+NAME        NADH:ubiquinone oxidoreductase
+DEFINITION  Ubiquinone + NADH + H+ + 4 H+ <=> Ubiquinol + NAD+ + 4 H+
+EQUATION    C00399 + C00004 + C00080 + 4 C00080 <=> C00390 + C00003 + 4 C00080
+COMMENT     electron transport complex I
+RCLASS      RC00061  C00390_C00399
+ENZYME      7.1.1.2
+PATHWAY     rn01100  Metabolic pathways
+MODULE      M00142  NADH:ubiquinone oxidoreductase, mitochondria
+            M00143  NADH dehydrogenase (ubiquinone) Fe-S protein/flavoprotein complex, mitochondria
+            M00144  NADH:quinone oxidoreductase, prokaryotes
+            M00145  NAD(P)H:quinone oxidoreductase, chloroplasts and cyanobacteria
+            M00146  NADH dehydrogenase (ubiquinone) 1 alpha subcomplex
+            M00147  NADH dehydrogenase (ubiquinone) 1 beta subcomplex
+BRITE       Enzymatic reactions [BR:br08201]
+             7. Translocase reactions
+              7.1  Catalysing the translocation of protons
+               7.1.1  Linked to oxidoreductase reactions
+                7.1.1.2
+                 R11945  Ubiquinone + NADH + H+ + 4 H+ <=> Ubiquinol + NAD+ + 4 H+
+ORTHOLOGY   K00330  NADH-quinone oxidoreductase subunit A [EC:7.1.1.2]
+            K00331  NADH-quinone oxidoreductase subunit B [EC:7.1.1.2]
+            K00332  NADH-quinone oxidoreductase subunit C [EC:7.1.1.2]
+            K00333  NADH-quinone oxidoreductase subunit D [EC:7.1.1.2]
+            K00334  NADH-quinone oxidoreductase subunit E [EC:7.1.1.2]
+            K00335  NADH-quinone oxidoreductase subunit F [EC:7.1.1.2]
+            K00336  NADH-quinone oxidoreductase subunit G [EC:7.1.1.2]
+            K00337  NADH-quinone oxidoreductase subunit H [EC:7.1.1.2]
+            K00338  NADH-quinone oxidoreductase subunit I [EC:7.1.1.2]
+            K00339  NADH-quinone oxidoreductase subunit J [EC:7.1.1.2]
+            K00340  NADH-quinone oxidoreductase subunit K [EC:7.1.1.2]
+            K00341  NADH-quinone oxidoreductase subunit L [EC:7.1.1.2]
+            K00342  NADH-quinone oxidoreductase subunit M [EC:7.1.1.2]
+            K00343  NADH-quinone oxidoreductase subunit N [EC:7.1.1.2]
+            K03878  NADH-ubiquinone oxidoreductase chain 1 [EC:7.1.1.2]
+            K03879  NADH-ubiquinone oxidoreductase chain 2 [EC:7.1.1.2]
+            K03880  NADH-ubiquinone oxidoreductase chain 3 [EC:7.1.1.2]
+            K03881  NADH-ubiquinone oxidoreductase chain 4 [EC:7.1.1.2]
+            K03882  NADH-ubiquinone oxidoreductase chain 4L [EC:7.1.1.2]
+            K03883  NADH-ubiquinone oxidoreductase chain 5 [EC:7.1.1.2]
+            K03884  NADH-ubiquinone oxidoreductase chain 6 [EC:7.1.1.2]
+            K03934  NADH dehydrogenase (ubiquinone) Fe-S protein 1 [EC:7.1.1.2]
+            K03935  NADH dehydrogenase (ubiquinone) Fe-S protein 2 [EC:7.1.1.2]
+            K03936  NADH dehydrogenase (ubiquinone) Fe-S protein 3 [EC:7.1.1.2]
+            K03940  NADH dehydrogenase (ubiquinone) Fe-S protein 7 [EC:7.1.1.2]
+            K03941  NADH dehydrogenase (ubiquinone) Fe-S protein 8 [EC:7.1.1.2]
+            K03942  NADH dehydrogenase (ubiquinone) flavoprotein 1 [EC:7.1.1.2]
+            K03943  NADH dehydrogenase (ubiquinone) flavoprotein 2 [EC:7.1.1.2]
+            K05572  NAD(P)H-quinone oxidoreductase subunit 1 [EC:7.1.1.2]
+            K05573  NAD(P)H-quinone oxidoreductase subunit 2 [EC:7.1.1.2]
+            K05574  NAD(P)H-quinone oxidoreductase subunit 3 [EC:7.1.1.2]
+            K05575  NAD(P)H-quinone oxidoreductase subunit 4 [EC:7.1.1.2]
+            K05576  NAD(P)H-quinone oxidoreductase subunit 4L [EC:7.1.1.2]
+            K05577  NAD(P)H-quinone oxidoreductase subunit 5 [EC:7.1.1.2]
+            K05578  NAD(P)H-quinone oxidoreductase subunit 6 [EC:7.1.1.2]
+            K05579  NAD(P)H-quinone oxidoreductase subunit H [EC:7.1.1.2]
+            K05580  NAD(P)H-quinone oxidoreductase subunit I [EC:7.1.1.2]
+            K05581  NAD(P)H-quinone oxidoreductase subunit J [EC:7.1.1.2]
+            K05582  NAD(P)H-quinone oxidoreductase subunit K [EC:7.1.1.2]
+            K05583  NAD(P)H-quinone oxidoreductase subunit L [EC:7.1.1.2]
+            K05584  NAD(P)H-quinone oxidoreductase subunit M [EC:7.1.1.2]
+            K05585  NAD(P)H-quinone oxidoreductase subunit N [EC:7.1.1.2]
+            K05586  bidirectional [NiFe] hydrogenase diaphorase subunit [EC:7.1.1.2]
+            K05587  bidirectional [NiFe] hydrogenase diaphorase subunit [EC:7.1.1.2]
+            K05588  bidirectional [NiFe] hydrogenase diaphorase subunit [EC:7.1.1.2]
+            K13378  NADH-quinone oxidoreductase subunit C/D [EC:7.1.1.2]
+            K13380  NADH-quinone oxidoreductase subunit B/C/D [EC:7.1.1.2]
+            K15863  NADH-quinone oxidoreductase subunit L/M [EC:7.1.1.2]
+DBLINKS     RHEA: 29094
+///
+
+ENTRY       R12117                      Reaction
+NAME        malonyl-CoA:dihydro-4-coumaroyl-CoA malonyltransferase(cyclizing)
+DEFINITION  Dihydro-4-coumaroyl-CoA + 3 Malonyl-CoA <=> Phloretin + 4 CoA + 3 CO2
+EQUATION    C21913 + 3 C00083 <=> C00774 + 4 C00010 + 3 C00011
+ENZYME      2.3.1.74
+PATHWAY     rn00941  Flavonoid biosynthesis
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.74
+                 R12117  Dihydro-4-coumaroyl-CoA + 3 Malonyl-CoA <=> Phloretin + 4 CoA + 3 CO2
+ORTHOLOGY   K00660  chalcone synthase [EC:2.3.1.74]
+///
+
+ENTRY       R12118                      Reaction
+NAME        sterol,[reduced NADPH---hemoprotein reductase]:oxygen oxidoreductase (14-methyl cleaving)
+DEFINITION  14alpha-Methylsteroid + 3 [Reduced NADPH---hemoprotein reductase] + 3 Oxygen <=> Delta14-Steroid + Formate + 3 [Oxidized NADPH---hemoprotein reductase] + 4 H2O
+EQUATION    C21918 + 3 C03024 + 3 C00007 <=> C21919 + C00058 + 3 C03161 + 4 C00001
+COMMENT     three-step reaction (see R12119+R12120+R12121)
+ENZYME      1.14.14.154
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.154
+                 R12118  14alpha-Methylsteroid + 3 [Reduced NADPH---hemoprotein reductase] + 3 Oxygen <=> Delta14-Steroid + Formate + 3 [Oxidized NADPH---hemoprotein reductase] + 4 H2O
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.14.14.154
+               R12118  14alpha-Methylsteroid <=> Delta14-Steroid
+DBLINKS     RHEA: 54031
+///
+
+ENTRY       R12119                      Reaction
+DEFINITION  14alpha-Methylsteroid + [Reduced NADPH---hemoprotein reductase] + Oxygen <=> 14alpha-Hydroxymethylsteroid + [Oxidized NADPH---hemoprotein reductase] + H2O
+EQUATION    C21918 + C03024 + C00007 <=> C21920 + C03161 + C00001
+COMMENT     the first step of three-step reaction (see R12118, R12119+R12120+R12121)
+RCLASS      RC00257  C21918_C21920
+ENZYME      1.14.14.154
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.154
+                 R12119  14alpha-Methylsteroid + [Reduced NADPH---hemoprotein reductase] + Oxygen <=> 14alpha-Hydroxymethylsteroid + [Oxidized NADPH---hemoprotein reductase] + H2O
+DBLINKS     RHEA: 68063
+///
+
+ENTRY       R12120                      Reaction
+DEFINITION  14alpha-Hydroxymethylsteroid + [Reduced NADPH---hemoprotein reductase] + Oxygen <=> 14alpha-Formylsteroid + [Oxidized NADPH---hemoprotein reductase] + 2 H2O
+EQUATION    C21920 + C03024 + C00007 <=> C21921 + C03161 + 2 C00001
+COMMENT     the second step of three-step reaction (see R12118, R12119+R12120+R12121)
+RCLASS      RC00893  C21920_C21921
+ENZYME      1.14.14.154
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.154
+                 R12120  14alpha-Hydroxymethylsteroid + [Reduced NADPH---hemoprotein reductase] + Oxygen <=> 14alpha-Formylsteroid + [Oxidized NADPH---hemoprotein reductase] + 2 H2O
+DBLINKS     RHEA: 68067
+///
+
+ENTRY       R12121                      Reaction
+DEFINITION  14alpha-Formylsteroid + [Reduced NADPH---hemoprotein reductase] + Oxygen <=> Delta14-Steroid + Formate + [Oxidized NADPH---hemoprotein reductase] + H2O
+EQUATION    C21921 + C03024 + C00007 <=> C21919 + C00058 + C03161 + C00001
+COMMENT     the last step of three-step reaction (see R12118, R12119+R12120+R12121)
+ENZYME      1.14.14.154
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.154
+                 R12121  14alpha-Formylsteroid + [Reduced NADPH---hemoprotein reductase] + Oxygen <=> Delta14-Steroid + Formate + [Oxidized NADPH---hemoprotein reductase] + H2O
+DBLINKS     RHEA: 68071
+///
+
+ENTRY       R12133                      Reaction
+DEFINITION  4-Cresol + 2 Oxidized azurin + H2O <=> p-Hydroxybenzyl alcohol + 2 Reduced azurin + 2 H+
+EQUATION    C01468 + 2 C05357 + C00001 <=> C17467 + 2 C05358 + 2 C00080
+COMMENT     the first step of two-step reaction (see R02675, R12133+R12134)
+RCLASS      RC00269  C01468_C17467
+ENZYME      1.17.9.1
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.17  Acting on CH or CH2 groups
+               1.17.9  With a copper protein as acceptor
+                1.17.9.1
+                 R12133  4-Cresol + 2 Oxidized azurin + H2O <=> p-Hydroxybenzyl alcohol + 2 Reduced azurin + 2 H+
+///
+
+ENTRY       R12134                      Reaction
+DEFINITION  p-Hydroxybenzyl alcohol + 2 Oxidized azurin <=> 4-Hydroxybenzaldehyde + 2 Reduced azurin + 2 H+
+EQUATION    C17467 + 2 C05357 <=> C00633 + 2 C05358 + 2 C00080
+COMMENT     the second step of two-step reaction (see R02675, R12133+R12134)
+RCLASS      RC00116  C00633_C17467
+ENZYME      1.17.9.1
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.17  Acting on CH or CH2 groups
+               1.17.9  With a copper protein as acceptor
+                1.17.9.1
+                 R12134  p-Hydroxybenzyl alcohol + 2 Oxidized azurin <=> 4-Hydroxybenzaldehyde + 2 Reduced azurin + 2 H+
+///

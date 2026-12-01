@@ -1,0 +1,208 @@
+ENTRY       R12987                      Reaction
+NAME        adenine:NAD+ oxidoreductase
+DEFINITION  Adenine + NAD+ + H2O <=> 8-Hydroxyadenine + NADH + H+
+EQUATION    C00147 + C00003 + C00001 <=> C22499 + C00004 + C00080
+RCLASS      RC00143  C00147_C22499
+ENZYME      1.17.1.4
+PATHWAY     rn00230  Purine metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.17  Acting on CH or CH2 groups
+               1.17.1  With NAD+ or NADP+ as acceptor
+                1.17.1.4
+                 R12987  Adenine + NAD+ + H2O <=> 8-Hydroxyadenine + NADH + H+
+ORTHOLOGY   K00106  xanthine dehydrogenase/oxidase [EC:1.17.1.4 1.17.3.2]
+///
+
+ENTRY       R12988                      Reaction
+NAME        8-hydroxyadenine:NAD+ oxidoreductase
+DEFINITION  8-Hydroxyadenine + NAD+ + H2O <=> 2,8-Dihydroxyadenine + NADH + H+
+EQUATION    C22499 + C00003 + C00001 <=> C22500 + C00004 + C00080
+RCLASS      RC03569  C22499_C22500
+ENZYME      1.17.1.4
+PATHWAY     rn00230  Purine metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.17  Acting on CH or CH2 groups
+               1.17.1  With NAD+ or NADP+ as acceptor
+                1.17.1.4
+                 R12988  8-Hydroxyadenine + NAD+ + H2O <=> 2,8-Dihydroxyadenine + NADH + H+
+ORTHOLOGY   K00106  xanthine dehydrogenase/oxidase [EC:1.17.1.4 1.17.3.2]
+///
+
+ENTRY       R12991                      Reaction
+NAME        beta-L-arabinopyranose aldose-ketose-isomerase
+DEFINITION  beta-L-Arabinopyranose <=> L-Ribulose
+EQUATION    C02479 <=> C00508
+RCLASS      RC00516  C00508_C02479
+ENZYME      5.3.1.4
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.3  Intramolecular oxidoreductases
+               5.3.1  Interconverting aldoses and ketoses, and related compounds
+                5.3.1.4
+                 R12991  beta-L-Arabinopyranose <=> L-Ribulose
+ORTHOLOGY   K01804  L-arabinose isomerase [EC:5.3.1.4]
+///
+
+ENTRY       R13023                      Reaction
+DEFINITION  Iminoaspartate + H2O <=> Oxaloacetate + Ammonia
+EQUATION    C05840 + C00001 <=> C00036 + C00014
+COMMENT     spontaneous
+            the second step of two-step reaction (see R07164, R07410+R13023 / R07165, R07407+R13023)
+RCLASS      RC03275  C00036_C05840
+ENZYME      1.4.1.21
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.1  With NAD+ or NADP+ as acceptor
+                1.4.1.21
+                 R13023  Iminoaspartate + H2O <=> Oxaloacetate + Ammonia
+///
+
+ENTRY       R13039                      Reaction
+DEFINITION  Androstan-3alpha,17beta-diol + NAD+ <=> Androsterone + NADH + H+
+EQUATION    C03852 + C00003 <=> C00523 + C00004 + C00080
+COMMENT     hydroxysteroid 17beta dehydrogenase
+RCLASS      RC00127  C00523_C03852
+ENZYME      1.1.1.51        1.1.1.-
+PATHWAY     rn00140  Steroid hormone biosynthesis
+            rn01100  Metabolic pathways
+MODULE      M00977  C19-Steroid hormone biosynthesis (androgen backdoor pathway), pregnenolone => androsterone => dihydrotestosterone
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.51
+                 R13039  Androstan-3alpha,17beta-diol + NAD+ <=> Androsterone + NADH + H+
+                1.1.1.-
+                 R13039  Androstan-3alpha,17beta-diol + NAD+ <=> Androsterone + NADH + H+
+ORTHOLOGY   K04119  aldo-keto reductase family 1 member C3 [EC:1.1.1.51 1.1.1.188 1.1.1.213 1.1.1.357]
+            K25779  hydroxysteroid 17beta dehydrogenase 11 [EC:1.1.1.-]
+REFERENCE   1  [PMID:12697717]
+  AUTHORS   Chai Z, Brereton P, Suzuki T, Sasano H, Obeyesekere V, Escher G, Saffery R, Fuller P, Enriquez C, Krozowski Z
+  TITLE     17 beta-hydroxysteroid dehydrogenase type XI localizes to human steroidogenic cells.
+  JOURNAL   Endocrinology 144:2084-91 (2003)
+            DOI:10.1210/en.2002-221030
+REFERENCE   2  [PMID:10800688]
+  AUTHORS   Haeseleer F, Palczewski K.
+  TITLE     Short-chain dehydrogenases/reductases in retina.
+  JOURNAL   Methods Enzymol 316:372-83 (2000)
+///
+
+ENTRY       R13051                      Reaction
+NAME        daidzein 7-O-glucoside glucohydrolase
+DEFINITION  Daidzin + H2O <=> Daidzein + beta-D-Glucose
+EQUATION    C10216 + C00001 <=> C10208 + C00221
+RCLASS      RC00171  C10208_C10216
+ENZYME      3.2.1.21
+PATHWAY     rn00946  Degradation of flavonoids
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.21
+                 R13051  Daidzin + H2O <=> Daidzein + beta-D-Glucose
+ORTHOLOGY   K05349  beta-glucosidase [EC:3.2.1.21]
+            K05350  beta-glucosidase [EC:3.2.1.21]
+REFERENCE   1  [PMID:28873716]
+  AUTHORS   Guadamuro L, Florez AB, Alegria A, Vazquez L, Mayo B.
+  TITLE     Characterization of four beta-glucosidases acting on isoflavone-glycosides from Bifidobacterium pseudocatenulatum IPLA 36007.
+  JOURNAL   Food Res Int 100:522-528 (2017)
+            DOI:10.1016/j.foodres.2017.07.024
+///
+
+ENTRY       R13052                      Reaction
+NAME        genistein 7-O-beta-D-glucoside glucohydrolase
+DEFINITION  Genistin + H2O <=> Genistein + beta-D-Glucose
+EQUATION    C09126 + C00001 <=> C06563 + C00221
+RCLASS      RC00171  C06563_C09126
+ENZYME      3.2.1.21
+PATHWAY     rn00946  Degradation of flavonoids
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.21
+                 R13052  Genistin + H2O <=> Genistein + beta-D-Glucose
+ORTHOLOGY   K05349  beta-glucosidase [EC:3.2.1.21]
+            K05350  beta-glucosidase [EC:3.2.1.21]
+REFERENCE   1  [PMID:28873716]
+  AUTHORS   Guadamuro L, Florez AB, Alegria A, Vazquez L, Mayo B.
+  TITLE     Characterization of four beta-glucosidases acting on isoflavone-glycosides from Bifidobacterium pseudocatenulatum IPLA 36007.
+  JOURNAL   Food Res Int 100:522-528 (2017)
+            DOI:10.1016/j.foodres.2017.07.024
+///
+
+ENTRY       R13063                      Reaction
+NAME        rutin rhamnohydrolase
+DEFINITION  Rutin + H2O <=> Isoquercitrin + beta-L-Rhamnose
+EQUATION    C05625 + C00001 <=> C05623 + C02338
+RCLASS      RC00059  C05623_C05625
+ENZYME      3.2.1.40
+PATHWAY     rn00946  Degradation of flavonoids
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.40
+                 R13063  Rutin + H2O <=> Isoquercitrin + beta-L-Rhamnose
+ORTHOLOGY   K05989  alpha-L-rhamnosidase [EC:3.2.1.40]
+REFERENCE   1  [PMID:25724715]
+  AUTHORS   Zhang R, Zhang BL, Xie T, Li GC, Tuo Y, Xiang YT.
+  TITLE     Biotransformation of rutin to isoquercitrin using recombinant alpha-L-rhamnosidase from Bifidobacterium breve.
+  JOURNAL   Biotechnol Lett 37:1257-64 (2015)
+            DOI:10.1007/s10529-015-1792-6
+REFERENCE   2  [PMID:25179902]
+  AUTHORS   Bang SH, Hyun YJ, Shim J, Hong SW, Kim DH.
+  TITLE     Metabolism of rutin and poncirin by human intestinal microbiota and cloning of their metabolizing alpha-L-rhamnosidase from Bifidobacterium dentium.
+  JOURNAL   J Microbiol Biotechnol 25:18-25 (2015)
+            DOI:10.4014/jmb.1404.04060
+///
+
+ENTRY       R13064                      Reaction
+NAME        naringin rhamnohydrolase
+DEFINITION  Naringin + H2O <=> Naringenin 7-O-beta-D-glucoside + beta-L-Rhamnose
+EQUATION    C09789 + C00001 <=> C09099 + C02338
+RCLASS      RC00049  C09099_C09789
+ENZYME      3.2.1.40
+PATHWAY     rn00946  Degradation of flavonoids
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.40
+                 R13064  Naringin + H2O <=> Naringenin 7-O-beta-D-glucoside + beta-L-Rhamnose
+ORTHOLOGY   K05989  alpha-L-rhamnosidase [EC:3.2.1.40]
+REFERENCE   1  [PMID:25179902]
+  AUTHORS   Bang SH, Hyun YJ, Shim J, Hong SW, Kim DH.
+  TITLE     Metabolism of rutin and poncirin by human intestinal microbiota and cloning of their metabolizing alpha-L-rhamnosidase from Bifidobacterium dentium.
+  JOURNAL   J Microbiol Biotechnol 25:18-25 (2015)
+            DOI:10.4014/jmb.1404.04060
+///
+
+ENTRY       R13065                      Reaction
+NAME        quercetin 3-O-glucoside glucohydrolase
+DEFINITION  Isoquercitrin + H2O <=> Quercetin + beta-D-Glucose
+EQUATION    C05623 + C00001 <=> C00389 + C00221
+RCLASS      RC00171  C00389_C05623
+ENZYME      3.2.1.21
+PATHWAY     rn00946  Degradation of flavonoids
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.21
+                 R13065  Isoquercitrin + H2O <=> Quercetin + beta-D-Glucose
+ORTHOLOGY   K05349  beta-glucosidase [EC:3.2.1.21]
+            K05350  beta-glucosidase [EC:3.2.1.21]
+REFERENCE   1  [PMID:23221535]
+  AUTHORS   Youn SY, Park MS, Ji GE.
+  TITLE     Identification of the beta-glucosidase gene from Bifidobacterium animalis subsp.  lactis and its expression in B. bifidum BGN4.
+  JOURNAL   J Microbiol Biotechnol 22:1714-23 (2012)
+            DOI:10.4014/jmb.1208.08028
+///

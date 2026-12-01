@@ -1,0 +1,255 @@
+ENTRY       R02085                      Reaction
+NAME        (S)-3-hydroxy-3-methylglutaryl-CoA hydro-lyase (trans-3-methylglutaconyl-CoA-forming)
+DEFINITION  (S)-3-Hydroxy-3-methylglutaryl-CoA <=> 3-Methylglutaconyl-CoA + H2O
+EQUATION    C00356 <=> C03231 + C00001
+RCLASS      RC02416  C00356_C03231
+ENZYME      4.2.1.18
+PATHWAY     rn00280  Valine, leucine and isoleucine degradation
+            rn01100  Metabolic pathways
+MODULE      M00036  Leucine degradation, leucine => acetoacetate + acetyl-CoA
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.18
+                 R02085  (S)-3-Hydroxy-3-methylglutaryl-CoA <=> 3-Methylglutaconyl-CoA + H2O
+ORTHOLOGY   K05607  methylglutaconyl-CoA hydratase [EC:4.2.1.18]
+            K13766  methylglutaconyl-CoA hydratase [EC:4.2.1.18]
+DBLINKS     RHEA: 21539
+///
+
+ENTRY       R02087                      Reaction
+NAME        N-acetyl-D-glucosamine 6-phosphate 2-epimerase
+DEFINITION  N-Acetyl-D-glucosamine 6-phosphate <=> N-Acetyl-D-mannosamine 6-phosphate
+EQUATION    C00357 <=> C04257
+RCLASS      RC00290  C00357_C04257
+ENZYME      5.1.3.9
+PATHWAY     rn00520  Amino sugar and nucleotide sugar metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.1  Racemases and epimerases
+               5.1.3  Acting on carbohydrates and derivatives
+                5.1.3.9
+                 R02087  N-Acetyl-D-glucosamine 6-phosphate <=> N-Acetyl-D-mannosamine 6-phosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             5. Isomerase reactions
+              5.1.3.9
+               R02770  N-Acyl-D-mannosamine 6-phosphate <=> N-Acyl-D-glucosamine 6-phosphate
+                R02087  N-Acetyl-D-glucosamine 6-phosphate <=> N-Acetyl-D-mannosamine 6-phosphate
+ORTHOLOGY   K01788  N-acylglucosamine-6-phosphate 2-epimerase [EC:5.1.3.9]
+            K13967  N-acetylmannosamine-6-phosphate 2-epimerase / N-acetylmannosamine kinase [EC:5.1.3.9 2.7.1.60]
+DBLINKS     RHEA: 25260
+///
+
+ENTRY       R02088                      Reaction
+NAME        2'-deoxyadenosine 5'-monophosphate phosphohydrolase
+DEFINITION  dAMP + H2O <=> Deoxyadenosine + Orthophosphate
+EQUATION    C00360 + C00001 <=> C00559 + C00009
+RCLASS      RC00017  C00360_C00559
+ENZYME      3.1.3.5         3.1.3.89
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.3  Phosphoric-monoester hydrolases
+                3.1.3.5
+                 R02088  dAMP + H2O <=> Deoxyadenosine + Orthophosphate
+                3.1.3.89
+                 R02088  dAMP + H2O <=> Deoxyadenosine + Orthophosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.1.3.89
+               R10776  Deoxynucleoside 5'-phosphate <=> Deoxynucleoside
+                R02088  dAMP <=> Deoxyadenosine
+ORTHOLOGY   K01081  5'-nucleotidase [EC:3.1.3.5]
+            K02566  5'-nucleotidase [EC:3.1.3.5]
+            K03787  5'/3'-nucleotidase [EC:3.1.3.5 3.1.3.6]
+            K06952  5'-nucleotidase [EC:3.1.3.89]
+            K07023  5'-deoxynucleotidase [EC:3.1.3.89]
+            K08693  2',3'-cyclic-nucleotide 2'-phosphodiesterase / 3'-nucleotidase / 5'-nucleotidase [EC:3.1.4.16 3.1.3.6 3.1.3.5]
+            K08722  5'-deoxynucleotidase [EC:3.1.3.89]
+            K11751  5'-nucleotidase / UDP-sugar diphosphatase [EC:3.1.3.5 3.6.1.45]
+            K19970  5'-nucleotidase [EC:3.1.3.5]
+DBLINKS     RHEA: 29374
+///
+
+ENTRY       R02089                      Reaction
+NAME        ATP:deoxyadenosine 5'-phosphotransferase
+DEFINITION  ATP + Deoxyadenosine <=> ADP + dAMP
+EQUATION    C00002 + C00559 <=> C00008 + C00360
+RCLASS      RC00002  C00002_C00008
+            RC00017  C00360_C00559
+ENZYME      2.7.1.76        2.7.1.145
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.76
+                 R02089  ATP + Deoxyadenosine <=> ADP + dAMP
+                2.7.1.145
+                 R02089  ATP + Deoxyadenosine <=> ADP + dAMP
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.7.1.145
+               R05806  Deoxynucleoside <=> Deoxynucleoside 5'-phosphate
+                R02089  Deoxyadenosine <=> dAMP
+ORTHOLOGY   K00893  deoxycitidine/deoxyadenosine/deoxyguanosine kinase [EC:2.7.1.74 2.7.1.76 2.7.1.113]
+            K05961  deoxynucleoside kinase [EC:2.7.1.145]
+            K10353  deoxyadenosine kinase [EC:2.7.1.76]
+            K15519  deoxyadenosine/deoxycytidine kinase [EC:2.7.1.76 2.7.1.74]
+DBLINKS     RHEA: 23455
+///
+
+ENTRY       R02090                      Reaction
+NAME        ATP:dGMP phosphotransferase
+DEFINITION  ATP + dGMP <=> ADP + dGDP
+EQUATION    C00002 + C00362 <=> C00008 + C00361
+RCLASS      RC00002  C00002_C00008  C00361_C00362
+ENZYME      2.7.4.8         2.7.4.12
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.4  Phosphotransferases with a phosphate group as acceptor
+                2.7.4.8
+                 R02090  ATP + dGMP <=> ADP + dGDP
+                2.7.4.12
+                 R02090  ATP + dGMP <=> ADP + dGDP
+ORTHOLOGY   K00942  guanylate kinase [EC:2.7.4.8]
+DBLINKS     RHEA: 12700
+///
+
+ENTRY       R02092                      Reaction
+NAME        dTDP phosphohydrolase
+DEFINITION  dTDP + H2O <=> dTMP + Orthophosphate
+EQUATION    C00363 + C00001 <=> C00364 + C00009
+RCLASS      RC00002  C00363_C00364
+ENZYME      3.6.1.5
+PATHWAY     rn00240  Pyrimidine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.6  Acting on acid anhydrides
+               3.6.1  In phosphorus-containing anhydrides
+                3.6.1.5
+                 R02092  dTDP + H2O <=> dTMP + Orthophosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.6.1.5
+               R10442  NDP <=> Nucleoside 5'-phosphate
+                R02092  dTDP <=> dTMP
+ORTHOLOGY   K01510  apyrase [EC:3.6.1.5]
+            K14641  apyrase [EC:3.6.1.5]
+            K14642  Golgi apyrase [EC:3.6.1.5]
+///
+
+ENTRY       R02093                      Reaction
+NAME        ATP:dTDP phosphotransferase
+DEFINITION  ATP + dTDP <=> ADP + dTTP
+EQUATION    C00002 + C00363 <=> C00008 + C00459
+RCLASS      RC00002  C00002_C00008  C00363_C00459
+ENZYME      2.7.4.6
+PATHWAY     rn00240  Pyrimidine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+MODULE      M00938  Pyrimidine deoxyribonucleotide biosynthesis, UDP => dTTP
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.4  Phosphotransferases with a phosphate group as acceptor
+                2.7.4.6
+                 R02093  ATP + dTDP <=> ADP + dTTP
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.7.4.6
+               R00331  NDP <=> Nucleoside triphosphate
+                R02093  dTDP <=> dTTP
+ORTHOLOGY   K00940  nucleoside-diphosphate kinase [EC:2.7.4.6]
+            K18533  adenylate/nucleoside-diphosphate kinase [EC:2.7.4.3 2.7.4.6]
+DBLINKS     RHEA: 27685
+///
+
+ENTRY       R02094                      Reaction
+NAME        ATP:dTMP phosphotransferase
+DEFINITION  ATP + dTMP <=> ADP + dTDP
+EQUATION    C00002 + C00364 <=> C00008 + C00363
+RCLASS      RC00002  C00002_C00008  C00363_C00364
+ENZYME      2.7.4.9         2.7.4.12
+PATHWAY     rn00240  Pyrimidine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+MODULE      M00938  Pyrimidine deoxyribonucleotide biosynthesis, UDP => dTTP
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.4  Phosphotransferases with a phosphate group as acceptor
+                2.7.4.9
+                 R02094  ATP + dTMP <=> ADP + dTDP
+                2.7.4.12
+                 R02094  ATP + dTMP <=> ADP + dTDP
+ORTHOLOGY   K00943  dTMP kinase [EC:2.7.4.9]
+DBLINKS     RHEA: 13520
+///
+
+ENTRY       R02095                      Reaction
+NAME        dTTP nucleotidohydrolase
+DEFINITION  dTTP + H2O <=> dTDP + Orthophosphate
+EQUATION    C00459 + C00001 <=> C00363 + C00009
+RCLASS      RC00002  C00363_C00459
+ENZYME      3.6.1.5         3.6.1.39
+PATHWAY     rn00240  Pyrimidine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.6  Acting on acid anhydrides
+               3.6.1  In phosphorus-containing anhydrides
+                3.6.1.5
+                 R02095  dTTP + H2O <=> dTDP + Orthophosphate
+                3.6.1.39
+                 R02095  dTTP + H2O <=> dTDP + Orthophosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.6.1.5
+               R02319  Nucleoside triphosphate <=> NDP
+                R02095  dTTP <=> dTDP
+ORTHOLOGY   K01510  apyrase [EC:3.6.1.5]
+            K14641  apyrase [EC:3.6.1.5]
+            K14642  Golgi apyrase [EC:3.6.1.5]
+DBLINKS     RHEA: 19016
+///
+
+ENTRY       R02098                      Reaction
+NAME        ATP:dUMP phosphotransferase
+DEFINITION  ATP + dUMP <=> ADP + dUDP
+EQUATION    C00002 + C00365 <=> C00008 + C01346
+RCLASS      RC00002  C00002_C00008  C00365_C01346
+ENZYME      2.7.4.4         2.7.4.9
+PATHWAY     rn00240  Pyrimidine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.4  Phosphotransferases with a phosphate group as acceptor
+                2.7.4.4
+                 R02098  ATP + dUMP <=> ADP + dUDP
+                2.7.4.9
+                 R02098  ATP + dUMP <=> ADP + dUDP
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.7.4.4
+               R00334  NDP
+                R02098  dUMP <=> dUDP
+ORTHOLOGY   K00943  dTMP kinase [EC:2.7.4.9]
+DBLINKS     RHEA: 30658
+///

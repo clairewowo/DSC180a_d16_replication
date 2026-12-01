@@ -1,0 +1,263 @@
+ENTRY       R01926                      Reaction
+NAME        ATP:sphingosine 1-phosphotransferase;
+            sphingosine kinase
+DEFINITION  Sphingosine + ATP <=> Sphingosine 1-phosphate + ADP
+EQUATION    C00319 + C00002 <=> C06124 + C00008
+RCLASS      RC00002  C00002_C00008
+            RC00017  C00319_C06124
+ENZYME      2.7.1.91
+PATHWAY     rn00600  Sphingolipid metabolism
+            rn01100  Metabolic pathways
+MODULE      M00100  Sphingosine degradation
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.91
+                 R01926  Sphingosine + ATP <=> Sphingosine 1-phosphate + ADP
+ORTHOLOGY   K04718  sphingosine kinase [EC:2.7.1.91]
+DBLINKS     RHEA: 35850
+///
+
+ENTRY       R01931                      Reaction
+NAME        thiosulfate:cyanide sulfurtranserase
+DEFINITION  Thiosulfate + Cyanide ion <=> Sulfite + Thiocyanate
+EQUATION    C00320 + C00177 <=> C00094 + C01755
+RCLASS      RC02813  C00094_C00320
+ENZYME      2.8.1.1
+PATHWAY     rn00920  Sulfur metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.8  Transferring sulfur-containing groups
+               2.8.1  Sulfurtransferases
+                2.8.1.1
+                 R01931  Thiosulfate + Cyanide ion <=> Sulfite + Thiocyanate
+ORTHOLOGY   K01011  thiosulfate/3-mercaptopyruvate sulfurtransferase [EC:2.8.1.1 2.8.1.2]
+            K02439  thiosulfate sulfurtransferase [EC:2.8.1.1]
+            K03972  thiosulfate sulfurtransferase [EC:2.8.1.1]
+DBLINKS     RHEA: 16884
+///
+
+ENTRY       R01934                      Reaction
+NAME        (1R,2S)-1-hydroxybutane-1,2,4-tricarboxylate:NAD+ oxidoreductase (decarboxylating);
+            homoisocitrate:NAD+ oxidoreductase (decarboxylating)
+DEFINITION  Homoisocitrate + NAD+ <=> 2-Oxoadipate + CO2 + NADH + H+
+EQUATION    C05662 + C00003 <=> C00322 + C00011 + C00004 + C00080
+COMMENT     two-step reaction (see R04862+R01936), reversible
+RCLASS      RC00001  C00003_C00004
+            RC00114  C00322_C05662
+ENZYME      1.1.1.87        1.1.1.286
+PATHWAY     rn00300  Lysine biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01210  2-Oxocarboxylic acid metabolism
+            rn01230  Biosynthesis of amino acids
+            rn01240  Biosynthesis of cofactors
+MODULE      M00030  Lysine biosynthesis, AAA pathway, 2-oxoglutarate => 2-aminoadipate => lysine
+            M00433  Lysine biosynthesis, 2-oxoglutarate => 2-oxoadipate
+            M00608  2-Oxocarboxylic acid chain extension, 2-oxoglutarate => 2-oxoadipate => 2-oxopimelate => 2-oxosuberate
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.87
+                 R01934  Homoisocitrate + NAD+ <=> 2-Oxoadipate + CO2 + NADH + H+
+                1.1.1.286
+                 R01934  Homoisocitrate + NAD+ <=> 2-Oxoadipate + CO2 + NADH + H+
+ORTHOLOGY   K05824  homoisocitrate dehydrogenase [EC:1.1.1.87]
+            K10978  methanogen homoisocitrate dehydrogenase [EC:1.1.1.87 1.1.1.-]
+            K17753  isocitrate--homoisocitrate dehydrogenase [EC:1.1.1.286]
+REFERENCE   1  [PMID:4395693]
+  AUTHORS   Rowley B, Tucci AF
+  TITLE     Homoisocitric dehydrogenase from yeast.
+  JOURNAL   Arch Biochem Biophys 141:499-510 (1970)
+            DOI:10.1016/0003-9861(70)90167-0
+REFERENCE   2  [PMID:5808337]
+  AUTHORS   Chilina K, Thomas U, Tucci AF, McMichael KD, Stevens CM.
+  TITLE     Synthesis and absolute configuration of the isomers of homoisocitric acid (1-hydroxy-1,2,4-butanetricarboxylic acid) and the stereochemistry of lysine biosynthesis.
+  JOURNAL   Biochemistry 8:2846-55 (1969)
+            DOI:10.1021/bi00835a023
+DBLINKS     RHEA: 11903
+///
+
+ENTRY       R01936                      Reaction
+NAME        (1R,2S)-1-hydroxybutane-1,2,4-tricarboxylate:NAD+ oxidoreductase (decarboxylating)
+DEFINITION  Oxaloglutarate <=> 2-Oxoadipate + CO2
+EQUATION    C05533 <=> C00322 + C00011
+COMMENT     the second step of two-step reaction (see R01934, R04862+R01936)
+            following after R04862
+RCLASS      RC00626  C00322_C05533
+ENZYME      1.1.1.87        1.1.1.286
+PATHWAY     rn01210  2-Oxocarboxylic acid metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.87
+                 R01936  Oxaloglutarate <=> 2-Oxoadipate + CO2
+                1.1.1.286
+                 R01936  Oxaloglutarate <=> 2-Oxoadipate + CO2
+ORTHOLOGY   K05824  homoisocitrate dehydrogenase [EC:1.1.1.87]
+            K10978  methanogen homoisocitrate dehydrogenase [EC:1.1.1.87 1.1.1.-]
+            K17753  isocitrate--homoisocitrate dehydrogenase [EC:1.1.1.286]
+///
+
+ENTRY       R01942                      Reaction
+NAME        S-adenosyl-L-methionine:caffeoyl-CoA 3-O-methyltransferase
+DEFINITION  S-Adenosyl-L-methionine + Caffeoyl-CoA <=> S-Adenosyl-L-homocysteine + Feruloyl-CoA
+EQUATION    C00019 + C00323 <=> C00021 + C00406
+RCLASS      RC00003  C00019_C00021
+            RC00392  C00323_C00406
+ENZYME      2.1.1.104
+PATHWAY     rn00940  Phenylpropanoid biosynthesis
+            rn00941  Flavonoid biosynthesis
+            rn00945  Stilbenoid, diarylheptanoid and gingerol biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00039  Monolignol biosynthesis, phenylalanine/tyrosine => monolignol
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.104
+                 R01942  S-Adenosyl-L-methionine + Caffeoyl-CoA <=> S-Adenosyl-L-homocysteine + Feruloyl-CoA
+ORTHOLOGY   K00588  caffeoyl-CoA O-methyltransferase [EC:2.1.1.104]
+DBLINKS     RHEA: 16928
+///
+
+ENTRY       R01943                      Reaction
+NAME        caffeate:CoA ligase (AMP-forming);
+            3,4-dihydroxy-trans-cinnamate:CoA ligase (AMP-forming)
+DEFINITION  ATP + Caffeate + CoA <=> AMP + Diphosphate + Caffeoyl-CoA
+EQUATION    C00002 + C01197 + C00010 <=> C00020 + C00013 + C00323
+RCLASS      RC00004  C00010_C00323
+            RC00131  C00323_C01197
+ENZYME      6.2.1.12
+PATHWAY     rn00940  Phenylpropanoid biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.2  Forming carbon-sulfur bonds
+               6.2.1  Acid-thiol ligases
+                6.2.1.12
+                 R01943  ATP + Caffeate + CoA <=> AMP + Diphosphate + Caffeoyl-CoA
+ORTHOLOGY   K01904  4-coumarate--CoA ligase [EC:6.2.1.12]
+DBLINKS     RHEA: 36302
+///
+
+ENTRY       R01954                      Reaction
+NAME        L-citrulline:L-aspartate ligase (AMP-forming)
+DEFINITION  ATP + L-Citrulline + L-Aspartate <=> AMP + Diphosphate + N-(L-Arginino)succinate
+EQUATION    C00002 + C00327 + C00049 <=> C00020 + C00013 + C03406
+RCLASS      RC00380  C00049_C03406
+            RC00629  C00327_C03406
+ENZYME      6.3.4.5
+PATHWAY     rn00220  Arginine biosynthesis
+            rn00250  Alanine, aspartate and glutamate metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01230  Biosynthesis of amino acids
+MODULE      M00029  Urea cycle
+            M00844  Arginine biosynthesis, ornithine => arginine
+            M00845  Arginine biosynthesis, glutamate => acetylcitrulline => arginine
+            M00978  Ornithine-ammonia cycle
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.3  Forming carbon-nitrogen bonds
+               6.3.4  Other carbon-nitrogen ligases
+                6.3.4.5
+                 R01954  ATP + L-Citrulline + L-Aspartate <=> AMP + Diphosphate + N-(L-Arginino)succinate
+ORTHOLOGY   K01940  argininosuccinate synthase [EC:6.3.4.5]
+DBLINKS     RHEA: 10935
+///
+
+ENTRY       R01960                      Reaction
+NAME        L-kynurenine,NADPH:oxygen oxidoreductase (3-hydroxylating)
+DEFINITION  L-Kynurenine + Oxygen + NADPH + H+ <=> 3-Hydroxy-L-kynurenine + NADP+ + H2O
+EQUATION    C00328 + C00007 + C00005 + C00080 <=> C03227 + C00006 + C00001
+RCLASS      RC00001  C00005_C00006
+            RC00046  C00328_C03227
+ENZYME      1.14.13.9
+PATHWAY     rn00380  Tryptophan metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00038  Tryptophan metabolism, tryptophan => kynurenine => 2-aminomuconate
+            M00912  NAD biosynthesis, tryptophan => quinolinate => NAD
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.13  With NADH or NADPH as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.13.9
+                 R01960  L-Kynurenine + Oxygen + NADPH + H+ <=> 3-Hydroxy-L-kynurenine + NADP+ + H2O
+ORTHOLOGY   K00486  kynurenine 3-monooxygenase [EC:1.14.13.9]
+DBLINKS     RHEA: 20548
+///
+
+ENTRY       R01967                      Reaction
+NAME        ATP:deoxyguanosine 5'-phosphotransferase
+DEFINITION  ATP + Deoxyguanosine <=> ADP + dGMP
+EQUATION    C00002 + C00330 <=> C00008 + C00362
+RCLASS      RC00002  C00002_C00008
+            RC00017  C00330_C00362
+ENZYME      2.7.1.113       2.7.1.145
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.113
+                 R01967  ATP + Deoxyguanosine <=> ADP + dGMP
+                2.7.1.145
+                 R01967  ATP + Deoxyguanosine <=> ADP + dGMP
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.7.1.145
+               R05806  Deoxynucleoside <=> Deoxynucleoside 5'-phosphate
+                R01967  Deoxyguanosine <=> dGMP
+ORTHOLOGY   K00893  deoxycitidine/deoxyadenosine/deoxyguanosine kinase [EC:2.7.1.74 2.7.1.76 2.7.1.113]
+            K00904  deoxyguanosine kinase [EC:2.7.1.113]
+            K05961  deoxynucleoside kinase [EC:2.7.1.145]
+            K15518  deoxyguanosine kinase [EC:2.7.1.113]
+            K25641  deoxyguanosine kinase [EC:2.7.1.113]
+DBLINKS     RHEA: 19204
+///
+
+ENTRY       R01968                      Reaction
+NAME        2'-deoxyguanosine 5'-monophosphate phosphohydrolase
+DEFINITION  dGMP + H2O <=> Deoxyguanosine + Orthophosphate
+EQUATION    C00362 + C00001 <=> C00330 + C00009
+RCLASS      RC00017  C00330_C00362
+ENZYME      3.1.3.5         3.1.3.89
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.3  Phosphoric-monoester hydrolases
+                3.1.3.5
+                 R01968  dGMP + H2O <=> Deoxyguanosine + Orthophosphate
+                3.1.3.89
+                 R01968  dGMP + H2O <=> Deoxyguanosine + Orthophosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.1.3.89
+               R10776  Deoxynucleoside 5'-phosphate <=> Deoxynucleoside
+                R01968  dGMP <=> Deoxyguanosine
+ORTHOLOGY   K01081  5'-nucleotidase [EC:3.1.3.5]
+            K02566  5'-nucleotidase [EC:3.1.3.5]
+            K03787  5'/3'-nucleotidase [EC:3.1.3.5 3.1.3.6]
+            K06952  5'-nucleotidase [EC:3.1.3.89]
+            K07023  5'-deoxynucleotidase [EC:3.1.3.89]
+            K08693  2',3'-cyclic-nucleotide 2'-phosphodiesterase / 3'-nucleotidase / 5'-nucleotidase [EC:3.1.4.16 3.1.3.6 3.1.3.5]
+            K08722  5'-deoxynucleotidase [EC:3.1.3.89]
+            K11751  5'-nucleotidase / UDP-sugar diphosphatase [EC:3.1.3.5 3.6.1.45]
+            K19970  5'-nucleotidase [EC:3.1.3.5]
+DBLINKS     RHEA: 29382
+///

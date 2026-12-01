@@ -1,0 +1,236 @@
+ENTRY       R09009                      Reaction
+NAME        UDP-L-arabinopyranose furanomutase
+DEFINITION  UDP-L-arabinose <=> UDP-L-arabinofuranose
+EQUATION    C00935 <=> C18094
+RCLASS      RC02396  C00935_C18094
+ENZYME      5.4.99.9        5.4.99.30
+PATHWAY     rn00520  Amino sugar and nucleotide sugar metabolism
+            rn01100  Metabolic pathways
+            rn01250  Biosynthesis of nucleotide sugars
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.4  Intramolecular transferases
+               5.4.99  Transferring other groups
+                5.4.99.9
+                 R09009  UDP-L-arabinose <=> UDP-L-arabinofuranose
+                5.4.99.30
+                 R09009  UDP-L-arabinose <=> UDP-L-arabinofuranose
+ORTHOLOGY   K01854  UDP-galactopyranose mutase [EC:5.4.99.9]
+            K13379  reversibly glycosylated polypeptide / UDP-arabinopyranose mutase [EC:2.4.1.- 5.4.99.30]
+REFERENCE   1  [PMID:17182701]
+  AUTHORS   Konishi T, Takeda T, Miyazaki Y, Ohnishi-Kameyama M, Hayashi T, O'Neill MA, Ishii T
+  TITLE     A plant mutase that interconverts UDP-arabinofuranose and UDP-arabinopyranose.
+  JOURNAL   Glycobiology 17:345-54 (2007)
+            DOI:10.1093/glycob/cwl081
+REFERENCE   2  [PMID:11206446]
+  AUTHORS   Zhang Q, Liu HW.
+  TITLE     Chemical synthesis of UDP-beta-L-arabinofuranose and its turnover to UDP-beta-L-arabinopyranose by UDP-galactopyranose mutase.
+  JOURNAL   Bioorg Med Chem Lett 11:145-9 (2001)
+            DOI:10.1016/S0960-894X(00)00616-8
+///
+
+ENTRY       R09030                      Reaction
+NAME        D-allose-6-phosphate aldose-ketose-isomerase
+DEFINITION  D-Allose 6-phosphate <=> D-Allulose 6-phosphate
+EQUATION    C02962 <=> C18096
+COMMENT     allose-6-phosphate isomerase
+RCLASS      RC00376  C02962_C18096
+ENZYME      5.3.1.6
+PATHWAY     rn00051  Fructose and mannose metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.3  Intramolecular oxidoreductases
+               5.3.1  Interconverting aldoses and ketoses, and related compounds
+                5.3.1.6
+                 R09030  D-Allose 6-phosphate <=> D-Allulose 6-phosphate
+ORTHOLOGY   K01808  ribose 5-phosphate isomerase B [EC:5.3.1.6]
+DBLINKS     RHEA: 28433
+///
+
+ENTRY       R09067                      Reaction
+NAME        chlorophyllide-b:phytyl-diphosphate phytyltransferase
+DEFINITION  Chlorophyllide b + Phytyl diphosphate <=> Chlorophyll b + Diphosphate
+EQUATION    C16541 + C05427 <=> C05307 + C00013
+RCLASS      RC00020  C05307_C16541
+ENZYME      2.5.1.62
+PATHWAY     rn00860  Porphyrin metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.62
+                 R09067  Chlorophyllide b + Phytyl diphosphate <=> Chlorophyll b + Diphosphate
+ORTHOLOGY   K04040  chlorophyll/bacteriochlorophyll a synthase [EC:2.5.1.62 2.5.1.133]
+///
+
+ENTRY       R09084                      Reaction
+NAME        ADP:D-fructose-6-phosphate 1-phosphotransferase
+DEFINITION  beta-D-Fructose 6-phosphate + ADP <=> beta-D-Fructose 1,6-bisphosphate + AMP
+EQUATION    C05345 + C00008 <=> C05378 + C00020
+RCLASS      RC00002  C00008_C00020
+            RC00017  C05345_C05378
+ENZYME      2.7.1.146
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.146
+                 R09084  beta-D-Fructose 6-phosphate + ADP <=> beta-D-Fructose 1,6-bisphosphate + AMP
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.7.1.146
+               R05805  D-Fructose 6-phosphate <=> D-Fructose 1,6-bisphosphate
+                R09084  beta-D-Fructose 6-phosphate <=> beta-D-Fructose 1,6-bisphosphate
+ORTHOLOGY   K00918  ADP-dependent phosphofructokinase/glucokinase [EC:2.7.1.146 2.7.1.147]
+///
+
+ENTRY       R09085                      Reaction
+NAME        ADP:D-glucose 6-phosphotransferase
+DEFINITION  alpha-D-Glucose + ADP <=> alpha-D-Glucose 6-phosphate + AMP
+EQUATION    C00267 + C00008 <=> C00668 + C00020
+RCLASS      RC00002  C00008_C00020
+            RC00017  C00267_C00668
+ENZYME      2.7.1.147
+PATHWAY     rn00010  Glycolysis / Gluconeogenesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+MODULE      M00001  Glycolysis (Embden-Meyerhof pathway), glucose => pyruvate
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.147
+                 R09085  alpha-D-Glucose + ADP <=> alpha-D-Glucose 6-phosphate + AMP
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.7.1.147
+               R05804  D-Glucose <=> D-Glucose 6-phosphate
+                R09085  alpha-D-Glucose <=> alpha-D-Glucose 6-phosphate
+ORTHOLOGY   K00918  ADP-dependent phosphofructokinase/glucokinase [EC:2.7.1.146 2.7.1.147]
+            K08074  ADP-dependent glucokinase [EC:2.7.1.147]
+///
+
+ENTRY       R09086                      Reaction
+NAME        ADP:D-glucose 6-phosphotransferase
+DEFINITION  beta-D-Glucose + ADP <=> beta-D-Glucose 6-phosphate + AMP
+EQUATION    C00221 + C00008 <=> C01172 + C00020
+RCLASS      RC00002  C00008_C00020
+            RC00017  C00221_C01172
+ENZYME      2.7.1.147
+PATHWAY     rn00010  Glycolysis / Gluconeogenesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.147
+                 R09086  beta-D-Glucose + ADP <=> beta-D-Glucose 6-phosphate + AMP
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.7.1.147
+               R05804  D-Glucose <=> D-Glucose 6-phosphate
+                R09086  beta-D-Glucose <=> beta-D-Glucose 6-phosphate
+ORTHOLOGY   K00918  ADP-dependent phosphofructokinase/glucokinase [EC:2.7.1.146 2.7.1.147]
+            K08074  ADP-dependent glucokinase [EC:2.7.1.147]
+///
+
+ENTRY       R09098                      Reaction
+NAME        methanol:coenzyme M methyltransferase
+DEFINITION  Methanol + Coenzyme M <=> 2-(Methylthio)ethanesulfonate + H2O
+EQUATION    C00132 + C03576 <=> C03920 + C00001
+COMMENT     two-step reaction (see R04384+R10000)
+RCLASS      RC00035  C03576_C03920
+            RC02440  C00132_C03920
+ENZYME      2.1.1.90        2.1.1.246
+PATHWAY     rn00680  Methane metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+MODULE      M00356  Methanogenesis, methanol => methane
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.90
+                 R09098  Methanol + Coenzyme M <=> 2-(Methylthio)ethanesulfonate + H2O
+                2.1.1.246
+                 R09098  Methanol + Coenzyme M <=> 2-(Methylthio)ethanesulfonate + H2O
+ORTHOLOGY   K04480  methanol---5-hydroxybenzimidazolylcobamide Co-methyltransferase [EC:2.1.1.90]
+            K14080  [methyl-Co(III) methanol/glycine betaine-specific corrinoid protein]:coenzyme M methyltransferase [EC:2.1.1.246 2.1.1.377]
+            K14081  methanol corrinoid protein
+///
+
+ENTRY       R09099                      Reaction
+NAME        5,10-methylenetetrahydromethanopterin:glycine hydroxymethyltransferase
+DEFINITION  L-Serine + 5,6,7,8-Tetrahydromethanopterin <=> 5,10-Methylenetetrahydromethanopterin + Glycine + H2O
+EQUATION    C00065 + C01217 <=> C04377 + C00037 + C00001
+RCLASS      RC00112  C00037_C00065
+            RC01583  C01217_C04377
+            RC02958  C00065_C04377
+ENZYME      2.1.2.1
+PATHWAY     rn00680  Methane metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.2  Hydroxymethyl-, formyl- and related transferases
+                2.1.2.1
+                 R09099  L-Serine + 5,6,7,8-Tetrahydromethanopterin <=> 5,10-Methylenetetrahydromethanopterin + Glycine + H2O
+ORTHOLOGY   K00600  glycine hydroxymethyltransferase [EC:2.1.2.1]
+///
+
+ENTRY       R09107                      Reaction
+NAME        N-acetyl-L-citrulline amidohydrolase
+DEFINITION  N-Acetyl-L-citrulline + H2O <=> Acetate + L-Citrulline
+EQUATION    C15532 + C00001 <=> C00033 + C00327
+RCLASS      RC00064  C00327_C15532
+            RC00300  C00033_C15532
+ENZYME      3.5.1.16
+PATHWAY     rn00220  Arginine biosynthesis
+            rn01100  Metabolic pathways
+            rn01230  Biosynthesis of amino acids
+MODULE      M00845  Arginine biosynthesis, glutamate => acetylcitrulline => arginine
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.1  In linear amides
+                3.5.1.16
+                 R09107  N-Acetyl-L-citrulline + H2O <=> Acetate + L-Citrulline
+ORTHOLOGY   K01438  acetylornithine deacetylase [EC:3.5.1.16]
+DBLINKS     RHEA: 61095
+///
+
+ENTRY       R09127                      Reaction
+NAME        ethanol:cytochrome c oxidoreductase
+DEFINITION  Ethanol + 2 Ferricytochrome cL <=> Acetaldehyde + 2 Ferrocytochrome cL + 2 H+
+EQUATION    C00469 + 2 C18233 <=> C00084 + 2 C18234 + 2 C00080
+RCLASS      RC00088  C00084_C00469
+ENZYME      1.1.2.7
+PATHWAY     rn00010  Glycolysis / Gluconeogenesis
+            rn00620  Pyruvate metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.2  With a cytochrome as acceptor
+                1.1.2.7
+                 R09127  Ethanol + 2 Ferricytochrome cL <=> Acetaldehyde + 2 Ferrocytochrome cL + 2 H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.2.7
+               R10713  Primary alcohol <=> Aldehyde
+                R09127  Ethanol <=> Acetaldehyde
+ORTHOLOGY   K14028  methanol dehydrogenase (cytochrome c) subunit 1 [EC:1.1.2.7]
+            K14029  methanol dehydrogenase (cytochrome c) subunit 2 [EC:1.1.2.7]
+///

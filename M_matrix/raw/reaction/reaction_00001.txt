@@ -1,0 +1,218 @@
+ENTRY       R00019                      Reaction
+NAME        hydrogen:ferredoxin oxidoreductase;
+            reduced ferredoxin:H+ oxidoreductase
+DEFINITION  2 Reduced ferredoxin + 2 H+ <=> Hydrogen + 2 Oxidized ferredoxin
+EQUATION    2 C00138 + 2 C00080 <=> C00282 + 2 C00139
+ENZYME      1.12.7.2        1.12.99.-
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.12  Acting on hydrogen as donor
+               1.12.7  With an iron-sulfur protein as acceptor
+                1.12.7.2
+                 R00019  2 Reduced ferredoxin + 2 H+ <=> Hydrogen + 2 Oxidized ferredoxin
+               1.12.99  With unknown physiological acceptors
+                1.12.99.-
+                 R00019  2 Reduced ferredoxin + 2 H+ <=> Hydrogen + 2 Oxidized ferredoxin
+ORTHOLOGY   K00532  ferredoxin hydrogenase [EC:1.12.7.2]
+            K00533  ferredoxin hydrogenase large subunit [EC:1.12.7.2]
+            K00534  ferredoxin hydrogenase small subunit [EC:1.12.7.2]
+            K06441  ferredoxin hydrogenase gamma subunit [EC:1.12.7.2]
+            K14126  F420-non-reducing hydrogenase large subunit [EC:1.12.99.- 1.8.98.5]
+            K14127  F420-non-reducing hydrogenase iron-sulfur subunit [EC:1.12.99.- 1.8.98.5 1.8.98.6]
+            K14128  F420-non-reducing hydrogenase small subunit [EC:1.12.99.- 1.8.98.5]
+            K18016  membrane-bound hydrogenase subunit alpha [EC:1.12.7.2]
+            K18017  membrane-bound hydrogenase subunit beta [EC:1.12.7.2]
+            K18023  membrane-bound hydrogenase subunit mbhJ [EC:1.12.7.2]
+DBLINKS     RHEA: 17448
+///
+
+ENTRY       R00021                      Reaction
+NAME        L-glutamate:ferredoxin oxidoreductase (transaminating)
+DEFINITION  2 L-Glutamate + 2 Oxidized ferredoxin <=> L-Glutamine + 2-Oxoglutarate + 2 Reduced ferredoxin + 2 H+
+EQUATION    2 C00025 + 2 C00139 <=> C00064 + C00026 + 2 C00138 + 2 C00080
+COMMENT     two-step reaction (see R00256+R10086)
+RCLASS      RC00006  C00025_C00026
+            RC00010  C00025_C00064
+ENZYME      1.4.7.1
+PATHWAY     rn00630  Glyoxylate and dicarboxylate metabolism
+            rn00910  Nitrogen metabolism
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.7  With an iron-sulfur protein as acceptor
+                1.4.7.1
+                 R00021  2 L-Glutamate + 2 Oxidized ferredoxin <=> L-Glutamine + 2-Oxoglutarate + 2 Reduced ferredoxin + 2 H+
+ORTHOLOGY   K00284  glutamate synthase (ferredoxin) [EC:1.4.7.1]
+DBLINKS     RHEA: 12131
+///
+
+ENTRY       R00022                      Reaction
+NAME        chitobiose N-acetylglucosaminohydrolase
+DEFINITION  Chitobiose + H2O <=> 2 N-Acetyl-D-glucosamine
+EQUATION    C01674 + C00001 <=> 2 C00140
+REMARK      Same as: R06141
+RCLASS      RC00049  C00140_C01674
+ENZYME      3.2.1.52
+PATHWAY     rn00520  Amino sugar and nucleotide sugar metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.52
+                 R00022  Chitobiose + H2O <=> 2 N-Acetyl-D-glucosamine
+ORTHOLOGY   K01207  beta-N-acetylhexosaminidase [EC:3.2.1.52]
+            K12373  hexosaminidase [EC:3.2.1.52]
+DBLINKS     RHEA: 30674
+///
+
+ENTRY       R00024                      Reaction
+NAME        3-phospho-D-glycerate carboxy-lyase (dimerizing; D-ribulose-1,5-bisphosphate-forming)
+DEFINITION  D-Ribulose 1,5-bisphosphate + CO2 + H2O <=> 2 3-Phospho-D-glycerate
+EQUATION    C01182 + C00011 + C00001 <=> 2 C00197
+COMMENT     multi-step reaction (isomerization, carboxylation, hydration and cleavage)
+RCLASS      RC00172  C00197_C01182
+ENZYME      4.1.1.39
+PATHWAY     rn00710  Carbon fixation by Calvin cycle
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+MODULE      M00165  Reductive pentose phosphate cycle (Calvin cycle)
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.1  Carboxy-lyases
+                4.1.1.39
+                 R00024  D-Ribulose 1,5-bisphosphate + CO2 + H2O <=> 2 3-Phospho-D-glycerate
+            Overall reaction [br08210.html]
+             Oxygenic photosynthesis
+              R00024
+             Carbon fixation
+              R00024
+ORTHOLOGY   K01601  ribulose-bisphosphate carboxylase large chain [EC:4.1.1.39]
+            K01602  ribulose-bisphosphate carboxylase small chain [EC:4.1.1.39]
+DBLINKS     RHEA: 23127
+///
+
+ENTRY       R00025                      Reaction
+NAME        ethylnitronate:oxygen 2-oxidoreductase (nitrite-forming)
+DEFINITION  Ethylnitronate + Oxygen + Reduced FMN <=> Acetaldehyde + Nitrite + FMN + H2O
+EQUATION    C18091 + C00007 + C01847 <=> C00084 + C00088 + C00061 + C00001
+COMMENT     Previously classified as 2-nitropropane dioxygenase (EC 1.13.11.32).
+RCLASS      RC00126  C00061_C01847
+            RC02541  C00084_C18091
+            RC02759  C00088_C18091
+ENZYME      1.13.12.16
+PATHWAY     rn00910  Nitrogen metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.13  Acting on single donors with incorporation of molecular oxygen (oxygenases)
+               1.13.12  With incorporation of one atom of oxygen (internal monooxygenases or internal mixed-function oxidases)
+                1.13.12.16
+                 R00025  Ethylnitronate + Oxygen + Reduced FMN <=> Acetaldehyde + Nitrite + FMN + H2O
+ORTHOLOGY   K00459  nitronate monooxygenase [EC:1.13.12.16]
+DBLINKS     RHEA: 26461
+///
+
+ENTRY       R00026                      Reaction
+NAME        cellobiose glucohydrolase
+DEFINITION  Cellobiose + H2O <=> 2 beta-D-Glucose
+EQUATION    C00185 + C00001 <=> 2 C00221
+REMARK      Same as: R06092
+RCLASS      RC00049  C00185_C00221
+ENZYME      3.2.1.21
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.21
+                 R00026  Cellobiose + H2O <=> 2 beta-D-Glucose
+ORTHOLOGY   K01188  beta-glucosidase [EC:3.2.1.21]
+            K05349  beta-glucosidase [EC:3.2.1.21]
+            K05350  beta-glucosidase [EC:3.2.1.21]
+DBLINKS     RHEA: 30682
+///
+
+ENTRY       R00028                      Reaction
+NAME        maltose glucohydrolase
+DEFINITION  Maltose + H2O <=> 2 D-Glucose
+EQUATION    C00208 + C00001 <=> 2 C00031
+REMARK      Same as: R06084
+RCLASS      RC00049  C00031_C00208
+ENZYME      3.2.1.20
+PATHWAY     rn00500  Starch and sucrose metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.20
+                 R00028  Maltose + H2O <=> 2 D-Glucose
+ORTHOLOGY   K01187  alpha-glucosidase [EC:3.2.1.20]
+            K12047  maltase-glucoamylase [EC:3.2.1.20 3.2.1.3]
+            K12316  lysosomal alpha-glucosidase [EC:3.2.1.20]
+            K12317  neutral alpha-glucosidase C [EC:3.2.1.20]
+DBLINKS     RHEA: 68799
+///
+
+ENTRY       R00031                      Reaction
+NAME        1,2-benzenediol:oxygen oxidoreductase
+DEFINITION  Oxygen + 2 L-Tyrosine <=> 2 3,4-Dihydroxy-L-phenylalanine
+EQUATION    C00007 + 2 C00082 <=> 2 C00355
+RCLASS      RC00046  C00082_C00355
+ENZYME      1.10.3.1        1.14.18.1
+PATHWAY     rn00350  Tyrosine metabolism
+            rn00950  Isoquinoline alkaloid biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.10  Acting on diphenols and related substances as donors
+               1.10.3  With oxygen as acceptor
+                1.10.3.1
+                 R00031  Oxygen + 2 L-Tyrosine <=> 2 3,4-Dihydroxy-L-phenylalanine
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.18  With another compound as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.18.1
+                 R00031  Oxygen + 2 L-Tyrosine <=> 2 3,4-Dihydroxy-L-phenylalanine
+ORTHOLOGY   K00422  polyphenol oxidase [EC:1.10.3.1]
+///
+
+ENTRY       R00032                      Reaction
+NAME        beta-carotene:oxygen 15,15'-oxidoreductase (bond-cleaving)
+DEFINITION  beta-Carotene + Oxygen <=> 2 Retinal
+EQUATION    C02094 + C00007 <=> 2 C00376
+RCLASS      RC00912  C00376_C02094
+ENZYME      1.13.11.63
+PATHWAY     rn00830  Retinol metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.13  Acting on single donors with incorporation of molecular oxygen (oxygenases)
+               1.13.11  With incorporation of two atoms of oxygen
+                1.13.11.63
+                 R00032  beta-Carotene + Oxygen <=> 2 Retinal
+ORTHOLOGY   K00515  beta-carotene 15,15'-dioxygenase [EC:1.13.11.63]
+DBLINKS     RHEA: 32890
+///
+
+ENTRY       R00034                      Reaction
+NAME        cyclobutadipyrimidine (in DNA) pyrimidine-lyase
+DEFINITION  Cyclobutadipyrimidine <=> 2 Pyrimidine 5'-deoxynucleotide
+EQUATION    C03103 <=> 2 C08249
+COMMENT     general reaction (see R08765)
+ENZYME      4.1.99.3
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.99  Other carbon-carbon lyases
+                4.1.99.3
+                 R00034  Cyclobutadipyrimidine <=> 2 Pyrimidine 5'-deoxynucleotide
+            IUBMB reaction hierarchy [BR:br08202]
+             4. Lyase reactions
+              4.1.99.3
+               R00034  Cyclobutadipyrimidine <=> Pyrimidine 5'-deoxynucleotide
+///

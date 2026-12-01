@@ -1,0 +1,224 @@
+ENTRY       R03522                      Reaction
+NAME        RX:glutathione R-transferase
+DEFINITION  RX + Glutathione <=> Halide + R-S-Glutathione
+EQUATION    C01322 + C00051 <=> C00462 + C02320
+RCLASS      RC00948  C00051_C02320
+ENZYME      2.5.1.18
+PATHWAY     rn00480  Glutathione metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.18
+                 R03522  RX + Glutathione <=> Halide + R-S-Glutathione
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.5.1.18
+               R03522  RX <=> R-S-Glutathione
+ORTHOLOGY   K00799  glutathione S-transferase [EC:2.5.1.18]
+            K04097  prostaglandin-H2 D-isomerase / glutathione transferase [EC:5.3.99.2 2.5.1.18]
+            K13299  glutathione S-transferase kappa 1 [EC:2.5.1.18]
+            K21888  glutathione dehydrogenase/transferase [EC:1.8.5.1 2.5.1.18]
+            K23790  glutathione S-transferase P [EC:2.5.1.18]
+            K25210  glutathione transferase [EC:2.5.1.18]
+            K29001  glutathione dehydrogenase/transferase [EC:1.8.5.1 2.5.1.18]
+DBLINKS     RHEA: 16440
+///
+
+ENTRY       R03523                      Reaction
+NAME        bromochloromethane halidohydrolase
+DEFINITION  Bromochloromethane + H2O <=> Formaldehyde + Bromide + Cl- + 2 H+
+EQUATION    C02661 + C00001 <=> C00067 + C01324 + C00698 + 2 C00080
+RCLASS      RC00337  C00067_C02661
+ENZYME      3.8.1.5
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.8  Acting on halide bonds
+               3.8.1  In carbon-halide compounds
+                3.8.1.5
+                 R03523  Bromochloromethane + H2O <=> Formaldehyde + Bromide + Cl- + 2 H+
+DBLINKS     RHEA: 13768
+///
+
+ENTRY       R03527                      Reaction
+NAME        D-glucoside glucohydrolase
+DEFINITION  beta-D-Glucoside + H2O <=> D-Glucose + ROH
+EQUATION    C00963 + C00001 <=> C00031 + C01335
+ENZYME      3.2.1.21
+PATHWAY     rn00500  Starch and sucrose metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.21
+                 R03527  beta-D-Glucoside + H2O <=> D-Glucose + ROH
+ORTHOLOGY   K01188  beta-glucosidase [EC:3.2.1.21]
+            K05349  beta-glucosidase [EC:3.2.1.21]
+            K05350  beta-glucosidase [EC:3.2.1.21]
+///
+
+ENTRY       R03528                      Reaction
+NAME        L-cysteine-S-conjugate aryl-thiol-lyase (deaminating; pyruvate-forming)
+DEFINITION  L-Cysteine-S-conjugate + H2O <=> Aryl thiol + Ammonia + Pyruvate
+EQUATION    C02882 + C00001 <=> C01336 + C00014 + C00022
+RCLASS      RC00488  C00022_C02882
+            RC00815  C01336_C02882
+ENZYME      4.4.1.13
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.4  Carbon-sulfur lyases
+               4.4.1  Carbon-sulfur lyases (only sub-subclass identified to date)
+                4.4.1.13
+                 R03528  L-Cysteine-S-conjugate + H2O <=> Aryl thiol + Ammonia + Pyruvate
+            IUBMB reaction hierarchy [BR:br08202]
+             4. Lyase reactions
+              4.4.1.13
+               R12188  L-Cysteine-S-conjugate <=> Thiol
+                R03528  L-Cysteine-S-conjugate <=> Aryl thiol
+REFERENCE   1  [PMID:721818]
+  AUTHORS   Tateishi M, Suzuki S, Shimizu H.
+  TITLE     Cysteine conjugate beta-lyase in rat liver. A novel enzyme catalyzing formation of thiol-containing metabolites of drugs.
+  JOURNAL   J Biol Chem 253:8854-9 (1978)
+DBLINKS     RHEA: 18124
+///
+
+ENTRY       R03529                      Reaction
+NAME        alkylmercury mercuric-lyase (alkane-forming)
+DEFINITION  Alkylmercury + H+ <=> Alkane + Mercury(2+)
+EQUATION    C01343 + C00080 <=> C01371 + C00703
+RCLASS      RC02137  C01343_C01371
+ENZYME      4.99.1.2
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.99  Other lyases
+               4.99.1  Sole sub-subclass for lyases that do not belong in the other subclasses
+                4.99.1.2
+                 R03529  Alkylmercury + H+ <=> Alkane + Mercury(2+)
+            IUBMB reaction hierarchy [BR:br08202]
+             4. Lyase reactions
+              4.99.1.2
+               R03529  Alkylmercury <=> Alkane
+DBLINKS     RHEA: 18780
+///
+
+ENTRY       R03530                      Reaction
+NAME        ATP:dIDP phosphotransferase
+DEFINITION  ATP + dIDP <=> ADP + dITP
+EQUATION    C00002 + C01344 <=> C00008 + C01345
+RCLASS      RC00002  C00002_C00008  C01344_C01345
+ENZYME      2.7.4.6
+PATHWAY     rn00230  Purine metabolism
+            rn01232  Nucleotide metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.4  Phosphotransferases with a phosphate group as acceptor
+                2.7.4.6
+                 R03530  ATP + dIDP <=> ADP + dITP
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.7.4.6
+               R00331  NDP <=> Nucleoside triphosphate
+                R03530  dIDP <=> dITP
+ORTHOLOGY   K00940  nucleoside-diphosphate kinase [EC:2.7.4.6]
+            K18533  adenylate/nucleoside-diphosphate kinase [EC:2.7.4.3 2.7.4.6]
+DBLINKS     RHEA: 30942
+///
+
+ENTRY       R03532                      Reaction
+NAME        donor:hydrogen-peroxide oxidoreductase
+DEFINITION  Reduced acceptor + Hydrogen peroxide <=> Acceptor + 2 H2O
+EQUATION    C00030 + C00027 <=> C00028 + 2 C00001
+ENZYME      1.11.1.7        1.11.1.21
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.11  Acting on a peroxide as acceptor
+               1.11.1  Peroxidases
+                1.11.1.7
+                 R03532  Reduced acceptor + Hydrogen peroxide <=> Acceptor + 2 H2O
+                1.11.1.21
+                 R03532  Reduced acceptor + Hydrogen peroxide <=> Acceptor + 2 H2O
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.11.1.7
+               R03532  Reduced acceptor <=> Acceptor
+DBLINKS     RHEA: 30278
+///
+
+ENTRY       R03534                      Reaction
+NAME        2-hydroxyglutarate:(acceptor) 2-oxidoreductase
+DEFINITION  2-Hydroxyglutarate + FAD <=> 2-Oxoglutarate + FADH2
+EQUATION    C02630 + C00016 <=> C00026 + C01352
+RCLASS      RC00031  C00026_C02630
+            RC00126  C00016_C01352
+ENZYME      1.1.99.2
+PATHWAY     rn00650  Butanoate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.99  With unknown physiological acceptors
+                1.1.99.2
+                 R03534  2-Hydroxyglutarate + FAD <=> 2-Oxoglutarate + FADH2
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.99.2
+               R00298  Acceptor <=> Reduced acceptor
+                R03534  FAD <=> FADH2
+ORTHOLOGY   K00109  2-hydroxyglutarate dehydrogenase [EC:1.1.99.2]
+DBLINKS     RHEA: 25264
+///
+
+ENTRY       R03537                      Reaction
+NAME        2',3'-cyclic AMP 3'-nucleotidohydrolase
+DEFINITION  2',3'-Cyclic AMP + H2O <=> 3'-AMP
+EQUATION    C02353 + C00001 <=> C01367
+RCLASS      RC00296  C01367_C02353
+ENZYME      3.1.4.16
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.4  Phosphoric-diester hydrolases
+                3.1.4.16
+                 R03537  2',3'-Cyclic AMP + H2O <=> 3'-AMP
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.1.4.16
+               R03423  2',3'-Cyclic nucleotide <=> Nucleoside 3'-phosphate
+                R03537  2',3'-Cyclic AMP <=> 3'-AMP
+ORTHOLOGY   K01119  2',3'-cyclic-nucleotide 2'-phosphodiesterase / 3'-nucleotidase [EC:3.1.4.16 3.1.3.6]
+            K08693  2',3'-cyclic-nucleotide 2'-phosphodiesterase / 3'-nucleotidase / 5'-nucleotidase [EC:3.1.4.16 3.1.3.6 3.1.3.5]
+            K09769  2',3'-cyclic-nucleotide 2'-phosphodiesterase [EC:3.1.4.16]
+            K24670  2',3'-cyclic-nucleotide 2'-phosphodiesterase / phosphoenolpyruvate phosphatase [EC:3.1.4.16 3.1.3.60]
+DBLINKS     RHEA: 27889
+///
+
+ENTRY       R03538                      Reaction
+NAME        2',3'-cyclic UMP 3'-nucleotidohydrolase
+DEFINITION  2',3'-Cyclic UMP + H2O <=> 3'-UMP
+EQUATION    C02355 + C00001 <=> C01368
+RCLASS      RC00296  C01368_C02355
+ENZYME      3.1.4.16
+PATHWAY     rn00240  Pyrimidine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.4  Phosphoric-diester hydrolases
+                3.1.4.16
+                 R03538  2',3'-Cyclic UMP + H2O <=> 3'-UMP
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.1.4.16
+               R03423  2',3'-Cyclic nucleotide <=> Nucleoside 3'-phosphate
+                R03538  2',3'-Cyclic UMP <=> 3'-UMP
+ORTHOLOGY   K01119  2',3'-cyclic-nucleotide 2'-phosphodiesterase / 3'-nucleotidase [EC:3.1.4.16 3.1.3.6]
+            K08693  2',3'-cyclic-nucleotide 2'-phosphodiesterase / 3'-nucleotidase / 5'-nucleotidase [EC:3.1.4.16 3.1.3.6 3.1.3.5]
+            K09769  2',3'-cyclic-nucleotide 2'-phosphodiesterase [EC:3.1.4.16]
+            K24670  2',3'-cyclic-nucleotide 2'-phosphodiesterase / phosphoenolpyruvate phosphatase [EC:3.1.4.16 3.1.3.60]
+DBLINKS     RHEA: 27881
+///

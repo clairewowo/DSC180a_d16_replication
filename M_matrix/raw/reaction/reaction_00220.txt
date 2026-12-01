@@ -1,0 +1,143 @@
+ENTRY       R06202                      Reaction
+DEFINITION  G10534(n+1) + H2O <=> D-Galactose + G10534(n)
+EQUATION    G10534(n+1) + C00001 <=> C00124 + G10534(n)
+REMARK      Same as: R01105
+ENZYME      3.2.1.23
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.23
+                 R06202  G10534(n+1) + H2O <=> D-Galactose + G10534(n)
+///
+
+ENTRY       R06203                      Reaction
+DEFINITION  D-Xylose + Xylan(n) <=> Xylan(n+1) + H2O
+EQUATION    C00181 + G10512(n) <=> G10512(n+1) + C00001
+REMARK      Same as: R01433
+ENZYME      3.2.1.37
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.37
+                 R06203  D-Xylose + Xylan(n) <=> Xylan(n+1) + H2O
+///
+
+ENTRY       R06204                      Reaction
+DEFINITION  1,3-beta-D-Glucan(n+1) + H2O <=> D-Glucose + 1,3-beta-D-Glucan(n)
+EQUATION    G10477(n+1) + C00001 <=> C00031 + G10477(n)
+REMARK      Same as: R00308
+ENZYME      3.2.1.39
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.39
+                 R06204  1,3-beta-D-Glucan(n+1) + H2O <=> D-Glucose + 1,3-beta-D-Glucan(n)
+///
+
+ENTRY       R06206                      Reaction
+DEFINITION  H2O + G10499(n+m) <=> G10499(n) + G10499(m)
+EQUATION    C00001 + G10499(n+m) <=> G10499(n) + G10499(m)
+REMARK      Same as: R05624
+ENZYME      3.2.1.65
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.65
+                 R06206  H2O + G10499(n+m) <=> G10499(n) + G10499(m)
+///
+
+ENTRY       R06207                      Reaction
+DEFINITION  G10532(n+1) + H2O <=> D-Mannose + G10532(n)
+EQUATION    G10532(n+1) + C00001 <=> C00159 + G10532(n)
+REMARK      Same as: R08614
+ENZYME      3.2.1.25
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.25
+                 R06207  G10532(n+1) + H2O <=> D-Mannose + G10532(n)
+///
+
+ENTRY       R06208                      Reaction
+DEFINITION  G10535(n+1) + H2O <=> D-Fructose + G10535(n)
+EQUATION    G10535(n+1) + C00001 <=> C00095 + G10535(n)
+REMARK      Same as: R00879
+ENZYME      3.2.1.80
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.80
+                 R06208  G10535(n+1) + H2O <=> D-Fructose + G10535(n)
+///
+
+ENTRY       R06209                      Reaction
+DEFINITION  Starch(n+m) + H2O <=> Starch(n) + Starch(m)
+EQUATION    G10545(n+m) + C00001 <=> G10545(n) + G10545(m)
+REMARK      Same as: R02108
+ENZYME      3.2.1.1
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.1
+                 R06209  Starch(n+m) + H2O <=> Starch(n) + Starch(m)
+///
+
+ENTRY       R06218                      Reaction
+DEFINITION  Maltose <=> Trehalose
+EQUATION    G00275 <=> G00293
+REMARK      Same as: R01557
+ENZYME      5.4.99.16
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.4  Intramolecular transferases
+               5.4.99  Transferring other groups
+                5.4.99.16
+                 R06218  Maltose <=> Trehalose
+///
+
+ENTRY       R06223                      Reaction
+NAME        squalene synthase
+DEFINITION  2 trans,trans-Farnesyl diphosphate + NADPH + H+ <=> Squalene + 2 Diphosphate + NADP+
+EQUATION    2 C00448 + C00005 + C00080 <=> C00751 + 2 C00013 + C00006
+COMMENT     two-step reaction (see R00702+R02872)
+RCLASS      RC00001  C00005_C00006
+            RC02839  C00448_C00751
+ENZYME      2.5.1.21
+PATHWAY     rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.21
+                 R06223  2 trans,trans-Farnesyl diphosphate + NADPH + H+ <=> Squalene + 2 Diphosphate + NADP+
+ORTHOLOGY   K00801  farnesyl-diphosphate farnesyltransferase [EC:2.5.1.21]
+DBLINKS     RHEA: 32298
+///
+
+ENTRY       R06226                      Reaction
+DEFINITION  UDP-D-glucose + alpha-D-Glucose 6-phosphate <=> UDP + Trehalose 6-phosphate
+EQUATION    G10608 + C00668 <=> G10619 + G09795
+REMARK      Same as: R02737
+ENZYME      2.4.1.15
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.15
+                 R06226  UDP-D-glucose + alpha-D-Glucose 6-phosphate <=> UDP + Trehalose 6-phosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.4.1.15
+               R00836  D-Glucose 6-phosphate
+                R06226  alpha-D-Glucose 6-phosphate
+            Glycosyltransferase reactions [br08203.html]
+             Glucosyltransferase reactions
+              R06226
+///

@@ -1,0 +1,214 @@
+ENTRY       R05586                      Reaction
+DEFINITION  3-Oxopimeloyl-CoA + CoA <=> Glutaryl-CoA + Acetyl-CoA
+EQUATION    C06715 + C00010 <=> C00527 + C00024
+RCLASS      RC00004  C00010_C00527
+            RC00326  C00024_C06715
+            RC02728  C00527_C06715
+ENZYME      2.3.1.16
+PATHWAY     rn00362  Benzoate degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.16
+                 R05586  3-Oxopimeloyl-CoA + CoA <=> Glutaryl-CoA + Acetyl-CoA
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.3.1.16
+               R00391  Acyl-CoA <=> 3-Oxoacyl-CoA
+                R05586  Glutaryl-CoA <=> 3-Oxopimeloyl-CoA
+ORTHOLOGY   K00632  acetyl-CoA acyltransferase [EC:2.3.1.16]
+///
+
+ENTRY       R05590                      Reaction
+NAME        acylamide aminohydrolase
+DEFINITION  Benzamide + H2O <=> Benzoate + Ammonia
+EQUATION    C09815 + C00001 <=> C00180 + C00014
+RCLASS      RC00100  C00180_C09815
+ENZYME      3.5.1.4
+PATHWAY     rn00627  Aminobenzoate degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.1  In linear amides
+                3.5.1.4
+                 R05590  Benzamide + H2O <=> Benzoate + Ammonia
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.5.1.4
+               R03909  Monocarboxylic acid amide <=> Carboxylate
+                R05590  Benzamide <=> Benzoate
+ORTHOLOGY   K01426  amidase [EC:3.5.1.4]
+///
+
+ENTRY       R05591                      Reaction
+NAME        nitrile aminohydrolase
+DEFINITION  Benzonitrile + 2 H2O <=> Benzoate + Ammonia
+EQUATION    C09814 + 2 C00001 <=> C00180 + C00014
+RCLASS      RC00959  C00180_C09814
+ENZYME      3.5.5.1
+PATHWAY     rn00627  Aminobenzoate degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.5  In nitriles
+                3.5.5.1
+                 R05591  Benzonitrile + 2 H2O <=> Benzoate + Ammonia
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.5.5.1
+               R00540  Nitrile <=> Carboxylate
+                R05591  Benzonitrile <=> Benzoate
+ORTHOLOGY   K01501  nitrilase [EC:3.5.5.1]
+///
+
+ENTRY       R05595                      Reaction
+DEFINITION  Crotonoyl-CoA + H2O <=> 3-Hydroxybutanoyl-CoA
+EQUATION    C00877 + C00001 <=> C05116
+RCLASS      RC00831  C00877_C05116
+ENZYME      4.2.1.17
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.17
+                 R05595  Crotonoyl-CoA + H2O <=> 3-Hydroxybutanoyl-CoA
+ORTHOLOGY   K01692  enoyl-CoA hydratase [EC:4.2.1.17]
+            K07511  enoyl-CoA hydratase [EC:4.2.1.17]
+            K07514  enoyl-CoA hydratase / 3-hydroxyacyl-CoA dehydrogenase / 3,2-trans-enoyl-CoA isomerase [EC:4.2.1.17 1.1.1.35 5.3.3.8]
+            K07515  enoyl-CoA hydratase / long-chain 3-hydroxyacyl-CoA dehydrogenase [EC:4.2.1.17 1.1.1.211]
+///
+
+ENTRY       R05596                      Reaction
+NAME        benzamide hydro-lyase
+DEFINITION  Benzonitrile + H2O <=> Benzamide
+EQUATION    C09814 + C00001 <=> C09815
+RCLASS      RC01432  C09814_C09815
+ENZYME      4.2.1.84
+PATHWAY     rn00627  Aminobenzoate degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.84
+                 R05596  Benzonitrile + H2O <=> Benzamide
+ORTHOLOGY   K01721  nitrile hydratase subunit alpha [EC:4.2.1.84]
+            K20807  nitrile hydratase subunit beta [EC:4.2.1.84]
+///
+
+ENTRY       R05604                      Reaction
+NAME        D-arabinitol:NAD 4-oxidoreductase
+DEFINITION  D-Arabitol + NAD+ <=> D-Xylulose + NADH + H+
+EQUATION    C01904 + C00003 <=> C00310 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00102  C00310_C01904
+ENZYME      1.1.1.11
+PATHWAY     rn00040  Pentose and glucuronate interconversions
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.11
+                 R05604  D-Arabitol + NAD+ <=> D-Xylulose + NADH + H+
+ORTHOLOGY   K00007  D-arabinitol 4-dehydrogenase [EC:1.1.1.11]
+DBLINKS     RHEA: 17924
+///
+
+ENTRY       R05605                      Reaction
+NAME        2-dehydro-3-deoxy-6-phospho-D-gluconate D-glyceraldehyde-3-phosphate-lyase (pyruvate-forming)
+DEFINITION  2-Dehydro-3-deoxy-6-phospho-D-gluconate <=> D-Glyceraldehyde 3-phosphate + Pyruvate
+EQUATION    C04442 <=> C00118 + C00022
+RCLASS      RC00307  C00022_C04442
+            RC00435  C00118_C04442
+ENZYME      4.1.2.14        4.1.2.55
+PATHWAY     rn00030  Pentose phosphate pathway
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+MODULE      M00008  Entner-Doudoroff pathway, glucose-6P => glyceraldehyde-3P + pyruvate
+            M00061  Glucuronate degradation, glucuronate => pyruvate + glyceraldehyde-3P
+            M00308  Semi-phosphorylative Entner-Doudoroff pathway, gluconate => glycerate-3P
+            M00631  Galacturonate degradation, bacteria, galacturonate => pyruvate + glyceraldehyde-3P
+            M00633  Semi-phosphorylative Entner-Doudoroff pathway, gluconate/galactonate => glycerate-3P
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.2  Aldehyde-lyases
+                4.1.2.14
+                 R05605  2-Dehydro-3-deoxy-6-phospho-D-gluconate <=> D-Glyceraldehyde 3-phosphate + Pyruvate
+                4.1.2.55
+                 R05605  2-Dehydro-3-deoxy-6-phospho-D-gluconate <=> D-Glyceraldehyde 3-phosphate + Pyruvate
+ORTHOLOGY   K01625  2-dehydro-3-deoxyphosphogluconate aldolase / (4S)-4-hydroxy-2-oxoglutarate aldolase [EC:4.1.2.14 4.1.3.42]
+            K11395  2-dehydro-3-deoxy-phosphogluconate/2-dehydro-3-deoxy-6-phosphogalactonate aldolase [EC:4.1.2.55]
+            K17463  2-dehydro-3-deoxy-phosphogluconate aldolase [EC:4.1.2.14]
+            K28887  2-dehydro-3-deoxy-phosphogluconate/2-dehydro-3-deoxy-6-phosphogalactonate aldolase [EC:4.1.2.55 4.1.2.14]
+DBLINKS     RHEA: 17092
+///
+
+ENTRY       R05606                      Reaction
+NAME        D-mannonate hydro-lyase
+DEFINITION  D-Mannonate <=> 2-Dehydro-3-deoxy-D-gluconate + H2O
+EQUATION    C00514 <=> C00204 + C00001
+RCLASS      RC00543  C00204_C00514
+ENZYME      4.2.1.8
+PATHWAY     rn00040  Pentose and glucuronate interconversions
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+MODULE      M00061  Glucuronate degradation, glucuronate => pyruvate + glyceraldehyde-3P
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.8
+                 R05606  D-Mannonate <=> 2-Dehydro-3-deoxy-D-gluconate + H2O
+ORTHOLOGY   K01686  mannonate dehydratase [EC:4.2.1.8]
+            K08323  mannonate dehydratase [EC:4.2.1.8]
+DBLINKS     RHEA: 20100
+///
+
+ENTRY       R05607                      Reaction
+NAME        D-sorbitol-6-phosphate:NAD 2-oxidoreductase
+DEFINITION  Sorbitol 6-phosphate + NAD+ <=> beta-D-Fructose 6-phosphate + NADH + H+
+EQUATION    C01096 + C00003 <=> C05345 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00085  C01096_C05345
+ENZYME      1.1.1.140
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.140
+                 R05607  Sorbitol 6-phosphate + NAD+ <=> beta-D-Fructose 6-phosphate + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.140
+               R07133  D-Fructose 6-phosphate
+                R05607  beta-D-Fructose 6-phosphate
+ORTHOLOGY   K00068  sorbitol-6-phosphate 2-dehydrogenase [EC:1.1.1.140]
+DBLINKS     RHEA: 19840
+///
+
+ENTRY       R05608                      Reaction
+NAME        galactarate hydro-lyase (5-dehydro-4-deoxy-D-glucarate-forming)
+DEFINITION  D-Galactarate <=> 5-Dehydro-4-deoxy-D-glucarate + H2O
+EQUATION    C00879 <=> C00679 + C00001
+RCLASS      RC00543  C00679_C00879
+ENZYME      4.2.1.42
+PATHWAY     rn00053  Ascorbate and aldarate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.42
+                 R05608  D-Galactarate <=> 5-Dehydro-4-deoxy-D-glucarate + H2O
+ORTHOLOGY   K01708  galactarate dehydratase [EC:4.2.1.42]
+            K20023  L-talarate/galactarate dehydratase [EC:4.2.1.156 4.2.1.42]
+DBLINKS     RHEA: 16008
+///

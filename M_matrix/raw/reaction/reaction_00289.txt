@@ -1,0 +1,170 @@
+ENTRY       R11306                      Reaction
+NAME        UDP-D-glucose:D-glucose 1-alpha-D-glucosyltransferase
+DEFINITION  UDP-glucose + D-Glucose <=> alpha,alpha-Trehalose + UDP
+EQUATION    C00029 + C00031 <=> C01083 + C00015
+RCLASS      RC00005  C00015_C00029
+            RC00049  C00031_C01083
+            RC02748  C00029_C01083
+ENZYME      2.4.1.245
+PATHWAY     rn00500  Starch and sucrose metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.245
+                 R11306  UDP-glucose + D-Glucose <=> alpha,alpha-Trehalose + UDP
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.4.1.245
+               R10525  NDP-glucose <=> alpha,alpha-Trehalose
+                R11306  UDP-glucose <=> alpha,alpha-Trehalose
+ORTHOLOGY   K13057  trehalose synthase [EC:2.4.1.245]
+///
+
+ENTRY       R11307                      Reaction
+DEFINITION  Cellulose + H2O <=> Cellulose + Cellodextrin
+EQUATION    C00760 + C00001 <=> C00760 + C01898
+ENZYME      3.2.1.4
+PATHWAY     rn00500  Starch and sucrose metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.4
+                 R11307  Cellulose + H2O <=> Cellulose + Cellodextrin
+ORTHOLOGY   K01179  endoglucanase [EC:3.2.1.4]
+            K19357  cellulase [EC:3.2.1.4]
+///
+
+ENTRY       R11308                      Reaction
+DEFINITION  Cellodextrin <=> Cellobiose
+EQUATION    C01898 <=> C00185
+COMMENT     endo-type cleavage (ec 3.2.1.4)
+            exo-type cleavage (ec 3.2.1.91)
+ENZYME      3.2.1.4         3.2.1.91
+PATHWAY     rn00500  Starch and sucrose metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.4
+                 R11308  Cellodextrin <=> Cellobiose
+                3.2.1.91
+                 R11308  Cellodextrin <=> Cellobiose
+ORTHOLOGY   K01179  endoglucanase [EC:3.2.1.4]
+            K01225  cellulose 1,4-beta-cellobiosidase [EC:3.2.1.91]
+            K19357  cellulase [EC:3.2.1.4]
+            K19668  cellulose 1,4-beta-cellobiosidase [EC:3.2.1.91]
+///
+
+ENTRY       R11310                      Reaction
+NAME        beta-D-glucose 1,6-phosphomutase
+DEFINITION  beta-D-Glucose 1-phosphate <=> D-Glucose 6-phosphate
+EQUATION    C00663 <=> C00092
+RCLASS      RC00408  C00092_C00663
+ENZYME      5.4.2.6
+PATHWAY     rn00500  Starch and sucrose metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.4  Intramolecular transferases
+               5.4.2  Phosphotransferases (phosphomutases)
+                5.4.2.6
+                 R11310  beta-D-Glucose 1-phosphate <=> D-Glucose 6-phosphate
+ORTHOLOGY   K01838  beta-phosphoglucomutase [EC:5.4.2.6]
+///
+
+ENTRY       R11311                      Reaction
+DEFINITION  Levan <=> Levanbiose
+EQUATION    C06215 <=> C01725
+RCLASS      RC03278  C01725_C06215
+ENZYME      3.2.1.65
+PATHWAY     rn00500  Starch and sucrose metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.65
+                 R11311  Levan <=> Levanbiose
+ORTHOLOGY   K01212  levanase [EC:3.2.1.65]
+///
+
+ENTRY       R11312                      Reaction
+DEFINITION  4-Amino-5-hydroxymethyl-2-methylpyrimidine diphosphate + 2-[(2R,5Z)-2-Carboxy-4-methylthiazol-5(2H)-ylidene]ethyl phosphate <=> Diphosphate + Thiamin monophosphate + CO2
+EQUATION    C04752 + C20246 <=> C00013 + C01081 + C00011
+RCLASS      RC03397  C01081_C04752
+            RC03412  C01081_C20246
+ENZYME      2.5.1.3
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.3
+                 R11312  4-Amino-5-hydroxymethyl-2-methylpyrimidine diphosphate + 2-[(2R,5Z)-2-Carboxy-4-methylthiazol-5(2H)-ylidene]ethyl phosphate <=> Diphosphate + Thiamin monophosphate + CO2
+DBLINKS     RHEA: 47847
+///
+
+ENTRY       R11316                      Reaction
+DEFINITION  G13056 + H2O <=> N-Acetyl-D-glucosamine + G10665
+EQUATION    G13056 + C00001 <=> C00140 + G10665
+ENZYME      3.2.1.52
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.52
+                 R11316  G13056 + H2O <=> N-Acetyl-D-glucosamine + G10665
+ORTHOLOGY   K12373  hexosaminidase [EC:3.2.1.52]
+///
+
+ENTRY       R11317                      Reaction
+DEFINITION  G05477 + H2O <=> G10920 + N-Acetyl-D-glucosamine
+EQUATION    G05477 + C00001 <=> G10920 + C00140
+ENZYME      3.2.1.52
+PATHWAY     rn00513  Various types of N-glycan biosynthesis
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.52
+                 R11317  G05477 + H2O <=> G10920 + N-Acetyl-D-glucosamine
+ORTHOLOGY   K20730  beta-hexosaminidase Fdl [EC:3.2.1.52]
+///
+
+ENTRY       R11319                      Reaction
+NAME        ADP:thiamin-diphosphate phosphotransferase
+DEFINITION  Thiamin diphosphate + ADP <=> Thiamin triphosphate + AMP
+EQUATION    C00068 + C00008 <=> C03028 + C00020
+RCLASS      RC00002  C00068_C03028
+ENZYME      2.7.4.3
+PATHWAY     rn00730  Thiamine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.4  Phosphotransferases with a phosphate group as acceptor
+                2.7.4.3
+                 R11319  Thiamin diphosphate + ADP <=> Thiamin triphosphate + AMP
+ORTHOLOGY   K00939  adenylate kinase [EC:2.7.4.3]
+///
+
+ENTRY       R11320                      Reaction
+DEFINITION  UDP-D-galactose + Lactosylceramide <=> UDP + iGb3-Cer
+EQUATION    G10609 + G00092 <=> G10619 + G00403
+ENZYME      2.4.1.87
+PATHWAY     rn00603  Glycosphingolipid biosynthesis - globo and isoglobo series
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.87
+                 R11320  UDP-D-galactose + Lactosylceramide <=> UDP + iGb3-Cer
+            Glycosyltransferase reactions [br08203.html]
+             Galactosyltransferase reactions
+              R11320
+ORTHOLOGY   K20736  alpha-1,3-galactosyltransferase 2 [EC:2.4.1.87]
+///

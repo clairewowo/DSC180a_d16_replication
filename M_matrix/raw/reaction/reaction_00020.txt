@@ -1,0 +1,242 @@
+ENTRY       R00396                      Reaction
+NAME        L-alanine:NAD+ oxidoreductase (deaminating)
+DEFINITION  L-Alanine + NAD+ + H2O <=> Pyruvate + Ammonia + NADH + H+
+EQUATION    C00041 + C00003 + C00001 <=> C00022 + C00014 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00008  C00022_C00041
+ENZYME      1.4.1.1
+PATHWAY     rn00250  Alanine, aspartate and glutamate metabolism
+            rn00430  Taurine and hypotaurine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.1  With NAD+ or NADP+ as acceptor
+                1.4.1.1
+                 R00396  L-Alanine + NAD+ + H2O <=> Pyruvate + Ammonia + NADH + H+
+ORTHOLOGY   K00259  alanine dehydrogenase [EC:1.4.1.1]
+            K19244  alanine dehydrogenase [EC:1.4.1.1]
+DBLINKS     RHEA: 18408
+///
+
+ENTRY       R00397                      Reaction
+NAME        L-aspartate 4-carboxy-lyase (L-alanine-forming)
+DEFINITION  L-Aspartate <=> L-Alanine + CO2
+EQUATION    C00049 <=> C00041 + C00011
+RCLASS      RC00282  C00041_C00049
+ENZYME      4.1.1.12
+PATHWAY     rn00250  Alanine, aspartate and glutamate metabolism
+            rn01100  Metabolic pathways
+            rn01230  Biosynthesis of amino acids
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.1  Carboxy-lyases
+                4.1.1.12
+                 R00397  L-Aspartate <=> L-Alanine + CO2
+ORTHOLOGY   K09758  aspartate 4-decarboxylase [EC:4.1.1.12]
+DBLINKS     RHEA: 12624
+///
+
+ENTRY       R00401                      Reaction
+NAME        alanine racemase
+DEFINITION  L-Alanine <=> D-Alanine
+EQUATION    C00041 <=> C00133
+RCLASS      RC00285  C00041_C00133
+ENZYME      5.1.1.1
+PATHWAY     rn00470  D-Amino acid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.1  Racemases and epimerases
+               5.1.1  Acting on amino acids and derivatives
+                5.1.1.1
+                 R00401  L-Alanine <=> D-Alanine
+ORTHOLOGY   K01775  alanine racemase [EC:5.1.1.1]
+            K01798  Alr-MurF fusion protein [EC:5.1.1.1 6.3.2.10]
+            K29026  alanine/glutamate racemase [EC:5.1.1.1 5.1.1.3]
+DBLINKS     RHEA: 20252
+///
+
+ENTRY       R00405                      Reaction
+NAME        succinate:CoA ligase (ADP-forming)
+DEFINITION  ATP + Succinate + CoA <=> ADP + Orthophosphate + Succinyl-CoA
+EQUATION    C00002 + C00042 + C00010 <=> C00008 + C00009 + C00091
+RCLASS      RC00002  C00002_C00008
+            RC00004  C00010_C00091
+            RC00014  C00042_C00091
+ENZYME      6.2.1.5
+PATHWAY     rn00020  Citrate cycle (TCA cycle)
+            rn00640  Propanoate metabolism
+            rn00720  Other carbon fixation pathways
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+MODULE      M00009  Citrate cycle (TCA cycle, Krebs cycle)
+            M00011  Citrate cycle, second carbon oxidation, 2-oxoglutarate => oxaloacetate
+            M00173  Reductive citrate cycle (Arnon-Buchanan cycle)
+            M00374  Dicarboxylate-hydroxybutyrate cycle
+            M00620  Incomplete reductive citrate cycle, acetyl-CoA => oxoglutarate
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.2  Forming carbon-sulfur bonds
+               6.2.1  Acid-thiol ligases
+                6.2.1.5
+                 R00405  ATP + Succinate + CoA <=> ADP + Orthophosphate + Succinyl-CoA
+            Overall reaction [br08210.html]
+             Carbon fixation
+              R00405
+ORTHOLOGY   K01902  succinyl-CoA synthetase alpha subunit [EC:6.2.1.5]
+            K01903  succinyl-CoA synthetase beta subunit [EC:6.2.1.5]
+DBLINKS     RHEA: 17664
+///
+
+ENTRY       R00409                      Reaction
+NAME        (2S,3R)-3-hydroxybutane-1,2,3-tricarboxylate pyruvate-lyase (succinate-forming)
+DEFINITION  (2S,3R)-3-Hydroxybutane-1,2,3-tricarboxylate <=> Pyruvate + Succinate
+EQUATION    C04593 <=> C00022 + C00042
+RCLASS      RC00286  C00022_C04593
+            RC00287  C00042_C04593
+ENZYME      4.1.3.30
+PATHWAY     rn00640  Propanoate metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+MODULE      M00982  Methylcitrate cycle
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.3  Oxo-acid-lyases
+                4.1.3.30
+                 R00409  (2S,3R)-3-Hydroxybutane-1,2,3-tricarboxylate <=> Pyruvate + Succinate
+ORTHOLOGY   K01637  isocitrate/methylisocitrate lyase [EC:4.1.3.1 4.1.3.30]
+            K03417  methylisocitrate lyase [EC:4.1.3.30]
+DBLINKS     RHEA: 16812
+///
+
+ENTRY       R00410                      Reaction
+NAME        succinyl-CoA:acetoacetate CoA-transferase
+DEFINITION  Succinyl-CoA + Acetoacetate <=> Succinate + Acetoacetyl-CoA
+EQUATION    C00091 + C00164 <=> C00042 + C00332
+RCLASS      RC00014  C00042_C00091  C00164_C00332
+ENZYME      2.8.3.5
+PATHWAY     rn00280  Valine, leucine and isoleucine degradation
+            rn00650  Butanoate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.8  Transferring sulfur-containing groups
+               2.8.3  CoA-transferases
+                2.8.3.5
+                 R00410  Succinyl-CoA + Acetoacetate <=> Succinate + Acetoacetyl-CoA
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.8.3.5
+               R01780  3-Oxo acid <=> 3-Oxoacyl-CoA
+                R00410  Acetoacetate <=> Acetoacetyl-CoA
+ORTHOLOGY   K01027  3-oxoacid CoA-transferase [EC:2.8.3.5]
+            K01028  3-oxoacid CoA-transferase subunit A [EC:2.8.3.5]
+            K01029  3-oxoacid CoA-transferase subunit B [EC:2.8.3.5]
+DBLINKS     RHEA: 25483
+///
+
+ENTRY       R00411                      Reaction
+NAME        N-succinyl-L-glutamate amidohydrolase
+DEFINITION  N-Succinyl-L-glutamate + H2O <=> L-Glutamate + Succinate
+EQUATION    C05931 + C00001 <=> C00025 + C00042
+RCLASS      RC00064  C00025_C05931
+            RC00090  C00042_C05931
+ENZYME      3.5.1.96
+PATHWAY     rn00330  Arginine and proline metabolism
+            rn01100  Metabolic pathways
+MODULE      M00879  Arginine succinyltransferase pathway, arginine => glutamate
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.1  In linear amides
+                3.5.1.96
+                 R00411  N-Succinyl-L-glutamate + H2O <=> L-Glutamate + Succinate
+ORTHOLOGY   K05526  succinylglutamate desuccinylase [EC:3.5.1.96]
+DBLINKS     RHEA: 15172
+///
+
+ENTRY       R00414                      Reaction
+NAME        UDP-N-acetyl-D-glucosamine 2-epimerase
+DEFINITION  UDP-N-acetyl-alpha-D-glucosamine + H2O <=> N-Acetyl-D-mannosamine + UDP
+EQUATION    C00043 + C00001 <=> C00645 + C00015
+COMMENT     possibly intermediate (2-acetamido-D-glucal)
+RCLASS      RC00005  C00015_C00043
+            RC00288  C00043_C00645
+ENZYME      3.2.1.183       5.1.3.14
+PATHWAY     rn00541  Biosynthesis of various nucleotide sugars
+            rn01100  Metabolic pathways
+            rn01250  Biosynthesis of nucleotide sugars
+MODULE      M00922  CMP-Neu5Ac biosynthesis, bacteria, UDP-GlcNAc => CMP-Neu5Ac
+            M00955  CMP-Neu5Ac/Neu5Gc biosynthesis, animals, UDP-GlcNAc => CMP-Neu5Ac => CMP-Neu5Gc
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.183
+                 R00414  UDP-N-acetyl-alpha-D-glucosamine + H2O <=> N-Acetyl-D-mannosamine + UDP
+             5. Isomerase reactions
+              5.1  Racemases and epimerases
+               5.1.3  Acting on carbohydrates and derivatives
+                5.1.3.14
+                 R00414  UDP-N-acetyl-alpha-D-glucosamine + H2O <=> N-Acetyl-D-mannosamine + UDP
+ORTHOLOGY   K08068  UDP-N-acetylglucosamine 2-epimerase (hydrolysing) [EC:3.2.1.183]
+            K12409  bifunctional UDP-N-acetylglucosamine 2-epimerase / N-acetylmannosamine kinase [EC:3.2.1.183 2.7.1.60]
+            K24257  UDP-N-acetylglucosamine 2-epimerase (hydrolysing) [EC:3.2.1.183]
+DBLINKS     RHEA: 30686
+///
+
+ENTRY       R00416                      Reaction
+NAME        UTP:N-acetyl-alpha-D-glucosamine-1-phosphate uridylyltransferase
+DEFINITION  UTP + N-Acetyl-alpha-D-glucosamine 1-phosphate <=> Diphosphate + UDP-N-acetyl-alpha-D-glucosamine
+EQUATION    C00075 + C04501 <=> C00013 + C00043
+RCLASS      RC00002  C00043_C04501
+ENZYME      2.7.7.23
+PATHWAY     rn00520  Amino sugar and nucleotide sugar metabolism
+            rn00541  Biosynthesis of various nucleotide sugars
+            rn01100  Metabolic pathways
+            rn01250  Biosynthesis of nucleotide sugars
+MODULE      M00892  UDP-GlcNAc biosynthesis, eukaryotes, Fru-6P => UDP-GlcNAc
+            M00909  UDP-GlcNAc biosynthesis, prokaryotes, Fru-6P => UDP-GlcNAc
+            M00995  UDP-MurNAc biosynthesis, Fru-6P => UDP-MurNAc
+            M01003  UDP-GlcNAc biosynthesis, GlcNAc => UDP-GlcNAc
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.7  Nucleotidyltransferases
+                2.7.7.23
+                 R00416  UTP + N-Acetyl-alpha-D-glucosamine 1-phosphate <=> Diphosphate + UDP-N-acetyl-alpha-D-glucosamine
+ORTHOLOGY   K00972  UDP-N-acetylglucosamine/UDP-N-acetylgalactosamine diphosphorylase [EC:2.7.7.23 2.7.7.83]
+            K04042  bifunctional UDP-N-acetylglucosamine pyrophosphorylase / glucosamine-1-phosphate N-acetyltransferase [EC:2.7.7.23 2.3.1.157]
+            K11528  UDP-N-acetylglucosamine pyrophosphorylase [EC:2.7.7.23]
+            K23144  UDP-N-acetylglucosamine diphosphorylase / glucose-1-phosphate thymidylyltransferase / UDP-N-acetylgalactosamine diphosphorylase / glucosamine-1-phosphate N-acetyltransferase / galactosamine-1-phosphate N-acetyltransferase [EC:2.7.7.23 2.7.7.24 2.7.7.83 2.3.1.157 2.3.1.276]
+DBLINKS     RHEA: 13512
+///
+
+ENTRY       R00418                      Reaction
+NAME        UDP-N-acetyl-D-glucosamine 4-epimerase
+DEFINITION  UDP-N-acetyl-alpha-D-glucosamine <=> UDP-N-acetyl-D-galactosamine
+EQUATION    C00043 <=> C00203
+RCLASS      RC00289  C00043_C00203
+ENZYME      5.1.3.2         5.1.3.7
+PATHWAY     rn00520  Amino sugar and nucleotide sugar metabolism
+            rn00541  Biosynthesis of various nucleotide sugars
+            rn01100  Metabolic pathways
+            rn01250  Biosynthesis of nucleotide sugars
+MODULE      M01036  UDP-GalNAcA biosynthesis, UDP-GlcNAc => UDP-GalNAcA
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.1  Racemases and epimerases
+               5.1.3  Acting on carbohydrates and derivatives
+                5.1.3.2
+                 R00418  UDP-N-acetyl-alpha-D-glucosamine <=> UDP-N-acetyl-D-galactosamine
+                5.1.3.7
+                 R00418  UDP-N-acetyl-alpha-D-glucosamine <=> UDP-N-acetyl-D-galactosamine
+ORTHOLOGY   K02473  UDP-N-acetylglucosamine/UDP-N-acetyl-alpha-D-glucosaminouronate 4-epimerase [EC:5.1.3.7 5.1.3.45]
+DBLINKS     RHEA: 20520
+///

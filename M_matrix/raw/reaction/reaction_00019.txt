@@ -1,0 +1,217 @@
+ENTRY       R00380                      Reaction
+NAME        S-adenosyl-L-methionine:DNA (cytosine-5-)-methyltransferase
+DEFINITION  S-Adenosyl-L-methionine + DNA <=> S-Adenosyl-L-homocysteine + 5-Methylcytosine in DNA
+EQUATION    C00019 + C00039 <=> C00021 + C02967
+COMMENT     see R04858
+ENZYME      2.1.1.37
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.37
+                 R00380  S-Adenosyl-L-methionine + DNA <=> S-Adenosyl-L-homocysteine + 5-Methylcytosine in DNA
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.1.1.37
+               R00380  DNA
+DBLINKS     RHEA: 13684
+///
+
+ENTRY       R00381                      Reaction
+NAME        (deoxyribonucleotide)n:5'-phospho-(deoxyribonucleotide)m ligase (AMP-forming)
+DEFINITION  ATP + DNA(n) + 5'-Phospho-DNA(m) <=> AMP + Diphosphate + DNA(n+m)
+EQUATION    C00002 + C00039(n) + C02128(m) <=> C00020 + C00013 + C00039(n+m)
+RCLASS      RC00005  C00039_C02128
+ENZYME      6.5.1.1         6.5.1.6         6.5.1.7
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.5  Forming phosphoric-ester bonds
+               6.5.1  Ligases that form phosphoric-ester bonds (only sub-subclass identified to date)
+                6.5.1.1
+                 R00381  ATP + DNA(n) + 5'-Phospho-DNA(m) <=> AMP + Diphosphate + DNA(n+m)
+                6.5.1.6
+                 R00381  ATP + DNA(n) + 5'-Phospho-DNA(m) <=> AMP + Diphosphate + DNA(n+m)
+                6.5.1.7
+                 R00381  ATP + DNA(n) + 5'-Phospho-DNA(m) <=> AMP + Diphosphate + DNA(n+m)
+ORTHOLOGY   K01971  bifunctional non-homologous end joining protein LigD [EC:6.5.1.1]
+            K07468  DNA/RNA ligase [EC:6.5.1.-]
+            K10747  DNA ligase 1 [EC:6.5.1.1 6.5.1.6 6.5.1.7]
+            K10776  DNA ligase 3 [EC:6.5.1.1]
+            K10777  DNA ligase 4 [EC:6.5.1.1]
+///
+
+ENTRY       R00382                      Reaction
+NAME        (deoxyribonucleotide)n:5'-phospho-(deoxyribonucleotide)m ligase (AMP-forming, NMN-forming)
+DEFINITION  NAD+ + DNA(n) + 5'-Phospho-DNA(m) <=> AMP + Nicotinamide D-ribonucleotide + DNA(n+m)
+EQUATION    C00003 + C00039(n) + C02128(m) <=> C00020 + C00455 + C00039(n+m)
+RCLASS      RC00002  C00003_C00020  C00003_C00455
+            RC00005  C00039_C02128
+ENZYME      6.5.1.2         6.5.1.6
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.5  Forming phosphoric-ester bonds
+               6.5.1  Ligases that form phosphoric-ester bonds (only sub-subclass identified to date)
+                6.5.1.2
+                 R00382  NAD+ + DNA(n) + 5'-Phospho-DNA(m) <=> AMP + Nicotinamide D-ribonucleotide + DNA(n+m)
+                6.5.1.6
+                 R00382  NAD+ + DNA(n) + 5'-Phospho-DNA(m) <=> AMP + Nicotinamide D-ribonucleotide + DNA(n+m)
+ORTHOLOGY   K01972  DNA ligase (NAD+) [EC:6.5.1.2]
+            K10747  DNA ligase 1 [EC:6.5.1.1 6.5.1.6 6.5.1.7]
+///
+
+ENTRY       R00383                      Reaction
+NAME        acyl-CoA hydrolase
+DEFINITION  Acyl-CoA + H2O <=> CoA + Carboxylate
+EQUATION    C00040 + C00001 <=> C00010 + C00060
+COMMENT     general reaction
+RCLASS      RC00004  C00010_C00040
+            RC00281  C00040_C00060
+ENZYME      3.1.2.18        3.1.2.19        3.1.2.20
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.2  Thioester hydrolases
+                3.1.2.18
+                 R00383  Acyl-CoA + H2O <=> CoA + Carboxylate
+                3.1.2.19
+                 R00383  Acyl-CoA + H2O <=> CoA + Carboxylate
+                3.1.2.20
+                 R00383  Acyl-CoA + H2O <=> CoA + Carboxylate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.1.2.20
+               R00383  Acyl-CoA <=> Carboxylate
+DBLINKS     RHEA: 16784
+///
+
+ENTRY       R00384                      Reaction
+NAME        acyl-CoA:NAD+ trans-2-oxidoreductase
+DEFINITION  Acyl-CoA + NAD+ <=> trans-2,3-Dehydroacyl-CoA + NADH + H+
+EQUATION    C00040 + C00003 <=> C00658 + C00004 + C00080
+COMMENT     general reaction
+RCLASS      RC00001  C00003_C00004
+ENZYME      1.3.1.44
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.1  With NAD+ or NADP+ as acceptor
+                1.3.1.44
+                 R00384  Acyl-CoA + NAD+ <=> trans-2,3-Dehydroacyl-CoA + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.3.1.44
+               R00384  Acyl-CoA <=> trans-2,3-Dehydroacyl-CoA
+DBLINKS     RHEA: 18180
+///
+
+ENTRY       R00388                      Reaction
+NAME        acyl-CoA:oxygen 2-oxidoreductase
+DEFINITION  Acyl-CoA + Oxygen <=> trans-2,3-Dehydroacyl-CoA + Hydrogen peroxide
+EQUATION    C00040 + C00007 <=> C00658 + C00027
+COMMENT     general reaction
+RCLASS      RC02755  C00007_C00027
+ENZYME      1.3.3.6
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.3  With oxygen as acceptor
+                1.3.3.6
+                 R00388  Acyl-CoA + Oxygen <=> trans-2,3-Dehydroacyl-CoA + Hydrogen peroxide
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.3.3.6
+               R00388  Acyl-CoA <=> trans-2,3-Dehydroacyl-CoA
+DBLINKS     RHEA: 38962
+///
+
+ENTRY       R00389                      Reaction
+NAME        medium-chain-fatty-acid:CoA ligase (AMP-forming)
+DEFINITION  ATP + Medium-chain fatty acid + CoA <=> AMP + Diphosphate + Medium-chain acyl-CoA
+EQUATION    C00002 + C21925 + C00010 <=> C00020 + C00013 + C21926
+COMMENT     general reaction
+RCLASS      RC00004  C00010_C21926
+            RC00014  C21925_C21926
+ENZYME      6.2.1.2
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.2  Forming carbon-sulfur bonds
+               6.2.1  Acid-thiol ligases
+                6.2.1.2
+                 R00389  ATP + Medium-chain fatty acid + CoA <=> AMP + Diphosphate + Medium-chain acyl-CoA
+            IUBMB reaction hierarchy [BR:br08202]
+             6. Ligase reactions
+              6.2.1.2
+               R00389  Medium-chain fatty acid <=> Medium-chain acyl-CoA
+ORTHOLOGY   K01896  medium-chain acyl-CoA synthetase [EC:6.2.1.2]
+DBLINKS     RHEA: 48343
+///
+
+ENTRY       R00390                      Reaction
+NAME        long-chain-fatty-acid:CoA ligase (AMP-forming)
+DEFINITION  ATP + Long-chain fatty acid + CoA <=> AMP + Diphosphate + Long-chain acyl-CoA
+EQUATION    C00002 + C00638 + C00010 <=> C00020 + C00013 + C02843
+COMMENT     general reaction
+RCLASS      RC00004  C00010_C02843
+ENZYME      6.2.1.3
+PATHWAY     rn00061  Fatty acid biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.2  Forming carbon-sulfur bonds
+               6.2.1  Acid-thiol ligases
+                6.2.1.3
+                 R00390  ATP + Long-chain fatty acid + CoA <=> AMP + Diphosphate + Long-chain acyl-CoA
+            IUBMB reaction hierarchy [BR:br08202]
+             6. Ligase reactions
+              6.2.1.3
+               R00390  Long-chain fatty acid <=> Long-chain acyl-CoA
+ORTHOLOGY   K01897  long-chain-fatty-acid---CoA ligase [EC:6.2.1.3]
+            K15013  long-chain-fatty-acid---CoA ligase [EC:6.2.1.3]
+            K28161  long-chain-fatty-acid---CoA ligase [EC:6.2.1.3]
+DBLINKS     RHEA: 15424
+///
+
+ENTRY       R00391                      Reaction
+NAME        acyl-CoA:acetyl-CoA C-acyltransferase
+DEFINITION  Acyl-CoA + Acetyl-CoA <=> CoA + 3-Oxoacyl-CoA
+EQUATION    C00040 + C00024 <=> C00010 + C00264
+COMMENT     general reaction
+RCLASS      RC00004  C00010_C00040
+            RC00326  C00024_C00264
+            RC02997  C00040_C00264
+ENZYME      2.3.1.16
+PATHWAY     rn00062  Fatty acid elongation
+MODULE      M00085  Fatty acid elongation in mitochondria
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.16
+                 R00391  Acyl-CoA + Acetyl-CoA <=> CoA + 3-Oxoacyl-CoA
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.3.1.16
+               R00391  Acyl-CoA <=> 3-Oxoacyl-CoA
+ORTHOLOGY   K07508  acetyl-CoA acyltransferase 2 [EC:2.3.1.16]
+            K07509  acetyl-CoA acyltransferase [EC:2.3.1.16]
+DBLINKS     RHEA: 21567
+///
+
+ENTRY       R00393                      Reaction
+NAME        acyl-CoA:acetate CoA-transferase
+DEFINITION  Acyl-CoA + Acetate <=> Fatty acid anion + Acetyl-CoA
+EQUATION    C00040 + C00033 <=> C02403 + C00024
+RCLASS      RC00012  C00024_C00033
+            RC00281  C00040_C02403
+ENZYME      2.8.3.8
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.8  Transferring sulfur-containing groups
+               2.8.3  CoA-transferases
+                2.8.3.8
+                 R00393  Acyl-CoA + Acetate <=> Fatty acid anion + Acetyl-CoA
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.8.3.8
+               R00393  Acyl-CoA <=> Fatty acid anion
+DBLINKS     RHEA: 13384
+///

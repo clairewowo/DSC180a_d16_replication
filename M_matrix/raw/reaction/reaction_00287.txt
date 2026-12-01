@@ -1,0 +1,218 @@
+ENTRY       R11063                      Reaction
+NAME        S-methyl-L-methionine:L-homocysteine S-methyltransferase
+DEFINITION  S-Methyl-L-methionine + L-Homocysteine <=> 2 L-Methionine
+EQUATION    C03172 + C00155 <=> 2 C00073
+RCLASS      RC00035  C00073_C00155
+            RC00347  C00073_C03172
+ENZYME      2.1.1.10
+PATHWAY     rn00270  Cysteine and methionine metabolism
+            rn00670  One carbon pool by folate
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.10
+                 R11063  S-Methyl-L-methionine + L-Homocysteine <=> 2 L-Methionine
+ORTHOLOGY   K00547  homocysteine S-methyltransferase [EC:2.1.1.10]
+DBLINKS     RHEA: 26340
+///
+
+ENTRY       R11098                      Reaction
+NAME        2-iminobutanoate aminohydrolase
+DEFINITION  2-Iminobutanoate + H2O <=> 2-Oxobutanoate + Ammonia
+EQUATION    C20905 + C00001 <=> C00109 + C00014
+COMMENT     spontaneous
+            following after R11101
+            This reaction is accelerated by enzyme ec 3.5.99.10.
+RCLASS      RC03275  C00109_C20905
+ENZYME      3.5.99.10       4.3.1.19
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.99  In other compounds
+                3.5.99.10
+                 R11098  2-Iminobutanoate + H2O <=> 2-Oxobutanoate + Ammonia
+             4. Lyase reactions
+              4.3  Carbon-nitrogen lyases
+               4.3.1  Ammonia-lyases
+                4.3.1.19
+                 R11098  2-Iminobutanoate + H2O <=> 2-Oxobutanoate + Ammonia
+ORTHOLOGY   K09022  2-iminobutanoate/2-iminopropanoate deaminase [EC:3.5.99.10]
+DBLINKS     RHEA: 39978
+///
+
+ENTRY       R11099                      Reaction
+NAME        2-iminopropanoate aminohydrolase
+DEFINITION  2-Iminopropanoate + H2O <=> Pyruvate + Ammonia
+EQUATION    C20904 + C00001 <=> C00022 + C00014
+COMMENT     spontaneous
+            following after R11100
+            This reaction is accelerated by enzyme ec 3.5.99.10.
+RCLASS      RC03354  C00022_C20904
+ENZYME      3.5.99.10       4.1.99.1        4.1.99.2        4.3.1.17        
+            4.3.3.8         4.4.1.46
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.99  In other compounds
+                3.5.99.10
+                 R11099  2-Iminopropanoate + H2O <=> Pyruvate + Ammonia
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.99  Other carbon-carbon lyases
+                4.1.99.1
+                 R11099  2-Iminopropanoate + H2O <=> Pyruvate + Ammonia
+                4.1.99.2
+                 R11099  2-Iminopropanoate + H2O <=> Pyruvate + Ammonia
+              4.3  Carbon-nitrogen lyases
+               4.3.1  Ammonia-lyases
+                4.3.1.17
+                 R11099  2-Iminopropanoate + H2O <=> Pyruvate + Ammonia
+               4.3.3  Amine-lyases
+                4.3.3.8
+                 R11099  2-Iminopropanoate + H2O <=> Pyruvate + Ammonia
+              4.4  Carbon-sulfur lyases
+               4.4.1  Carbon-sulfur lyases (only sub-subclass identified to date)
+                4.4.1.46
+                 R11099  2-Iminopropanoate + H2O <=> Pyruvate + Ammonia
+ORTHOLOGY   K09022  2-iminobutanoate/2-iminopropanoate deaminase [EC:3.5.99.10]
+DBLINKS     RHEA: 40674
+///
+
+ENTRY       R11100                      Reaction
+DEFINITION  Dehydroalanine <=> 2-Iminopropanoate
+EQUATION    C02218 <=> C20904
+COMMENT     spontaneous
+            subsequently R11099
+RCLASS      RC03355  C02218_C20904
+ENZYME      4.1.99.1        4.1.99.2        4.3.1.17        4.3.3.8         
+            4.4.1.46
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.99  Other carbon-carbon lyases
+                4.1.99.1
+                 R11100  Dehydroalanine <=> 2-Iminopropanoate
+                4.1.99.2
+                 R11100  Dehydroalanine <=> 2-Iminopropanoate
+              4.3  Carbon-nitrogen lyases
+               4.3.1  Ammonia-lyases
+                4.3.1.17
+                 R11100  Dehydroalanine <=> 2-Iminopropanoate
+               4.3.3  Amine-lyases
+                4.3.3.8
+                 R11100  Dehydroalanine <=> 2-Iminopropanoate
+              4.4  Carbon-sulfur lyases
+               4.4.1  Carbon-sulfur lyases (only sub-subclass identified to date)
+                4.4.1.46
+                 R11100  Dehydroalanine <=> 2-Iminopropanoate
+DBLINKS     RHEA: 40670
+///
+
+ENTRY       R11101                      Reaction
+DEFINITION  2-Aminobut-2-enoate <=> 2-Iminobutanoate
+EQUATION    C17234 <=> C20905
+COMMENT     spontaneous
+            subsequently R11098
+RCLASS      RC03356  C17234_C20905
+ENZYME      4.3.1.19
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.3  Carbon-nitrogen lyases
+               4.3.1  Ammonia-lyases
+                4.3.1.19
+                 R11101  2-Aminobut-2-enoate <=> 2-Iminobutanoate
+DBLINKS     RHEA: 39970
+///
+
+ENTRY       R11104                      Reaction
+NAME        NADH phosphohydrolase
+DEFINITION  NADH + H2O <=> AMP + NMNH
+EQUATION    C00004 + C00001 <=> C00020 + C21113
+RCLASS      RC00002  C00004_C00020  C00004_C21113
+ENZYME      3.6.1.22
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.6  Acting on acid anhydrides
+               3.6.1  In phosphorus-containing anhydrides
+                3.6.1.22
+                 R11104  NADH + H2O <=> AMP + NMNH
+ORTHOLOGY   K03426  NAD+ diphosphatase [EC:3.6.1.22]
+DBLINKS     RHEA: 48871
+///
+
+ENTRY       R11110                      Reaction
+NAME        (9Z,12Z,15Z,18Z,21Z)-tetracosapentaenoyl-CoA,ferrocytochrome-b5:oxygen oxidoreductase (6,7 cis-dehydrogenating)
+DEFINITION  (9Z,12Z,15Z,18Z,21Z)-Tetracosapentaenoyl-CoA + 2 Ferrocytochrome b5 + Oxygen + 2 H+ <=> (6Z,9Z,12Z,15Z,18Z,21Z)-Tetracosahexaenoyl-CoA + 2 Ferricytochrome b5 + 2 H2O
+EQUATION    C16167 + 2 C00999 + C00007 + 2 C00080 <=> C16168 + 2 C00996 + 2 C00001
+RCLASS      RC00917  C16167_C16168
+ENZYME      1.14.19.3
+PATHWAY     rn01040  Biosynthesis of unsaturated fatty acids
+            rn01212  Fatty acid metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.19  With oxidation of a pair of donors resulting in the reduction of O2 to two molecules of water
+                1.14.19.3
+                 R11110  (9Z,12Z,15Z,18Z,21Z)-Tetracosapentaenoyl-CoA + 2 Ferrocytochrome b5 + Oxygen + 2 H+ <=> (6Z,9Z,12Z,15Z,18Z,21Z)-Tetracosahexaenoyl-CoA + 2 Ferricytochrome b5 + 2 H2O
+ORTHOLOGY   K10226  acyl-CoA 6-desaturase (Delta-6 desaturase) [EC:1.14.19.3]
+///
+
+ENTRY       R11111                      Reaction
+NAME        (9Z,12Z,15Z,18Z)-tetracosatetraenoyl-CoA,ferrocytochrome-b5:oxygen oxidoreductase (6,7 cis-dehydrogenating)
+DEFINITION  (9Z,12Z,15Z,18Z)-Tetracosatetraenoyl-CoA + 2 Ferrocytochrome b5 + Oxygen + 2 H+ <=> (6Z,9Z,12Z,15Z,18Z)-Tetracosapentaenoyl-CoA + 2 Ferricytochrome b5 + 2 H2O
+EQUATION    C16171 + 2 C00999 + C00007 + 2 C00080 <=> C16172 + 2 C00996 + 2 C00001
+RCLASS      RC00917  C16171_C16172
+ENZYME      1.14.19.3
+PATHWAY     rn01040  Biosynthesis of unsaturated fatty acids
+            rn01212  Fatty acid metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.19  With oxidation of a pair of donors resulting in the reduction of O2 to two molecules of water
+                1.14.19.3
+                 R11111  (9Z,12Z,15Z,18Z)-Tetracosatetraenoyl-CoA + 2 Ferrocytochrome b5 + Oxygen + 2 H+ <=> (6Z,9Z,12Z,15Z,18Z)-Tetracosapentaenoyl-CoA + 2 Ferricytochrome b5 + 2 H2O
+ORTHOLOGY   K10226  acyl-CoA 6-desaturase (Delta-6 desaturase) [EC:1.14.19.3]
+///
+
+ENTRY       R11143                      Reaction
+NAME        [lipoyl-carrier protein]-L-lysine:lipoate ligase (AMP-forming)
+DEFINITION  ATP + (R)-Lipoate + [Lipoyl-carrier protein]-L-lysine <=> Protein N6-(lipoyl)lysine + AMP + Diphosphate
+EQUATION    C00002 + C16241 + C16240 <=> C16237 + C00020 + C00013
+COMMENT     two-step reaction (see R07770+R07771)
+RCLASS      RC00090  C16237_C16241
+            RC00992  C16237_C16240
+ENZYME      6.3.1.20
+PATHWAY     rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.3  Forming carbon-nitrogen bonds
+               6.3.1  Acid-D-ammonia (or amine) ligases (amide synthases)
+                6.3.1.20
+                 R11143  ATP + (R)-Lipoate + [Lipoyl-carrier protein]-L-lysine <=> Protein N6-(lipoyl)lysine + AMP + Diphosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             6. Ligase reactions
+              6.3.1.20
+               R11143  [Lipoyl-carrier protein]-L-lysine <=> Protein N6-(lipoyl)lysine
+ORTHOLOGY   K03800  lipoate---protein ligase [EC:6.3.1.20]
+DBLINKS     RHEA: 49291
+///
+
+ENTRY       R11169                      Reaction
+NAME        protein-Npi-phospho-L-histidine:2-O-alpha-mannopyranosyl-D-glycerate 6'-O-phosphotransferase
+DEFINITION  Protein N(pi)-phospho-L-histidine + 2-O-(alpha-D-Mannosyl)-D-glycerate <=> Protein histidine + 2-O-(6-Phospho-alpha-mannosyl)-D-glycerate
+EQUATION    C04261 + C11544 <=> C00615 + C16699
+RCLASS      RC00017  C11544_C16699
+            RC03206  C00615_C04261
+ENZYME      2.7.1.195
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.195
+                 R11169  Protein N(pi)-phospho-L-histidine + 2-O-(alpha-D-Mannosyl)-D-glycerate <=> Protein histidine + 2-O-(6-Phospho-alpha-mannosyl)-D-glycerate
+ORTHOLOGY   K11200  2-O-A-mannosyl-D-glycerate PTS system EIIABC component [EC:2.7.1.195]
+DBLINKS     RHEA: 33310
+///

@@ -1,0 +1,201 @@
+ENTRY       R05559                      Reaction
+NAME        4-(ethylamino)-2-hydroxy-6-(isopropylamino)-1,3,5-triazine ethylaminohydrolase
+DEFINITION  Hydroxyatrazine + H2O <=> N-Isopropylammelide + Ethylamine
+EQUATION    C06552 + C00001 <=> C06553 + C00797
+COMMENT     AtzB
+RCLASS      RC01421  C00797_C06552
+            RC01422  C06552_C06553
+ENZYME      3.5.4.43
+PATHWAY     rn00791  Atrazine degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.4  In cyclic amidines
+                3.5.4.43
+                 R05559  Hydroxyatrazine + H2O <=> N-Isopropylammelide + Ethylamine
+ORTHOLOGY   K03382  hydroxydechloroatrazine ethylaminohydrolase [EC:3.5.4.43]
+DBLINKS     RHEA: 23095
+///
+
+ENTRY       R05560                      Reaction
+NAME        N-isopropylammelide isopropylaminohydrolase
+DEFINITION  N-Isopropylammelide + H2O <=> Cyanuric acid + Isopropylamine
+EQUATION    C06553 + C00001 <=> C06554 + C06748
+COMMENT     AtzC
+RCLASS      RC00458  C06553_C06748
+            RC01422  C06553_C06554
+ENZYME      3.5.4.42
+PATHWAY     rn00791  Atrazine degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.4  In cyclic amidines
+                3.5.4.42
+                 R05560  N-Isopropylammelide + H2O <=> Cyanuric acid + Isopropylamine
+ORTHOLOGY   K08710  N-isopropylammelide isopropylaminohydrolase [EC:3.5.4.42]
+DBLINKS     RHEA: 23611
+///
+
+ENTRY       R05566                      Reaction
+NAME        UDP-N-acetyl-alpha-D-mannosamine:N-acetyl-alpha-D-glucosaminyldiphospho-ditrans,octacis-undecaprenol 4-beta-N-acetylmannosaminyltransferase (configuration-inverting)
+DEFINITION  UDP-N-acetyl-D-mannosamine + N-Acetyl-D-glucosaminyldiphosphoundecaprenol <=> UDP + N-Acetyl-beta-D-mannosaminyl-1,4-N-acetyl-D-glucosaminyldiphosphoundecaprenol
+EQUATION    C01170 + C01289 <=> C00015 + C04881
+REMARK      Same as: R06129
+RCLASS      RC00005  C00015_C01170
+            RC00049  C01289_C04881
+ENZYME      2.4.1.187
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.187
+                 R05566  UDP-N-acetyl-D-mannosamine + N-Acetyl-D-glucosaminyldiphosphoundecaprenol <=> UDP + N-Acetyl-beta-D-mannosaminyl-1,4-N-acetyl-D-glucosaminyldiphosphoundecaprenol
+ORTHOLOGY   K05946  N-acetylglucosaminyldiphosphoundecaprenol N-acetyl-beta-D-mannosaminyltransferase [EC:2.4.1.187]
+DBLINKS     RHEA: 16056
+///
+
+ENTRY       R05569                      Reaction
+DEFINITION  Deisopropyldeethylatrazine + H2O <=> 2-Chloro-4-hydroxy-6-amino-1,3,5-triazine + Ammonia
+EQUATION    C06560 + C00001 <=> C08735 + C00014
+COMMENT     melaminde deaminase, TriA
+RCLASS      RC01427  C06560_C08735
+ENZYME      3.8.1.8
+PATHWAY     rn00791  Atrazine degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.8  Acting on halide bonds
+               3.8.1  In carbon-halide compounds
+                3.8.1.8
+                 R05569  Deisopropyldeethylatrazine + H2O <=> 2-Chloro-4-hydroxy-6-amino-1,3,5-triazine + Ammonia
+ORTHOLOGY   K05394  atrazine chlorohydrolase [EC:3.8.1.8]
+///
+
+ENTRY       R05570                      Reaction
+NAME        protein-N(pi)-phosphohistidine:galactitol 1-phosphotransferase
+DEFINITION  Galactitol + Protein N(pi)-phospho-L-histidine <=> Galactitol 1-phosphate + Protein histidine
+EQUATION    C01697 + C04261 <=> C06311 + C00615
+RCLASS      RC00017  C01697_C06311
+            RC03206  C00615_C04261
+ENZYME      2.7.1.200
+PATHWAY     rn00052  Galactose metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.200
+                 R05570  Galactitol + Protein N(pi)-phospho-L-histidine <=> Galactitol 1-phosphate + Protein histidine
+ORTHOLOGY   K02773  galactitol PTS system EIIA component [EC:2.7.1.200]
+            K02774  galactitol PTS system EIIB component [EC:2.7.1.200]
+            K02775  galactitol PTS system EIIC component
+DBLINKS     RHEA: 49251
+///
+
+ENTRY       R05571                      Reaction
+NAME        galactitol-1-phosphate:NAD oxidoreductase
+DEFINITION  Galactitol 1-phosphate + NAD+ <=> D-Tagatose 6-phosphate + NADH + H+
+EQUATION    C06311 + C00003 <=> C01097 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00085  C01097_C06311
+ENZYME      1.1.1.251
+PATHWAY     rn00052  Galactose metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.251
+                 R05571  Galactitol 1-phosphate + NAD+ <=> D-Tagatose 6-phosphate + NADH + H+
+ORTHOLOGY   K00094  galactitol-1-phosphate 5-dehydrogenase [EC:1.1.1.251]
+DBLINKS     RHEA: 28109
+///
+
+ENTRY       R05576                      Reaction
+NAME        (S)-3-hydroxybutanoyl-CoA:NADP+ oxidoreductase
+DEFINITION  3-Hydroxybutanoyl-CoA + NADP+ <=> Acetoacetyl-CoA + NADPH + H+
+EQUATION    C05116 + C00006 <=> C00332 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00117  C00332_C05116
+ENZYME      1.1.1.157
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.157
+                 R05576  3-Hydroxybutanoyl-CoA + NADP+ <=> Acetoacetyl-CoA + NADPH + H+
+ORTHOLOGY   K00074  3-hydroxybutyryl-CoA dehydrogenase [EC:1.1.1.157]
+///
+
+ENTRY       R05577                      Reaction
+NAME        L-aspartate:tRNA(Asp) ligase (AMP-forming)
+DEFINITION  tRNA(Asp) + L-Aspartate + ATP <=> L-Aspartyl-tRNA(Asp) + Diphosphate + AMP
+EQUATION    C01638 + C00049 + C00002 <=> C02984 + C00013 + C00020
+RCLASS      RC00055  C01638_C02984
+            RC00523  C00049_C02984
+ENZYME      6.1.1.12        6.1.1.23
+PATHWAY     rn00970  Aminoacyl-tRNA biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.1  Forming carbon-oxygen bonds
+               6.1.1  Ligases forming aminoacyl-tRNA and related compounds
+                6.1.1.12
+                 R05577  tRNA(Asp) + L-Aspartate + ATP <=> L-Aspartyl-tRNA(Asp) + Diphosphate + AMP
+                6.1.1.23
+                 R05577  tRNA(Asp) + L-Aspartate + ATP <=> L-Aspartyl-tRNA(Asp) + Diphosphate + AMP
+ORTHOLOGY   K01876  aspartyl-tRNA synthetase [EC:6.1.1.12]
+            K09759  nondiscriminating aspartyl-tRNA synthetase [EC:6.1.1.23]
+            K22503  aspartyl-tRNA synthetase [EC:6.1.1.12]
+            K24278  ergosteryl-3beta-O-L-aspartate synthase [EC:6.1.1.12 2.3.2.37]
+DBLINKS     RHEA: 18352 19652
+///
+
+ENTRY       R05578                      Reaction
+NAME        L-glutamate:tRNA(Glu) ligase (AMP-forming)
+DEFINITION  tRNA(Glu) + L-Glutamate + ATP <=> L-Glutamyl-tRNA(Glu) + Diphosphate + AMP
+EQUATION    C01641 + C00025 + C00002 <=> C02987 + C00013 + C00020
+RCLASS      RC00055  C01641_C02987
+            RC00523  C00025_C02987
+ENZYME      6.1.1.17        6.1.1.24
+PATHWAY     rn00860  Porphyrin metabolism
+            rn00970  Aminoacyl-tRNA biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01240  Biosynthesis of cofactors
+MODULE      M00121  Heme biosynthesis, plants and bacteria, glutamate => heme
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.1  Forming carbon-oxygen bonds
+               6.1.1  Ligases forming aminoacyl-tRNA and related compounds
+                6.1.1.17
+                 R05578  tRNA(Glu) + L-Glutamate + ATP <=> L-Glutamyl-tRNA(Glu) + Diphosphate + AMP
+                6.1.1.24
+                 R05578  tRNA(Glu) + L-Glutamate + ATP <=> L-Glutamyl-tRNA(Glu) + Diphosphate + AMP
+ORTHOLOGY   K01885  glutamyl-tRNA synthetase [EC:6.1.1.17]
+            K09698  nondiscriminating glutamyl-tRNA synthetase [EC:6.1.1.24]
+            K14163  bifunctional glutamyl/prolyl-tRNA synthetase [EC:6.1.1.17 6.1.1.15]
+DBLINKS     RHEA: 18400 23543
+///
+
+ENTRY       R05580                      Reaction
+NAME        CMP-N-acetylneuraminate:beta-D-galactosyl-1,4-N-acetyl-beta-D-glucosamine alpha-2,6-N-acetylneuraminyltransferase
+DEFINITION  CMP-N-acetylneuraminate + beta-D-Galactosyl-1,4-N-acetyl-D-glucosaminyl-glycoprotein <=> CMP + alpha-N-Acetylneuraminyl-2,6-beta-D-galactosyl-1,4-N-acetyl-D-glucosaminyl-glycoprotein
+EQUATION    C00128 + C04791 <=> C00055 + C11377
+RCLASS      RC00009  C00055_C00128
+            RC00247  C04791_C11377
+ENZYME      2.4.3.1
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.3  Sialyltransferases
+                2.4.3.1
+                 R05580  CMP-N-acetylneuraminate + beta-D-Galactosyl-1,4-N-acetyl-D-glucosaminyl-glycoprotein <=> CMP + alpha-N-Acetylneuraminyl-2,6-beta-D-galactosyl-1,4-N-acetyl-D-glucosaminyl-glycoprotein
+            Glycosyltransferase reactions [br08203.html]
+             Sialyltransferase reactions
+              R05580
+///

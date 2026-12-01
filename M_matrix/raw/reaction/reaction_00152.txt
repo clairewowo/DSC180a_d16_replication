@@ -1,0 +1,226 @@
+ENTRY       R03748                      Reaction
+NAME        3-oxosteroid:(acceptor) delta1-oxidoreductase
+DEFINITION  3-Oxosteroid + Acceptor <=> 3-Oxo-Delta1-steroid + Reduced acceptor
+EQUATION    C01876 + C00028 <=> C02941 + C00030
+RCLASS      RC00991  C01876_C02941
+ENZYME      1.3.99.4
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.99  With unknown physiological acceptors
+                1.3.99.4
+                 R03748  3-Oxosteroid + Acceptor <=> 3-Oxo-Delta1-steroid + Reduced acceptor
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.3.99.4
+               R03748  3-Oxosteroid <=> 3-Oxo-Delta1-steroid
+DBLINKS     RHEA: 13332 21783
+///
+
+ENTRY       R03751                      Reaction
+NAME        epsilon-caprolactone lactonohydrolase
+DEFINITION  epsilon-Caprolactone + H2O <=> 6-Hydroxyhexanoic acid
+EQUATION    C01880 + C00001 <=> C06103
+RCLASS      RC00983  C01880_C06103
+ENZYME      3.1.1.17        3.1.1.83
+PATHWAY     rn00930  Caprolactam degradation
+            rn01120  Microbial metabolism in diverse environments
+            rn01220  Degradation of aromatic compounds
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.1  Carboxylic-ester hydrolases
+                3.1.1.17
+                 R03751  epsilon-Caprolactone + H2O <=> 6-Hydroxyhexanoic acid
+                3.1.1.83
+                 R03751  epsilon-Caprolactone + H2O <=> 6-Hydroxyhexanoic acid
+ORTHOLOGY   K01053  gluconolactonase [EC:3.1.1.17]
+            K14731  epsilon-lactone hydrolase [EC:3.1.1.83]
+DBLINKS     RHEA: 69051
+///
+
+ENTRY       R03767                      Reaction
+NAME        acetyl-CoA:gentamicin-C N3-acetyltransferase
+DEFINITION  Acetyl-CoA + Gentamicin C <=> CoA + N3-Acetylgentamicin C
+EQUATION    C00024 + C01918 <=> C00010 + C03297
+RCLASS      RC00004  C00010_C00024
+            RC00166  C01918_C03297
+ENZYME      2.3.1.60        2.3.1.81
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.60
+                 R03767  Acetyl-CoA + Gentamicin C <=> CoA + N3-Acetylgentamicin C
+                2.3.1.81
+                 R03767  Acetyl-CoA + Gentamicin C <=> CoA + N3-Acetylgentamicin C
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.3.1.81
+               R04348  2-Deoxystreptamine antibiotic <=> N3-Acetyl-2-deoxystreptamine antibiotic
+                R03767  Gentamicin C <=> N3-Acetylgentamicin C
+DBLINKS     RHEA: 14444
+///
+
+ENTRY       R03774                      Reaction
+NAME        L-rhamnonate hydro-lyase
+DEFINITION  L-Rhamnonate <=> 2-Dehydro-3-deoxy-L-rhamnonate + H2O
+EQUATION    C01934 <=> C03979 + C00001
+RCLASS      RC00543  C01934_C03979
+ENZYME      4.2.1.90
+PATHWAY     rn00051  Fructose and mannose metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.90
+                 R03774  L-Rhamnonate <=> 2-Dehydro-3-deoxy-L-rhamnonate + H2O
+ORTHOLOGY   K12661  L-rhamnonate dehydratase [EC:4.2.1.90]
+DBLINKS     RHEA: 23083
+///
+
+ENTRY       R03777                      Reaction
+NAME        octanoyl-CoA:electron-transfer flavoprotein 2-oxidoreductase
+DEFINITION  Octanoyl-CoA + FAD <=> trans-Oct-2-enoyl-CoA + FADH2
+EQUATION    C01944 + C00016 <=> C05276 + C01352
+RCLASS      RC00052  C01944_C05276
+            RC00126  C00016_C01352
+ENZYME      1.3.3.6         1.3.8.7         1.3.8.8         1.3.99.-
+PATHWAY     rn00071  Fatty acid degradation
+            rn01100  Metabolic pathways
+            rn01212  Fatty acid metabolism
+MODULE      M00087  beta-Oxidation
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.3  With oxygen as acceptor
+                1.3.3.6
+                 R03777  Octanoyl-CoA + FAD <=> trans-Oct-2-enoyl-CoA + FADH2
+               1.3.8  With a flavin as acceptor
+                1.3.8.7
+                 R03777  Octanoyl-CoA + FAD <=> trans-Oct-2-enoyl-CoA + FADH2
+                1.3.8.8
+                 R03777  Octanoyl-CoA + FAD <=> trans-Oct-2-enoyl-CoA + FADH2
+               1.3.99  With unknown physiological acceptors
+                1.3.99.-
+                 R03777  Octanoyl-CoA + FAD <=> trans-Oct-2-enoyl-CoA + FADH2
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.3.8.7
+               R00392  Acyl-CoA <=> Electron-transferring flavoprotein
+                R03777  Octanoyl-CoA <=> FAD
+              1.3.8.8
+               R00392  Acyl-CoA <=> Electron-transferring flavoprotein
+                R03777  Octanoyl-CoA <=> FAD
+ORTHOLOGY   K00232  acyl-CoA oxidase [EC:1.3.3.6]
+            K00249  acyl-CoA dehydrogenase [EC:1.3.8.7]
+            K00255  long-chain-acyl-CoA dehydrogenase [EC:1.3.8.8]
+            K06445  acyl-CoA dehydrogenase [EC:1.3.99.-]
+REFERENCE   1  [PMID:12057976]
+  AUTHORS   Campbell JW, Cronan JE Jr.
+  TITLE     The enigmatic Escherichia coli fadE gene is yafH.
+  JOURNAL   J Bacteriol 184:3759-64 (2002)
+            DOI:10.1128/JB.184.13.3759-3764.2002
+DBLINKS     RHEA: 30946
+///
+
+ENTRY       R03778                      Reaction
+NAME        octanoyl-CoA:acetyl-CoA C-acyltransferase
+DEFINITION  Octanoyl-CoA + Acetyl-CoA <=> CoA + 3-Oxodecanoyl-CoA
+EQUATION    C01944 + C00024 <=> C00010 + C05265
+RCLASS      RC00004  C00010_C01944
+            RC00326  C00024_C05265
+ENZYME      2.3.1.16
+PATHWAY     rn00062  Fatty acid elongation
+            rn00071  Fatty acid degradation
+            rn01100  Metabolic pathways
+            rn01212  Fatty acid metabolism
+MODULE      M00085  Fatty acid elongation in mitochondria
+            M00087  beta-Oxidation
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.16
+                 R03778  Octanoyl-CoA + Acetyl-CoA <=> CoA + 3-Oxodecanoyl-CoA
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.3.1.16
+               R00391  Acyl-CoA <=> 3-Oxoacyl-CoA
+                R03778  Octanoyl-CoA <=> 3-Oxodecanoyl-CoA
+ORTHOLOGY   K00632  acetyl-CoA acyltransferase [EC:2.3.1.16]
+            K07508  acetyl-CoA acyltransferase 2 [EC:2.3.1.16]
+            K07509  acetyl-CoA acyltransferase [EC:2.3.1.16]
+            K07513  acetyl-CoA acyltransferase 1 [EC:2.3.1.16]
+DBLINKS     RHEA: 31090
+///
+
+ENTRY       R03791                      Reaction
+NAME        mandelate racemase
+DEFINITION  (S)-Mandelate <=> (R)-Mandelate
+EQUATION    C01984 <=> C01983
+RCLASS      RC00998  C01983_C01984
+ENZYME      5.1.2.2
+PATHWAY     rn00627  Aminobenzoate degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.1  Racemases and epimerases
+               5.1.2  Acting on hydroxy acids and derivatives
+                5.1.2.2
+                 R03791  (S)-Mandelate <=> (R)-Mandelate
+ORTHOLOGY   K01781  mandelate racemase [EC:5.1.2.2]
+DBLINKS     RHEA: 13948
+///
+
+ENTRY       R03800                      Reaction
+NAME        blasticidin-S aminohydrolase
+DEFINITION  Blasticidin S + H2O <=> Deaminohydroxyblasticidin S + Ammonia
+EQUATION    C02010 + C00001 <=> C03860 + C00014
+RCLASS      RC00074  C02010_C03860
+ENZYME      3.5.4.23
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.4  In cyclic amidines
+                3.5.4.23
+                 R03800  Blasticidin S + H2O <=> Deaminohydroxyblasticidin S + Ammonia
+DBLINKS     RHEA: 10151
+///
+
+ENTRY       R03813                      Reaction
+NAME        L-leucyl-tRNA(Leu):protein leucyltransferase
+DEFINITION  L-Leucyl-tRNA + Protein <=> tRNA(Leu) + L-Leucyl-protein
+EQUATION    C02047 + C00017 <=> C01645 + C02429
+RCLASS      RC00055  C01645_C02047
+            RC00064  C00017_C02429
+ENZYME      2.3.2.6
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.2  Aminoacyltransferases
+                2.3.2.6
+                 R03813  L-Leucyl-tRNA + Protein <=> tRNA(Leu) + L-Leucyl-protein
+ORTHOLOGY   K00684  leucyl/phenylalanyl-tRNA---protein transferase [EC:2.3.2.6]
+///
+
+ENTRY       R03814                      Reaction
+NAME        linoleoyl-CoA,ferrocytochrome b5:oxygen oxidoreductase (6,7 cis-dehydrogenating)
+DEFINITION  Linoleoyl-CoA + 2 Ferrocytochrome b5 + Oxygen + 2 H+ <=> gamma-Linolenoyl-CoA + 2 Ferricytochrome b5 + 2 H2O
+EQUATION    C02050 + 2 C00999 + C00007 + 2 C00080 <=> C03035 + 2 C00996 + 2 C00001
+RCLASS      RC00917  C02050_C03035
+ENZYME      1.14.19.3
+PATHWAY     rn01040  Biosynthesis of unsaturated fatty acids
+            rn01100  Metabolic pathways
+            rn01212  Fatty acid metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.19  With oxidation of a pair of donors resulting in the reduction of O2 to two molecules of water
+                1.14.19.3
+                 R03814  Linoleoyl-CoA + 2 Ferrocytochrome b5 + Oxygen + 2 H+ <=> gamma-Linolenoyl-CoA + 2 Ferricytochrome b5 + 2 H2O
+ORTHOLOGY   K10226  acyl-CoA 6-desaturase (Delta-6 desaturase) [EC:1.14.19.3]
+DBLINKS     RHEA: 47143
+///

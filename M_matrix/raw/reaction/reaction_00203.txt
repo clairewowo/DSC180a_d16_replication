@@ -1,0 +1,204 @@
+ENTRY       R05621                      Reaction
+DEFINITION  Benzoate + NADH + H+ + Oxygen <=> (1R,6S)-1,6-Dihydroxycyclohexa-2,4-diene-1-carboxylate + NAD+
+EQUATION    C00180 + C00004 + C00080 + C00007 <=> C06321 + C00003
+COMMENT     BenA,BenB,BenC
+RCLASS      RC00001  C00003_C00004
+            RC00270  C00180_C06321
+ENZYME      1.14.12.10
+PATHWAY     rn00362  Benzoate degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01220  Degradation of aromatic compounds
+MODULE      M00551  Benzoate degradation, benzoate => catechol / methylbenzoate => methylcatechol
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.12  With NADH or NADPH as one donor, and incorporation of two atoms of oxygen into the other donor
+                1.14.12.10
+                 R05621  Benzoate + NADH + H+ + Oxygen <=> (1R,6S)-1,6-Dihydroxycyclohexa-2,4-diene-1-carboxylate + NAD+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.14.12.10
+               R07188  1,6-Dihydroxycyclohexa-2,4-diene-1-carboxylate
+                R05621  (1R,6S)-1,6-Dihydroxycyclohexa-2,4-diene-1-carboxylate
+ORTHOLOGY   K05549  benzoate/toluate 1,2-dioxygenase subunit alpha [EC:1.14.12.10 1.14.12.-]
+            K05550  benzoate/toluate 1,2-dioxygenase subunit beta [EC:1.14.12.10 1.14.12.-]
+            K05784  benzoate/toluate 1,2-dioxygenase reductase component [EC:1.18.1.-]
+DBLINKS     RHEA: 12636
+///
+
+ENTRY       R05622                      Reaction
+DEFINITION  Benzoate + NADPH + H+ + Oxygen <=> (1R,6S)-1,6-Dihydroxycyclohexa-2,4-diene-1-carboxylate + NADP+
+EQUATION    C00180 + C00005 + C00080 + C00007 <=> C06321 + C00006
+COMMENT     BenA,BenB,BenC
+RCLASS      RC00001  C00005_C00006
+            RC00270  C00180_C06321
+ENZYME      1.14.12.10
+PATHWAY     rn00362  Benzoate degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01220  Degradation of aromatic compounds
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.12  With NADH or NADPH as one donor, and incorporation of two atoms of oxygen into the other donor
+                1.14.12.10
+                 R05622  Benzoate + NADPH + H+ + Oxygen <=> (1R,6S)-1,6-Dihydroxycyclohexa-2,4-diene-1-carboxylate + NADP+
+ORTHOLOGY   K05549  benzoate/toluate 1,2-dioxygenase subunit alpha [EC:1.14.12.10 1.14.12.-]
+            K05550  benzoate/toluate 1,2-dioxygenase subunit beta [EC:1.14.12.10 1.14.12.-]
+            K05784  benzoate/toluate 1,2-dioxygenase reductase component [EC:1.18.1.-]
+///
+
+ENTRY       R05624                      Reaction
+NAME        2,6-beta-D-fructan fructanohydrolase
+DEFINITION  H2O + Levan(m+n) <=> Levan(m) + Levan(n)
+EQUATION    C00001 + C06215(m+n) <=> C06215(m) + C06215(n)
+REMARK      Same as: R06206
+ENZYME      3.2.1.65
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.65
+                 R05624  H2O + Levan(m+n) <=> Levan(m) + Levan(n)
+ORTHOLOGY   K01212  levanase [EC:3.2.1.65]
+///
+
+ENTRY       R05626                      Reaction
+NAME        ATP:undecaprenol phosphotransferase
+DEFINITION  ATP + di-trans,poly-cis-Undecaprenol <=> ADP + di-trans,poly-cis-Undecaprenyl phosphate
+EQUATION    C00002 + C17558 <=> C00008 + C17556
+RCLASS      RC00002  C00002_C00008
+            RC00017  C17556_C17558
+ENZYME      2.7.1.66
+PATHWAY     rn00550  Peptidoglycan biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.66
+                 R05626  ATP + di-trans,poly-cis-Undecaprenol <=> ADP + di-trans,poly-cis-Undecaprenyl phosphate
+ORTHOLOGY   K00887  undecaprenol kinase [EC:2.7.1.66]
+DBLINKS     RHEA: 23755 28125
+///
+
+ENTRY       R05627                      Reaction
+NAME        undecaprenyl-diphosphate phosphohydrolase
+DEFINITION  di-trans,poly-cis-Undecaprenyl diphosphate + H2O <=> di-trans,poly-cis-Undecaprenyl phosphate + Orthophosphate
+EQUATION    C04574 + C00001 <=> C17556 + C00009
+RCLASS      RC00002  C04574_C17556
+ENZYME      3.6.1.27
+PATHWAY     rn00550  Peptidoglycan biosynthesis
+            rn00552  Teichoic acid biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.6  Acting on acid anhydrides
+               3.6.1  In phosphorus-containing anhydrides
+                3.6.1.27
+                 R05627  di-trans,poly-cis-Undecaprenyl diphosphate + H2O <=> di-trans,poly-cis-Undecaprenyl phosphate + Orthophosphate
+ORTHOLOGY   K06153  undecaprenyl-diphosphatase [EC:3.6.1.27]
+            K19302  undecaprenyl-diphosphatase [EC:3.6.1.27]
+DBLINKS     RHEA: 28097
+///
+
+ENTRY       R05629                      Reaction
+NAME        UDPMurAc(oyl-L-Ala-D-gamma-Glu-L-Lys-D-Ala-D-Ala):undecaprenyl-phosphate phospho-N-acetylmuramoyl-pentapeptide-transferase
+DEFINITION  UDPMurNAc(oyl-L-Ala-D-gamma-Glu-L-Lys-D-Ala-D-Ala) + di-trans,poly-cis-Undecaprenyl phosphate <=> UMP + MurAc(oyl-L-Ala-D-gamma-Glu-L-Lys-D-Ala-D-Ala)-diphospho-undecaprenol
+EQUATION    C04702 + C17556 <=> C00105 + C04851
+RCLASS      RC00002  C00105_C04702  C04851_C17556
+            RC02753  C04702_C04851
+ENZYME      2.7.8.13
+PATHWAY     rn00550  Peptidoglycan biosynthesis
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.8  Transferases for other substituted phosphate groups
+                2.7.8.13
+                 R05629  UDPMurNAc(oyl-L-Ala-D-gamma-Glu-L-Lys-D-Ala-D-Ala) + di-trans,poly-cis-Undecaprenyl phosphate <=> UMP + MurAc(oyl-L-Ala-D-gamma-Glu-L-Lys-D-Ala-D-Ala)-diphospho-undecaprenol
+ORTHOLOGY   K01000  phospho-N-acetylmuramoyl-pentapeptide-transferase [EC:2.7.8.13]
+DBLINKS     RHEA: 21923
+///
+
+ENTRY       R05630                      Reaction
+NAME        UDP-N-acetylmuramoyl-L-alanyl-gamma-D-glutamyl-meso-2,6-diaminopimeloyl-D-alanyl-D-alanine:undecaprenyl-phosphate phospho-N-acetylmuramoyl-pentapeptide-transferase
+DEFINITION  UDP-N-acetylmuramoyl-L-alanyl-D-glutamyl-6-carboxy-L-lysyl-D-alanyl-D-alanine + di-trans,poly-cis-Undecaprenyl phosphate <=> UMP + Undecaprenyl-diphospho-N-acetylmuramoyl-L-alanyl-D-glutamyl-meso-2,6-diaminopimeloyl-D-alanyl-D-alanine
+EQUATION    C04882 + C17556 <=> C00105 + C05897
+RCLASS      RC00002  C00105_C04882  C05897_C17556
+ENZYME      2.7.8.13
+PATHWAY     rn00550  Peptidoglycan biosynthesis
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.8  Transferases for other substituted phosphate groups
+                2.7.8.13
+                 R05630  UDP-N-acetylmuramoyl-L-alanyl-D-glutamyl-6-carboxy-L-lysyl-D-alanyl-D-alanine + di-trans,poly-cis-Undecaprenyl phosphate <=> UMP + Undecaprenyl-diphospho-N-acetylmuramoyl-L-alanyl-D-glutamyl-meso-2,6-diaminopimeloyl-D-alanyl-D-alanine
+ORTHOLOGY   K01000  phospho-N-acetylmuramoyl-pentapeptide-transferase [EC:2.7.8.13]
+DBLINKS     RHEA: 28389
+///
+
+ENTRY       R05632                      Reaction
+NAME        1-hydroxy-2-naphthoate,NADH:oxygen oxidoreductase (2-hydroxylating, decarboxylating)
+DEFINITION  1-Hydroxy-2-naphthoate + NADH + H+ + Oxygen <=> Naphthalene-1,2-diol + CO2 + NAD+ + H2O
+EQUATION    C03203 + C00004 + C00080 + C00007 <=> C03012 + C00011 + C00003 + C00001
+RCLASS      RC00001  C00003_C00004
+            RC00389  C03012_C03203
+ENZYME      1.14.13.1       1.14.13.135
+PATHWAY     rn00624  Polycyclic aromatic hydrocarbon degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01220  Degradation of aromatic compounds
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.13  With NADH or NADPH as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.13.1
+                 R05632  1-Hydroxy-2-naphthoate + NADH + H+ + Oxygen <=> Naphthalene-1,2-diol + CO2 + NAD+ + H2O
+                1.14.13.135
+                 R05632  1-Hydroxy-2-naphthoate + NADH + H+ + Oxygen <=> Naphthalene-1,2-diol + CO2 + NAD+ + H2O
+ORTHOLOGY   K00480  salicylate hydroxylase [EC:1.14.13.1]
+DBLINKS     RHEA: 31274
+///
+
+ENTRY       R05633                      Reaction
+NAME        CTP: 2-C-methyl-D-erythritol 4-phosphate cytidylyltransferase
+DEFINITION  2-C-Methyl-D-erythritol 4-phosphate + CTP <=> 4-(Cytidine 5'-diphospho)-2-C-methyl-D-erythritol + Diphosphate
+EQUATION    C11434 + C00063 <=> C11435 + C00013
+RCLASS      RC00002  C11434_C11435
+ENZYME      2.7.7.60
+PATHWAY     rn00900  Terpenoid backbone biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00096  C5 isoprenoid biosynthesis, non-mevalonate pathway
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.7  Nucleotidyltransferases
+                2.7.7.60
+                 R05633  2-C-Methyl-D-erythritol 4-phosphate + CTP <=> 4-(Cytidine 5'-diphospho)-2-C-methyl-D-erythritol + Diphosphate
+ORTHOLOGY   K00991  2-C-methyl-D-erythritol 4-phosphate cytidylyltransferase [EC:2.7.7.60]
+            K12506  2-C-methyl-D-erythritol 4-phosphate cytidylyltransferase / 2-C-methyl-D-erythritol 2,4-cyclodiphosphate synthase [EC:2.7.7.60 4.6.1.12]
+DBLINKS     RHEA: 13432
+///
+
+ENTRY       R05634                      Reaction
+NAME        ATP:4-(cytidine 5'-diphospho)-2-C-methyl-D-erythritol 2-phosphotransferase
+DEFINITION  4-(Cytidine 5'-diphospho)-2-C-methyl-D-erythritol + ATP <=> 2-Phospho-4-(cytidine 5'-diphospho)-2-C-methyl-D-erythritol + ADP
+EQUATION    C11435 + C00002 <=> C11436 + C00008
+RCLASS      RC00002  C00002_C00008
+            RC01439  C11435_C11436
+ENZYME      2.7.1.148
+PATHWAY     rn00900  Terpenoid backbone biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00096  C5 isoprenoid biosynthesis, non-mevalonate pathway
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.148
+                 R05634  4-(Cytidine 5'-diphospho)-2-C-methyl-D-erythritol + ATP <=> 2-Phospho-4-(cytidine 5'-diphospho)-2-C-methyl-D-erythritol + ADP
+ORTHOLOGY   K00919  4-diphosphocytidyl-2-C-methyl-D-erythritol kinase [EC:2.7.1.148]
+DBLINKS     RHEA: 18440
+///

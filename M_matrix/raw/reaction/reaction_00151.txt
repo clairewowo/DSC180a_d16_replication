@@ -1,0 +1,187 @@
+ENTRY       R03663                      Reaction
+NAME        L-threonine:tRNA(Thr) ligase (AMP-forming)
+DEFINITION  ATP + L-Threonine + tRNA(Thr) <=> AMP + Diphosphate + L-Threonyl-tRNA(Thr)
+EQUATION    C00002 + C00188 + C01651 <=> C00020 + C00013 + C02992
+RCLASS      RC00055  C01651_C02992
+            RC00523  C00188_C02992
+ENZYME      6.1.1.3
+PATHWAY     rn00970  Aminoacyl-tRNA biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.1  Forming carbon-oxygen bonds
+               6.1.1  Ligases forming aminoacyl-tRNA and related compounds
+                6.1.1.3
+                 R03663  ATP + L-Threonine + tRNA(Thr) <=> AMP + Diphosphate + L-Threonyl-tRNA(Thr)
+ORTHOLOGY   K01868  threonyl-tRNA synthetase [EC:6.1.1.3]
+DBLINKS     RHEA: 24627
+///
+
+ENTRY       R03664                      Reaction
+NAME        L-tryptophan -tRNA(Trp) ligase (AMP-forming)
+DEFINITION  ATP + L-Tryptophan + tRNA(Trp) <=> AMP + Diphosphate + L-Tryptophanyl-tRNA(Trp)
+EQUATION    C00002 + C00078 + C01652 <=> C00020 + C00013 + C03512
+RCLASS      RC00055  C01652_C03512
+            RC00523  C00078_C03512
+ENZYME      6.1.1.2
+PATHWAY     rn00970  Aminoacyl-tRNA biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.1  Forming carbon-oxygen bonds
+               6.1.1  Ligases forming aminoacyl-tRNA and related compounds
+                6.1.1.2
+                 R03664  ATP + L-Tryptophan + tRNA(Trp) <=> AMP + Diphosphate + L-Tryptophanyl-tRNA(Trp)
+ORTHOLOGY   K01867  tryptophanyl-tRNA synthetase [EC:6.1.1.2]
+DBLINKS     RHEA: 24083
+///
+
+ENTRY       R03665                      Reaction
+NAME        L-valine:tRNAVal ligase (AMP-forming)
+DEFINITION  ATP + L-Valine + tRNA(Val) <=> AMP + Diphosphate + L-Valyl-tRNA(Val)
+EQUATION    C00002 + C00183 + C01653 <=> C00020 + C00013 + C02554
+RCLASS      RC00055  C01653_C02554
+            RC00523  C00183_C02554
+ENZYME      6.1.1.9
+PATHWAY     rn00970  Aminoacyl-tRNA biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.1  Forming carbon-oxygen bonds
+               6.1.1  Ligases forming aminoacyl-tRNA and related compounds
+                6.1.1.9
+                 R03665  ATP + L-Valine + tRNA(Val) <=> AMP + Diphosphate + L-Valyl-tRNA(Val)
+ORTHOLOGY   K01873  valyl-tRNA synthetase [EC:6.1.1.9]
+DBLINKS     RHEA: 10707
+///
+
+ENTRY       R03696                      Reaction
+NAME        L-threo-3-methylaspartate ammonia-lyase
+DEFINITION  L-threo-3-Methylaspartate <=> Mesaconate + Ammonia
+EQUATION    C03618 <=> C01732 + C00014
+RCLASS      RC00979  C01732_C03618
+ENZYME      4.3.1.2
+PATHWAY     rn00630  Glyoxylate and dicarboxylate metabolism
+            rn00660  C5-Branched dibasic acid metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+MODULE      M00740  Methylaspartate cycle
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.3  Carbon-nitrogen lyases
+               4.3.1  Ammonia-lyases
+                4.3.1.2
+                 R03696  L-threo-3-Methylaspartate <=> Mesaconate + Ammonia
+ORTHOLOGY   K04835  methylaspartate ammonia-lyase [EC:4.3.1.2]
+DBLINKS     RHEA: 12832
+///
+
+ENTRY       R03697                      Reaction
+DEFINITION  Morphine + [Oxidized NADPH---hemoprotein reductase] + Formaldehyde + H2O <=> Codeine + [Reduced NADPH---hemoprotein reductase] + Oxygen
+EQUATION    C01516 + C03161 + C00067 + C00001 <=> C06174 + C03024 + C00007
+COMMENT     CYP2D6:O-demethylation
+RCLASS      RC00392  C01516_C06174
+            RC01533  C00067_C06174
+ENZYME      1.14.14.1
+PATHWAY     rn00982  Drug metabolism - cytochrome P450
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.1
+                 R03697  Morphine + [Oxidized NADPH---hemoprotein reductase] + Formaldehyde + H2O <=> Codeine + [Reduced NADPH---hemoprotein reductase] + Oxygen
+ORTHOLOGY   K17712  cytochrome P450 family 2 subfamily D6 [EC:1.14.14.1]
+///
+
+ENTRY       R03701                      Reaction
+NAME        S-adenosyl-L-methionine:thiopurine S-methyltransferase
+DEFINITION  S-Adenosyl-L-methionine + Thiopurine <=> S-Adenosyl-L-homocysteine + 6-Methylmercaptopurine
+EQUATION    C00019 + C01756 <=> C00021 + C16614
+COMMENT     general reaction (see R08236, R08239 and R08246)
+RCLASS      RC00003  C00019_C00021
+            RC00980  C01756_C16614
+ENZYME      2.1.1.67
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.67
+                 R03701  S-Adenosyl-L-methionine + Thiopurine <=> S-Adenosyl-L-homocysteine + 6-Methylmercaptopurine
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.1.1.67
+               R03701  Thiopurine
+///
+
+ENTRY       R03706                      Reaction
+NAME        poly(beta-D-1,4-mannuronide) lyase
+DEFINITION  (Alginate)n <=> Oligouronide with 4-deoxy-alpha-L-erythro-hex-4-enopyranuronosyl group
+EQUATION    C01768 <=> C05392
+ENZYME      4.2.2.3         4.2.2.11
+PATHWAY     rn00051  Fructose and mannose metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.2  Acting on polysaccharides
+                4.2.2.3
+                 R03706  (Alginate)n <=> Oligouronide with 4-deoxy-alpha-L-erythro-hex-4-enopyranuronosyl group
+                4.2.2.11
+                 R03706  (Alginate)n <=> Oligouronide with 4-deoxy-alpha-L-erythro-hex-4-enopyranuronosyl group
+ORTHOLOGY   K01729  poly(beta-D-mannuronate) lyase [EC:4.2.2.3]
+///
+
+ENTRY       R03732                      Reaction
+NAME        (2S)-2-{[1-(R)-carboxyethyl]amino}pentanoate dehydrogenase (NAD+, L-aminopentanoate-forming)
+DEFINITION  (2S)-2-{[1-(R)-Carboxyethyl]amino}pentanoate + NAD+ + H2O <=> L-Norvaline + Pyruvate + NADH + H+
+EQUATION    C06326 + C00003 + C00001 <=> C01826 + C00022 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00283  C01826_C06326
+            RC00581  C00022_C06326
+ENZYME      1.5.1.28
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.5  Acting on the CH-NH group of donors
+               1.5.1  With NAD+ or NADP+ as acceptor
+                1.5.1.28
+                 R03732  (2S)-2-{[1-(R)-Carboxyethyl]amino}pentanoate + NAD+ + H2O <=> L-Norvaline + Pyruvate + NADH + H+
+DBLINKS     RHEA: 21595
+///
+
+ENTRY       R03738                      Reaction
+NAME        3-alpha(S)-strictosidine tryptamine-lyase
+DEFINITION  3-alpha(S)-Strictosidine + H2O <=> Tryptamine + Secologanin
+EQUATION    C03470 + C00001 <=> C00398 + C01852
+RCLASS      RC01072  C01852_C03470
+            RC01568  C00398_C03470
+ENZYME      3.5.99.13
+PATHWAY     rn00901  Indole alkaloid biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00981  Geissoschizine biosynthesis, tryptophan => geissoschizine
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.99  In other compounds
+                3.5.99.13
+                 R03738  3-alpha(S)-Strictosidine + H2O <=> Tryptamine + Secologanin
+ORTHOLOGY   K01757  strictosidine synthase [EC:3.5.99.13]
+DBLINKS     RHEA: 15016
+///
+
+ENTRY       R03743                      Reaction
+NAME        beta-lactamhydrolase
+DEFINITION  beta-Lactam + H2O <=> Substituted beta-amino acid
+EQUATION    C01866 + C00001 <=> C03806
+COMMENT     Penicillin Biosynthesis and Metabolism
+ENZYME      3.5.2.6
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.2  In cyclic amides
+                3.5.2.6
+                 R03743  beta-Lactam + H2O <=> Substituted beta-amino acid
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.5.2.6
+               R03743  beta-Lactam <=> Substituted beta-amino acid
+DBLINKS     RHEA: 20404
+///

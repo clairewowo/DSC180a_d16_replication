@@ -1,0 +1,211 @@
+ENTRY       R08926                      Reaction
+NAME        L-fucose:NAD+ 1-oxidoreductase
+DEFINITION  L-Fucose + NAD+ <=> L-Fucono-1,5-lactone + NADH + H+
+EQUATION    C01019 + C00003 <=> C18028 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00066  C01019_C18028
+ENZYME      1.1.1.122
+PATHWAY     rn00051  Fructose and mannose metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.122
+                 R08926  L-Fucose + NAD+ <=> L-Fucono-1,5-lactone + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.122
+               R07148  D-threo-Aldose <=> D-threo-Aldono-1,5-lactone
+                R08926  L-Fucose <=> L-Fucono-1,5-lactone
+ORTHOLOGY   K00064  D-threo-aldose 1-dehydrogenase [EC:1.1.1.122]
+            K28472  D-threo-aldose 1-dehydrogenase [EC:1.1.1.122]
+///
+
+ENTRY       R08937                      Reaction
+NAME        carbamoyl-phosphate:N2-succinyl-L-ornithine carbamoyltransferase
+DEFINITION  Carbamoyl phosphate + N2-Succinyl-L-ornithine <=> Orthophosphate + N-Succinyl-L-citrulline
+EQUATION    C00169 + C03415 <=> C00009 + C18048
+RCLASS      RC00096  C03415_C18048
+ENZYME      2.1.3.11
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.3  Carboxy- and carbamoyltransferases
+                2.1.3.11
+                 R08937  Carbamoyl phosphate + N2-Succinyl-L-ornithine <=> Orthophosphate + N-Succinyl-L-citrulline
+ORTHOLOGY   K13043  N-succinyl-L-ornithine transcarbamylase [EC:2.1.3.11]
+///
+
+ENTRY       R08938                      Reaction
+NAME        acetyl-CoA:phosphinothricin N-acetyltransferase
+DEFINITION  Acetyl-CoA + L-Phosphinothricin <=> CoA + N-Acetylphosphinothricin
+EQUATION    C00024 + C04650 <=> C00010 + C17952
+RCLASS      RC00064  C04650_C17952
+ENZYME      2.3.1.183
+PATHWAY     rn00440  Phosphonate and phosphinate metabolism
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.183
+                 R08938  Acetyl-CoA + L-Phosphinothricin <=> CoA + N-Acetylphosphinothricin
+ORTHOLOGY   K03823  phosphinothricin acetyltransferase [EC:2.3.1.183]
+DBLINKS     RHEA: 12600
+///
+
+ENTRY       R08939                      Reaction
+NAME        butyryl-[acyl-carrier protein]:S-adenosyl-L-methionine butyryltranserase (lactone-forming, methylthioadenosine-releasing)
+DEFINITION  Butyryl-[acp] + S-Adenosyl-L-methionine <=> Acyl-carrier protein + 5'-Methylthioadenosine + N-Butyryl-L-homoserine lactone
+EQUATION    C05745 + C00019 <=> C00229 + C00170 + C11837
+RCLASS      RC00021  C00019_C00170
+            RC00039  C00229_C05745
+ENZYME      2.3.1.184
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.184
+                 R08939  Butyryl-[acp] + S-Adenosyl-L-methionine <=> Acyl-carrier protein + 5'-Methylthioadenosine + N-Butyryl-L-homoserine lactone
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.3.1.184
+               R08940  Acyl-[acyl-carrier protein] <=> N-Acyl-L-homoserine lactone
+                R08939  Butyryl-[acp] <=> N-Butyryl-L-homoserine lactone
+ORTHOLOGY   K13061  acyl homoserine lactone synthase [EC:2.3.1.184]
+///
+
+ENTRY       R08940                      Reaction
+NAME        acyl-[acyl-carrier protein]:S-adenosyl-L-methionine acyltranserase (lactone-forming, methylthioadenosine-releasing)
+DEFINITION  Acyl-[acyl-carrier protein] + S-Adenosyl-L-methionine <=> Acyl-carrier protein + 5'-Methylthioadenosine + N-Acyl-L-homoserine lactone
+EQUATION    C00173 + C00019 <=> C00229 + C00170 + C18049
+RCLASS      RC00021  C00019_C00170
+            RC00039  C00173_C00229
+ENZYME      2.3.1.184
+PATHWAY     rn00270  Cysteine and methionine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.184
+                 R08940  Acyl-[acyl-carrier protein] + S-Adenosyl-L-methionine <=> Acyl-carrier protein + 5'-Methylthioadenosine + N-Acyl-L-homoserine lactone
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.3.1.184
+               R08940  Acyl-[acyl-carrier protein] <=> N-Acyl-L-homoserine lactone
+ORTHOLOGY   K13060  acyl homoserine lactone synthase [EC:2.3.1.184]
+            K13061  acyl homoserine lactone synthase [EC:2.3.1.184]
+            K13062  acyl homoserine lactone synthase [EC:2.3.1.184]
+            K20248  acyl homoserine lactone synthase [EC:2.3.1.184]
+            K20249  acyl homoserine lactone synthase [EC:2.3.1.184]
+            K20250  acyl homoserine lactone synthase [EC:2.3.1.184]
+            K22954  acyl homoserine lactone synthase [EC:2.3.1.184]
+            K22955  acyl homoserine lactone synthase [EC:2.3.1.184]
+            K22956  acyl homoserine lactone synthase [EC:2.3.1.184]
+            K22957  acyl homoserine lactone synthase [EC:2.3.1.184]
+            K22968  acyl homoserine lactone synthase [EC:2.3.1.184]
+DBLINKS     RHEA: 10099
+///
+
+ENTRY       R08941                      Reaction
+NAME        cholesterol-sulfate sulfohydrolase;
+            steryl-sulfate sulfohydrolase
+DEFINITION  Cholesterol + Sulfate <=> Cholesterol sulfate + H2O
+EQUATION    C00187 + C00059 <=> C18043 + C00001
+RCLASS      RC00231  C00187_C18043
+ENZYME      3.1.6.2
+PATHWAY     rn00140  Steroid hormone biosynthesis
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.6  Sulfuric-ester hydrolases
+                3.1.6.2
+                 R08941  Cholesterol + Sulfate <=> Cholesterol sulfate + H2O
+ORTHOLOGY   K01131  steryl-sulfatase [EC:3.1.6.2]
+///
+
+ENTRY       R08942                      Reaction
+NAME        pregnenolone-sulfate sulfohydrolase;
+            steryl-sulfate sulfohydrolase
+DEFINITION  Pregnenolone + Sulfate <=> 3beta-Hydroxypregn-5-en-20-one sulfate + H2O
+EQUATION    C01953 + C00059 <=> C18044 + C00001
+RCLASS      RC00231  C01953_C18044
+ENZYME      3.1.6.2
+PATHWAY     rn00140  Steroid hormone biosynthesis
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.6  Sulfuric-ester hydrolases
+                3.1.6.2
+                 R08942  Pregnenolone + Sulfate <=> 3beta-Hydroxypregn-5-en-20-one sulfate + H2O
+ORTHOLOGY   K01131  steryl-sulfatase [EC:3.1.6.2]
+///
+
+ENTRY       R08944                      Reaction
+NAME        acetyl-[acyl-carrier-protein]: malonate S-[acyl-carrier-protein]transferase
+DEFINITION  Acetyl-[acyl-carrier protein] + Malonate <=> Malonyl-[acyl-carrier protein] + Acetate
+EQUATION    C03939 + C00383 <=> C01209 + C00033
+RCLASS      RC00012  C00033_C03939
+            RC00014  C00383_C01209
+ENZYME      2.3.1.187
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.187
+                 R08944  Acetyl-[acyl-carrier protein] + Malonate <=> Malonyl-[acyl-carrier protein] + Acetate
+ORTHOLOGY   K13929  malonate decarboxylase alpha subunit [EC:2.3.1.187]
+DBLINKS     RHEA: 17652
+///
+
+ENTRY       R08945                      Reaction
+NAME        11beta,17beta-dihydroxy-4-androsten-3-one:NAD+ 17-oxidoreductase
+DEFINITION  11beta,17beta-Dihydroxy-4-androsten-3-one + NAD+ <=> 11beta-Hydroxyandrost-4-ene-3,17-dione + NADH + H+
+EQUATION    C18075 + C00003 <=> C05284 + C00004 + C00080
+COMMENT     NADP+ (see R08980)
+RCLASS      RC00001  C00003_C00004
+            RC00127  C05284_C18075
+ENZYME      1.1.1.62
+PATHWAY     rn00140  Steroid hormone biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.62
+                 R08945  11beta,17beta-Dihydroxy-4-androsten-3-one + NAD+ <=> 11beta-Hydroxyandrost-4-ene-3,17-dione + NADH + H+
+ORTHOLOGY   K00044  17beta-estradiol 17-dehydrogenase [EC:1.1.1.62]
+            K10251  17beta-estradiol 17-dehydrogenase / very-long-chain 3-oxoacyl-CoA reductase [EC:1.1.1.62 1.1.1.330]
+            K13368  17beta-estradiol 17-dehydrogenase / 3alpha(17beta)-hydroxysteroid dehydrogenase (NAD+) [EC:1.1.1.62 1.1.1.239]
+            K13369  17beta-estradiol 17-dehydrogenase / all-trans-retinol dehydrogenase (NAD+) / 3alpha(17beta)-hydroxysteroid dehydrogenase (NAD+) [EC:1.1.1.62 1.1.1.105 1.1.1.239]
+            K13370  17beta-estradiol 17-dehydrogenase / 3alpha(17beta)-hydroxysteroid dehydrogenase (NAD+) / 3-oxoacyl-[acyl-carrier protein] reductase alpha subunit [EC:1.1.1.62 1.1.1.239]
+            K13373  17beta-estradiol 17-dehydrogenase / 3beta-hydroxysteroid 3-dehydrogenase [EC:1.1.1.62 1.1.1.270]
+///
+
+ENTRY       R08946                      Reaction
+NAME        ADP-glucose: D-glucose 1-alpha-D-glucosyltransferase
+DEFINITION  ADP-glucose + D-Glucose <=> alpha,alpha-Trehalose + ADP
+EQUATION    C00498 + C00031 <=> C01083 + C00008
+RCLASS      RC00005  C00008_C00498
+            RC00049  C00031_C01083
+ENZYME      2.4.1.245
+PATHWAY     rn00500  Starch and sucrose metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.245
+                 R08946  ADP-glucose + D-Glucose <=> alpha,alpha-Trehalose + ADP
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.4.1.245
+               R10525  NDP-glucose <=> alpha,alpha-Trehalose
+                R08946  ADP-glucose <=> alpha,alpha-Trehalose
+ORTHOLOGY   K13057  trehalose synthase [EC:2.4.1.245]
+DBLINKS     RHEA: 25411
+///

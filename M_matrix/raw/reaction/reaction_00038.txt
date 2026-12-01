@@ -1,0 +1,247 @@
+ENTRY       R00782                      Reaction
+NAME        L-cysteine hydrogen-sulfide-lyase (deaminating; pyruvate-forming)
+DEFINITION  L-Cysteine + H2O <=> Hydrogen sulfide + Pyruvate + Ammonia
+EQUATION    C00097 + C00001 <=> C00283 + C00022 + C00014
+RCLASS      RC00382  C00022_C00097
+            RC02814  C00097_C00283
+ENZYME      4.4.1.1         4.4.1.13        4.4.1.28
+PATHWAY     rn00270  Cysteine and methionine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.4  Carbon-sulfur lyases
+               4.4.1  Carbon-sulfur lyases (only sub-subclass identified to date)
+                4.4.1.1
+                 R00782  L-Cysteine + H2O <=> Hydrogen sulfide + Pyruvate + Ammonia
+                4.4.1.13
+                 R00782  L-Cysteine + H2O <=> Hydrogen sulfide + Pyruvate + Ammonia
+                4.4.1.28
+                 R00782  L-Cysteine + H2O <=> Hydrogen sulfide + Pyruvate + Ammonia
+ORTHOLOGY   K00816  kynurenine---oxoglutarate transaminase / cysteine-S-conjugate beta-lyase / glutamine---phenylpyruvate transaminase [EC:2.6.1.7 4.4.1.13 2.6.1.64]
+            K01758  cystathionine gamma-lyase [EC:4.4.1.1]
+            K01760  cysteine-S-conjugate beta-lyase [EC:4.4.1.13]
+            K14155  cysteine-S-conjugate beta-lyase [EC:4.4.1.13]
+            K17217  cystathionine gamma-lyase / homocysteine desulfhydrase [EC:4.4.1.1 4.4.1.2]
+            K20021  L-cysteine desulfidase [EC:4.4.1.28]
+            K22207  L-cysteine desulfhydrase [EC:4.4.1.28]
+            K28981  L-cysteine desulfidase [EC:4.4.1.28]
+DBLINKS     RHEA: 24934
+///
+
+ENTRY       R00783                      Reaction
+NAME        nitric-oxide:ferricytochrome-c oxidoreductase
+DEFINITION  Nitric oxide + H2O + Ferricytochrome c <=> Nitrite + Ferrocytochrome c + H+
+EQUATION    C00533 + C00001 + C00125 <=> C00088 + C00126 + C00080
+RCLASS      RC00016  C00125_C00126
+            RC00086  C00088_C00533
+ENZYME      1.7.2.1
+PATHWAY     rn00910  Nitrogen metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01310  Nitrogen cycle
+MODULE      M00529  Denitrification, nitrate => nitrogen
+            M00973  Anammox, nitrite + ammonia => nitrogen
+            M01069  Nitrogen cycle
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.7  Acting on other nitrogenous compounds as donors
+               1.7.2  With a cytochrome as acceptor
+                1.7.2.1
+                 R00783  Nitric oxide + H2O + Ferricytochrome c <=> Nitrite + Ferrocytochrome c + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.7.2.1
+               R00783  Ferricytochrome c <=> Ferrocytochrome c
+ORTHOLOGY   K00368  nitrite reductase (NO-forming) [EC:1.7.2.1]
+            K15864  nitrite reductase (NO-forming) / hydroxylamine reductase [EC:1.7.2.1 1.7.99.1]
+DBLINKS     RHEA: 15236
+///
+
+ENTRY       R00784                      Reaction
+NAME        nitric-oxide:ferricytochrome-c2 oxidoreductase
+DEFINITION  Nitric oxide + H2O + Ferricytochrome c2 <=> Nitrite + Ferrocytochrome c2 + H+
+EQUATION    C00533 + C00001 + C00997 <=> C00088 + C01000 + C00080
+RCLASS      RC00086  C00088_C00533
+ENZYME      1.7.2.1
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.7  Acting on other nitrogenous compounds as donors
+               1.7.2  With a cytochrome as acceptor
+                1.7.2.1
+                 R00784  Nitric oxide + H2O + Ferricytochrome c2 <=> Nitrite + Ferrocytochrome c2 + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.7.2.1
+               R00783  Ferricytochrome c <=> Ferrocytochrome c
+                R00784  Ferricytochrome c2 <=> Ferrocytochrome c2
+///
+
+ENTRY       R00785                      Reaction
+NAME        nitric-oxide:oxidized azurin oxidoreductase
+DEFINITION  Nitric oxide + H2O + Oxidized azurin <=> Nitrite + Reduced azurin + H+
+EQUATION    C00533 + C00001 + C05357 <=> C00088 + C05358 + C00080
+RCLASS      RC00086  C00088_C00533
+ENZYME      1.7.2.1
+PATHWAY     rn00910  Nitrogen metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01310  Nitrogen cycle
+MODULE      M00529  Denitrification, nitrate => nitrogen
+            M00973  Anammox, nitrite + ammonia => nitrogen
+            M01069  Nitrogen cycle
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.7  Acting on other nitrogenous compounds as donors
+               1.7.2  With a cytochrome as acceptor
+                1.7.2.1
+                 R00785  Nitric oxide + H2O + Oxidized azurin <=> Nitrite + Reduced azurin + H+
+ORTHOLOGY   K00368  nitrite reductase (NO-forming) [EC:1.7.2.1]
+            K15864  nitrite reductase (NO-forming) / hydroxylamine reductase [EC:1.7.2.1 1.7.99.1]
+///
+
+ENTRY       R00787                      Reaction
+NAME        ammonia:NAD+ oxidoreductase
+DEFINITION  Ammonia + 3 NAD+ + 2 H2O <=> Nitrite + 3 NADH + 3 H+
+EQUATION    C00014 + 3 C00003 + 2 C00001 <=> C00088 + 3 C00004 + 3 C00080
+COMMENT     NADPH (see R00789)
+            NH3 + H2O <=> NH4OH
+RCLASS      RC00001  C00003_C00004
+            RC00176  C00014_C00088
+ENZYME      1.7.1.4         1.7.1.15
+PATHWAY     rn00910  Nitrogen metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01310  Nitrogen cycle
+MODULE      M00530  Dissimilatory nitrate reduction, nitrate => ammonia
+            M00531  Assimilatory nitrate reduction, nitrate => ammonia
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.7  Acting on other nitrogenous compounds as donors
+               1.7.1  With NAD+ or NADP+ as acceptor
+                1.7.1.4
+                 R00787  Ammonia + 3 NAD+ + 2 H2O <=> Nitrite + 3 NADH + 3 H+
+                1.7.1.15
+                 R00787  Ammonia + 3 NAD+ + 2 H2O <=> Nitrite + 3 NADH + 3 H+
+ORTHOLOGY   K00361  nitrite reductase [NAD(P)H] [EC:1.7.1.4]
+            K00362  nitrite reductase (NADH) large subunit [EC:1.7.1.15]
+            K00363  nitrite reductase (NADH) small subunit [EC:1.7.1.15]
+            K17877  nitrite reductase (NAD(P)H) [EC:1.7.1.4]
+            K26138  nitrite reductase [NAD(P)H] small subunit [EC:1.7.1.4]
+            K26139  nitrite reductase [NAD(P)H] large subunit [EC:1.7.1.4]
+DBLINKS     RHEA: 24631
+///
+
+ENTRY       R00789                      Reaction
+NAME        ammonia:NADP+ oxidoreductase
+DEFINITION  Ammonia + 3 NADP+ + 2 H2O <=> Nitrite + 3 NADPH + 3 H+
+EQUATION    C00014 + 3 C00006 + 2 C00001 <=> C00088 + 3 C00005 + 3 C00080
+COMMENT     NADH (see R00787)
+            NH3 + H2O <=> NH4OH
+RCLASS      RC00001  C00005_C00006
+            RC00176  C00014_C00088
+ENZYME      1.7.1.4
+PATHWAY     rn00910  Nitrogen metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01310  Nitrogen cycle
+MODULE      M00531  Assimilatory nitrate reduction, nitrate => ammonia
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.7  Acting on other nitrogenous compounds as donors
+               1.7.1  With NAD+ or NADP+ as acceptor
+                1.7.1.4
+                 R00789  Ammonia + 3 NADP+ + 2 H2O <=> Nitrite + 3 NADPH + 3 H+
+ORTHOLOGY   K00361  nitrite reductase [NAD(P)H] [EC:1.7.1.4]
+            K17877  nitrite reductase (NAD(P)H) [EC:1.7.1.4]
+            K26138  nitrite reductase [NAD(P)H] small subunit [EC:1.7.1.4]
+            K26139  nitrite reductase [NAD(P)H] large subunit [EC:1.7.1.4]
+DBLINKS     RHEA: 24635
+///
+
+ENTRY       R00790                      Reaction
+NAME        ammonia:ferredoxin oxidoreductase
+DEFINITION  Ammonia + 2 H2O + 6 Oxidized ferredoxin <=> Nitrite + 6 Reduced ferredoxin + 6 H+
+EQUATION    C00014 + 2 C00001 + 6 C00139 <=> C00088 + 6 C00138 + 6 C00080
+RCLASS      RC00176  C00014_C00088
+ENZYME      1.7.7.1
+PATHWAY     rn00910  Nitrogen metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01310  Nitrogen cycle
+MODULE      M00531  Assimilatory nitrate reduction, nitrate => ammonia
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.7  Acting on other nitrogenous compounds as donors
+               1.7.7  With an iron-sulfur protein as acceptor
+                1.7.7.1
+                 R00790  Ammonia + 2 H2O + 6 Oxidized ferredoxin <=> Nitrite + 6 Reduced ferredoxin + 6 H+
+ORTHOLOGY   K00366  ferredoxin-nitrite reductase [EC:1.7.7.1]
+DBLINKS     RHEA: 18044
+///
+
+ENTRY       R00791                      Reaction
+NAME        nitrite:ferredoxin oxidoreductase
+DEFINITION  Nitrite + H2O + 2 Oxidized ferredoxin <=> Nitrate + 2 Reduced ferredoxin
+EQUATION    C00088 + C00001 + 2 C00139 <=> C00244 + 2 C00138
+RCLASS      RC02812  C00088_C00244
+ENZYME      1.7.7.2
+PATHWAY     rn00910  Nitrogen metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01310  Nitrogen cycle
+MODULE      M00531  Assimilatory nitrate reduction, nitrate => ammonia
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.7  Acting on other nitrogenous compounds as donors
+               1.7.7  With an iron-sulfur protein as acceptor
+                1.7.7.2
+                 R00791  Nitrite + H2O + 2 Oxidized ferredoxin <=> Nitrate + 2 Reduced ferredoxin
+ORTHOLOGY   K00367  ferredoxin-nitrate reductase [EC:1.7.7.2]
+DBLINKS     RHEA: 21831
+///
+
+ENTRY       R00792                      Reaction
+NAME        ferrocytochrome-b:nitrate oxidoreductase
+DEFINITION  Nitrate + 2 Ferrocytochrome b <=> Nitrite + H2O + 2 Ferricytochrome b
+EQUATION    C00244 + 2 C06259 <=> C00088 + C00001 + 2 C06260
+COMMENT     nitrate reductase (cytochrome)
+RCLASS      RC02812  C00088_C00244
+ENZYME      1.9.6.1
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.9  Acting on a heme group of donors
+               1.9.6  With a nitrogenous group as acceptor
+                1.9.6.1
+                 R00792  Nitrate + 2 Ferrocytochrome b <=> Nitrite + H2O + 2 Ferricytochrome b
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.9.6.1
+               R03071  Ferrocytochrome <=> Ferricytochrome
+                R00792  Ferrocytochrome b <=> Ferricytochrome b
+///
+
+ENTRY       R00794                      Reaction
+NAME        nitrite:NAD+ oxidoreductase;
+            NADH:nitrate oxidoreductase
+DEFINITION  Nitrite + NAD+ + H2O <=> Nitrate + NADH + H+
+EQUATION    C00088 + C00003 + C00001 <=> C00244 + C00004 + C00080
+COMMENT     NADP+ (ec 1.7.1.2, see R00796)
+RCLASS      RC00001  C00003_C00004
+            RC02812  C00088_C00244
+ENZYME      1.7.1.1         1.7.1.2
+PATHWAY     rn00910  Nitrogen metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01310  Nitrogen cycle
+MODULE      M00531  Assimilatory nitrate reduction, nitrate => ammonia
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.7  Acting on other nitrogenous compounds as donors
+               1.7.1  With NAD+ or NADP+ as acceptor
+                1.7.1.1
+                 R00794  Nitrite + NAD+ + H2O <=> Nitrate + NADH + H+
+                1.7.1.2
+                 R00794  Nitrite + NAD+ + H2O <=> Nitrate + NADH + H+
+ORTHOLOGY   K10534  nitrate reductase (NAD(P)H) [EC:1.7.1.1 1.7.1.2 1.7.1.3]
+DBLINKS     RHEA: 17916
+///

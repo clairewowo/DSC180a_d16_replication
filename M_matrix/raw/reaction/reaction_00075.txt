@@ -1,0 +1,236 @@
+ENTRY       R01616                      Reaction
+NAME        4-coumarate:CoA ligase (AMP-forming)
+DEFINITION  ATP + 4-Coumarate + CoA <=> AMP + Diphosphate + p-Coumaroyl-CoA
+EQUATION    C00002 + C00811 + C00010 <=> C00020 + C00013 + C00223
+RCLASS      RC00004  C00010_C00223
+            RC00131  C00223_C00811
+ENZYME      6.2.1.12
+PATHWAY     rn00130  Ubiquinone and other terpenoid-quinone biosynthesis
+            rn00940  Phenylpropanoid biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00039  Monolignol biosynthesis, phenylalanine/tyrosine => monolignol
+            M00137  Flavanone biosynthesis, phenylalanine => naringenin
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.2  Forming carbon-sulfur bonds
+               6.2.1  Acid-thiol ligases
+                6.2.1.12
+                 R01616  ATP + 4-Coumarate + CoA <=> AMP + Diphosphate + p-Coumaroyl-CoA
+ORTHOLOGY   K01904  4-coumarate--CoA ligase [EC:6.2.1.12]
+REFERENCE   1  [PMID:12232327]
+  AUTHORS   Loscher R, Heide L
+  TITLE     Biosynthesis of p-Hydroxybenzoate from p-Coumarate and p-Coumaroyl-Coenzyme A in Cell-Free Extracts of Lithospermum erythrorhizon Cell Cultures.
+  JOURNAL   Plant Physiol 106:271-279 (1994)
+            DOI:10.1104/pp.106.1.271
+REFERENCE   2  [PMID:11583838]
+  AUTHORS   Meganathan R
+  TITLE     Ubiquinone biosynthesis in microorganisms.
+  JOURNAL   FEMS Microbiol Lett 203:131-9 (2001)
+            DOI:10.1111/j.1574-6968.2001.tb10831.x
+DBLINKS     RHEA: 19644
+///
+
+ENTRY       R01618                      Reaction
+NAME        APS:ATP adenylyltransferase
+DEFINITION  Adenylyl sulfate + ATP <=> Sulfate + P1,P4-Bis(5'-adenosyl)tetraphosphate
+EQUATION    C00224 + C00002 <=> C00059 + C01260
+RCLASS      RC00002  C00002_C01260
+            RC02795  C00224_C01260
+            RC02809  C00059_C00224
+ENZYME      2.7.7.53
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.7  Nucleotidyltransferases
+                2.7.7.53
+                 R01618  Adenylyl sulfate + ATP <=> Sulfate + P1,P4-Bis(5'-adenosyl)tetraphosphate
+ORTHOLOGY   K00988  sulfate adenylyltransferase (ADP) / ATP adenylyltransferase [EC:2.7.7.5 2.7.7.53]
+            K19710  ATP adenylyltransferase [EC:2.7.7.53]
+REFERENCE   1  [PMID:2840953]
+  AUTHORS   Guranowski A, Just G, Holler E, Jakubowski H.
+  TITLE     Synthesis of diadenosine 5',5'''-P1,P4-tetraphosphate (AppppA) from adenosine 5'-phosphosulfate and adenosine 5'-triphosphate catalyzed by yeast AppppA phosphorylase.
+  JOURNAL   Biochemistry 27:2959-64 (1988)
+            DOI:10.1021/bi00408a044
+///
+
+ENTRY       R01621                      Reaction
+NAME        D-xylulose 5-phosphate D-glyceraldehyde-3-phosphate-lyase (adding phosphate; acetyl-phosphate-forming)
+DEFINITION  D-Xylulose 5-phosphate + Orthophosphate <=> Acetyl phosphate + D-Glyceraldehyde 3-phosphate + H2O
+EQUATION    C00231 + C00009 <=> C00227 + C00118 + C00001
+RCLASS      RC00032  C00118_C00231
+ENZYME      4.1.2.9
+PATHWAY     rn00030  Pentose phosphate pathway
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.2  Aldehyde-lyases
+                4.1.2.9
+                 R01621  D-Xylulose 5-phosphate + Orthophosphate <=> Acetyl phosphate + D-Glyceraldehyde 3-phosphate + H2O
+ORTHOLOGY   K01621  xylulose-5-phosphate/fructose-6-phosphate phosphoketolase [EC:4.1.2.9 4.1.2.22]
+DBLINKS     RHEA: 10471
+///
+
+ENTRY       R01623                      Reaction
+NAME        [acyl-carrier-protein] 4'-pantetheine-phosphohydrolase
+DEFINITION  Acyl-carrier protein + H2O <=> Pantetheine 4'-phosphate + Apo-[acyl-carrier protein]
+EQUATION    C00229 + C00001 <=> C01134 + C03688
+ENZYME      3.1.4.14
+PATHWAY     rn00770  Pantothenate and CoA biosynthesis
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.4  Phosphoric-diester hydrolases
+                3.1.4.14
+                 R01623  Acyl-carrier protein + H2O <=> Pantetheine 4'-phosphate + Apo-[acyl-carrier protein]
+ORTHOLOGY   K08682  acyl carrier protein phosphodiesterase [EC:3.1.4.14]
+            K28885  [acyl-carrier-protein] phosphodiesterase [EC:3.1.4.14]
+DBLINKS     RHEA: 20540
+///
+
+ENTRY       R01625                      Reaction
+NAME        CoA:apo-[acyl-carrier-protein] pantetheinephosphotransferase
+DEFINITION  CoA + Apo-[acyl-carrier protein] <=> Adenosine 3',5'-bisphosphate + Acyl-carrier protein
+EQUATION    C00010 + C03688 <=> C00054 + C00229
+RCLASS      RC00002  C00010_C00054
+ENZYME      2.7.8.7         2.7.8.-
+PATHWAY     rn00074  Mycolic acid biosynthesis
+            rn00770  Pantothenate and CoA biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.8  Transferases for other substituted phosphate groups
+                2.7.8.7
+                 R01625  CoA + Apo-[acyl-carrier protein] <=> Adenosine 3',5'-bisphosphate + Acyl-carrier protein
+                2.7.8.-
+                 R01625  CoA + Apo-[acyl-carrier protein] <=> Adenosine 3',5'-bisphosphate + Acyl-carrier protein
+ORTHOLOGY   K00997  holo-[acyl-carrier protein] synthase [EC:2.7.8.7]
+            K02362  enterobactin synthetase component D / holo-[acyl-carrier protein] synthase [EC:6.3.2.14 2.7.8.7]
+            K06133  4'-phosphopantetheinyl transferase [EC:2.7.8.-]
+DBLINKS     RHEA: 12071
+///
+
+ENTRY       R01626                      Reaction
+NAME        malonyl-CoA:[acyl-carrier-protein] S-malonyltransferase
+DEFINITION  Malonyl-CoA + Acyl-carrier protein <=> CoA + Malonyl-[acyl-carrier protein]
+EQUATION    C00083 + C00229 <=> C00010 + C01209
+RCLASS      RC00004  C00010_C00083
+            RC00039  C00229_C01209
+            RC02727  C00083_C01209
+ENZYME      2.3.1.39        2.3.1.85        2.3.1.86        2.3.1.-
+PATHWAY     rn00061  Fatty acid biosynthesis
+            rn00074  Mycolic acid biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01212  Fatty acid metabolism
+MODULE      M00082  Fatty acid biosynthesis, initiation
+            M00885  Meromycolic acid biosynthesis, initiation and elongation FAS II (KasA)
+            M00886  Meromycolic acid biosynthesis, initiation and elongation FAS II (KasA and KasB)
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.39
+                 R01626  Malonyl-CoA + Acyl-carrier protein <=> CoA + Malonyl-[acyl-carrier protein]
+                2.3.1.85
+                 R01626  Malonyl-CoA + Acyl-carrier protein <=> CoA + Malonyl-[acyl-carrier protein]
+                2.3.1.86
+                 R01626  Malonyl-CoA + Acyl-carrier protein <=> CoA + Malonyl-[acyl-carrier protein]
+                2.3.1.-
+                 R01626  Malonyl-CoA + Acyl-carrier protein <=> CoA + Malonyl-[acyl-carrier protein]
+ORTHOLOGY   K00645  [acyl-carrier-protein] S-malonyltransferase [EC:2.3.1.39]
+            K00665  fatty acid synthase, animal type [EC:2.3.1.85]
+            K00668  fatty acid synthase subunit beta, fungi type [EC:2.3.1.86]
+            K11533  fatty acid synthase, bacteria type [EC:2.3.1.-]
+            K13935  malonate decarboxylase epsilon subunit [EC:2.3.1.39]
+DBLINKS     RHEA: 41795
+///
+
+ENTRY       R01631                      Reaction
+NAME        protocatechuate:oxygen 3,4-oxidoreductase (decyclizing)
+DEFINITION  3,4-Dihydroxybenzoate + Oxygen <=> 3-Carboxy-cis,cis-muconate
+EQUATION    C00230 + C00007 <=> C01163
+RCLASS      RC00388  C00230_C01163
+ENZYME      1.13.11.3
+PATHWAY     rn00362  Benzoate degradation
+            rn00624  Polycyclic aromatic hydrocarbon degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01220  Degradation of aromatic compounds
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.13  Acting on single donors with incorporation of molecular oxygen (oxygenases)
+               1.13.11  With incorporation of two atoms of oxygen
+                1.13.11.3
+                 R01631  3,4-Dihydroxybenzoate + Oxygen <=> 3-Carboxy-cis,cis-muconate
+ORTHOLOGY   K00448  protocatechuate 3,4-dioxygenase, alpha subunit [EC:1.13.11.3]
+            K00449  protocatechuate 3,4-dioxygenase, beta subunit [EC:1.13.11.3]
+DBLINKS     RHEA: 10087
+///
+
+ENTRY       R01632                      Reaction
+NAME        protocatechuate:oxygen 4,5-oxidoreductase (decyclizing)
+DEFINITION  3,4-Dihydroxybenzoate + Oxygen <=> 4-Carboxy-2-hydroxymuconate semialdehyde
+EQUATION    C00230 + C00007 <=> C04484
+RCLASS      RC00387  C00230_C04484
+ENZYME      1.13.11.8
+PATHWAY     rn00362  Benzoate degradation
+            rn00624  Polycyclic aromatic hydrocarbon degradation
+            rn00627  Aminobenzoate degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.13  Acting on single donors with incorporation of molecular oxygen (oxygenases)
+               1.13.11  With incorporation of two atoms of oxygen
+                1.13.11.8
+                 R01632  3,4-Dihydroxybenzoate + Oxygen <=> 4-Carboxy-2-hydroxymuconate semialdehyde
+ORTHOLOGY   K04100  protocatechuate 4,5-dioxygenase, alpha chain [EC:1.13.11.8]
+            K04101  protocatechuate 4,5-dioxygenase, beta chain [EC:1.13.11.8]
+DBLINKS     RHEA: 24047
+///
+
+ENTRY       R01635                      Reaction
+NAME        4,5-dihydroxyphthalate carboxy-lyase (3,4-dihydroxybenzoate-forming)
+DEFINITION  4,5-Dihydroxyphthalate <=> 3,4-Dihydroxybenzoate + CO2
+EQUATION    C03233 <=> C00230 + C00011
+RCLASS      RC00390  C00230_C03233
+ENZYME      4.1.1.55
+PATHWAY     rn00624  Polycyclic aromatic hydrocarbon degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+MODULE      M00623  Phthalate degradation, phthalate => protocatechuate
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.1  Carboxy-lyases
+                4.1.1.55
+                 R01635  4,5-Dihydroxyphthalate <=> 3,4-Dihydroxybenzoate + CO2
+ORTHOLOGY   K04102  4,5-dihydroxyphthalate decarboxylase [EC:4.1.1.55]
+DBLINKS     RHEA: 24187
+///
+
+ENTRY       R01639                      Reaction
+NAME        ATP:D-xylulose 5-phosphotransferase
+DEFINITION  ATP + D-Xylulose <=> ADP + D-Xylulose 5-phosphate
+EQUATION    C00002 + C00310 <=> C00008 + C00231
+RCLASS      RC00002  C00002_C00008
+            RC00538  C00231_C00310
+ENZYME      2.7.1.17
+PATHWAY     rn00040  Pentose and glucuronate interconversions
+            rn01100  Metabolic pathways
+MODULE      M00014  Glucuronate pathway (uronate pathway)
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.17
+                 R01639  ATP + D-Xylulose <=> ADP + D-Xylulose 5-phosphate
+ORTHOLOGY   K00854  xylulokinase [EC:2.7.1.17]
+DBLINKS     RHEA: 10967
+///

@@ -1,0 +1,211 @@
+ENTRY       R02872                      Reaction
+NAME        presqualene-diphosphate diphosphate-lyase (reducing, squalene-forming)
+DEFINITION  Presqualene diphosphate + NADPH + H+ <=> Diphosphate + Squalene + NADP+
+EQUATION    C03428 + C00005 + C00080 <=> C00013 + C00751 + C00006
+COMMENT     the second step of two-step reaction (see R06223, R00702+R02872)
+            following after R00702 
+RCLASS      RC00001  C00005_C00006
+            RC00796  C00751_C03428
+ENZYME      1.3.1.96        2.5.1.21
+PATHWAY     rn00100  Steroid biosynthesis
+            rn00909  Sesquiterpenoid and triterpenoid biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00101  Cholesterol biosynthesis, FPP => cholesterol
+            M00102  Ergocalciferol biosynthesis, FPP => ergosterol/ergocalciferol
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.1  With NAD+ or NADP+ as acceptor
+                1.3.1.96
+                 R02872  Presqualene diphosphate + NADPH + H+ <=> Diphosphate + Squalene + NADP+
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.21
+                 R02872  Presqualene diphosphate + NADPH + H+ <=> Diphosphate + Squalene + NADP+
+ORTHOLOGY   K00801  farnesyl-diphosphate farnesyltransferase [EC:2.5.1.21]
+DBLINKS     RHEA: 22231 22235
+///
+
+ENTRY       R02878                      Reaction
+NAME        1-octanol:NAD+ oxidoreductase
+DEFINITION  1-Octanol + NAD+ <=> Octanal + NADH + H+
+EQUATION    C00756 + C00003 <=> C01545 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00087  C00756_C01545
+ENZYME      1.1.1.1         1.1.1.73
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.1
+                 R02878  1-Octanol + NAD+ <=> Octanal + NADH + H+
+                1.1.1.73
+                 R02878  1-Octanol + NAD+ <=> Octanal + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.1
+               R00623  Primary alcohol <=> Aldehyde
+                R02878  1-Octanol <=> Octanal
+DBLINKS     RHEA: 24623
+///
+
+ENTRY       R02879                      Reaction
+NAME        octane,reduced-rubredoxin:oxygen 1-oxidoreductase
+DEFINITION  Octane + 2 Reduced rubredoxin + Oxygen + 2 H+ <=> 1-Octanol + 2 Oxidized rubredoxin + H2O
+EQUATION    C01387 + 2 C00340 + C00007 + 2 C00080 <=> C00756 + 2 C00435 + C00001
+COMMENT     Oxidized rubredoxin is re-reduced by NAD(P)H (see R02000, R02002)
+RCLASS      RC00797  C00756_C01387
+ENZYME      1.14.15.3
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.15  With reduced iron-sulfur protein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.15.3
+                 R02879  Octane + 2 Reduced rubredoxin + Oxygen + 2 H+ <=> 1-Octanol + 2 Oxidized rubredoxin + H2O
+DBLINKS     RHEA: 19344
+///
+
+ENTRY       R02884                      Reaction
+NAME        ATP:caldesmon phosphotransferase (Ca2+/calmodulin-dependent)
+DEFINITION  ATP + Caldesmon <=> ADP + Caldesmon phosphate
+EQUATION    C00002 + C00759 <=> C00008 + C01022
+RCLASS      RC00002  C00002_C00008
+ENZYME      2.7.11.17
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.11  Protein-serine/threonine kinases
+                2.7.11.17
+                 R02884  ATP + Caldesmon <=> ADP + Caldesmon phosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.7.11.17
+               R00162  Protein <=> Phosphoprotein
+                R02884  Caldesmon <=> Caldesmon phosphate
+///
+
+ENTRY       R02886                      Reaction
+NAME        1,4-(1,3;1,4)-beta-D-glucan 4-glucanohydrolase
+DEFINITION  Cellulose + H2O <=> Cellulose + Cellobiose
+EQUATION    C00760 + C00001 <=> C00760 + C00185
+REMARK      Same as: R06200
+RCLASS      RC00799  C00185_C00760
+ENZYME      3.2.1.91
+PATHWAY     rn00500  Starch and sucrose metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.91
+                 R02886  Cellulose + H2O <=> Cellulose + Cellobiose
+ORTHOLOGY   K01225  cellulose 1,4-beta-cellobiosidase [EC:3.2.1.91]
+            K19668  cellulose 1,4-beta-cellobiosidase [EC:3.2.1.91]
+///
+
+ENTRY       R02887                      Reaction
+NAME        1,4-beta-D-glucan glucohydrolase
+DEFINITION  Cellodextrin + (n-2) H2O <=> (n-2) D-Glucose + Cellobiose
+EQUATION    C01898 + (n-2) C00001 <=> (n-2) C00031 + C00185
+REMARK      Same as: R06077
+ENZYME      3.2.1.21        3.2.1.74
+PATHWAY     rn00500  Starch and sucrose metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.21
+                 R02887  Cellodextrin + (n-2) H2O <=> (n-2) D-Glucose + Cellobiose
+                3.2.1.74
+                 R02887  Cellodextrin + (n-2) H2O <=> (n-2) D-Glucose + Cellobiose
+ORTHOLOGY   K01188  beta-glucosidase [EC:3.2.1.21]
+            K05349  beta-glucosidase [EC:3.2.1.21]
+            K05350  beta-glucosidase [EC:3.2.1.21]
+///
+
+ENTRY       R02889                      Reaction
+NAME        UDPglucose:1,4-beta-D-glucan 4-beta-D-glucosyltransferase
+DEFINITION  UDP-glucose + Cellulose <=> UDP + Cellulose
+EQUATION    C00029 + C00760 <=> C00015 + C00760
+REMARK      Same as: R06023
+RCLASS      RC00005  C00015_C00029
+ENZYME      2.4.1.12
+PATHWAY     rn00500  Starch and sucrose metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.12
+                 R02889  UDP-glucose + Cellulose <=> UDP + Cellulose
+ORTHOLOGY   K00694  cellulose synthase (UDP-forming) [EC:2.4.1.12]
+DBLINKS     RHEA: 19932
+///
+
+ENTRY       R02894                      Reaction
+NAME        D-proline:oxygen oxidoreductase
+DEFINITION  D-Proline + Oxygen <=> 1-Pyrroline-2-carboxylate + Hydrogen peroxide
+EQUATION    C00763 + C00007 <=> C03564 + C00027
+RCLASS      RC00135  C00763_C03564
+            RC02755  C00007_C00027
+ENZYME      1.4.3.3
+PATHWAY     rn00330  Arginine and proline metabolism
+            rn00470  D-Amino acid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.3  With oxygen as acceptor
+                1.4.3.3
+                 R02894  D-Proline + Oxygen <=> 1-Pyrroline-2-carboxylate + Hydrogen peroxide
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.4.3.3
+               R01340  D-Amino acid <=> 2-Oxo acid
+                R02894  D-Proline <=> 1-Pyrroline-2-carboxylate
+ORTHOLOGY   K00273  D-amino-acid oxidase [EC:1.4.3.3]
+DBLINKS     RHEA: 78262
+///
+
+ENTRY       R02908                      Reaction
+NAME        5-hydroxytryptamine:oxygen oxidoreductase(deaminating)(flavin-containing)
+DEFINITION  Serotonin + H2O + Oxygen <=> 5-Hydroxyindoleacetaldehyde + Ammonia + Hydrogen peroxide
+EQUATION    C00780 + C00001 + C00007 <=> C05634 + C00014 + C00027
+RCLASS      RC00062  C00780_C05634
+            RC02755  C00007_C00027
+ENZYME      1.4.3.4
+PATHWAY     rn00380  Tryptophan metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.3  With oxygen as acceptor
+                1.4.3.4
+                 R02908  Serotonin + H2O + Oxygen <=> 5-Hydroxyindoleacetaldehyde + Ammonia + Hydrogen peroxide
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.4.3.4
+               R11354  RCH2NHR' <=> Aldehyde
+                R02908  Serotonin <=> 5-Hydroxyindoleacetaldehyde
+ORTHOLOGY   K00274  monoamine oxidase [EC:1.4.3.4]
+DBLINKS     RHEA: 69075
+///
+
+ENTRY       R02909                      Reaction
+NAME        5-hydroxytryptamine:oxygen 2,3-dioxygenase (indole-decyclizing)
+DEFINITION  Serotonin + Oxygen <=> Formyl-5-hydroxykynurenamine
+EQUATION    C00780 + C00007 <=> C05647
+RCLASS      RC00356  C00780_C05647
+ENZYME      1.13.11.52
+PATHWAY     rn00380  Tryptophan metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.13  Acting on single donors with incorporation of molecular oxygen (oxygenases)
+               1.13.11  With incorporation of two atoms of oxygen
+                1.13.11.52
+                 R02909  Serotonin + Oxygen <=> Formyl-5-hydroxykynurenamine
+ORTHOLOGY   K00463  indoleamine 2,3-dioxygenase [EC:1.13.11.52]
+///

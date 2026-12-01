@@ -1,0 +1,215 @@
+ENTRY       R03391                      Reaction
+NAME        CDP-4-dehydro-3,6-dideoxy-D-glucose:NAD+ 3-oxydoreductase
+DEFINITION  CDP-4-dehydro-3,6-dideoxy-D-glucose + NAD+ + H2O <=> CDP-4-dehydro-6-deoxy-D-glucose + NADH + H+
+EQUATION    C04297 + C00003 + C00001 <=> C01219 + C00004 + C00080
+COMMENT     NADP+ (see R03392)
+            multi-step reaction
+RCLASS      RC00001  C00003_C00004
+            RC00230  C01219_C04297
+ENZYME      1.17.1.1
+PATHWAY     rn00541  Biosynthesis of various nucleotide sugars
+            rn01100  Metabolic pathways
+            rn01250  Biosynthesis of nucleotide sugars
+MODULE      M01029  CDP-Tyv biosynthesis, Glc-1P => CDP-Par => CDP-Tyv
+            M01030  CDP-Abe biosynthesis, Glc-1P => CDP-Abe
+            M01031  CDP-Asc biosynthesis, Glc-1P => CDP-Asc
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.17  Acting on CH or CH2 groups
+               1.17.1  With NAD+ or NADP+ as acceptor
+                1.17.1.1
+                 R03391  CDP-4-dehydro-3,6-dideoxy-D-glucose + NAD+ + H2O <=> CDP-4-dehydro-6-deoxy-D-glucose + NADH + H+
+ORTHOLOGY   K00523  CDP-4-dehydro-6-deoxyglucose reductase, E3 [EC:1.17.1.1]
+            K12452  CDP-4-dehydro-6-deoxyglucose reductase, E1 [EC:1.17.1.1]
+DBLINKS     RHEA: 19656
+///
+
+ENTRY       R03392                      Reaction
+NAME        CDP-4-dehydro-3,6-dideoxy-D-glucose:NADP+ 3-oxydoreductase
+DEFINITION  CDP-4-dehydro-3,6-dideoxy-D-glucose + NADP+ + H2O <=> CDP-4-dehydro-6-deoxy-D-glucose + NADPH + H+
+EQUATION    C04297 + C00006 + C00001 <=> C01219 + C00005 + C00080
+COMMENT     NAD+ (see R03391)
+            multi-step reaction
+RCLASS      RC00001  C00005_C00006
+            RC00230  C01219_C04297
+ENZYME      1.17.1.1
+PATHWAY     rn00541  Biosynthesis of various nucleotide sugars
+            rn01100  Metabolic pathways
+            rn01250  Biosynthesis of nucleotide sugars
+MODULE      M01029  CDP-Tyv biosynthesis, Glc-1P => CDP-Par => CDP-Tyv
+            M01030  CDP-Abe biosynthesis, Glc-1P => CDP-Abe
+            M01031  CDP-Asc biosynthesis, Glc-1P => CDP-Asc
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.17  Acting on CH or CH2 groups
+               1.17.1  With NAD+ or NADP+ as acceptor
+                1.17.1.1
+                 R03392  CDP-4-dehydro-3,6-dideoxy-D-glucose + NADP+ + H2O <=> CDP-4-dehydro-6-deoxy-D-glucose + NADPH + H+
+ORTHOLOGY   K00523  CDP-4-dehydro-6-deoxyglucose reductase, E3 [EC:1.17.1.1]
+            K12452  CDP-4-dehydro-6-deoxyglucose reductase, E1 [EC:1.17.1.1]
+DBLINKS     RHEA: 19660
+///
+
+ENTRY       R03404                      Reaction
+NAME        3beta-hydroxyandrost-5-en-17-one 3-sulfate sulfohydrolase
+DEFINITION  Dehydroepiandrosterone sulfate + H2O <=> Dehydroepiandrosterone + Sulfate
+EQUATION    C04555 + C00001 <=> C01227 + C00059
+RCLASS      RC00231  C01227_C04555
+ENZYME      3.1.6.2
+PATHWAY     rn00140  Steroid hormone biosynthesis
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.6  Sulfuric-ester hydrolases
+                3.1.6.2
+                 R03404  Dehydroepiandrosterone sulfate + H2O <=> Dehydroepiandrosterone + Sulfate
+ORTHOLOGY   K01131  steryl-sulfatase [EC:3.1.6.2]
+DBLINKS     RHEA: 19876
+///
+
+ENTRY       R03406                      Reaction
+NAME        androst-5-ene-3beta,17beta-diol:NAD+ oxidoreductase
+DEFINITION  Androstenediol + NAD+ <=> Dehydroepiandrosterone + NADH + H+
+EQUATION    C04295 + C00003 <=> C01227 + C00004 + C00080
+COMMENT     NADP+ (see R03407)
+RCLASS      RC00001  C00003_C00004
+            RC00127  C01227_C04295
+ENZYME      1.1.1.51
+PATHWAY     rn00140  Steroid hormone biosynthesis
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.51
+                 R03406  Androstenediol + NAD+ <=> Dehydroepiandrosterone + NADH + H+
+ORTHOLOGY   K04119  aldo-keto reductase family 1 member C3 [EC:1.1.1.51 1.1.1.188 1.1.1.213 1.1.1.357]
+///
+
+ENTRY       R03407                      Reaction
+NAME        androst-5-ene-3beta,17beta-diol:NADP+ oxidoreductase
+DEFINITION  Androstenediol + NADP+ <=> Dehydroepiandrosterone + NADPH + H+
+EQUATION    C04295 + C00006 <=> C01227 + C00005 + C00080
+COMMENT     NAD+ (see R03406)
+RCLASS      RC00001  C00005_C00006
+            RC00127  C01227_C04295
+ENZYME      1.1.1.51
+PATHWAY     rn00140  Steroid hormone biosynthesis
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.51
+                 R03407  Androstenediol + NADP+ <=> Dehydroepiandrosterone + NADPH + H+
+ORTHOLOGY   K04119  aldo-keto reductase family 1 member C3 [EC:1.1.1.51 1.1.1.188 1.1.1.213 1.1.1.357]
+///
+
+ENTRY       R03408                      Reaction
+DEFINITION  Dehydroepiandrosterone + H+ + Oxygen + NADPH <=> 16alpha-Hydroxydehydroepiandrosterone + NADP+ + H2O
+EQUATION    C01227 + C00080 + C00007 + C00005 <=> C05139 + C00006 + C00001
+COMMENT     steroid 16alpha-hydroxylase
+RCLASS      RC00001  C00005_C00006
+            RC00704  C01227_C05139
+ENZYME      1.14.14.1       1.14.14.-
+PATHWAY     rn00140  Steroid hormone biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.1
+                 R03408  Dehydroepiandrosterone + H+ + Oxygen + NADPH <=> 16alpha-Hydroxydehydroepiandrosterone + NADP+ + H2O
+                1.14.14.-
+                 R03408  Dehydroepiandrosterone + H+ + Oxygen + NADPH <=> 16alpha-Hydroxydehydroepiandrosterone + NADP+ + H2O
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.14.14.1
+               R04122  Alkane <=> ROH
+                R03408  Dehydroepiandrosterone <=> 16alpha-Hydroxydehydroepiandrosterone
+ORTHOLOGY   K07408  cytochrome P450 family 1 subfamily A1 [EC:1.14.14.1]
+            K07409  cytochrome P450 family 1 subfamily A2 [EC:1.14.14.1]
+            K07412  cytochrome P450 family 2 subfamily B [EC:1.14.14.1]
+            K07413  cytochrome P450 family 2 subfamily C [EC:1.14.14.1]
+            K07414  cytochrome P450 family 2 subfamily D [EC:1.14.14.1]
+            K07415  cytochrome P450 family 2 subfamily E1 [EC:1.14.14.-]
+            K07424  cytochrome P450 family 3 subfamily A [EC:1.14.14.1]
+            K17689  cytochrome P450 family 3 subfamily A4 [EC:1.14.13.32 1.14.14.55 1.14.14.56 1.14.14.57 1.14.14.73 1.14.14.-]
+            K17690  cytochrome P450 family 3 subfamily A5 [EC:1.14.14.1]
+            K17691  cytochrome P450 family 3 subfamily A7 [EC:1.14.14.1]
+///
+
+ENTRY       R03409                      Reaction
+NAME        guanosine 3'-diphosphate 5'-triphosphate 5'-phosphohydrolase
+DEFINITION  Guanosine 3'-diphosphate 5'-triphosphate + H2O <=> Guanosine 3',5'-bis(diphosphate) + Orthophosphate
+EQUATION    C04494 + C00001 <=> C01228 + C00009
+RCLASS      RC00002  C01228_C04494
+ENZYME      3.6.1.11        3.6.1.40
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.6  Acting on acid anhydrides
+               3.6.1  In phosphorus-containing anhydrides
+                3.6.1.11
+                 R03409  Guanosine 3'-diphosphate 5'-triphosphate + H2O <=> Guanosine 3',5'-bis(diphosphate) + Orthophosphate
+                3.6.1.40
+                 R03409  Guanosine 3'-diphosphate 5'-triphosphate + H2O <=> Guanosine 3',5'-bis(diphosphate) + Orthophosphate
+ORTHOLOGY   K01514  exopolyphosphatase [EC:3.6.1.11]
+            K01524  exopolyphosphatase / guanosine-5'-triphosphate,3'-diphosphate pyrophosphatase [EC:3.6.1.11 3.6.1.40]
+DBLINKS     RHEA: 13076
+///
+
+ENTRY       R03411                      Reaction
+NAME        S-adenosyl-L-methionine:unsaturated-phospholipid methyltransferase (cyclizing)
+DEFINITION  S-Adenosyl-L-methionine + Phospholipid olefinic fatty acid <=> S-Adenosyl-L-homocysteine + Phospholipid cyclopropane fatty acid
+EQUATION    C00019 + C01229 <=> C00021 + C04340
+RCLASS      RC00003  C00019_C00021
+            RC00927  C01229_C04340
+ENZYME      2.1.1.79
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.79
+                 R03411  S-Adenosyl-L-methionine + Phospholipid olefinic fatty acid <=> S-Adenosyl-L-homocysteine + Phospholipid cyclopropane fatty acid
+DBLINKS     RHEA: 11991
+///
+
+ENTRY       R03416                      Reaction
+NAME        1-acyl-sn-glycero-3-phosphoethanolamine aldehydohydrolase
+DEFINITION  1-Acyl-sn-glycero-3-phosphoethanolamine + H2O <=> Fatty acid + sn-Glycero-3-phosphoethanolamine
+EQUATION    C04438 + C00001 <=> C00162 + C01233
+RCLASS      RC00020  C00162_C04438
+            RC00041  C01233_C04438
+ENZYME      3.1.1.5
+PATHWAY     rn00564  Glycerophospholipid metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.1  Carboxylic-ester hydrolases
+                3.1.1.5
+                 R03416  1-Acyl-sn-glycero-3-phosphoethanolamine + H2O <=> Fatty acid + sn-Glycero-3-phosphoethanolamine
+ORTHOLOGY   K06128  lysophospholipase I [EC:3.1.1.5]
+            K14621  phospholipase B1, membrane-associated [EC:3.1.1.4 3.1.1.5]
+            K14676  lysophospholipid hydrolase [EC:3.1.1.5]
+///
+
+ENTRY       R03417                      Reaction
+NAME        L-2-lysophosphatidylethanolamine aldehydohydrolase
+DEFINITION  2-Acyl-sn-glycero-3-phosphoethanolamine + H2O <=> Fatty acid + sn-Glycero-3-phosphoethanolamine
+EQUATION    C05973 + C00001 <=> C00162 + C01233
+RCLASS      RC00037  C01233_C05973
+            RC00094  C00162_C05973
+ENZYME      3.1.1.5
+PATHWAY     rn00564  Glycerophospholipid metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.1  Carboxylic-ester hydrolases
+                3.1.1.5
+                 R03417  2-Acyl-sn-glycero-3-phosphoethanolamine + H2O <=> Fatty acid + sn-Glycero-3-phosphoethanolamine
+ORTHOLOGY   K06130  lysophospholipase II [EC:3.1.1.5]
+            K14621  phospholipase B1, membrane-associated [EC:3.1.1.4 3.1.1.5]
+            K14676  lysophospholipid hydrolase [EC:3.1.1.5]
+///

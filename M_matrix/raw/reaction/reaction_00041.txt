@@ -1,0 +1,217 @@
+ENTRY       R00837                      Reaction
+NAME        alpha,alpha-trehalose-6-phosphate phosphoglucohydrolase
+DEFINITION  H2O + alpha,alpha'-Trehalose 6-phosphate <=> D-Glucose + D-Glucose 6-phosphate
+EQUATION    C00001 + C00689 <=> C00031 + C00092
+REMARK      Same as: R06113
+RCLASS      RC00049  C00031_C00689  C00092_C00689
+ENZYME      3.2.1.93        3.2.1.122
+PATHWAY     rn00500  Starch and sucrose metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.93
+                 R00837  H2O + alpha,alpha'-Trehalose 6-phosphate <=> D-Glucose + D-Glucose 6-phosphate
+                3.2.1.122
+                 R00837  H2O + alpha,alpha'-Trehalose 6-phosphate <=> D-Glucose + D-Glucose 6-phosphate
+ORTHOLOGY   K01226  trehalose-6-phosphate hydrolase [EC:3.2.1.93]
+            K01232  maltose-6'-phosphate glucosidase [EC:3.2.1.122]
+DBLINKS     RHEA: 23011
+///
+
+ENTRY       R00838                      Reaction
+NAME        maltose-6'-phosphate 6-phosphoglucohydrolase
+DEFINITION  H2O + Maltose 6'-phosphate <=> D-Glucose + D-Glucose 6-phosphate
+EQUATION    C00001 + C02995 <=> C00031 + C00092
+REMARK      Same as: R06115
+RCLASS      RC00049  C00031_C02995  C00092_C02995
+ENZYME      3.2.1.122
+PATHWAY     rn00500  Starch and sucrose metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.122
+                 R00838  H2O + Maltose 6'-phosphate <=> D-Glucose + D-Glucose 6-phosphate
+ORTHOLOGY   K01232  maltose-6'-phosphate glucosidase [EC:3.2.1.122]
+DBLINKS     RHEA: 20424
+///
+
+ENTRY       R00839                      Reaction
+NAME        6-phospho-beta-D-glucosyl-(1->4)-D-glucose 6-phosphoglucohydrolase
+DEFINITION  6-Phospho-beta-D-glucosyl-(1,4)-D-glucose + H2O <=> D-Glucose + D-Glucose 6-phosphate
+EQUATION    C04534 + C00001 <=> C00031 + C00092
+REMARK      Same as: R06112
+RCLASS      RC00049  C00031_C04534  C00092_C04534
+ENZYME      3.2.1.86
+PATHWAY     rn00500  Starch and sucrose metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.86
+                 R00839  6-Phospho-beta-D-glucosyl-(1,4)-D-glucose + H2O <=> D-Glucose + D-Glucose 6-phosphate
+ORTHOLOGY   K01222  6-phospho-beta-glucosidase [EC:3.2.1.86]
+            K01223  6-phospho-beta-glucosidase [EC:3.2.1.86]
+DBLINKS     RHEA: 10775
+///
+
+ENTRY       R00842                      Reaction
+NAME        sn-glycerol-3-phosphate:NAD+ 2-oxidoreductase
+DEFINITION  sn-Glycerol 3-phosphate + NAD+ <=> Glycerone phosphate + NADH + H+
+EQUATION    C00093 + C00003 <=> C00111 + C00004 + C00080
+COMMENT     NADP+ (ec 1.1.1.94, see R00844)
+RCLASS      RC00001  C00003_C00004
+            RC00029  C00093_C00111
+ENZYME      1.1.1.8         1.1.1.94
+PATHWAY     rn00564  Glycerophospholipid metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.8
+                 R00842  sn-Glycerol 3-phosphate + NAD+ <=> Glycerone phosphate + NADH + H+
+                1.1.1.94
+                 R00842  sn-Glycerol 3-phosphate + NAD+ <=> Glycerone phosphate + NADH + H+
+ORTHOLOGY   K00006  glycerol-3-phosphate dehydrogenase (NAD+) [EC:1.1.1.8]
+            K00057  glycerol-3-phosphate dehydrogenase (NAD(P)+) [EC:1.1.1.94]
+DBLINKS     RHEA: 11095
+///
+
+ENTRY       R00844                      Reaction
+NAME        sn-glycerol-3-phosphate:NADP+ 2-oxidoreductase
+DEFINITION  sn-Glycerol 3-phosphate + NADP+ <=> Glycerone phosphate + NADPH + H+
+EQUATION    C00093 + C00006 <=> C00111 + C00005 + C00080
+COMMENT     NAD+ (see R00842)
+RCLASS      RC00001  C00005_C00006
+            RC00029  C00093_C00111
+ENZYME      1.1.1.94
+PATHWAY     rn00564  Glycerophospholipid metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.94
+                 R00844  sn-Glycerol 3-phosphate + NADP+ <=> Glycerone phosphate + NADPH + H+
+ORTHOLOGY   K00057  glycerol-3-phosphate dehydrogenase (NAD(P)+) [EC:1.1.1.94]
+DBLINKS     RHEA: 11099
+///
+
+ENTRY       R00846                      Reaction
+NAME        sn-glycerol-3-phosphate:oxygen 2-oxidoreductase
+DEFINITION  sn-Glycerol 3-phosphate + Oxygen <=> Glycerone phosphate + Hydrogen peroxide
+EQUATION    C00093 + C00007 <=> C00111 + C00027
+RCLASS      RC00029  C00093_C00111
+            RC02755  C00007_C00027
+ENZYME      1.1.3.21
+PATHWAY     rn00564  Glycerophospholipid metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.3  With oxygen as acceptor
+                1.1.3.21
+                 R00846  sn-Glycerol 3-phosphate + Oxygen <=> Glycerone phosphate + Hydrogen peroxide
+ORTHOLOGY   K00105  alpha-glycerophosphate oxidase [EC:1.1.3.21]
+            K28477  glycerol-3-phosphate oxidase [EC:1.1.3.21]
+DBLINKS     RHEA: 18372
+///
+
+ENTRY       R00847                      Reaction
+NAME        ATP:glycerol 3-phosphotransferase
+DEFINITION  ATP + Glycerol <=> ADP + sn-Glycerol 3-phosphate
+EQUATION    C00002 + C00116 <=> C00008 + C00093
+RCLASS      RC00002  C00002_C00008
+            RC00017  C00093_C00116
+ENZYME      2.7.1.30
+PATHWAY     rn00561  Glycerolipid metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.30
+                 R00847  ATP + Glycerol <=> ADP + sn-Glycerol 3-phosphate
+ORTHOLOGY   K00864  glycerol kinase [EC:2.7.1.30]
+DBLINKS     RHEA: 21647
+///
+
+ENTRY       R00848                      Reaction
+NAME        sn-glycerol-3-phosphate:(acceptor) 2-oxidoreductase
+DEFINITION  sn-Glycerol 3-phosphate + FAD <=> Glycerone phosphate + FADH2
+EQUATION    C00093 + C00016 <=> C00111 + C01352
+RCLASS      RC00029  C00093_C00111
+            RC00126  C00016_C01352
+ENZYME      1.1.5.3
+PATHWAY     rn00564  Glycerophospholipid metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.5  With a quinone or similar compound as acceptor
+                1.1.5.3
+                 R00848  sn-Glycerol 3-phosphate + FAD <=> Glycerone phosphate + FADH2
+ORTHOLOGY   K00111  glycerol-3-phosphate dehydrogenase [EC:1.1.5.3]
+            K00112  glycerol-3-phosphate dehydrogenase subunit B [EC:1.1.5.3]
+            K00113  glycerol-3-phosphate dehydrogenase subunit C
+DBLINKS     RHEA: 31286
+///
+
+ENTRY       R00849                      Reaction
+NAME        sn-glycerol 3-phosphate:quinone oxidoreductase
+DEFINITION  sn-Glycerol 3-phosphate + Quinone <=> Glycerone phosphate + Hydroquinone
+EQUATION    C00093 + C15602 <=> C00111 + C15603
+RCLASS      RC00029  C00093_C00111
+ENZYME      1.1.5.3
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.5  With a quinone or similar compound as acceptor
+                1.1.5.3
+                 R00849  sn-Glycerol 3-phosphate + Quinone <=> Glycerone phosphate + Hydroquinone
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.5.3
+               R00849  Quinone <=> Hydroquinone
+DBLINKS     RHEA: 18980
+///
+
+ENTRY       R00851                      Reaction
+NAME        acyl-CoA:sn-glycerol-3-phosphate 1-O-acyltransferase
+DEFINITION  sn-Glycerol 3-phosphate + Acyl-CoA <=> 1-Acyl-sn-glycerol 3-phosphate + CoA
+EQUATION    C00093 + C00040 <=> C00681 + C00010
+RCLASS      RC00004  C00010_C00040
+            RC00041  C00093_C00681
+ENZYME      2.3.1.15
+PATHWAY     rn00561  Glycerolipid metabolism
+            rn00564  Glycerophospholipid metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00089  Triacylglycerol biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.15
+                 R00851  sn-Glycerol 3-phosphate + Acyl-CoA <=> 1-Acyl-sn-glycerol 3-phosphate + CoA
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.3.1.15
+               R00851  Acyl-CoA
+ORTHOLOGY   K00629  glycerol-3-phosphate O-acyltransferase 1/2 [EC:2.3.1.15]
+            K00630  glycerol-3-phosphate O-acyltransferase [EC:2.3.1.15]
+            K00631  glycerol-3-phosphate O-acyltransferase [EC:2.3.1.15]
+            K13506  glycerol-3-phosphate O-acyltransferase 3/4 [EC:2.3.1.15]
+            K13507  glycerol-3-phosphate O-acyltransferase / dihydroxyacetone phosphate acyltransferase [EC:2.3.1.15 2.3.1.42]
+            K13508  glycerol-3-phosphate acyltransferase [EC:2.3.1.15 2.3.1.198]
+DBLINKS     RHEA: 15328
+///

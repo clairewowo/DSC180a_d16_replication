@@ -1,0 +1,207 @@
+ENTRY       R05933                      Reaction
+DEFINITION  UDP-D-glucuronate + G00160 <=> UDP + G00180
+EQUATION    G10612 + G00160 <=> G10619 + G00180
+ENZYME      2.4.1.226
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.226
+                 R05933  UDP-D-glucuronate + G00160 <=> UDP + G00180
+            Glycosyltransferase reactions [br08203.html]
+             Glucuronyltransferase reactions
+              R05933
+ORTHOLOGY   K00747  chondroitin polymerizing factor [EC:2.4.1.175 2.4.1.226]
+            K03419  chondroitin polymerizing factor 2 [EC:2.4.1.226]
+            K13499  chondroitin sulfate synthase [EC:2.4.1.175 2.4.1.226]
+            K13500  chondroitin synthase [EC:2.4.1.175 2.4.1.226]
+///
+
+ENTRY       R05934                      Reaction
+DEFINITION  UDP-N-acetyl-D-galactosamine + G00180 <=> UDP + G00161
+EQUATION    G10611 + G00180 <=> G10619 + G00161
+ENZYME      2.4.1.175
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.175
+                 R05934  UDP-N-acetyl-D-galactosamine + G00180 <=> UDP + G00161
+            Glycosyltransferase reactions [br08203.html]
+             N-Acetylgalactosaminyltransferase reactions
+              R05934
+ORTHOLOGY   K00747  chondroitin polymerizing factor [EC:2.4.1.175 2.4.1.226]
+            K13499  chondroitin sulfate synthase [EC:2.4.1.175 2.4.1.226]
+            K13500  chondroitin synthase [EC:2.4.1.175 2.4.1.226]
+///
+
+ENTRY       R05961                      Reaction
+DEFINITION  H2O + Globotriaosylceramide <=> D-Galactose + Lactosylceramide
+EQUATION    C00001 + G00093 <=> C00124 + G00092
+REMARK      Same as: R03618
+ENZYME      3.2.1.22
+PATHWAY     rn00603  Glycosphingolipid biosynthesis - globo and isoglobo series
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.22
+                 R05961  H2O + Globotriaosylceramide <=> D-Galactose + Lactosylceramide
+ORTHOLOGY   K01189  alpha-galactosidase [EC:3.2.1.22]
+            K07406  alpha-galactosidase [EC:3.2.1.22]
+            K07407  alpha-galactosidase [EC:3.2.1.22]
+DBLINKS     RHEA: 21115
+///
+
+ENTRY       R05963                      Reaction
+DEFINITION  H2O + Globoside <=> N-Acetyl-D-galactosamine + Globotriaosylceramide
+EQUATION    C00001 + G00094 <=> C01132 + G00093
+REMARK      Same as: R04184
+ENZYME      3.2.1.52
+PATHWAY     rn00603  Glycosphingolipid biosynthesis - globo and isoglobo series
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.52
+                 R05963  H2O + Globoside <=> N-Acetyl-D-galactosamine + Globotriaosylceramide
+ORTHOLOGY   K12373  hexosaminidase [EC:3.2.1.52]
+///
+
+ENTRY       R05969                      Reaction
+NAME        UDP-N-acetyl-D-glucosamine:dolichyl-phosphate N-acetyl-D-glucosamine phosphotransferase
+DEFINITION  UDP-N-acetyl-alpha-D-glucosamine + Dolichyl phosphate <=> UMP + N-Acetyl-D-glucosaminyldiphosphodolichol
+EQUATION    C00043 + C00110 <=> C00105 + G00001
+REMARK      Same as: R01007
+RCLASS      RC00002  C00043_C00105
+ENZYME      2.7.8.15
+PATHWAY     rn00510  N-Glycan biosynthesis
+            rn01100  Metabolic pathways
+MODULE      M00055  N-glycan precursor biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.8  Transferases for other substituted phosphate groups
+                2.7.8.15
+                 R05969  UDP-N-acetyl-alpha-D-glucosamine + Dolichyl phosphate <=> UMP + N-Acetyl-D-glucosaminyldiphosphodolichol
+            Glycosyltransferase reactions [br08203.html]
+             N-Acetylglucosaminyltransferase reactions
+              R05969
+ORTHOLOGY   K01001  UDP-N-acetylglucosamine--dolichyl-phosphate N-acetylglucosaminephosphotransferase [EC:2.7.8.15]
+///
+
+ENTRY       R05976                      Reaction
+DEFINITION  Protein asparagine + G00008 <=> Dolichyl diphosphate + G00009
+EQUATION    C03021 + G00008 <=> C00621 + G00009
+ENZYME      2.4.99.18
+PATHWAY     rn00510  N-Glycan biosynthesis
+            rn00513  Various types of N-glycan biosynthesis
+            rn01100  Metabolic pathways
+MODULE      M00072  N-glycosylation by oligosaccharyltransferase
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.99  Transferring other glycosyl groups
+                2.4.99.18
+                 R05976  Protein asparagine + G00008 <=> Dolichyl diphosphate + G00009
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.4.99.18
+               R04216  Dolichyl diphosphooligosaccharide <=> Glycoprotein with the oligosaccharide chain attached by N-glycosyl linkage to protein L-asparagine
+                R05976
+            Glycosyltransferase reactions [br08203.html]
+             N-Acetylglucosaminyltransferase reactions
+              R05976
+ORTHOLOGY   K00730  dolichyl-diphosphooligosaccharide---protein glycosyltransferase subunit 4
+            K07151  dolichyl-diphosphooligosaccharide---protein glycosyltransferase [EC:2.4.99.18]
+            K12666  dolichyl-diphosphooligosaccharide---protein glycosyltransferase subunit 1 (ribophorin I)
+            K12667  dolichyl-diphosphooligosaccharide---protein glycosyltransferase subunit 2 (ribophorin II)
+            K12668  dolichyl-diphosphooligosaccharide---protein glycosyltransferase subunit DAD1/OST2
+            K12669  dolichyl-diphosphooligosaccharide---protein glycosyltransferase subunit 3/6
+            K12670  dolichyl-diphosphooligosaccharide---protein glycosyltransferase subunit DDOST/WBP1
+            K12691  dolichyl-diphosphooligosaccharide---protein glycosyltransferase subunit 5
+            K19478  dolichyl-diphosphooligosaccharide---protein glycosyltransferase subunit MAGT1/TUSC3
+            K26501  oligosaccharyltransferase complex subunit OSTC
+            K26502  transmembrane protein 258
+            K28202  dolichyl-diphosphooligosaccharide--protein glycosyltransferase subunit KCP2
+DBLINKS     RHEA: 50351
+///
+
+ENTRY       R05978                      Reaction
+DEFINITION  UDP-D-galactose + Paragloboside <=> UDP + IV3Gala-nLc4-Cer
+EQUATION    G10609 + G00050 <=> G10619 + G00051
+ENZYME      2.4.1.87
+PATHWAY     rn00601  Glycosphingolipid biosynthesis - lacto and neolacto series
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.87
+                 R05978  UDP-D-galactose + Paragloboside <=> UDP + IV3Gala-nLc4-Cer
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.4.1.87
+               R02791  beta-D-Galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-R <=> alpha-D-Galactosyl-1,3-beta-D-galactosyl-1,4-N-acetyl-D-glucosaminyl-R
+                R05978  Paragloboside <=> IV3Gala-nLc4-Cer
+            Glycosyltransferase reactions [br08203.html]
+             Galactosyltransferase reactions
+              R05978
+ORTHOLOGY   K00743  N-acetyllactosaminide 3-alpha-galactosyltransferase [EC:2.4.1.87]
+///
+
+ENTRY       R05986                      Reaction
+DEFINITION  UDP-N-acetyl-D-glucosamine + G00015 <=> UDP + G00019
+EQUATION    G10610 + G00015 <=> G10619 + G00019
+ENZYME      2.4.1.144
+PATHWAY     rn00510  N-Glycan biosynthesis
+            rn01100  Metabolic pathways
+MODULE      M00075  N-glycan biosynthesis, complex type
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.144
+                 R05986  UDP-N-acetyl-D-glucosamine + G00015 <=> UDP + G00019
+            Glycosyltransferase reactions [br08203.html]
+             N-Acetylglucosaminyltransferase reactions
+              R05986
+ORTHOLOGY   K00737  beta-1,4-mannosyl-glycoprotein beta-1,4-N-acetylglucosaminyltransferase [EC:2.4.1.144]
+DBLINKS     RHEA: 15512 56067
+///
+
+ENTRY       R05990                      Reaction
+NAME        CMP-N-acetylneuraminate:beta-D-galactosyl 1,4-N-acetyl-beta-D-glucosamine alpha 2,6-N-acetylneuraminyltransferase
+DEFINITION  2 CMP-N-acetylneuraminate + G00017 <=> 2 CMP + DS 3
+EQUATION    2 G10616 + G00017 <=> 2 G10621 + G00018
+ENZYME      2.4.3.1
+PATHWAY     rn00510  N-Glycan biosynthesis
+            rn01100  Metabolic pathways
+MODULE      M00075  N-glycan biosynthesis, complex type
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.3  Sialyltransferases
+                2.4.3.1
+                 R05990  2 CMP-N-acetylneuraminate + G00017 <=> 2 CMP + DS 3
+            Glycosyltransferase reactions [br08203.html]
+             Sialyltransferase reactions
+              R05990
+ORTHOLOGY   K00778  beta-galactoside alpha-2,6-sialyltransferase (sialyltransferase 1) [EC:2.4.3.1]
+///
+
+ENTRY       R05994                      Reaction
+DEFINITION  Asialo-GM1 + H2O <=> GA2 + D-Galactose
+EQUATION    G00124 + C00001 <=> G00123 + C00124
+REMARK      Same as: R05112
+ENZYME      3.2.1.23
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.23
+                 R05994  Asialo-GM1 + H2O <=> GA2 + D-Galactose
+ORTHOLOGY   K12309  beta-galactosidase [EC:3.2.1.23]
+///

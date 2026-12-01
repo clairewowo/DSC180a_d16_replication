@@ -1,0 +1,89 @@
+ENTRY       EC 3.6.3.25       Obsolete  Enzyme
+NAME        Transferred to 7.3.2.3
+CLASS       Hydrolases;
+            Acting on acid anhydrides;
+            Acting on acid anhydrides to catalyse transmembrane movement of substances
+COMMENT     Transferred entry: sulfate-transporting ATPase. Now EC 7.3.2.3, sulfate-transporting ATPase
+HISTORY     EC 3.6.3.25 created 2000, deleted 2018
+///
+
+ENTRY       EC 3.6.3.27       Obsolete  Enzyme
+NAME        Transferred to 7.3.2.1
+CLASS       Hydrolases;
+            Acting on acid anhydrides;
+            Acting on acid anhydrides to catalyse transmembrane movement of substances
+COMMENT     Transferred entry: phosphate-transporting ATPase. Now EC 7.3.2.1, ABC-type phosphate transporter
+HISTORY     EC 3.6.3.27 created 2000, deleted 2018
+///
+
+ENTRY       EC 3.6.3.29       Obsolete  Enzyme
+NAME        Transferred to 7.3.2.5
+CLASS       Hydrolases;
+            Acting on acid anhydrides;
+            Acting on acid anhydrides to catalyse transmembrane movement of substances
+COMMENT     Transferred entry: molybdate-transporting ATPase. Now EC 7.3.2.5, molybdate-transporting ATPase
+HISTORY     EC 3.6.3.29 created 2000, deleted 2018
+///
+
+ENTRY       EC 3.6.3.3        Obsolete  Enzyme
+NAME        Transferred to 7.2.2.21
+CLASS       Hydrolases;
+            Acting on acid anhydrides;
+            Acting on acid anhydrides to catalyse transmembrane movement of substances
+COMMENT     Transferred entry: Cd2+-exporting ATPase. Now EC 7.2.2.21, Cd2+-exporting ATPase
+HISTORY     EC 3.6.3.3 created 2000, deleted 2019
+///
+
+ENTRY       EC 3.6.3.30       Obsolete  Enzyme
+NAME        Transferred to 7.2.2.7
+CLASS       Hydrolases;
+            Acting on acid anhydrides;
+            Acting on acid anhydrides to catalyse transmembrane movement of substances
+COMMENT     Transferred entry: Fe3+-transporting ATPase. Now EC 7.2.2.7, Fe3+-transporting ATPase
+HISTORY     EC 3.6.3.30 created 2000, deleted 2018
+///
+
+ENTRY       EC 3.6.3.31       Obsolete  Enzyme
+NAME        Transferred to 7.6.2.11
+CLASS       Hydrolases;
+            Acting on acid anhydrides;
+            Acting on acid anhydrides to catalyse transmembrane movement of substances
+COMMENT     Transferred entry: polyamine-transporting ATPase. Now EC 7.6.2.11, polyamine-transporting ATPase
+HISTORY     EC 3.6.3.31 created 2000, deleted 2018
+///
+
+ENTRY       EC 3.6.3.32       Obsolete  Enzyme
+NAME        Transferred to 7.6.2.9
+CLASS       Hydrolases;
+            Acting on acid anhydrides;
+            Acting on acid anhydrides to catalyse transmembrane movement of substances
+COMMENT     Transferred entry: quaternary-amine-transporting ATPase. Now EC 7.6.2.9, quaternary-amine-transporting ATPase
+HISTORY     EC 3.6.3.32 created 2000, deleted 2018
+///
+
+ENTRY       EC 3.6.3.33       Obsolete  Enzyme
+NAME        Transferred to 7.6.2.8
+CLASS       Hydrolases;
+            Acting on acid anhydrides;
+            Acting on acid anhydrides to catalyse transmembrane movement of substances
+COMMENT     Transferred entry: vitamin B12-transporting ATPase. Now EC 7.6.2.8, vitamin B12-transporting ATPase
+HISTORY     EC 3.6.3.33 created 2000, deleted 2018
+///
+
+ENTRY       EC 3.6.3.34       Obsolete  Enzyme
+NAME        Transferred to 7.2.2.16 and 7.2.2.17 and 7.2.2.18
+CLASS       Hydrolases;
+            Acting on acid anhydrides;
+            Acting on acid anhydrides to catalyse transmembrane movement of substances
+COMMENT     Transferred entry: iron-chelate-transporting ATPase; now recognized to be at least 3 separate enzymes EC 7.2.2.16, iron(III) hydroxamate ABC transporter, EC 7.2.2.17, ferric enterobactin ABC transporter, and EC 7.2.2.18, ferric citrate ABC transporter
+HISTORY     EC 3.6.3.34 created 2000, deleted 2018
+///
+
+ENTRY       EC 3.6.3.4        Obsolete  Enzyme
+NAME        Transferred to 7.2.2.9
+CLASS       Hydrolases;
+            Acting on acid anhydrides;
+            Acting on acid anhydrides to catalyse transmembrane movement of substances
+COMMENT     Transferred entry: Cu2+-exporting ATPase. Now EC 7.2.2.9, Cu2+-exporting ATPase
+HISTORY     EC 3.6.3.4 created 2000, modified 2013, deleted 2018
+///

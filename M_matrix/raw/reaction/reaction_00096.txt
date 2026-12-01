@@ -1,0 +1,253 @@
+ENTRY       R02099                      Reaction
+NAME        ATP:deoxyuridine 5'-phosphotransferase
+DEFINITION  ATP + Deoxyuridine <=> ADP + dUMP
+EQUATION    C00002 + C00526 <=> C00008 + C00365
+RCLASS      RC00002  C00002_C00008
+            RC00017  C00365_C00526
+ENZYME      2.7.1.21        2.7.1.145
+PATHWAY     rn00240  Pyrimidine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.21
+                 R02099  ATP + Deoxyuridine <=> ADP + dUMP
+                2.7.1.145
+                 R02099  ATP + Deoxyuridine <=> ADP + dUMP
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.7.1.145
+               R05806  Deoxynucleoside <=> Deoxynucleoside 5'-phosphate
+                R02099  Deoxyuridine <=> dUMP
+ORTHOLOGY   K00857  thymidine kinase [EC:2.7.1.21]
+            K05961  deoxynucleoside kinase [EC:2.7.1.145]
+DBLINKS     RHEA: 28209
+///
+
+ENTRY       R02100                      Reaction
+NAME        dUTP nucleotidohydrolase
+DEFINITION  dUTP + H2O <=> dUMP + Diphosphate
+EQUATION    C00460 + C00001 <=> C00365 + C00013
+RCLASS      RC00002  C00365_C00460
+ENZYME      3.6.1.23
+PATHWAY     rn00240  Pyrimidine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+MODULE      M00938  Pyrimidine deoxyribonucleotide biosynthesis, UDP => dTTP
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.6  Acting on acid anhydrides
+               3.6.1  In phosphorus-containing anhydrides
+                3.6.1.23
+                 R02100  dUTP + H2O <=> dUMP + Diphosphate
+ORTHOLOGY   K01520  dUTP diphosphatase [EC:3.6.1.23]
+DBLINKS     RHEA: 10251
+///
+
+ENTRY       R02101                      Reaction
+NAME        5,10-methylenetetrahydrofolate:dUMP C-methyltransferase
+DEFINITION  dUMP + 5,10-Methylenetetrahydrofolate <=> Dihydrofolate + dTMP
+EQUATION    C00365 + C00143 <=> C00415 + C00364
+RCLASS      RC00219  C00143_C00415
+            RC00332  C00364_C00365
+ENZYME      2.1.1.45
+PATHWAY     rn00240  Pyrimidine metabolism
+            rn00670  One carbon pool by folate
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+MODULE      M00938  Pyrimidine deoxyribonucleotide biosynthesis, UDP => dTTP
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.45
+                 R02101  dUMP + 5,10-Methylenetetrahydrofolate <=> Dihydrofolate + dTMP
+ORTHOLOGY   K00560  thymidylate synthase [EC:2.1.1.45]
+            K13998  dihydrofolate reductase / thymidylate synthase [EC:1.5.1.3 2.1.1.45]
+DBLINKS     RHEA: 12107
+///
+
+ENTRY       R02102                      Reaction
+NAME        2'-deoxyuridine 5'-monophosphate phosphohydrolase
+DEFINITION  dUMP + H2O <=> Deoxyuridine + Orthophosphate
+EQUATION    C00365 + C00001 <=> C00526 + C00009
+RCLASS      RC00017  C00365_C00526
+ENZYME      3.1.3.5         3.1.3.89        3.1.3.-
+PATHWAY     rn00240  Pyrimidine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.3  Phosphoric-monoester hydrolases
+                3.1.3.5
+                 R02102  dUMP + H2O <=> Deoxyuridine + Orthophosphate
+                3.1.3.89
+                 R02102  dUMP + H2O <=> Deoxyuridine + Orthophosphate
+                3.1.3.-
+                 R02102  dUMP + H2O <=> Deoxyuridine + Orthophosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.1.3.89
+               R10776  Deoxynucleoside 5'-phosphate <=> Deoxynucleoside
+                R02102  dUMP <=> Deoxyuridine
+ORTHOLOGY   K01081  5'-nucleotidase [EC:3.1.3.5]
+            K02566  5'-nucleotidase [EC:3.1.3.5]
+            K03787  5'/3'-nucleotidase [EC:3.1.3.5 3.1.3.6]
+            K06952  5'-nucleotidase [EC:3.1.3.89]
+            K07023  5'-deoxynucleotidase [EC:3.1.3.89]
+            K08693  2',3'-cyclic-nucleotide 2'-phosphodiesterase / 3'-nucleotidase / 5'-nucleotidase [EC:3.1.4.16 3.1.3.6 3.1.3.5]
+            K08722  5'-deoxynucleotidase [EC:3.1.3.89]
+            K08723  pyrimidine 5'-nucleotidase [EC:3.1.3.-]
+            K11751  5'-nucleotidase / UDP-sugar diphosphatase [EC:3.1.3.5 3.6.1.45]
+            K19970  5'-nucleotidase [EC:3.1.3.5]
+            K25434  pyrimidine 5'-nucleotidase [EC:3.1.3.-]
+DBLINKS     RHEA: 29358
+///
+
+ENTRY       R02103                      Reaction
+NAME        xanthine:NAD+ oxidoreductase
+DEFINITION  Xanthine + NAD+ + H2O <=> Urate + NADH + H+
+EQUATION    C00385 + C00003 + C00001 <=> C00366 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00143  C00366_C00385
+ENZYME      1.17.1.4
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+MODULE      M00546  Purine degradation, xanthine => urea
+            M00958  Adenine ribonucleotide degradation, AMP => Urate
+            M00959  Guanine ribonucleotide degradation, GMP => Urate
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.17  Acting on CH or CH2 groups
+               1.17.1  With NAD+ or NADP+ as acceptor
+                1.17.1.4
+                 R02103  Xanthine + NAD+ + H2O <=> Urate + NADH + H+
+ORTHOLOGY   K00087  xanthine dehydrogenase molybdenum-binding subunit [EC:1.17.1.4]
+            K00106  xanthine dehydrogenase/oxidase [EC:1.17.1.4 1.17.3.2]
+            K11177  xanthine dehydrogenase YagR molybdenum-binding subunit [EC:1.17.1.4]
+            K11178  xanthine dehydrogenase YagS FAD-binding subunit [EC:1.17.1.4]
+            K13479  xanthine dehydrogenase FAD-binding subunit [EC:1.17.1.4]
+            K13480  xanthine dehydrogenase iron-sulfur-binding subunit
+            K13481  xanthine dehydrogenase small subunit [EC:1.17.1.4]
+            K13482  xanthine dehydrogenase large subunit [EC:1.17.1.4]
+            K13483  xanthine dehydrogenase YagT iron-sulfur-binding subunit
+DBLINKS     RHEA: 16672
+///
+
+ENTRY       R02106                      Reaction
+NAME        urate:oxygen oxidoreductase
+DEFINITION  Urate + Oxygen + H2O <=> 5-Hydroxyisourate + Hydrogen peroxide
+EQUATION    C00366 + C00007 + C00001 <=> C11821 + C00027
+RCLASS      RC02551  C00366_C11821
+            RC02755  C00007_C00027
+ENZYME      1.7.3.3
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+MODULE      M00546  Purine degradation, xanthine => urea
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.7  Acting on other nitrogenous compounds as donors
+               1.7.3  With oxygen as acceptor
+                1.7.3.3
+                 R02106  Urate + Oxygen + H2O <=> 5-Hydroxyisourate + Hydrogen peroxide
+ORTHOLOGY   K00365  urate oxidase [EC:1.7.3.3]
+            K16838  urate oxidase / 2-oxo-4-hydroxy-4-carboxy-5-ureidoimidazoline decarboxylase [EC:1.7.3.3 4.1.1.97]
+DBLINKS     RHEA: 21371
+///
+
+ENTRY       R02108                      Reaction
+NAME        1,4-alpha-D-glucan glucanohydrolase
+DEFINITION  Starch + H2O <=> Dextrin + Starch
+EQUATION    C00369 + C00001 <=> C00721 + C00369
+REMARK      Same as: R06209
+ENZYME      3.2.1.1
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.1
+                 R02108  Starch + H2O <=> Dextrin + Starch
+ORTHOLOGY   K01176  alpha-amylase [EC:3.2.1.1]
+            K05343  maltose alpha-D-glucosyltransferase / alpha-amylase [EC:5.4.99.16 3.2.1.1]
+            K07405  alpha-amylase [EC:3.2.1.1]
+///
+
+ENTRY       R02110                      Reaction
+NAME        1,4-alpha-D-glucan:1,4-alpha-D-glucan 6-alpha-D-(1,4-alpha-D-glucano)-transferase
+DEFINITION  Amylose <=> Starch
+EQUATION    C00718 <=> C00369
+REMARK      Same as: R06186
+ENZYME      2.4.1.18
+PATHWAY     rn00500  Starch and sucrose metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00565  Trehalose biosynthesis, D-glucose-1P => trehalose
+            M00854  Glycogen biosynthesis, glucose-1P => glycogen/starch
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.18
+                 R02110  Amylose <=> Starch
+ORTHOLOGY   K00700  1,4-alpha-glucan branching enzyme [EC:2.4.1.18]
+            K16149  1,4-alpha-glucan branching enzyme [EC:2.4.1.18]
+///
+
+ENTRY       R02111                      Reaction
+NAME        1,4-alpha-D-glucan:orthophosphate alpha-D-glucosyltransferase
+DEFINITION  Starch + Orthophosphate <=> Amylose + D-Glucose 1-phosphate
+EQUATION    C00369 + C00009 <=> C00718 + C00103
+REMARK      Same as: R06185
+COMMENT     Any one of debranching enzymes ([KO:K01196 K02438 K01200 K00705 K22451]) is required.
+ENZYME      2.4.1.1
+PATHWAY     rn00500  Starch and sucrose metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00855  Glycogen degradation, glycogen => glucose-6P
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.1
+                 R02111  Starch + Orthophosphate <=> Amylose + D-Glucose 1-phosphate
+ORTHOLOGY   K00688  glycogen phosphorylase [EC:2.4.1.1]
+            K00705  4-alpha-glucanotransferase [EC:2.4.1.25]
+            K01196  glycogen debranching enzyme [EC:2.4.1.25 3.2.1.33]
+            K01200  pullulanase [EC:3.2.1.41]
+            K02438  glycogen debranching enzyme [EC:3.2.1.196]
+            K16153  glycogen phosphorylase/synthase [EC:2.4.1.1 2.4.1.11]
+            K22451  4-alpha-glucanotransferase [EC:2.4.1.25]
+///
+
+ENTRY       R02112                      Reaction
+NAME        1,4-alpha-D-glucan maltohydrolase
+DEFINITION  Starch <=> Dextrin + Maltose
+EQUATION    C00369 <=> C00721 + C00208
+COMMENT     ec 3.2.1.1 and 3.2.1.133 form alpha-maltose [CPD:C00897]
+            ec 3.2.1.2 forms beta-maltose [CPD:C01971]
+ENZYME      3.2.1.1         3.2.1.2         3.2.1.133
+PATHWAY     rn00500  Starch and sucrose metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.1
+                 R02112  Starch <=> Dextrin + Maltose
+                3.2.1.2
+                 R02112  Starch <=> Dextrin + Maltose
+                3.2.1.133
+                 R02112  Starch <=> Dextrin + Maltose
+ORTHOLOGY   K01176  alpha-amylase [EC:3.2.1.1]
+            K01177  beta-amylase [EC:3.2.1.2]
+            K01208  cyclomaltodextrinase / maltogenic alpha-amylase / neopullulanase [EC:3.2.1.54 3.2.1.133 3.2.1.135]
+            K05343  maltose alpha-D-glucosyltransferase / alpha-amylase [EC:5.4.99.16 3.2.1.1]
+            K05992  maltogenic alpha-amylase [EC:3.2.1.133]
+            K07405  alpha-amylase [EC:3.2.1.1]
+///

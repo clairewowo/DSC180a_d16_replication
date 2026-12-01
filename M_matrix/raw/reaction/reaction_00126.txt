@@ -1,0 +1,215 @@
+ENTRY       R02914                      Reaction
+NAME        4,5-dihydro-4-oxo-5-imidazolepropanoate hydro-lyase
+DEFINITION  4-Imidazolone-5-propanoate <=> Urocanate + H2O
+EQUATION    C03680 <=> C00785 + C00001
+COMMENT     multi-step reaction
+            covalent intermediate with NAD+
+RCLASS      RC00804  C00785_C03680
+ENZYME      4.2.1.49
+PATHWAY     rn00340  Histidine metabolism
+            rn01100  Metabolic pathways
+MODULE      M00045  Histidine degradation, histidine => N-formiminoglutamate => glutamate
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.49
+                 R02914  4-Imidazolone-5-propanoate <=> Urocanate + H2O
+ORTHOLOGY   K01712  urocanate hydratase [EC:4.2.1.49]
+DBLINKS     RHEA: 13104
+///
+
+ENTRY       R02917                      Reaction
+NAME        S-adenosyl-L-methionine:tRNA (guanosine-2'-O-)-methyltransferase
+DEFINITION  S-Adenosyl-L-methionine + tRNA guanine <=> S-Adenosyl-L-homocysteine + tRNA containing 2'-O-methylguanosine
+EQUATION    C00019 + C01977 <=> C00021 + C04545
+RCLASS      RC00003  C00019_C00021
+            RC00466  C01977_C04545
+ENZYME      2.1.1.34
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.34
+                 R02917  S-Adenosyl-L-methionine + tRNA guanine <=> S-Adenosyl-L-homocysteine + tRNA containing 2'-O-methylguanosine
+DBLINKS     RHEA: 20080
+///
+
+ENTRY       R02918                      Reaction
+NAME        L-tyrosine:tRNA(Tyr) ligase (AMP-forming)
+DEFINITION  ATP + L-Tyrosine + tRNA(Tyr) <=> AMP + Diphosphate + L-Tyrosyl-tRNA(Tyr)
+EQUATION    C00002 + C00082 + C00787 <=> C00020 + C00013 + C02839
+RCLASS      RC00055  C00787_C02839
+            RC00523  C00082_C02839
+ENZYME      6.1.1.1
+PATHWAY     rn00970  Aminoacyl-tRNA biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.1  Forming carbon-oxygen bonds
+               6.1.1  Ligases forming aminoacyl-tRNA and related compounds
+                6.1.1.1
+                 R02918  ATP + L-Tyrosine + tRNA(Tyr) <=> AMP + Diphosphate + L-Tyrosyl-tRNA(Tyr)
+ORTHOLOGY   K01866  tyrosyl-tRNA synthetase [EC:6.1.1.1]
+DBLINKS     RHEA: 10223
+///
+
+ENTRY       R02919                      Reaction
+NAME        4-[(1R)-1-hydroxy-2-(methylamino)ethyl]-1,2-benzenediol:oxygen oxidoreductase(deaminating)(flavin-containing)
+DEFINITION  L-Adrenaline + H2O + Oxygen <=> 3,4-Dihydroxymandelaldehyde + Methylamine + Hydrogen peroxide
+EQUATION    C00788 + C00001 + C00007 <=> C05577 + C00218 + C00027
+RCLASS      RC00807  C00218_C00788
+            RC00808  C00788_C05577
+            RC02755  C00007_C00027
+ENZYME      1.4.3.4
+PATHWAY     rn00350  Tyrosine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.3  With oxygen as acceptor
+                1.4.3.4
+                 R02919  L-Adrenaline + H2O + Oxygen <=> 3,4-Dihydroxymandelaldehyde + Methylamine + Hydrogen peroxide
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.4.3.4
+               R11354  RCH2NHR' <=> Aldehyde
+                R02919  L-Adrenaline <=> 3,4-Dihydroxymandelaldehyde
+ORTHOLOGY   K00274  monoamine oxidase [EC:1.4.3.4]
+DBLINKS     RHEA: 51171
+///
+
+ENTRY       R02920                      Reaction
+NAME        S-adenosyl-L-methionine:catechol O-methyltransferase
+DEFINITION  S-Adenosyl-L-methionine + L-Adrenaline <=> S-Adenosyl-L-homocysteine + L-Metanephrine
+EQUATION    C00019 + C00788 <=> C00021 + C05588
+RCLASS      RC00003  C00019_C00021
+            RC00392  C00788_C05588
+ENZYME      2.1.1.6
+PATHWAY     rn00350  Tyrosine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.6
+                 R02920  S-Adenosyl-L-methionine + L-Adrenaline <=> S-Adenosyl-L-homocysteine + L-Metanephrine
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.1.1.6
+               R07330  Catechol <=> Guaiacol
+                R02920  L-Adrenaline <=> L-Metanephrine
+ORTHOLOGY   K00545  catechol O-methyltransferase [EC:2.1.1.6]
+DBLINKS     RHEA: 72254
+///
+
+ENTRY       R02923                      Reaction
+NAME        D-arginine:oxygen oxidoreductase (deaminating)
+DEFINITION  D-Arginine + H2O + Oxygen <=> 5-Guanidino-2-oxopentanoate + Ammonia + Hydrogen peroxide
+EQUATION    C00792 + C00001 + C00007 <=> C03771 + C00014 + C00027
+RCLASS      RC00006  C00792_C03771
+            RC02755  C00007_C00027
+ENZYME      1.4.3.3
+PATHWAY     rn00470  D-Amino acid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.3  With oxygen as acceptor
+                1.4.3.3
+                 R02923  D-Arginine + H2O + Oxygen <=> 5-Guanidino-2-oxopentanoate + Ammonia + Hydrogen peroxide
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.4.3.3
+               R01340  D-Amino acid <=> 2-Oxo acid
+                R02923  D-Arginine <=> 5-Guanidino-2-oxopentanoate
+ORTHOLOGY   K00273  D-amino-acid oxidase [EC:1.4.3.3]
+DBLINKS     RHEA: 78222
+///
+
+ENTRY       R02924                      Reaction
+NAME        D-arginine:2-oxoglutarate aminotransferase
+DEFINITION  D-Arginine + 2-Oxo acid <=> 5-Guanidino-2-oxopentanoate + D-Amino acid
+EQUATION    C00792 + C00161 <=> C03771 + C00405
+RCLASS      RC00006  C00792_C03771
+            RC00025  C00161_C00405
+ENZYME      2.6.1.21
+PATHWAY     rn00470  D-Amino acid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.6  Transferring nitrogenous groups
+               2.6.1  Transaminases
+                2.6.1.21
+                 R02924  D-Arginine + 2-Oxo acid <=> 5-Guanidino-2-oxopentanoate + D-Amino acid
+ORTHOLOGY   K00824  D-alanine transaminase [EC:2.6.1.21]
+///
+
+ENTRY       R02925                      Reaction
+NAME        D-sorbitol:(acceptor) 1-oxidoreductase
+DEFINITION  D-Sorbitol + FAD <=> FADH2 + L-Sorbose
+EQUATION    C00794 + C00016 <=> C01352 + C00247
+RCLASS      RC00102  C00247_C00794
+            RC00126  C00016_C01352
+ENZYME      1.1.99.21
+PATHWAY     rn00051  Fructose and mannose metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.99  With unknown physiological acceptors
+                1.1.99.21
+                 R02925  D-Sorbitol + FAD <=> FADH2 + L-Sorbose
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.99.21
+               R01697  Acceptor <=> Reduced acceptor
+                R02925  FAD <=> FADH2
+ORTHOLOGY   K08261  D-sorbitol/glycerol dehydrogenase (acceptor) large subunit [EC:1.1.99.21 1.1.99.22]
+            K28751  D-sorbitol/glycerol dehydrogenase (acceptor) small subunit [EC:1.1.99.21 1.1.99.22]
+///
+
+ENTRY       R02926                      Reaction
+NAME        melibiitol galactohydrolase
+DEFINITION  Melibiitol + H2O <=> D-Sorbitol + D-Galactose
+EQUATION    C05399 + C00001 <=> C00794 + C00124
+RCLASS      RC00059  C00794_C05399
+            RC00451  C00124_C05399
+ENZYME      3.2.1.22
+PATHWAY     rn00052  Galactose metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.22
+                 R02926  Melibiitol + H2O <=> D-Sorbitol + D-Galactose
+ORTHOLOGY   K01189  alpha-galactosidase [EC:3.2.1.22]
+            K07406  alpha-galactosidase [EC:3.2.1.22]
+            K07407  alpha-galactosidase [EC:3.2.1.22]
+///
+
+ENTRY       R02933                      Reaction
+NAME        L-gulono-1,4-lactone lactonohydrolase
+DEFINITION  L-Gulono-1,4-lactone + H2O <=> L-Gulonate
+EQUATION    C01040 + C00001 <=> C00800
+RCLASS      RC00537  C00800_C01040
+ENZYME      3.1.1.17        3.1.1.25
+PATHWAY     rn00053  Ascorbate and aldarate metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00129  Ascorbate biosynthesis, animals, glucose-1P => ascorbate
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.1  Carboxylic-ester hydrolases
+                3.1.1.17
+                 R02933  L-Gulono-1,4-lactone + H2O <=> L-Gulonate
+                3.1.1.25
+                 R02933  L-Gulono-1,4-lactone + H2O <=> L-Gulonate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.1.1.25
+               R03708  gamma-Butyrolactone <=> 4-Hydroxyacid
+                R02933  L-Gulono-1,4-lactone <=> L-Gulonate
+ORTHOLOGY   K01053  gluconolactonase [EC:3.1.1.17]
+DBLINKS     RHEA: 42519
+///

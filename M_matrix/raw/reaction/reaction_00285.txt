@@ -1,0 +1,176 @@
+ENTRY       R10872                      Reaction
+NAME        chondroitin-sulfate-C lyase
+DEFINITION  Chondroitin 6-sulfate <=> n 4-Deoxy-beta-D-gluc-4-enuronosyl-(1,3)-N-acetyl-D-galactosamine 6-sulfate
+EQUATION    C00635 <=> n C04865
+ENZYME      4.2.2.5         4.2.2.20        4.2.2.21
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.2  Acting on polysaccharides
+                4.2.2.5
+                 R10872  Chondroitin 6-sulfate <=> n 4-Deoxy-beta-D-gluc-4-enuronosyl-(1,3)-N-acetyl-D-galactosamine 6-sulfate
+                4.2.2.20
+                 R10872  Chondroitin 6-sulfate <=> n 4-Deoxy-beta-D-gluc-4-enuronosyl-(1,3)-N-acetyl-D-galactosamine 6-sulfate
+                4.2.2.21
+                 R10872  Chondroitin 6-sulfate <=> n 4-Deoxy-beta-D-gluc-4-enuronosyl-(1,3)-N-acetyl-D-galactosamine 6-sulfate
+///
+
+ENTRY       R10905                      Reaction
+DEFINITION  Hyaluronic acid + H2O <=> Hyaluronic acid + G00526
+EQUATION    G10505 + C00001 <=> G10505 + G00526
+ENZYME      3.2.1.35
+PATHWAY     rn00531  Glycosaminoglycan degradation
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.35
+                 R10905  Hyaluronic acid + H2O <=> Hyaluronic acid + G00526
+ORTHOLOGY   K01197  hyaluronoglucosaminidase [EC:3.2.1.35]
+///
+
+ENTRY       R10913                      Reaction
+DEFINITION  Hydroxylamine + 2 Ferricytochrome c <=> Nitroxyl + 2 Ferrocytochrome c + 2 H+
+EQUATION    C00192 + 2 C00125 <=> C20937 + 2 C00126 + 2 C00080
+COMMENT     the first step of two-step reaction (see R10230, R10913+R10914)
+RCLASS      RC00016  C00125_C00126
+            RC03069  C00192_C20937
+ENZYME      1.7.3.6
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.7  Acting on other nitrogenous compounds as donors
+               1.7.3  With oxygen as acceptor
+                1.7.3.6
+                 R10913  Hydroxylamine + 2 Ferricytochrome c <=> Nitroxyl + 2 Ferrocytochrome c + 2 H+
+DBLINKS     RHEA: 45043
+///
+
+ENTRY       R10914                      Reaction
+DEFINITION  Nitroxyl + 2 Ferrocytochrome c + Oxygen + H+ <=> Nitrite + 2 Ferricytochrome c + H2O
+EQUATION    C20937 + 2 C00126 + C00007 + C00080 <=> C00088 + 2 C00125 + C00001
+COMMENT     spontaneous
+            the second step of two-step reaction (see R10230, R10913+R10914)
+RCLASS      RC00016  C00125_C00126
+            RC00086  C00088_C20937
+ENZYME      1.7.3.6
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.7  Acting on other nitrogenous compounds as donors
+               1.7.3  With oxygen as acceptor
+                1.7.3.6
+                 R10914  Nitroxyl + 2 Ferrocytochrome c + Oxygen + H+ <=> Nitrite + 2 Ferricytochrome c + H2O
+DBLINKS     RHEA: 45047
+///
+
+ENTRY       R10948                      Reaction
+NAME        ATP:HCO3- phosphotransferase
+DEFINITION  ATP + HCO3- <=> ADP + Carboxyphosphate
+EQUATION    C00002 + C00288 <=> C00008 + C20969
+COMMENT     a part of multi-step reaction (see R00575, R00256+R10948+R10949+R01395)
+RCLASS      RC00002  C00002_C00008
+            RC03314  C00288_C20969
+ENZYME      6.3.5.5
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.3  Forming carbon-nitrogen bonds
+               6.3.5  Carbon-nitrogen ligases with glutamine as amido-N-donor
+                6.3.5.5
+                 R10948  ATP + HCO3- <=> ADP + Carboxyphosphate
+ORTHOLOGY   K01954  carbamoyl-phosphate synthase [EC:6.3.5.5]
+            K01955  carbamoyl-phosphate synthase large subunit [EC:6.3.5.5]
+            K01956  carbamoyl-phosphate synthase small subunit [EC:6.3.5.5]
+            K11540  carbamoyl-phosphate synthase / aspartate carbamoyltransferase / dihydroorotase [EC:6.3.5.5 2.1.3.2 3.5.2.3]
+            K11541  carbamoyl-phosphate synthase / aspartate carbamoyltransferase [EC:6.3.5.5 2.1.3.2]
+DBLINKS     RHEA: 46747
+///
+
+ENTRY       R10949                      Reaction
+DEFINITION  Ammonia + Carboxyphosphate <=> Carbamate + Orthophosphate
+EQUATION    C00014 + C20969 <=> C01563 + C00009
+COMMENT     a part of multi-step reaction (see R00575, R00256+R10948+R10949+R01395)
+ENZYME      6.3.5.5
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.3  Forming carbon-nitrogen bonds
+               6.3.5  Carbon-nitrogen ligases with glutamine as amido-N-donor
+                6.3.5.5
+                 R10949  Ammonia + Carboxyphosphate <=> Carbamate + Orthophosphate
+ORTHOLOGY   K01954  carbamoyl-phosphate synthase [EC:6.3.5.5]
+            K01955  carbamoyl-phosphate synthase large subunit [EC:6.3.5.5]
+            K01956  carbamoyl-phosphate synthase small subunit [EC:6.3.5.5]
+            K11540  carbamoyl-phosphate synthase / aspartate carbamoyltransferase / dihydroorotase [EC:6.3.5.5 2.1.3.2 3.5.2.3]
+            K11541  carbamoyl-phosphate synthase / aspartate carbamoyltransferase [EC:6.3.5.5 2.1.3.2]
+DBLINKS     RHEA: 46751
+///
+
+ENTRY       R10975                      Reaction
+NAME        6-aminohexanoate-oligomer exoamidohydrolase
+DEFINITION  [N-(6-Aminohexanoyl)]n(n) + H2O <=> [N-(6-Aminohexanoyl)]n(n-1) + 6-Aminohexanoate
+EQUATION    C20988(n) + C00001 <=> C20988(n-1) + C02378
+RCLASS      RC00090  C02378_C20988
+ENZYME      3.5.1.46
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.1  In linear amides
+                3.5.1.46
+                 R10975  [N-(6-Aminohexanoyl)]n(n) + H2O <=> [N-(6-Aminohexanoyl)]n(n-1) + 6-Aminohexanoate
+ORTHOLOGY   K01453  6-aminohexanoate-oligomer exohydrolase [EC:3.5.1.46]
+DBLINKS     RHEA: 18228
+///
+
+ENTRY       R10979                      Reaction
+DEFINITION  [N-(6-Aminohexanoyl)]n <=> N-(6-Aminohexanoyl)-6-aminohexanoate
+EQUATION    C20988 <=> C01255
+COMMENT     exo-type cleavage (ec 3.5.1.46)
+            endo-type cleavage (ec 3.5.1.117)
+ENZYME      3.5.1.46        3.5.1.117
+PATHWAY     rn00930  Caprolactam degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.1  In linear amides
+                3.5.1.46
+                 R10979  [N-(6-Aminohexanoyl)]n <=> N-(6-Aminohexanoyl)-6-aminohexanoate
+                3.5.1.117
+                 R10979  [N-(6-Aminohexanoyl)]n <=> N-(6-Aminohexanoyl)-6-aminohexanoate
+ORTHOLOGY   K01453  6-aminohexanoate-oligomer exohydrolase [EC:3.5.1.46]
+            K19963  6-aminohexanoate-oligomer endohydrolase [EC:3.5.1.117]
+///
+
+ENTRY       R10984                      Reaction
+NAME        L-serine:NADP+ 3-oxidoreductase
+DEFINITION  L-Serine + NADP+ <=> Aminoacetaldehyde + CO2 + NADPH + H+
+EQUATION    C00065 + C00006 <=> C06735 + C00011 + C00005 + C00080
+COMMENT     two-step reaction (see R06126+R06830)
+RCLASS      RC00001  C00005_C00006
+            RC03319  C00065_C06735
+ENZYME      1.1.1.276
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.276
+                 R10984  L-Serine + NADP+ <=> Aminoacetaldehyde + CO2 + NADPH + H+
+DBLINKS     RHEA: 43623
+///
+
+ENTRY       R10991                      Reaction
+NAME        2-aminobutanoate:2-oxoglutarate aminotransferase
+DEFINITION  (S)-2-Aminobutanoate + 2-Oxoglutarate <=> 2-Oxobutanoate + L-Glutamate
+EQUATION    C02356 + C00026 <=> C00109 + C00025
+RCLASS      RC00006  C00025_C00026  C00109_C02356
+ENZYME      2.6.1.42
+PATHWAY     rn00270  Cysteine and methionine metabolism
+            rn01100  Metabolic pathways
+            rn01210  2-Oxocarboxylic acid metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.6  Transferring nitrogenous groups
+               2.6.1  Transaminases
+                2.6.1.42
+                 R10991  (S)-2-Aminobutanoate + 2-Oxoglutarate <=> 2-Oxobutanoate + L-Glutamate
+ORTHOLOGY   K00826  branched-chain amino acid aminotransferase [EC:2.6.1.42]
+DBLINKS     RHEA: 70226
+///

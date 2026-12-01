@@ -1,0 +1,207 @@
+ENTRY       R01739                      Reaction
+NAME        D-gluconate:NADP+ 2-oxidoreductase
+DEFINITION  D-Gluconic acid + NADP+ <=> 2-Keto-D-gluconic acid + NADPH + H+
+EQUATION    C00257 + C00006 <=> C06473 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00084  C00257_C06473
+ENZYME      1.1.1.215
+PATHWAY     rn00030  Pentose phosphate pathway
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.215
+                 R01739  D-Gluconic acid + NADP+ <=> 2-Keto-D-gluconic acid + NADPH + H+
+ORTHOLOGY   K00090  glyoxylate/hydroxypyruvate/2-ketogluconate reductase [EC:1.1.1.79 1.1.1.81 1.1.1.215]
+            K22229  2-ketogluconate reductase [EC:1.1.1.215]
+DBLINKS     RHEA: 16656
+///
+
+ENTRY       R01740                      Reaction
+NAME        D-gluconate:NADP+ 5-oxidoreductase
+DEFINITION  D-Gluconic acid + NADP+ <=> 5-Dehydro-D-gluconate + NADPH + H+
+EQUATION    C00257 + C00006 <=> C01062 + C00005 + C00080
+COMMENT     NAD+ (see R01738)
+RCLASS      RC00001  C00005_C00006
+            RC00089  C00257_C01062
+ENZYME      1.1.1.69
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.69
+                 R01740  D-Gluconic acid + NADP+ <=> 5-Dehydro-D-gluconate + NADPH + H+
+DBLINKS     RHEA: 23939
+///
+
+ENTRY       R01741                      Reaction
+NAME        D-gluconate:(acceptor) 2-oxidoreductase
+DEFINITION  D-Gluconic acid + FAD <=> 2-Keto-D-gluconic acid + FADH2
+EQUATION    C00257 + C00016 <=> C06473 + C01352
+RCLASS      RC00084  C00257_C06473
+            RC00126  C00016_C01352
+ENZYME      1.1.99.3
+PATHWAY     rn00030  Pentose phosphate pathway
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.99  With unknown physiological acceptors
+                1.1.99.3
+                 R01741  D-Gluconic acid + FAD <=> 2-Keto-D-gluconic acid + FADH2
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.99.3
+               R01742  Acceptor <=> Reduced acceptor
+                R01741  FAD <=> FADH2
+ORTHOLOGY   K06150  gluconate 2-dehydrogenase (acceptor) , cytochrome c subunit [EC:1.1.99.3]
+            K06151  gluconate 2-dehydrogenase alpha chain [EC:1.1.99.3]
+            K06152  gluconate 2-dehydrogenase gamma chain [EC:1.1.99.3]
+DBLINKS     RHEA: 30782
+///
+
+ENTRY       R01742                      Reaction
+NAME        D-gluconate:acceptor 2-oxidoreductase
+DEFINITION  D-Gluconic acid + Acceptor <=> 2-Keto-D-gluconic acid + Reduced acceptor
+EQUATION    C00257 + C00028 <=> C06473 + C00030
+RCLASS      RC00084  C00257_C06473
+ENZYME      1.1.99.3
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.99  With unknown physiological acceptors
+                1.1.99.3
+                 R01742  D-Gluconic acid + Acceptor <=> 2-Keto-D-gluconic acid + Reduced acceptor
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.99.3
+               R01742  Acceptor <=> Reduced acceptor
+DBLINKS     RHEA: 12772
+///
+
+ENTRY       R01745                      Reaction
+NAME        (R)-glycerate:NAD+ oxidoreductase
+DEFINITION  D-Glycerate + NAD+ <=> 2-Hydroxy-3-oxopropanoate + NADH + H+
+EQUATION    C00258 + C00003 <=> C01146 + C00004 + C00080
+COMMENT     NADP+ (see R01747)
+RCLASS      RC00001  C00003_C00004
+            RC00099  C00258_C01146
+ENZYME      1.1.1.60
+PATHWAY     rn00630  Glyoxylate and dicarboxylate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.60
+                 R01745  D-Glycerate + NAD+ <=> 2-Hydroxy-3-oxopropanoate + NADH + H+
+ORTHOLOGY   K00042  2-hydroxy-3-oxopropionate reductase [EC:1.1.1.60]
+DBLINKS     RHEA: 18848
+///
+
+ENTRY       R01747                      Reaction
+NAME        (R)-glycerate:NADP+ oxidoreductase
+DEFINITION  D-Glycerate + NADP+ <=> 2-Hydroxy-3-oxopropanoate + NADPH + H+
+EQUATION    C00258 + C00006 <=> C01146 + C00005 + C00080
+COMMENT     NAD+ (see R01745)
+RCLASS      RC00001  C00005_C00006
+            RC00099  C00258_C01146
+ENZYME      1.1.1.60
+PATHWAY     rn00630  Glyoxylate and dicarboxylate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.60
+                 R01747  D-Glycerate + NADP+ <=> 2-Hydroxy-3-oxopropanoate + NADPH + H+
+ORTHOLOGY   K00042  2-hydroxy-3-oxopropionate reductase [EC:1.1.1.60]
+DBLINKS     RHEA: 18844
+///
+
+ENTRY       R01752                      Reaction
+NAME        D-glyceraldehyde:NAD+ oxidoreductase
+DEFINITION  D-Glyceraldehyde + NAD+ + H2O <=> D-Glycerate + NADH + H+
+EQUATION    C00577 + C00003 + C00001 <=> C00258 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00242  C00258_C00577
+ENZYME      1.2.1.3
+PATHWAY     rn00561  Glycerolipid metabolism
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.3
+                 R01752  D-Glyceraldehyde + NAD+ + H2O <=> D-Glycerate + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.2.1.3
+               R00538  Aldehyde <=> Carboxylate
+                R01752  D-Glyceraldehyde <=> D-Glycerate
+ORTHOLOGY   K00128  aldehyde dehydrogenase (NAD+) [EC:1.2.1.3]
+            K00149  aldehyde dehydrogenase family 9 member A1 [EC:1.2.1.47 1.2.1.3]
+            K14085  aldehyde dehydrogenase family 7 member A1 [EC:1.2.1.31 1.2.1.8 1.2.1.3]
+DBLINKS     RHEA: 30786
+///
+
+ENTRY       R01757                      Reaction
+NAME        L-arabinose:NAD+ 1-oxidoreductase
+DEFINITION  L-Arabinose + NAD+ <=> L-Arabinono-1,4-lactone + NADH + H+
+EQUATION    C00259 + C00003 <=> C01114 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00187  C00259_C01114
+ENZYME      1.1.1.46        1.1.1.376
+PATHWAY     rn00053  Ascorbate and aldarate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.46
+                 R01757  L-Arabinose + NAD+ <=> L-Arabinono-1,4-lactone + NADH + H+
+                1.1.1.376
+                 R01757  L-Arabinose + NAD+ <=> L-Arabinono-1,4-lactone + NADH + H+
+ORTHOLOGY   K13873  L-arabinose 1-dehydrogenase [EC:1.1.1.376]
+            K19660  L-arabinose 1-dehydrogenase [NAD(P)+] [EC:1.1.1.376]
+DBLINKS     RHEA: 17928
+///
+
+ENTRY       R01761                      Reaction
+NAME        L-arabinose aldose-ketose-isomerase
+DEFINITION  L-Arabinose <=> L-Ribulose
+EQUATION    C00259 <=> C00508
+RCLASS      RC00516  C00259_C00508
+ENZYME      5.3.1.4
+PATHWAY     rn00040  Pentose and glucuronate interconversions
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.3  Intramolecular oxidoreductases
+               5.3.1  Interconverting aldoses and ketoses, and related compounds
+                5.3.1.4
+                 R01761  L-Arabinose <=> L-Ribulose
+ORTHOLOGY   K01804  L-arabinose isomerase [EC:5.3.1.4]
+DBLINKS     RHEA: 14824
+///
+
+ENTRY       R01762                      Reaction
+NAME        alpha-L-arabinan arabinofuranohydrolase
+DEFINITION  Arabinan + H2O <=> Arabinan + L-Arabinose
+EQUATION    C02474 + C00001 <=> C02474 + C00259
+ENZYME      3.2.1.55
+PATHWAY     rn00520  Amino sugar and nucleotide sugar metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.55
+                 R01762  Arabinan + H2O <=> Arabinan + L-Arabinose
+ORTHOLOGY   K01209  alpha-L-arabinofuranosidase [EC:3.2.1.55]
+            K15921  arabinoxylan arabinofuranohydrolase [EC:3.2.1.55]
+            K20844  non-reducing end alpha-L-arabinofuranosidase [EC:3.2.1.55]
+///

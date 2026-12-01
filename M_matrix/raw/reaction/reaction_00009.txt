@@ -1,0 +1,258 @@
+ENTRY       R00199                      Reaction
+NAME        ATP:pyruvate,water phosphotransferase
+DEFINITION  ATP + Pyruvate + H2O <=> AMP + Phosphoenolpyruvate + Orthophosphate
+EQUATION    C00002 + C00022 + C00001 <=> C00020 + C00074 + C00009
+COMMENT     multi-step reaction
+RCLASS      RC00002  C00002_C00020
+            RC00015  C00022_C00074
+ENZYME      2.7.9.2
+PATHWAY     rn00010  Glycolysis / Gluconeogenesis
+            rn00620  Pyruvate metabolism
+            rn00680  Methane metabolism
+            rn00720  Other carbon fixation pathways
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+MODULE      M00173  Reductive citrate cycle (Arnon-Buchanan cycle)
+            M00374  Dicarboxylate-hydroxybutyrate cycle
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.9  Phosphotransferases with paired acceptors
+                2.7.9.2
+                 R00199  ATP + Pyruvate + H2O <=> AMP + Phosphoenolpyruvate + Orthophosphate
+            Overall reaction [br08210.html]
+             Carbon fixation
+              R00199
+ORTHOLOGY   K01007  pyruvate, water dikinase [EC:2.7.9.2]
+DBLINKS     RHEA: 11367
+///
+
+ENTRY       R00200                      Reaction
+NAME        ATP:pyruvate 2-O-phosphotransferase
+DEFINITION  ATP + Pyruvate <=> ADP + Phosphoenolpyruvate
+EQUATION    C00002 + C00022 <=> C00008 + C00074
+RCLASS      RC00002  C00002_C00008
+            RC00015  C00022_C00074
+ENZYME      2.7.1.40
+PATHWAY     rn00010  Glycolysis / Gluconeogenesis
+            rn00620  Pyruvate metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+            rn01230  Biosynthesis of amino acids
+MODULE      M00001  Glycolysis (Embden-Meyerhof pathway), glucose => pyruvate
+            M00002  Glycolysis, core module involving three-carbon compounds
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.40
+                 R00200  ATP + Pyruvate <=> ADP + Phosphoenolpyruvate
+ORTHOLOGY   K00873  pyruvate kinase [EC:2.7.1.40]
+            K12406  pyruvate kinase isozymes R/L [EC:2.7.1.40]
+DBLINKS     RHEA: 18160
+///
+
+ENTRY       R00203                      Reaction
+NAME        pyruvaldehyde:NAD+ oxidoreductase;
+            2-oxopropanal:NAD+ oxidoreductase
+DEFINITION  Methylglyoxal + NAD+ + H2O <=> Pyruvate + NADH + H+
+EQUATION    C00546 + C00003 + C00001 <=> C00022 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00104  C00022_C00546
+ENZYME      1.2.1.22        1.2.1.23
+PATHWAY     rn00620  Pyruvate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.22
+                 R00203  Methylglyoxal + NAD+ + H2O <=> Pyruvate + NADH + H+
+                1.2.1.23
+                 R00203  Methylglyoxal + NAD+ + H2O <=> Pyruvate + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.2.1.23
+               R01337  2-Oxoaldehyde <=> 2-Oxo acid
+                R00203  Methylglyoxal <=> Pyruvate
+ORTHOLOGY   K07248  lactaldehyde dehydrogenase / glycolaldehyde dehydrogenase [EC:1.2.1.22 1.2.1.21]
+DBLINKS     RHEA: 52007
+///
+
+ENTRY       R00206                      Reaction
+NAME        ATP:pyruvate,phosphate phosphotransferase
+DEFINITION  ATP + Pyruvate + Orthophosphate <=> AMP + Phosphoenolpyruvate + Diphosphate
+EQUATION    C00002 + C00022 + C00009 <=> C00020 + C00074 + C00013
+COMMENT     multi-step reaction
+RCLASS      RC00002  C00002_C00020
+            RC00015  C00022_C00074
+ENZYME      2.7.9.1
+PATHWAY     rn00010  Glycolysis / Gluconeogenesis
+            rn00620  Pyruvate metabolism
+            rn00710  Carbon fixation by Calvin cycle
+            rn00720  Other carbon fixation pathways
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+MODULE      M00169  CAM (Crassulacean acid metabolism), light
+            M00171  C4-dicarboxylic acid cycle, NAD - malic enzyme type
+            M00172  C4-dicarboxylic acid cycle, NADP - malic enzyme type
+            M00173  Reductive citrate cycle (Arnon-Buchanan cycle)
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.9  Phosphotransferases with paired acceptors
+                2.7.9.1
+                 R00206  ATP + Pyruvate + Orthophosphate <=> AMP + Phosphoenolpyruvate + Diphosphate
+            Overall reaction [br08210.html]
+             Carbon fixation
+              R00206
+ORTHOLOGY   K01006  pyruvate, orthophosphate dikinase [EC:2.7.9.1]
+DBLINKS     RHEA: 10759
+///
+
+ENTRY       R00207                      Reaction
+NAME        pyruvate:oxygen 2-oxidoreductase (phosphorylating)
+DEFINITION  Pyruvate + Orthophosphate + Oxygen <=> Acetyl phosphate + Hydrogen peroxide + CO2
+EQUATION    C00022 + C00009 + C00007 <=> C00227 + C00027 + C00011
+RCLASS      RC02745  C00022_C00227
+            RC02755  C00007_C00027
+ENZYME      1.2.3.3
+PATHWAY     rn00620  Pyruvate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.3  With oxygen as acceptor
+                1.2.3.3
+                 R00207  Pyruvate + Orthophosphate + Oxygen <=> Acetyl phosphate + Hydrogen peroxide + CO2
+ORTHOLOGY   K00158  pyruvate oxidase [EC:1.2.3.3]
+DBLINKS     RHEA: 20851
+///
+
+ENTRY       R00212                      Reaction
+NAME        acetyl-CoA:formate C-acetyltransferase
+DEFINITION  Acetyl-CoA + Formate <=> CoA + Pyruvate
+EQUATION    C00024 + C00058 <=> C00010 + C00022
+RCLASS      RC00004  C00010_C00024
+            RC01181  C00022_C00058
+            RC02742  C00022_C00024
+ENZYME      2.3.1.54
+PATHWAY     rn00620  Pyruvate metabolism
+            rn00650  Butanoate metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.54
+                 R00212  Acetyl-CoA + Formate <=> CoA + Pyruvate
+ORTHOLOGY   K00656  formate C-acetyltransferase [EC:2.3.1.54]
+DBLINKS     RHEA: 11847
+///
+
+ENTRY       R00214                      Reaction
+NAME        (S)-malate:NAD+ oxidoreductase (decarboxylating)
+DEFINITION  (S)-Malate + NAD+ <=> Pyruvate + CO2 + NADH + H+
+EQUATION    C00149 + C00003 <=> C00022 + C00011 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00105  C00022_C00149
+ENZYME      1.1.1.38        1.1.1.39
+PATHWAY     rn00620  Pyruvate metabolism
+            rn00710  Carbon fixation by Calvin cycle
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+MODULE      M00171  C4-dicarboxylic acid cycle, NAD - malic enzyme type
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.38
+                 R00214  (S)-Malate + NAD+ <=> Pyruvate + CO2 + NADH + H+
+                1.1.1.39
+                 R00214  (S)-Malate + NAD+ <=> Pyruvate + CO2 + NADH + H+
+ORTHOLOGY   K00027  malate dehydrogenase (oxaloacetate-decarboxylating) [EC:1.1.1.38]
+            K00028  malate dehydrogenase (decarboxylating) [EC:1.1.1.39]
+DBLINKS     RHEA: 12656
+///
+
+ENTRY       R00216                      Reaction
+NAME        (S)-malate:NADP+ oxidoreductase(oxaloacetate-decarboxylating)
+DEFINITION  (S)-Malate + NADP+ <=> Pyruvate + CO2 + NADPH + H+
+EQUATION    C00149 + C00006 <=> C00022 + C00011 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00105  C00022_C00149
+ENZYME      1.1.1.40
+PATHWAY     rn00620  Pyruvate metabolism
+            rn00710  Carbon fixation by Calvin cycle
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+MODULE      M00169  CAM (Crassulacean acid metabolism), light
+            M00172  C4-dicarboxylic acid cycle, NADP - malic enzyme type
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.40
+                 R00216  (S)-Malate + NADP+ <=> Pyruvate + CO2 + NADPH + H+
+ORTHOLOGY   K00029  malate dehydrogenase (oxaloacetate-decarboxylating)(NADP+) [EC:1.1.1.40]
+DBLINKS     RHEA: 18256
+///
+
+ENTRY       R00217                      Reaction
+NAME        oxaloacetate carboxy-lyase (pyruvate-forming)
+DEFINITION  Oxaloacetate <=> Pyruvate + CO2
+EQUATION    C00036 <=> C00022 + C00011
+RCLASS      RC00040  C00022_C00036
+ENZYME      1.1.1.38        1.1.1.40        4.1.1.112
+PATHWAY     rn00620  Pyruvate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.38
+                 R00217  Oxaloacetate <=> Pyruvate + CO2
+                1.1.1.40
+                 R00217  Oxaloacetate <=> Pyruvate + CO2
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.1  Carboxy-lyases
+                4.1.1.112
+                 R00217  Oxaloacetate <=> Pyruvate + CO2
+ORTHOLOGY   K01003  oxaloacetate decarboxylase [EC:4.1.1.112]
+DBLINKS     RHEA: 15644
+///
+
+ENTRY       R00220                      Reaction
+NAME        L-serine ammonia-lyase
+DEFINITION  L-Serine <=> Pyruvate + Ammonia
+EQUATION    C00065 <=> C00022 + C00014
+RCLASS      RC02600  C00022_C00065
+ENZYME      4.3.1.17        4.3.1.19
+PATHWAY     rn00260  Glycine, serine and threonine metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01200  Carbon metabolism
+            rn01230  Biosynthesis of amino acids
+MODULE      M00975  Betaine degradation, bacteria, betaine => pyruvate
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.3  Carbon-nitrogen lyases
+               4.3.1  Ammonia-lyases
+                4.3.1.17
+                 R00220  L-Serine <=> Pyruvate + Ammonia
+                4.3.1.19
+                 R00220  L-Serine <=> Pyruvate + Ammonia
+ORTHOLOGY   K01752  L-serine dehydratase [EC:4.3.1.17]
+            K01754  threonine dehydratase [EC:4.3.1.19]
+            K17989  L-serine/L-threonine ammonia-lyase [EC:4.3.1.17 4.3.1.19]
+DBLINKS     RHEA: 19172
+///

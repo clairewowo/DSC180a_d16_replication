@@ -1,0 +1,285 @@
+ENTRY       R00750                      Reaction
+NAME        4-hydroxy-2-oxopentanoate pyruvate-lyase (acetaldehyde-forming)
+DEFINITION  Acetaldehyde + Pyruvate <=> 4-Hydroxy-2-oxopentanoate
+EQUATION    C00084 + C00022 <=> C03589
+RCLASS      RC00307  C00022_C03589
+            RC00371  C00084_C03589
+ENZYME      4.1.3.39
+PATHWAY     rn00360  Phenylalanine metabolism
+            rn00362  Benzoate degradation
+            rn00621  Dioxin degradation
+            rn00622  Xylene degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01220  Degradation of aromatic compounds
+MODULE      M00545  Trans-cinnamate degradation, trans-cinnamate => acetyl-CoA
+            M00569  Catechol meta-cleavage, catechol => acetyl-CoA / 4-methylcatechol => propanoyl-CoA
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.3  Oxo-acid-lyases
+                4.1.3.39
+                 R00750  Acetaldehyde + Pyruvate <=> 4-Hydroxy-2-oxopentanoate
+ORTHOLOGY   K01666  4-hydroxy 2-oxovalerate aldolase [EC:4.1.3.39]
+            K18365  4-hydroxy-2-oxovalerate/4-hydroxy-2-oxohexanoate aldolase [EC:4.1.3.39 4.1.3.43]
+DBLINKS     RHEA: 22627
+///
+
+ENTRY       R00751                      Reaction
+NAME        L-threonine acetaldehyde-lyase (glycine-forming)
+DEFINITION  L-Threonine <=> Glycine + Acetaldehyde
+EQUATION    C00188 <=> C00037 + C00084
+RCLASS      RC00312  C00037_C00188
+            RC00372  C00084_C00188
+ENZYME      4.1.2.5         4.1.2.48
+PATHWAY     rn00260  Glycine, serine and threonine metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01230  Biosynthesis of amino acids
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.2  Aldehyde-lyases
+                4.1.2.5
+                 R00751  L-Threonine <=> Glycine + Acetaldehyde
+                4.1.2.48
+                 R00751  L-Threonine <=> Glycine + Acetaldehyde
+ORTHOLOGY   K01620  threonine aldolase [EC:4.1.2.48]
+DBLINKS     RHEA: 19628
+///
+
+ENTRY       R00754                      Reaction
+NAME        ethanol:NAD+ oxidoreductase
+DEFINITION  Ethanol + NAD+ <=> Acetaldehyde + NADH + H+
+EQUATION    C00469 + C00003 <=> C00084 + C00004 + C00080
+COMMENT     NADP+ (ec 1.1.1.71, see R00746)
+RCLASS      RC00001  C00003_C00004
+            RC00088  C00084_C00469
+ENZYME      1.1.1.1         1.1.1.71
+PATHWAY     rn00010  Glycolysis / Gluconeogenesis
+            rn00620  Pyruvate metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.1
+                 R00754  Ethanol + NAD+ <=> Acetaldehyde + NADH + H+
+                1.1.1.71
+                 R00754  Ethanol + NAD+ <=> Acetaldehyde + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.1
+               R00623  Primary alcohol <=> Aldehyde
+                R00754  Ethanol <=> Acetaldehyde
+              1.1.1.71
+               R07326  Alcohol <=> Aldehyde
+                R00754  Ethanol <=> Acetaldehyde
+ORTHOLOGY   K00001  alcohol dehydrogenase [EC:1.1.1.1]
+            K00121  S-(hydroxymethyl)glutathione dehydrogenase / alcohol dehydrogenase [EC:1.1.1.284 1.1.1.1]
+            K04022  alcohol dehydrogenase
+            K04072  acetaldehyde dehydrogenase / alcohol dehydrogenase [EC:1.2.1.10 1.1.1.1]
+            K13951  alcohol dehydrogenase 1/7 [EC:1.1.1.1]
+            K13952  alcohol dehydrogenase 6 [EC:1.1.1.1]
+            K13953  alcohol dehydrogenase, propanol-preferring [EC:1.1.1.1]
+            K13954  alcohol dehydrogenase [EC:1.1.1.1]
+            K13980  alcohol dehydrogenase 4 [EC:1.1.1.1]
+            K18857  alcohol dehydrogenase class-P [EC:1.1.1.1]
+            K28615  alcohol / (R,R)-butanediol / aldehyde dehydrogenase [EC:1.1.1.1 1.1.1.4 1.2.1.3]
+DBLINKS     RHEA: 25293
+///
+
+ENTRY       R00755                      Reaction
+DEFINITION  Acetaldehyde + Thiamin diphosphate <=> 2-(alpha-Hydroxyethyl)thiamine diphosphate
+EQUATION    C00084 + C00068 <=> C05125
+COMMENT     TPP-dependent enzymatic reaction (see R00224), following after R00014
+RCLASS      RC00027  C00068_C05125
+            RC00375  C00084_C05125
+ENZYME      4.1.1.1
+PATHWAY     rn00010  Glycolysis / Gluconeogenesis
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.1  Carboxy-lyases
+                4.1.1.1
+                 R00755  Acetaldehyde + Thiamin diphosphate <=> 2-(alpha-Hydroxyethyl)thiamine diphosphate
+ORTHOLOGY   K01568  pyruvate decarboxylase [EC:4.1.1.1]
+///
+
+ENTRY       R00756                      Reaction
+NAME        ATP:D-fructose-6-phosphate 1-phosphotransferase
+DEFINITION  ATP + D-Fructose 6-phosphate <=> ADP + D-Fructose 1,6-bisphosphate
+EQUATION    C00002 + C00085 <=> C00008 + C00354
+RCLASS      RC00002  C00002_C00008
+            RC00017  C00085_C00354
+ENZYME      2.7.1.11
+PATHWAY     rn00010  Glycolysis / Gluconeogenesis
+            rn00030  Pentose phosphate pathway
+            rn00051  Fructose and mannose metabolism
+            rn00680  Methane metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+            rn01230  Biosynthesis of amino acids
+MODULE      M00001  Glycolysis (Embden-Meyerhof pathway), glucose => pyruvate
+            M00345  Formaldehyde assimilation, ribulose monophosphate pathway
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.11
+                 R00756  ATP + D-Fructose 6-phosphate <=> ADP + D-Fructose 1,6-bisphosphate
+ORTHOLOGY   K00850  6-phosphofructokinase 1 [EC:2.7.1.11]
+            K16370  6-phosphofructokinase 2 [EC:2.7.1.11]
+            K21071  ATP-dependent phosphofructokinase / diphosphate-dependent phosphofructokinase [EC:2.7.1.11 2.7.1.90]
+            K24182  6-phosphofructokinase [EC:2.7.1.11]
+DBLINKS     RHEA: 16112
+///
+
+ENTRY       R00758                      Reaction
+NAME        D-mannitol-1-phosphate:NAD+ 5-oxidoreductase
+DEFINITION  D-Mannitol 1-phosphate + NAD+ <=> D-Fructose 6-phosphate + NADH + H+
+EQUATION    C00644 + C00003 <=> C00085 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00085  C00085_C00644
+ENZYME      1.1.1.17
+PATHWAY     rn00051  Fructose and mannose metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.17
+                 R00758  D-Mannitol 1-phosphate + NAD+ <=> D-Fructose 6-phosphate + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.17
+               R00758  D-Fructose 6-phosphate
+ORTHOLOGY   K00009  mannitol-1-phosphate 5-dehydrogenase [EC:1.1.1.17]
+DBLINKS     RHEA: 19664
+///
+
+ENTRY       R00760                      Reaction
+NAME        ATP:D-fructose 6-phosphotransferase
+DEFINITION  ATP + D-Fructose <=> ADP + D-Fructose 6-phosphate
+EQUATION    C00002 + C00095 <=> C00008 + C00085
+RCLASS      RC00002  C00002_C00008
+            RC00017  C00085_C00095
+ENZYME      2.7.1.1         2.7.1.4
+PATHWAY     rn00051  Fructose and mannose metabolism
+            rn00500  Starch and sucrose metabolism
+            rn00520  Amino sugar and nucleotide sugar metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01250  Biosynthesis of nucleotide sugars
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.1
+                 R00760  ATP + D-Fructose <=> ADP + D-Fructose 6-phosphate
+                2.7.1.4
+                 R00760  ATP + D-Fructose <=> ADP + D-Fructose 6-phosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.7.1.1
+               R02848  D-Hexose <=> D-Hexose 6-phosphate
+                R00760  D-Fructose <=> D-Fructose 6-phosphate
+              2.7.1.4
+               R00760  D-Fructose <=> D-Fructose 6-phosphate
+ORTHOLOGY   K00844  hexokinase [EC:2.7.1.1]
+            K00847  fructokinase [EC:2.7.1.4]
+DBLINKS     RHEA: 16128
+///
+
+ENTRY       R00761                      Reaction
+NAME        D-fructose-6-phosphate D-erythrose-4-phosphate-lyase (adding phosphate; acetyl-phosphate-forming)
+DEFINITION  D-Fructose 6-phosphate + Orthophosphate <=> Acetyl phosphate + D-Erythrose 4-phosphate + H2O
+EQUATION    C00085 + C00009 <=> C00227 + C00279 + C00001
+RCLASS      RC00226  C00085_C00279
+ENZYME      4.1.2.22
+PATHWAY     rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.2  Aldehyde-lyases
+                4.1.2.22
+                 R00761  D-Fructose 6-phosphate + Orthophosphate <=> Acetyl phosphate + D-Erythrose 4-phosphate + H2O
+ORTHOLOGY   K01621  xylulose-5-phosphate/fructose-6-phosphate phosphoketolase [EC:4.1.2.9 4.1.2.22]
+DBLINKS     RHEA: 12199
+///
+
+ENTRY       R00762                      Reaction
+NAME        D-fructose-1,6-bisphosphate 1-phosphohydrolase
+DEFINITION  D-Fructose 1,6-bisphosphate + H2O <=> D-Fructose 6-phosphate + Orthophosphate
+EQUATION    C00354 + C00001 <=> C00085 + C00009
+RCLASS      RC00017  C00085_C00354
+ENZYME      3.1.3.11
+PATHWAY     rn00010  Glycolysis / Gluconeogenesis
+            rn00030  Pentose phosphate pathway
+            rn00051  Fructose and mannose metabolism
+            rn00680  Methane metabolism
+            rn00710  Carbon fixation by Calvin cycle
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+MODULE      M00003  Gluconeogenesis, oxaloacetate => fructose-6P
+            M00165  Reductive pentose phosphate cycle (Calvin cycle)
+            M00344  Formaldehyde assimilation, xylulose monophosphate pathway
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.3  Phosphoric-monoester hydrolases
+                3.1.3.11
+                 R00762  D-Fructose 1,6-bisphosphate + H2O <=> D-Fructose 6-phosphate + Orthophosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.1.3.11
+               R00762  D-Fructose 1,6-bisphosphate <=> D-Fructose 6-phosphate
+            Overall reaction [br08210.html]
+             Oxygenic photosynthesis
+              R00762
+             Carbon fixation
+              R00762
+ORTHOLOGY   K01086  fructose-1,6-bisphosphatase I / sedoheptulose-1,7-bisphosphatase [EC:3.1.3.11 3.1.3.37]
+            K01622  fructose 1,6-bisphosphate aldolase/phosphatase [EC:4.1.2.13 3.1.3.11]
+            K02446  fructose-1,6-bisphosphatase II [EC:3.1.3.11]
+            K03841  fructose-1,6-bisphosphatase I [EC:3.1.3.11]
+            K04041  fructose-1,6-bisphosphatase III [EC:3.1.3.11]
+            K11532  fructose-1,6-bisphosphatase II / sedoheptulose-1,7-bisphosphatase [EC:3.1.3.11 3.1.3.37]
+            K28849  fructose-bisphosphatase [EC:3.1.3.11]
+DBLINKS     RHEA: 11067
+///
+
+ENTRY       R00764                      Reaction
+NAME        diphosphate:D-fructose-6-phosphate 1-phosphotransferase
+DEFINITION  Diphosphate + D-Fructose 6-phosphate <=> Orthophosphate + D-Fructose 1,6-bisphosphate
+EQUATION    C00013 + C00085 <=> C00009 + C00354
+RCLASS      RC00017  C00085_C00354
+ENZYME      2.7.1.90
+PATHWAY     rn00010  Glycolysis / Gluconeogenesis
+            rn00030  Pentose phosphate pathway
+            rn00051  Fructose and mannose metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.90
+                 R00764  Diphosphate + D-Fructose 6-phosphate <=> Orthophosphate + D-Fructose 1,6-bisphosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.7.1.90
+               R00764  D-Fructose 6-phosphate <=> D-Fructose 1,6-bisphosphate
+ORTHOLOGY   K00895  diphosphate-dependent phosphofructokinase [EC:2.7.1.90]
+            K21071  ATP-dependent phosphofructokinase / diphosphate-dependent phosphofructokinase [EC:2.7.1.11 2.7.1.90]
+DBLINKS     RHEA: 13616
+///

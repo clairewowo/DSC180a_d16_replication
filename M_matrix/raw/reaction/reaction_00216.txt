@@ -1,0 +1,163 @@
+ENTRY       R06102                      Reaction
+DEFINITION  Sucrose 6'-phosphate + H2O <=> beta-D-Fructose + alpha-D-Glucose 6-phosphate
+EQUATION    G10508 + C00001 <=> C02336 + C00668
+ENZYME      3.2.1.26
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.26
+                 R06102  Sucrose 6'-phosphate + H2O <=> beta-D-Fructose + alpha-D-Glucose 6-phosphate
+///
+
+ENTRY       R06103                      Reaction
+DEFINITION  Trehalose + H2O <=> 2 D-Glucose
+EQUATION    G00293 + C00001 <=> 2 C00031
+REMARK      Same as: R00010
+ENZYME      3.2.1.28
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.28
+                 R06103  Trehalose + H2O <=> 2 D-Glucose
+///
+
+ENTRY       R06110                      Reaction
+DEFINITION  Lactose 6'-phosphate + H2O <=> beta-D-Glucose + D-Galactose 6-phosphate
+EQUATION    G10517 + C00001 <=> C00221 + C01113
+REMARK      Same as: R03256
+ENZYME      3.2.1.85
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.85
+                 R06110  Lactose 6'-phosphate + H2O <=> beta-D-Glucose + D-Galactose 6-phosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.2.1.85
+               R03255  6-Phospho-beta-D-galactoside <=> Alcohol
+                R06110  Lactose 6'-phosphate <=> beta-D-Glucose
+///
+
+ENTRY       R06112                      Reaction
+DEFINITION  G10518 + H2O <=> D-Glucose + D-Glucose 6-phosphate
+EQUATION    G10518 + C00001 <=> C00031 + C00092
+REMARK      Same as: R00839
+ENZYME      3.2.1.86
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.86
+                 R06112  G10518 + H2O <=> D-Glucose + D-Glucose 6-phosphate
+///
+
+ENTRY       R06113                      Reaction
+DEFINITION  H2O + Trehalose 6-phosphate <=> D-Glucose + D-Glucose 6-phosphate
+EQUATION    C00001 + G09795 <=> C00031 + C00092
+REMARK      Same as: R00837
+ENZYME      3.2.1.93        3.2.1.122
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.93
+                 R06113  H2O + Trehalose 6-phosphate <=> D-Glucose + D-Glucose 6-phosphate
+                3.2.1.122
+                 R06113  H2O + Trehalose 6-phosphate <=> D-Glucose + D-Glucose 6-phosphate
+ORTHOLOGY   K01226  trehalose-6-phosphate hydrolase [EC:3.2.1.93]
+            K01232  maltose-6'-phosphate glucosidase [EC:3.2.1.122]
+///
+
+ENTRY       R06114                      Reaction
+DEFINITION  Lactose + H2O <=> D-Glucose + beta-D-Galactose
+EQUATION    G10504 + C00001 <=> C00031 + C00962
+REMARK      Same as: R01100
+ENZYME      3.2.1.23        3.2.1.108
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.23
+                 R06114  Lactose + H2O <=> D-Glucose + beta-D-Galactose
+                3.2.1.108
+                 R06114  Lactose + H2O <=> D-Glucose + beta-D-Galactose
+ORTHOLOGY   K01190  beta-galactosidase [EC:3.2.1.23]
+            K01229  lactase-phlorizin hydrolase [EC:3.2.1.108 3.2.1.62]
+            K12111  evolved beta-galactosidase subunit alpha [EC:3.2.1.23]
+///
+
+ENTRY       R06115                      Reaction
+DEFINITION  H2O + Maltose 6'-phosphate <=> D-Glucose + D-Glucose 6-phosphate
+EQUATION    C00001 + G10519 <=> C00031 + C00092
+REMARK      Same as: R00838
+ENZYME      3.2.1.122
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.122
+                 R06115  H2O + Maltose 6'-phosphate <=> D-Glucose + D-Glucose 6-phosphate
+///
+
+ENTRY       R06117                      Reaction
+NAME        (+)-trans-carveol: NAD+ oxidoreductase
+DEFINITION  (+)-trans-Carveol + NAD+ <=> (+)-(S)-Carvone + NADH + H+
+EQUATION    C11409 + C00003 <=> C11383 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00850  C11383_C11409
+ENZYME      1.1.1.275
+PATHWAY     rn00902  Monoterpenoid biosynthesis
+            rn00903  Limonene degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.275
+                 R06117  (+)-trans-Carveol + NAD+ <=> (+)-(S)-Carvone + NADH + H+
+DBLINKS     RHEA: 14828
+///
+
+ENTRY       R06121                      Reaction
+NAME        CMP-N-acetylneuraminate:lactosylceramide alpha-2,6-N-acetylneuraminyltransferase
+DEFINITION  Lactosylceramide + CMP-N-acetylneuraminate <=> GM3 + CMP
+EQUATION    G00092 + G10616 <=> G01185 + G10621
+REMARK      Same as: R03489
+ENZYME      2.4.3.1
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.3  Sialyltransferases
+                2.4.3.1
+                 R06121  Lactosylceramide + CMP-N-acetylneuraminate <=> GM3 + CMP
+            Glycosyltransferase reactions [br08203.html]
+             Sialyltransferase reactions
+              R06121
+///
+
+ENTRY       R06124                      Reaction
+DEFINITION  alpha-Amino acid + H2O + Oxygen <=> 2-Oxo acid + Ammonia + Hydrogen peroxide
+EQUATION    C05167 + C00001 + C00007 <=> C00161 + C00014 + C00027
+COMMENT     general reaction
+RCLASS      RC00025  C00161_C05167
+            RC02755  C00007_C00027
+ENZYME      1.4.3.1         1.4.3.2         1.4.3.3         1.4.3.7         
+            1.4.3.11
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.3  With oxygen as acceptor
+                1.4.3.1
+                 R06124  alpha-Amino acid + H2O + Oxygen <=> 2-Oxo acid + Ammonia + Hydrogen peroxide
+                1.4.3.2
+                 R06124  alpha-Amino acid + H2O + Oxygen <=> 2-Oxo acid + Ammonia + Hydrogen peroxide
+                1.4.3.3
+                 R06124  alpha-Amino acid + H2O + Oxygen <=> 2-Oxo acid + Ammonia + Hydrogen peroxide
+                1.4.3.7
+                 R06124  alpha-Amino acid + H2O + Oxygen <=> 2-Oxo acid + Ammonia + Hydrogen peroxide
+                1.4.3.11
+                 R06124  alpha-Amino acid + H2O + Oxygen <=> 2-Oxo acid + Ammonia + Hydrogen peroxide
+///

@@ -1,0 +1,225 @@
+ENTRY       R02990                      Reaction
+NAME        succinyl-CoA:3-oxoadipate CoA-transferase
+DEFINITION  Succinyl-CoA + 3-Oxoadipate <=> Succinate + 3-Oxoadipyl-CoA
+EQUATION    C00091 + C00846 <=> C00042 + C02232
+RCLASS      RC00014  C00042_C00091  C00846_C02232
+ENZYME      2.8.3.6
+PATHWAY     rn00362  Benzoate degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.8  Transferring sulfur-containing groups
+               2.8.3  CoA-transferases
+                2.8.3.6
+                 R02990  Succinyl-CoA + 3-Oxoadipate <=> Succinate + 3-Oxoadipyl-CoA
+ORTHOLOGY   K01031  3-oxoadipate CoA-transferase, alpha subunit [EC:2.8.3.6]
+            K01032  3-oxoadipate CoA-transferase, beta subunit [EC:2.8.3.6]
+DBLINKS     RHEA: 12051
+///
+
+ENTRY       R02991                      Reaction
+NAME        4-carboxymethylbut-3-en-4-olide enol-lactonohydrolase
+DEFINITION  2-Oxo-2,3-dihydrofuran-5-acetate + H2O <=> 3-Oxoadipate
+EQUATION    C03586 + C00001 <=> C00846
+RCLASS      RC00825  C00846_C03586
+ENZYME      3.1.1.24
+PATHWAY     rn00362  Benzoate degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01220  Degradation of aromatic compounds
+MODULE      M00568  Catechol ortho-cleavage, catechol => 3-oxoadipate
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.1  Carboxylic-ester hydrolases
+                3.1.1.24
+                 R02991  2-Oxo-2,3-dihydrofuran-5-acetate + H2O <=> 3-Oxoadipate
+ORTHOLOGY   K01055  3-oxoadipate enol-lactonase [EC:3.1.1.24]
+            K14727  3-oxoadipate enol-lactonase / 4-carboxymuconolactone decarboxylase [EC:3.1.1.24 4.1.1.44]
+DBLINKS     RHEA: 10187
+///
+
+ENTRY       R02996                      Reaction
+NAME        arylsulfate:phenol sulfotransferase
+DEFINITION  Aryl sulfate + Phenol <=> Phenol + Aryl sulfate
+EQUATION    C00850 + C15584 <=> C15584 + C00850
+COMMENT     general reaction
+RCLASS      RC00128  C00850_C15584
+ENZYME      2.8.2.22
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.8  Transferring sulfur-containing groups
+               2.8.2  Sulfotransferases
+                2.8.2.22
+                 R02996  Aryl sulfate + Phenol <=> Phenol + Aryl sulfate
+DBLINKS     RHEA: 51075
+///
+
+ENTRY       R03003                      Reaction
+NAME        S-adenosyl-L-methionine:DNA-cytosine N-methyltransferase
+DEFINITION  S-Adenosyl-L-methionine + DNA cytosine <=> S-Adenosyl-L-homocysteine + DNA N4-methylcytosine
+EQUATION    C00019 + C00856 <=> C00021 + C03110
+RCLASS      RC00003  C00019_C00021
+            RC00335  C00856_C03110
+ENZYME      2.1.1.113
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.113
+                 R03003  S-Adenosyl-L-methionine + DNA cytosine <=> S-Adenosyl-L-homocysteine + DNA N4-methylcytosine
+DBLINKS     RHEA: 16860
+///
+
+ENTRY       R03004                      Reaction
+NAME        deamino-NAD+ nucleotidohydrolase
+DEFINITION  Deamino-NAD+ + H2O <=> AMP + Nicotinate D-ribonucleotide
+EQUATION    C00857 + C00001 <=> C00020 + C01185
+RCLASS      RC00002  C00020_C00857  C00857_C01185
+ENZYME      3.6.1.9         3.6.1.22
+PATHWAY     rn00760  Nicotinate and nicotinamide metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.6  Acting on acid anhydrides
+               3.6.1  In phosphorus-containing anhydrides
+                3.6.1.9
+                 R03004  Deamino-NAD+ + H2O <=> AMP + Nicotinate D-ribonucleotide
+                3.6.1.22
+                 R03004  Deamino-NAD+ + H2O <=> AMP + Nicotinate D-ribonucleotide
+ORTHOLOGY   K01513  ectonucleotide pyrophosphatase/phosphodiesterase family member 1/3 [EC:3.1.4.1 3.6.1.9]
+            K03426  NAD+ diphosphatase [EC:3.6.1.22]
+            K04765  nucleoside triphosphate diphosphatase [EC:3.6.1.9]
+            K26956  ADP-ribose/NAD+ diphosphatase [EC:3.6.1.13 3.6.1.22]
+///
+
+ENTRY       R03005                      Reaction
+NAME        ATP:nicotinamide-nucleotide adenylyltransferase
+DEFINITION  ATP + Nicotinate D-ribonucleotide <=> Diphosphate + Deamino-NAD+
+EQUATION    C00002 + C01185 <=> C00013 + C00857
+RCLASS      RC00002  C00857_C01185
+ENZYME      2.7.7.1         2.7.7.18
+PATHWAY     rn00760  Nicotinate and nicotinamide metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00115  NAD biosynthesis, aspartate => quinolinate => NAD
+            M00912  NAD biosynthesis, tryptophan => quinolinate => NAD
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.7  Nucleotidyltransferases
+                2.7.7.1
+                 R03005  ATP + Nicotinate D-ribonucleotide <=> Diphosphate + Deamino-NAD+
+                2.7.7.18
+                 R03005  ATP + Nicotinate D-ribonucleotide <=> Diphosphate + Deamino-NAD+
+ORTHOLOGY   K00952  nicotinamide-nucleotide adenylyltransferase [EC:2.7.7.1]
+            K00969  nicotinate-nucleotide adenylyltransferase [EC:2.7.7.18]
+            K06210  nicotinamide mononucleotide adenylyltransferase [EC:2.7.7.1 2.7.7.18]
+            K06211  HTH-type transcriptional regulator, transcriptional repressor of NAD biosynthesis genes [EC:2.7.7.1 2.7.1.22]
+            K13522  bifunctional NMN adenylyltransferase/nudix hydrolase [EC:2.7.7.1 3.6.1.-]
+            K19785  nicotinamide-nucleotide adenylyltransferase [EC:2.7.7.1]
+DBLINKS     RHEA: 22863
+///
+
+ENTRY       R03012                      Reaction
+NAME        L-histidinol:NAD+ oxidoreductase
+DEFINITION  L-Histidinol + NAD+ <=> L-Histidinal + NADH + H+
+EQUATION    C00860 + C00003 <=> C01929 + C00004 + C00080
+COMMENT     the first step of two-step reaction (see R01158, R03012+R01163)
+            subsequently R01163
+RCLASS      RC00001  C00003_C00004
+            RC00099  C00860_C01929
+ENZYME      1.1.1.23
+PATHWAY     rn00340  Histidine metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00026  Histidine biosynthesis, PRPP => histidine
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.23
+                 R03012  L-Histidinol + NAD+ <=> L-Histidinal + NADH + H+
+ORTHOLOGY   K00013  histidinol dehydrogenase [EC:1.1.1.23]
+            K14152  phosphoribosyl-ATP pyrophosphohydrolase / phosphoribosyl-AMP cyclohydrolase / histidinol dehydrogenase [EC:3.6.1.31 3.5.4.19 1.1.1.23]
+DBLINKS     RHEA: 33802
+///
+
+ENTRY       R03013                      Reaction
+NAME        L-histidinol-phosphate phosphohydrolase
+DEFINITION  L-Histidinol phosphate + H2O <=> L-Histidinol + Orthophosphate
+EQUATION    C01100 + C00001 <=> C00860 + C00009
+RCLASS      RC00017  C00860_C01100
+ENZYME      3.1.3.15
+PATHWAY     rn00340  Histidine metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01230  Biosynthesis of amino acids
+MODULE      M00026  Histidine biosynthesis, PRPP => histidine
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.3  Phosphoric-monoester hydrolases
+                3.1.3.15
+                 R03013  L-Histidinol phosphate + H2O <=> L-Histidinol + Orthophosphate
+ORTHOLOGY   K01089  imidazoleglycerol-phosphate dehydratase / histidinol-phosphatase [EC:4.2.1.19 3.1.3.15]
+            K04486  histidinol-phosphatase (PHP family) [EC:3.1.3.15]
+            K05602  histidinol-phosphatase [EC:3.1.3.15]
+            K18649  inositol-phosphate phosphatase / L-galactose 1-phosphate phosphatase / histidinol-phosphatase [EC:3.1.3.25 3.1.3.93 3.1.3.15]
+            K28842  histidinol-phosphatase [EC:3.1.3.15]
+DBLINKS     RHEA: 14468
+///
+
+ENTRY       R03014                      Reaction
+NAME        ATP:L-rhamnulose 1-phosphotransferase
+DEFINITION  ATP + L-Rhamnulose <=> ADP + L-Rhamnulose 1-phosphate
+EQUATION    C00002 + C00861 <=> C00008 + C01131
+RCLASS      RC00002  C00002_C00008
+            RC00017  C00861_C01131
+ENZYME      2.7.1.5
+PATHWAY     rn00051  Fructose and mannose metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.5
+                 R03014  ATP + L-Rhamnulose <=> ADP + L-Rhamnulose 1-phosphate
+ORTHOLOGY   K00848  rhamnulokinase [EC:2.7.1.5]
+DBLINKS     RHEA: 20120
+///
+
+ENTRY       R03015                      Reaction
+NAME        formylmethanofuran:ferredoxin oxidoreductase
+DEFINITION  Formylmethanofuran + 2 Oxidized ferredoxin + H2O <=> Methanofuran + 2 Reduced ferredoxin + CO2 + 2 H+
+EQUATION    C01001 + 2 C00139 + C00001 <=> C00862 + 2 C00138 + C00011 + 2 C00080
+RCLASS      RC00197  C00862_C01001
+ENZYME      1.2.7.12
+PATHWAY     rn00680  Methane metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+MODULE      M00567  Methanogenesis, CO2 => methane
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.7  With an iron-sulfur protein as acceptor
+                1.2.7.12
+                 R03015  Formylmethanofuran + 2 Oxidized ferredoxin + H2O <=> Methanofuran + 2 Reduced ferredoxin + CO2 + 2 H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.2.7.12
+               R11743  Formylmethanofuran <=> Methanofuran
+                R03015  Formylmethanofuran <=> Methanofuran
+ORTHOLOGY   K00200  formylmethanofuran dehydrogenase subunit A [EC:1.2.7.12]
+            K00201  formylmethanofuran dehydrogenase subunit B [EC:1.2.7.12]
+            K00202  formylmethanofuran dehydrogenase subunit C [EC:1.2.7.12]
+            K00203  formylmethanofuran dehydrogenase subunit D [EC:1.2.7.12]
+            K00204  4Fe-4S ferredoxin
+            K00205  4Fe-4S ferredoxin
+            K11260  4Fe-4S ferredoxin
+            K11261  formylmethanofuran dehydrogenase subunit E [EC:1.2.7.12]
+DBLINKS     RHEA: 19844
+///

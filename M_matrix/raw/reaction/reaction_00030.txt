@@ -1,0 +1,222 @@
+ENTRY       R00624                      Reaction
+NAME        secondary_alcohol:NAD+ oxidoreductase
+DEFINITION  Secondary alcohol + NAD+ <=> Ketone + NADH + H+
+EQUATION    C01612 + C00003 <=> C01450 + C00004 + C00080
+COMMENT     general reaction
+RCLASS      RC00001  C00003_C00004
+            RC00955  C01450_C01612
+ENZYME      1.1.1.1
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.1
+                 R00624  Secondary alcohol + NAD+ <=> Ketone + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.1
+               R00624  Secondary alcohol <=> Ketone
+DBLINKS     RHEA: 10743
+///
+
+ENTRY       R00625                      Reaction
+NAME        primary_alcohol:NADP+ oxidoreductase
+DEFINITION  Primary alcohol + NADP+ <=> Aldehyde + NADPH + H+
+EQUATION    C00226 + C00006 <=> C00071 + C00005 + C00080
+COMMENT     general reaction
+            NAD+ (ec 1.1.1.71, see R00623)
+RCLASS      RC00001  C00005_C00006
+            RC00050  C00071_C00226
+ENZYME      1.1.1.2         1.1.1.71
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.2
+                 R00625  Primary alcohol + NADP+ <=> Aldehyde + NADPH + H+
+                1.1.1.71
+                 R00625  Primary alcohol + NADP+ <=> Aldehyde + NADPH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.2
+               R07328  Alcohol <=> Aldehyde
+                R00625  Primary alcohol
+              1.1.1.71
+               R07328  Alcohol <=> Aldehyde
+                R00625  Primary alcohol
+///
+
+ENTRY       R00626                      Reaction
+NAME        phosphate-monoester phosphohydrolase
+DEFINITION  Orthophosphoric monoester + H2O <=> Alcohol + Orthophosphate
+EQUATION    C01153 + C00001 <=> C00069 + C00009
+COMMENT     general reaction
+RCLASS      RC00338  C00069_C01153
+ENZYME      3.1.3.1         3.1.3.2
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.3  Phosphoric-monoester hydrolases
+                3.1.3.1
+                 R00626  Orthophosphoric monoester + H2O <=> Alcohol + Orthophosphate
+                3.1.3.2
+                 R00626  Orthophosphoric monoester + H2O <=> Alcohol + Orthophosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.1.3.1
+               R00626  Orthophosphoric monoester <=> Alcohol
+              3.1.3.2
+               R00626  Orthophosphoric monoester <=> Alcohol
+DBLINKS     RHEA: 15020
+///
+
+ENTRY       R00628                      Reaction
+NAME        acetic-ester acetylhydrolase
+DEFINITION  Acetic ester + H2O <=> Alcohol + Acetate
+EQUATION    C01883 + C00001 <=> C00069 + C00033
+COMMENT     general reaction
+RCLASS      RC00339  C00069_C01883
+            RC00342  C00033_C01883
+ENZYME      3.1.1.6
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.1  Carboxylic-ester hydrolases
+                3.1.1.6
+                 R00628  Acetic ester + H2O <=> Alcohol + Acetate
+DBLINKS     RHEA: 12960
+///
+
+ENTRY       R00630                      Reaction
+NAME        carboxylic-ester hydrolase
+DEFINITION  Ester + H2O <=> Alcohol + Carboxylate
+EQUATION    C02391 + C00001 <=> C00069 + C00060
+COMMENT     general reaction
+RCLASS      RC00339  C00069_C02391
+            RC00342  C00060_C02391
+ENZYME      3.1.1.1
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.1  Carboxylic-ester hydrolases
+                3.1.1.1
+                 R00630  Ester + H2O <=> Alcohol + Carboxylate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.1.1.1
+               R00630  Ester <=> Alcohol
+DBLINKS     RHEA: 21167
+///
+
+ENTRY       R00631                      Reaction
+NAME        aldehyde:NAD+ oxidoreductase
+DEFINITION  Aldehyde + NAD+ + H2O <=> Fatty acid + NADH + H+
+EQUATION    C00071 + C00003 + C00001 <=> C00162 + C00004 + C00080
+COMMENT     general reaction
+RCLASS      RC00001  C00003_C00004
+            RC00071  C00071_C00162
+ENZYME      1.2.1.3         1.2.1.5
+PATHWAY     rn00071  Fatty acid degradation
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.3
+                 R00631  Aldehyde + NAD+ + H2O <=> Fatty acid + NADH + H+
+                1.2.1.5
+                 R00631  Aldehyde + NAD+ + H2O <=> Fatty acid + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.2.1.3
+               R00538  Aldehyde <=> Carboxylate
+                R00631  Aldehyde <=> Fatty acid
+              1.2.1.5
+               R00538  Aldehyde <=> Carboxylate
+                R00631  Aldehyde <=> Fatty acid
+ORTHOLOGY   K00128  aldehyde dehydrogenase (NAD+) [EC:1.2.1.3]
+            K00149  aldehyde dehydrogenase family 9 member A1 [EC:1.2.1.47 1.2.1.3]
+            K14085  aldehyde dehydrogenase family 7 member A1 [EC:1.2.1.31 1.2.1.8 1.2.1.3]
+DBLINKS     RHEA: 49835
+///
+
+ENTRY       R00634                      Reaction
+NAME        aldehyde:NADP+ oxidoreductase
+DEFINITION  Aldehyde + NADP+ + H2O <=> Carboxylate + NADPH + H+
+EQUATION    C00071 + C00006 + C00001 <=> C00060 + C00005 + C00080
+COMMENT     general reaction
+            NAD+ (ec 1.2.1.5, see R00538)
+RCLASS      RC00001  C00005_C00006
+            RC00071  C00060_C00071
+ENZYME      1.2.1.4         1.2.1.5
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.4
+                 R00634  Aldehyde + NADP+ + H2O <=> Carboxylate + NADPH + H+
+                1.2.1.5
+                 R00634  Aldehyde + NADP+ + H2O <=> Carboxylate + NADPH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.2.1.4
+               R00634  Aldehyde <=> Acid
+              1.2.1.5
+               R00634  Aldehyde <=> Carboxylate
+DBLINKS     RHEA: 11891
+///
+
+ENTRY       R00636                      Reaction
+NAME        2-oxo-acid carboxy-lyase (aldehyde-forming)
+DEFINITION  2-Oxo acid <=> Aldehyde + CO2
+EQUATION    C00161 <=> C00071 + C00011
+COMMENT     general reaction (see R00224)
+RCLASS      RC00343  C00071_C00161
+ENZYME      4.1.1.1
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.1  Carboxy-lyases
+                4.1.1.1
+                 R00636  2-Oxo acid <=> Aldehyde + CO2
+            IUBMB reaction hierarchy [BR:br08202]
+             4. Lyase reactions
+              4.1.1.1
+               R00636  2-Oxo acid <=> Aldehyde
+DBLINKS     RHEA: 11631
+///
+
+ENTRY       R00647                      Reaction
+DEFINITION  Ascorbate <=> L-xylo-Hexulonolactone
+EQUATION    C00072 <=> C03289
+COMMENT     spontaneous
+            the second step of two-step reaction (see R10053, R03184+R00647)
+RCLASS      RC00346  C00072_C03289
+ENZYME      1.1.3.8
+PATHWAY     rn00053  Ascorbate and aldarate metabolism
+            rn01100  Metabolic pathways
+MODULE      M00129  Ascorbate biosynthesis, animals, glucose-1P => ascorbate
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.3  With oxygen as acceptor
+                1.1.3.8
+                 R00647  Ascorbate <=> L-xylo-Hexulonolactone
+DBLINKS     RHEA: 15272
+///
+
+ENTRY       R00650                      Reaction
+NAME        S-adenosyl-L-methionine:L-homocysteine S-methyltransferase
+DEFINITION  S-Adenosyl-L-methionine + L-Homocysteine <=> S-Adenosyl-L-homocysteine + L-Methionine
+EQUATION    C00019 + C00155 <=> C00021 + C00073
+RCLASS      RC00003  C00019_C00021
+            RC00035  C00073_C00155
+ENZYME      2.1.1.10
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.10
+                 R00650  S-Adenosyl-L-methionine + L-Homocysteine <=> S-Adenosyl-L-homocysteine + L-Methionine
+ORTHOLOGY   K00547  homocysteine S-methyltransferase [EC:2.1.1.10]
+DBLINKS     RHEA: 21823
+///

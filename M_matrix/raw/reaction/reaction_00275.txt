@@ -1,0 +1,196 @@
+ENTRY       R09339                      Reaction
+NAME        methylmercury mercuric-lyase (methane-forming)
+DEFINITION  Methylmercury + H+ <=> Methane + Mercury(2+)
+EQUATION    C18672 + C00080 <=> C01438 + C00703
+RCLASS      RC02487  C01438_C18672
+ENZYME      4.99.1.2
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.99  Other lyases
+               4.99.1  Sole sub-subclass for lyases that do not belong in the other subclasses
+                4.99.1.2
+                 R09339  Methylmercury + H+ <=> Methane + Mercury(2+)
+            IUBMB reaction hierarchy [BR:br08202]
+             4. Lyase reactions
+              4.99.1.2
+               R03529  Alkylmercury <=> Alkane
+                R09339  Methylmercury <=> Methane
+///
+
+ENTRY       R09365                      Reaction
+NAME        5-methyltetrahydropteroyltri-L-glutamate:L-selenohomocysteine Se-methyltransferase
+DEFINITION  Selenohomocysteine + 5-Methyltetrahydropteroyltri-L-glutamate <=> L-Selenomethionine + Tetrahydropteroyltri-L-glutamate
+EQUATION    C05698 + C04489 <=> C05335 + C04144
+RCLASS      RC00113  C04144_C04489
+            RC01241  C05335_C05698
+ENZYME      2.1.1.13        2.1.1.14
+PATHWAY     rn00450  Selenocompound metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.13
+                 R09365  Selenohomocysteine + 5-Methyltetrahydropteroyltri-L-glutamate <=> L-Selenomethionine + Tetrahydropteroyltri-L-glutamate
+                2.1.1.14
+                 R09365  Selenohomocysteine + 5-Methyltetrahydropteroyltri-L-glutamate <=> L-Selenomethionine + Tetrahydropteroyltri-L-glutamate
+ORTHOLOGY   K00548  5-methyltetrahydrofolate--homocysteine methyltransferase [EC:2.1.1.13]
+            K00549  5-methyltetrahydropteroyltriglutamate--homocysteine methyltransferase [EC:2.1.1.14]
+            K24042  methionine synthase / methylenetetrahydrofolate reductase (NADH) [EC:2.1.1.13 1.5.1.54]
+DBLINKS     RHEA: 45019
+///
+
+ENTRY       R09366                      Reaction
+NAME        Se-methyl-L-selenocysteine methaneselenol-lyase (deaminating; pyruvate-forming)
+DEFINITION  Se-Methyl-L-selenocysteine + H2O <=> Pyruvate + Ammonia + Methaneselenol
+EQUATION    C05689 + C00001 <=> C00022 + C00014 + C05703
+RCLASS      RC01210  C05689_C05703
+            RC01245  C00022_C05689
+ENZYME      4.4.1.1         4.4.1.13
+PATHWAY     rn00450  Selenocompound metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.4  Carbon-sulfur lyases
+               4.4.1  Carbon-sulfur lyases (only sub-subclass identified to date)
+                4.4.1.1
+                 R09366  Se-Methyl-L-selenocysteine + H2O <=> Pyruvate + Ammonia + Methaneselenol
+                4.4.1.13
+                 R09366  Se-Methyl-L-selenocysteine + H2O <=> Pyruvate + Ammonia + Methaneselenol
+ORTHOLOGY   K00816  kynurenine---oxoglutarate transaminase / cysteine-S-conjugate beta-lyase / glutamine---phenylpyruvate transaminase [EC:2.6.1.7 4.4.1.13 2.6.1.64]
+            K01758  cystathionine gamma-lyase [EC:4.4.1.1]
+///
+
+ENTRY       R09372                      Reaction
+NAME        methaneselenol:NADP+ oxidoreductase
+DEFINITION  2 NADPH + 2 H+ + Methylselenic acid <=> 2 NADP+ + 2 H2O + Methaneselenol
+EQUATION    2 C00005 + 2 C00080 + C18902 <=> 2 C00006 + 2 C00001 + C05703
+RCLASS      RC00001  C00005_C00006
+            RC02518  C05703_C18902
+ENZYME      1.8.1.9
+PATHWAY     rn00450  Selenocompound metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.8  Acting on a sulfur group of donors
+               1.8.1  With NAD+ or NADP+ as acceptor
+                1.8.1.9
+                 R09372  2 NADPH + 2 H+ + Methylselenic acid <=> 2 NADP+ + 2 H2O + Methaneselenol
+ORTHOLOGY   K00384  thioredoxin reductase (NADPH) [EC:1.8.1.9]
+            K22182  thioredoxin reductase (NADPH) [EC:1.8.1.9]
+///
+
+ENTRY       R09380                      Reaction
+NAME        acyl-ACP:sn-glycerol-3-phosphate 1-O-acyltransferase
+DEFINITION  Acyl-[acyl-carrier protein] + sn-Glycerol 3-phosphate <=> 1-Acyl-sn-glycerol 3-phosphate + Acyl-carrier protein
+EQUATION    C00173 + C00093 <=> C00681 + C00229
+RCLASS      RC00039  C00173_C00229
+            RC00041  C00093_C00681
+ENZYME      2.3.1.15
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.15
+                 R09380  Acyl-[acyl-carrier protein] + sn-Glycerol 3-phosphate <=> 1-Acyl-sn-glycerol 3-phosphate + Acyl-carrier protein
+ORTHOLOGY   K00629  glycerol-3-phosphate O-acyltransferase 1/2 [EC:2.3.1.15]
+            K00630  glycerol-3-phosphate O-acyltransferase [EC:2.3.1.15]
+            K00631  glycerol-3-phosphate O-acyltransferase [EC:2.3.1.15]
+            K13506  glycerol-3-phosphate O-acyltransferase 3/4 [EC:2.3.1.15]
+            K13507  glycerol-3-phosphate O-acyltransferase / dihydroxyacetone phosphate acyltransferase [EC:2.3.1.15 2.3.1.42]
+            K13508  glycerol-3-phosphate acyltransferase [EC:2.3.1.15 2.3.1.198]
+DBLINKS     RHEA: 42303
+///
+
+ENTRY       R09381                      Reaction
+NAME        acyl-ACP:1-acyl-sn-glycerol-3-phosphate 2-O-acyltransferase
+DEFINITION  Acyl-[acyl-carrier protein] + 1-Acyl-sn-glycerol 3-phosphate <=> Acyl-carrier protein + Phosphatidate
+EQUATION    C00173 + C00681 <=> C00229 + C00416
+RCLASS      RC00037  C00416_C00681
+            RC00039  C00173_C00229
+ENZYME      2.3.1.51
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.51
+                 R09381  Acyl-[acyl-carrier protein] + 1-Acyl-sn-glycerol 3-phosphate <=> Acyl-carrier protein + Phosphatidate
+ORTHOLOGY   K00655  1-acyl-sn-glycerol-3-phosphate acyltransferase [EC:2.3.1.51]
+            K13509  lysophosphatidate acyltransferase [EC:2.3.1.51]
+            K13513  lysocardiolipin and lysophospholipid acyltransferase [EC:2.3.1.- 2.3.1.51]
+            K13517  lysophospholipid acyltransferase 1/2 [EC:2.3.1.51 2.3.1.-]
+            K13519  lysophospholipid acyltransferase [EC:2.3.1.51 2.3.1.23 2.3.1.-]
+            K13523  lysophosphatidic acid acyltransferase / lysophosphatidylinositol acyltransferase [EC:2.3.1.51 2.3.1.-]
+            K13699  abhydrolase domain-containing protein 5 [EC:2.3.1.51]
+DBLINKS     RHEA: 42299
+///
+
+ENTRY       R09387                      Reaction
+NAME        limonene-1,2-epoxide hydrolase
+DEFINITION  (4S)-Limonene-1,2-epoxide + H2O <=> (1R,2R,4S)-Limonene-1,2-diol
+EQUATION    C19081 + C00001 <=> C19082
+RCLASS      RC02519  C19081_C19082
+ENZYME      3.3.2.8
+PATHWAY     rn00903  Limonene degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.3  Acting on ether bonds
+               3.3.2  Ether hydrolases
+                3.3.2.8
+                 R09387  (4S)-Limonene-1,2-epoxide + H2O <=> (1R,2R,4S)-Limonene-1,2-diol
+ORTHOLOGY   K10533  limonene-1,2-epoxide hydrolase [EC:3.3.2.8]
+///
+
+ENTRY       R09404                      Reaction
+DEFINITION  Aflatoxin B1 + Oxygen + NADPH + H+ <=> Aflatoxin Q1 + H2O + NADP+
+EQUATION    C06800 + C00007 + C00005 + C00080 <=> C19585 + C00001 + C00006
+COMMENT     CYP3A4/5
+RCLASS      RC00001  C00005_C00006
+            RC00277  C06800_C19585
+ENZYME      1.14.14.1       1.14.14.-
+PATHWAY     rn00980  Metabolism of xenobiotics by cytochrome P450
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.1
+                 R09404  Aflatoxin B1 + Oxygen + NADPH + H+ <=> Aflatoxin Q1 + H2O + NADP+
+                1.14.14.-
+                 R09404  Aflatoxin B1 + Oxygen + NADPH + H+ <=> Aflatoxin Q1 + H2O + NADP+
+ORTHOLOGY   K17689  cytochrome P450 family 3 subfamily A4 [EC:1.14.13.32 1.14.14.55 1.14.14.56 1.14.14.57 1.14.14.73 1.14.14.-]
+            K17690  cytochrome P450 family 3 subfamily A5 [EC:1.14.14.1]
+///
+
+ENTRY       R09405                      Reaction
+DEFINITION  Aflatoxin B1 + Oxygen + NADPH + H+ <=> Aflatoxin M1 + H2O + NADP+
+EQUATION    C06800 + C00007 + C00005 + C00080 <=> C16756 + C00001 + C00006
+COMMENT     CYP1A2
+RCLASS      RC00001  C00005_C00006
+            RC02524  C06800_C16756
+ENZYME      1.14.14.1
+PATHWAY     rn00980  Metabolism of xenobiotics by cytochrome P450
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.1
+                 R09405  Aflatoxin B1 + Oxygen + NADPH + H+ <=> Aflatoxin M1 + H2O + NADP+
+ORTHOLOGY   K07409  cytochrome P450 family 1 subfamily A2 [EC:1.14.14.1]
+///
+
+ENTRY       R09406                      Reaction
+DEFINITION  Aflatoxin M1 + Oxygen + NADPH + H+ <=> Aflatoxin-M1-8,9-epoxide + H2O + NADP+
+EQUATION    C16756 + C00007 + C00005 + C00080 <=> C19594 + C00001 + C00006
+COMMENT     CYP2A13
+RCLASS      RC00001  C00005_C00006
+            RC02525  C16756_C19594
+ENZYME      1.14.14.1
+PATHWAY     rn00980  Metabolism of xenobiotics by cytochrome P450
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.1
+                 R09406  Aflatoxin M1 + Oxygen + NADPH + H+ <=> Aflatoxin-M1-8,9-epoxide + H2O + NADP+
+ORTHOLOGY   K17685  cytochrome P450 family 2 subfamily A13 [EC:1.14.14.1]
+///

@@ -1,0 +1,369 @@
+ENTRY       R04533                      Reaction
+NAME        (3R)-3-hydroxybutanoyl-[acyl-carrier protein]:NADP+ oxidoreductase
+DEFINITION  (3R)-3-Hydroxybutanoyl-[acyl-carrier protein] + NADP+ <=> Acetoacetyl-[acp] + NADPH + H+
+EQUATION    C04618 + C00006 <=> C05744 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00117  C04618_C05744
+ENZYME      1.1.1.100       1.1.1.-         2.3.1.85        2.3.1.86        
+            2.3.1.-
+PATHWAY     rn00061  Fatty acid biosynthesis
+            rn01100  Metabolic pathways
+            rn01212  Fatty acid metabolism
+MODULE      M00083  Fatty acid biosynthesis, elongation
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.100
+                 R04533  (3R)-3-Hydroxybutanoyl-[acyl-carrier protein] + NADP+ <=> Acetoacetyl-[acp] + NADPH + H+
+                1.1.1.-
+                 R04533  (3R)-3-Hydroxybutanoyl-[acyl-carrier protein] + NADP+ <=> Acetoacetyl-[acp] + NADPH + H+
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.85
+                 R04533  (3R)-3-Hydroxybutanoyl-[acyl-carrier protein] + NADP+ <=> Acetoacetyl-[acp] + NADPH + H+
+                2.3.1.86
+                 R04533  (3R)-3-Hydroxybutanoyl-[acyl-carrier protein] + NADP+ <=> Acetoacetyl-[acp] + NADPH + H+
+                2.3.1.-
+                 R04533  (3R)-3-Hydroxybutanoyl-[acyl-carrier protein] + NADP+ <=> Acetoacetyl-[acp] + NADPH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.100
+               R02767  (3R)-3-Hydroxyacyl-[acyl-carrier protein] <=> 3-Oxoacyl-[acyl-carrier protein]
+                R04533  (3R)-3-Hydroxybutanoyl-[acyl-carrier protein] <=> Acetoacetyl-[acp]
+ORTHOLOGY   K00059  3-oxoacyl-[acyl-carrier protein] reductase [EC:1.1.1.100]
+            K00665  fatty acid synthase, animal type [EC:2.3.1.85]
+            K00667  fatty acid synthase subunit alpha, fungi type [EC:2.3.1.86]
+            K11533  fatty acid synthase, bacteria type [EC:2.3.1.-]
+            K11539  carbonyl reductase 4 / 3-oxoacyl-[acyl-carrier protein] reductase beta subunit [EC:1.1.1.-]
+REFERENCE   1  [PMID:25203508]
+  AUTHORS   Venkatesan R, Sah-Teli SK, Awoniyi LO, Jiang G, Prus P, Kastaniotis AJ, Hiltunen JK, Wierenga RK, Chen Z
+  TITLE     Insights into mitochondrial fatty acid synthesis from the structure of heterotetrameric 3-ketoacyl-ACP reductase/3R-hydroxyacyl-CoA dehydrogenase.
+  JOURNAL   Nat Commun 5:4805 (2014)
+            DOI:10.1038/ncomms5805
+REFERENCE   2  [PMID:30508570]
+  AUTHORS   Hiltunen JK, Kastaniotis AJ, Autio KJ, Jiang G, Chen Z, Glumoff T.
+  TITLE     17B-hydroxysteroid dehydrogenases as acyl thioester metabolizing enzymes.
+  JOURNAL   Mol Cell Endocrinol 489:107-118 (2019)
+            DOI:10.1016/j.mce.2018.11.012
+///
+
+ENTRY       R04534                      Reaction
+NAME        (3R)-3-hydroxydecanoyl-[acyl-carrier-protein]:NADP+ oxidoreductase
+DEFINITION  (3R)-3-Hydroxydecanoyl-[acyl-carrier protein] + NADP+ <=> 3-Oxodecanoyl-[acp] + NADPH
+EQUATION    C04619 + C00006 <=> C05753 + C00005
+RCLASS      RC00001  C00005_C00006
+            RC00029  C04619_C05753
+ENZYME      1.1.1.100       1.1.1.-         2.3.1.85        2.3.1.86        
+            2.3.1.-
+PATHWAY     rn00061  Fatty acid biosynthesis
+            rn01100  Metabolic pathways
+            rn01212  Fatty acid metabolism
+MODULE      M00083  Fatty acid biosynthesis, elongation
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.100
+                 R04534  (3R)-3-Hydroxydecanoyl-[acyl-carrier protein] + NADP+ <=> 3-Oxodecanoyl-[acp] + NADPH
+                1.1.1.-
+                 R04534  (3R)-3-Hydroxydecanoyl-[acyl-carrier protein] + NADP+ <=> 3-Oxodecanoyl-[acp] + NADPH
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.85
+                 R04534  (3R)-3-Hydroxydecanoyl-[acyl-carrier protein] + NADP+ <=> 3-Oxodecanoyl-[acp] + NADPH
+                2.3.1.86
+                 R04534  (3R)-3-Hydroxydecanoyl-[acyl-carrier protein] + NADP+ <=> 3-Oxodecanoyl-[acp] + NADPH
+                2.3.1.-
+                 R04534  (3R)-3-Hydroxydecanoyl-[acyl-carrier protein] + NADP+ <=> 3-Oxodecanoyl-[acp] + NADPH
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.100
+               R02767  (3R)-3-Hydroxyacyl-[acyl-carrier protein] <=> 3-Oxoacyl-[acyl-carrier protein]
+                R04534  (3R)-3-Hydroxydecanoyl-[acyl-carrier protein] <=> 3-Oxodecanoyl-[acp]
+ORTHOLOGY   K00059  3-oxoacyl-[acyl-carrier protein] reductase [EC:1.1.1.100]
+            K00665  fatty acid synthase, animal type [EC:2.3.1.85]
+            K00667  fatty acid synthase subunit alpha, fungi type [EC:2.3.1.86]
+            K11533  fatty acid synthase, bacteria type [EC:2.3.1.-]
+            K11539  carbonyl reductase 4 / 3-oxoacyl-[acyl-carrier protein] reductase beta subunit [EC:1.1.1.-]
+REFERENCE   1  [PMID:25203508]
+  AUTHORS   Venkatesan R, Sah-Teli SK, Awoniyi LO, Jiang G, Prus P, Kastaniotis AJ, Hiltunen JK, Wierenga RK, Chen Z
+  TITLE     Insights into mitochondrial fatty acid synthesis from the structure of heterotetrameric 3-ketoacyl-ACP reductase/3R-hydroxyacyl-CoA dehydrogenase.
+  JOURNAL   Nat Commun 5:4805 (2014)
+            DOI:10.1038/ncomms5805
+REFERENCE   2  [PMID:30508570]
+  AUTHORS   Hiltunen JK, Kastaniotis AJ, Autio KJ, Jiang G, Chen Z, Glumoff T.
+  TITLE     17B-hydroxysteroid dehydrogenases as acyl thioester metabolizing enzymes.
+  JOURNAL   Mol Cell Endocrinol 489:107-118 (2019)
+            DOI:10.1016/j.mce.2018.11.012
+///
+
+ENTRY       R04536                      Reaction
+NAME        (3R)-3-hydroxyoctanoyl-[acyl-carrier-protein]:NADP+ oxidoreductase
+DEFINITION  (3R)-3-Hydroxyoctanoyl-[acyl-carrier protein] + NADP+ <=> 3-Oxooctanoyl-[acp] + NADPH + H+
+EQUATION    C04620 + C00006 <=> C05750 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00029  C04620_C05750
+ENZYME      1.1.1.100       1.1.1.-         2.3.1.85        2.3.1.86        
+            2.3.1.-
+PATHWAY     rn00061  Fatty acid biosynthesis
+            rn01100  Metabolic pathways
+            rn01212  Fatty acid metabolism
+MODULE      M00083  Fatty acid biosynthesis, elongation
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.100
+                 R04536  (3R)-3-Hydroxyoctanoyl-[acyl-carrier protein] + NADP+ <=> 3-Oxooctanoyl-[acp] + NADPH + H+
+                1.1.1.-
+                 R04536  (3R)-3-Hydroxyoctanoyl-[acyl-carrier protein] + NADP+ <=> 3-Oxooctanoyl-[acp] + NADPH + H+
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.85
+                 R04536  (3R)-3-Hydroxyoctanoyl-[acyl-carrier protein] + NADP+ <=> 3-Oxooctanoyl-[acp] + NADPH + H+
+                2.3.1.86
+                 R04536  (3R)-3-Hydroxyoctanoyl-[acyl-carrier protein] + NADP+ <=> 3-Oxooctanoyl-[acp] + NADPH + H+
+                2.3.1.-
+                 R04536  (3R)-3-Hydroxyoctanoyl-[acyl-carrier protein] + NADP+ <=> 3-Oxooctanoyl-[acp] + NADPH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.100
+               R02767  (3R)-3-Hydroxyacyl-[acyl-carrier protein] <=> 3-Oxoacyl-[acyl-carrier protein]
+                R04536  (3R)-3-Hydroxyoctanoyl-[acyl-carrier protein] <=> 3-Oxooctanoyl-[acp]
+ORTHOLOGY   K00059  3-oxoacyl-[acyl-carrier protein] reductase [EC:1.1.1.100]
+            K00665  fatty acid synthase, animal type [EC:2.3.1.85]
+            K00667  fatty acid synthase subunit alpha, fungi type [EC:2.3.1.86]
+            K11533  fatty acid synthase, bacteria type [EC:2.3.1.-]
+            K11539  carbonyl reductase 4 / 3-oxoacyl-[acyl-carrier protein] reductase beta subunit [EC:1.1.1.-]
+REFERENCE   1  [PMID:25203508]
+  AUTHORS   Venkatesan R, Sah-Teli SK, Awoniyi LO, Jiang G, Prus P, Kastaniotis AJ, Hiltunen JK, Wierenga RK, Chen Z
+  TITLE     Insights into mitochondrial fatty acid synthesis from the structure of heterotetrameric 3-ketoacyl-ACP reductase/3R-hydroxyacyl-CoA dehydrogenase.
+  JOURNAL   Nat Commun 5:4805 (2014)
+            DOI:10.1038/ncomms5805
+REFERENCE   2  [PMID:30508570]
+  AUTHORS   Hiltunen JK, Kastaniotis AJ, Autio KJ, Jiang G, Chen Z, Glumoff T.
+  TITLE     17B-hydroxysteroid dehydrogenases as acyl thioester metabolizing enzymes.
+  JOURNAL   Mol Cell Endocrinol 489:107-118 (2019)
+            DOI:10.1016/j.mce.2018.11.012
+///
+
+ENTRY       R04540                      Reaction
+NAME        coenzyme B:coenzyme M:methanophenazine oxidoreductase
+DEFINITION  Coenzyme M 7-mercaptoheptanoylthreonine-phosphate heterodisulfide + Dihydromethanophenazine <=> Coenzyme B + Coenzyme M + Methanophenazine
+EQUATION    C04832 + C11904 <=> C04628 + C03576 + C11903
+RCLASS      RC00011  C03576_C04832  C04628_C04832
+            RC02502  C11903_C11904
+ENZYME      1.8.98.1
+PATHWAY     rn00680  Methane metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+MODULE      M00356  Methanogenesis, methanol => methane
+            M00357  Methanogenesis, acetate => methane
+            M00563  Methanogenesis, methylamine/dimethylamine/trimethylamine => methane
+            M00567  Methanogenesis, CO2 => methane
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.8  Acting on a sulfur group of donors
+               1.8.98  With other, known, physiological acceptors
+                1.8.98.1
+                 R04540  Coenzyme M 7-mercaptoheptanoylthreonine-phosphate heterodisulfide + Dihydromethanophenazine <=> Coenzyme B + Coenzyme M + Methanophenazine
+ORTHOLOGY   K08264  heterodisulfide reductase subunit D [EC:1.8.98.1]
+            K08265  heterodisulfide reductase subunit E [EC:1.8.98.1]
+DBLINKS     RHEA: 18088
+///
+
+ENTRY       R04541                      Reaction
+NAME        2-(methylthio)ethanesulfonate:N-(7-thioheptanoyl)-3-O-phosphothreonine S-(2-sulfoethyl)thiotransferase
+DEFINITION  Coenzyme B + 2-(Methylthio)ethanesulfonate <=> Coenzyme M 7-mercaptoheptanoylthreonine-phosphate heterodisulfide + Methane
+EQUATION    C04628 + C03920 <=> C04832 + C01438
+RCLASS      RC00011  C04628_C04832
+            RC01542  C01438_C03920
+ENZYME      2.8.4.1
+PATHWAY     rn00680  Methane metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+MODULE      M00356  Methanogenesis, methanol => methane
+            M00357  Methanogenesis, acetate => methane
+            M00563  Methanogenesis, methylamine/dimethylamine/trimethylamine => methane
+            M00567  Methanogenesis, CO2 => methane
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.8  Transferring sulfur-containing groups
+               2.8.4  Transferring alkylthio groups
+                2.8.4.1
+                 R04541  Coenzyme B + 2-(Methylthio)ethanesulfonate <=> Coenzyme M 7-mercaptoheptanoylthreonine-phosphate heterodisulfide + Methane
+ORTHOLOGY   K00399  methyl-coenzyme M reductase alpha subunit [EC:2.8.4.1]
+            K00401  methyl-coenzyme M reductase beta subunit [EC:2.8.4.1]
+            K00402  methyl-coenzyme M reductase gamma subunit [EC:2.8.4.1]
+DBLINKS     RHEA: 12535
+///
+
+ENTRY       R04543                      Reaction
+NAME        (3R)-3-hydroxypalmitoyl-[acyl-carrier-protein]:NADP+ oxidoreductase
+DEFINITION  (3R)-3-Hydroxypalmitoyl-[acyl-carrier protein] + NADP+ <=> 3-Oxohexadecanoyl-[acp] + NADPH + H+
+EQUATION    C04633 + C00006 <=> C05762 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00029  C04633_C05762
+ENZYME      1.1.1.100       1.1.1.-         2.3.1.85        2.3.1.86        
+            2.3.1.-
+PATHWAY     rn00061  Fatty acid biosynthesis
+            rn01100  Metabolic pathways
+            rn01212  Fatty acid metabolism
+MODULE      M00083  Fatty acid biosynthesis, elongation
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.100
+                 R04543  (3R)-3-Hydroxypalmitoyl-[acyl-carrier protein] + NADP+ <=> 3-Oxohexadecanoyl-[acp] + NADPH + H+
+                1.1.1.-
+                 R04543  (3R)-3-Hydroxypalmitoyl-[acyl-carrier protein] + NADP+ <=> 3-Oxohexadecanoyl-[acp] + NADPH + H+
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.85
+                 R04543  (3R)-3-Hydroxypalmitoyl-[acyl-carrier protein] + NADP+ <=> 3-Oxohexadecanoyl-[acp] + NADPH + H+
+                2.3.1.86
+                 R04543  (3R)-3-Hydroxypalmitoyl-[acyl-carrier protein] + NADP+ <=> 3-Oxohexadecanoyl-[acp] + NADPH + H+
+                2.3.1.-
+                 R04543  (3R)-3-Hydroxypalmitoyl-[acyl-carrier protein] + NADP+ <=> 3-Oxohexadecanoyl-[acp] + NADPH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.100
+               R02767  (3R)-3-Hydroxyacyl-[acyl-carrier protein] <=> 3-Oxoacyl-[acyl-carrier protein]
+                R04543  (3R)-3-Hydroxypalmitoyl-[acyl-carrier protein] <=> 3-Oxohexadecanoyl-[acp]
+ORTHOLOGY   K00059  3-oxoacyl-[acyl-carrier protein] reductase [EC:1.1.1.100]
+            K00665  fatty acid synthase, animal type [EC:2.3.1.85]
+            K00667  fatty acid synthase subunit alpha, fungi type [EC:2.3.1.86]
+            K11533  fatty acid synthase, bacteria type [EC:2.3.1.-]
+            K11539  carbonyl reductase 4 / 3-oxoacyl-[acyl-carrier protein] reductase beta subunit [EC:1.1.1.-]
+REFERENCE   1  [PMID:25203508]
+  AUTHORS   Venkatesan R, Sah-Teli SK, Awoniyi LO, Jiang G, Prus P, Kastaniotis AJ, Hiltunen JK, Wierenga RK, Chen Z
+  TITLE     Insights into mitochondrial fatty acid synthesis from the structure of heterotetrameric 3-ketoacyl-ACP reductase/3R-hydroxyacyl-CoA dehydrogenase.
+  JOURNAL   Nat Commun 5:4805 (2014)
+            DOI:10.1038/ncomms5805
+REFERENCE   2  [PMID:30508570]
+  AUTHORS   Hiltunen JK, Kastaniotis AJ, Autio KJ, Jiang G, Chen Z, Glumoff T.
+  TITLE     17B-hydroxysteroid dehydrogenases as acyl thioester metabolizing enzymes.
+  JOURNAL   Mol Cell Endocrinol 489:107-118 (2019)
+            DOI:10.1016/j.mce.2018.11.012
+///
+
+ENTRY       R04559                      Reaction
+NAME        1-(5'-phosphoribosyl)-5-amino-4-(N-succinocarboxamide)-imidazole AMP-lyase
+DEFINITION  1-(5'-Phosphoribosyl)-5-amino-4-(N-succinocarboxamide)-imidazole <=> Fumarate + 1-(5'-Phosphoribosyl)-5-amino-4-imidazolecarboxamide
+EQUATION    C04823 <=> C00122 + C04677
+RCLASS      RC00379  C04677_C04823
+            RC00445  C00122_C04823
+ENZYME      4.3.2.2
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00048  De novo purine biosynthesis, PRPP + glutamine => IMP
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.3  Carbon-nitrogen lyases
+               4.3.2  Amidine-lyases
+                4.3.2.2
+                 R04559  1-(5'-Phosphoribosyl)-5-amino-4-(N-succinocarboxamide)-imidazole <=> Fumarate + 1-(5'-Phosphoribosyl)-5-amino-4-imidazolecarboxamide
+ORTHOLOGY   K01756  adenylosuccinate lyase [EC:4.3.2.2]
+DBLINKS     RHEA: 23923
+///
+
+ENTRY       R04560                      Reaction
+NAME        10-formyltetrahydrofolate:5'-phosphoribosyl-5-amino-4-imidazolecarboxamide formyltransferase
+DEFINITION  10-Formyltetrahydrofolate + 1-(5'-Phosphoribosyl)-5-amino-4-imidazolecarboxamide <=> Tetrahydrofolate + 1-(5'-Phosphoribosyl)-5-formamido-4-imidazolecarboxamide
+EQUATION    C00234 + C04677 <=> C00101 + C04734
+RCLASS      RC00026  C00101_C00234
+            RC00263  C04677_C04734
+ENZYME      2.1.2.3
+PATHWAY     rn00230  Purine metabolism
+            rn00670  One carbon pool by folate
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00048  De novo purine biosynthesis, PRPP + glutamine => IMP
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.2  Hydroxymethyl-, formyl- and related transferases
+                2.1.2.3
+                 R04560  10-Formyltetrahydrofolate + 1-(5'-Phosphoribosyl)-5-amino-4-imidazolecarboxamide <=> Tetrahydrofolate + 1-(5'-Phosphoribosyl)-5-formamido-4-imidazolecarboxamide
+ORTHOLOGY   K00602  phosphoribosylaminoimidazolecarboxamide formyltransferase / IMP cyclohydrolase [EC:2.1.2.3 3.5.4.10]
+            K01492  phosphoribosylglycinamide/phosphoribosylaminoimidazolecarboxamide formyltransferase [EC:2.1.2.2 2.1.2.3]
+DBLINKS     RHEA: 22195
+///
+
+ENTRY       R04562                      Reaction
+NAME        biotin:apo-[acetyl-CoA:carbondioxide ligase (ADP-forming)] ligase (AMP-forming)
+DEFINITION  ATP + Biotin + Apo-[acetyl-CoA:carbon-dioxide ligase (ADP-forming)] <=> AMP + Diphosphate + [Acetyl-CoA:carbon-dioxide ligase (ADP-forming)]
+EQUATION    C00002 + C00120 + C04735 <=> C00020 + C00013 + C04681
+COMMENT     two-step reaction (see R01074+R05145)
+            R05145 and R01074 are general reactions
+RCLASS      RC00090  C00120_C04681
+            RC00096  C04681_C04735
+ENZYME      6.3.4.15
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.3  Forming carbon-nitrogen bonds
+               6.3.4  Other carbon-nitrogen ligases
+                6.3.4.15
+                 R04562  ATP + Biotin + Apo-[acetyl-CoA:carbon-dioxide ligase (ADP-forming)] <=> AMP + Diphosphate + [Acetyl-CoA:carbon-dioxide ligase (ADP-forming)]
+DBLINKS     RHEA: 11759
+///
+
+ENTRY       R04566                      Reaction
+NAME        (3R)-3-hydroxytetradecanoyl-[acyl-carrier-protein]:NADP+ oxidoreductase
+DEFINITION  (3R)-3-Hydroxytetradecanoyl-[acyl-carrier protein] + NADP+ <=> 3-Oxotetradecanoyl-[acp] + NADPH + H+
+EQUATION    C04688 + C00006 <=> C05759 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00029  C04688_C05759
+ENZYME      1.1.1.100       1.1.1.-         2.3.1.85        2.3.1.86        
+            2.3.1.-
+PATHWAY     rn00061  Fatty acid biosynthesis
+            rn01100  Metabolic pathways
+            rn01212  Fatty acid metabolism
+MODULE      M00083  Fatty acid biosynthesis, elongation
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.100
+                 R04566  (3R)-3-Hydroxytetradecanoyl-[acyl-carrier protein] + NADP+ <=> 3-Oxotetradecanoyl-[acp] + NADPH + H+
+                1.1.1.-
+                 R04566  (3R)-3-Hydroxytetradecanoyl-[acyl-carrier protein] + NADP+ <=> 3-Oxotetradecanoyl-[acp] + NADPH + H+
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.85
+                 R04566  (3R)-3-Hydroxytetradecanoyl-[acyl-carrier protein] + NADP+ <=> 3-Oxotetradecanoyl-[acp] + NADPH + H+
+                2.3.1.86
+                 R04566  (3R)-3-Hydroxytetradecanoyl-[acyl-carrier protein] + NADP+ <=> 3-Oxotetradecanoyl-[acp] + NADPH + H+
+                2.3.1.-
+                 R04566  (3R)-3-Hydroxytetradecanoyl-[acyl-carrier protein] + NADP+ <=> 3-Oxotetradecanoyl-[acp] + NADPH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.100
+               R02767  (3R)-3-Hydroxyacyl-[acyl-carrier protein] <=> 3-Oxoacyl-[acyl-carrier protein]
+                R04566  (3R)-3-Hydroxytetradecanoyl-[acyl-carrier protein] <=> 3-Oxotetradecanoyl-[acp]
+ORTHOLOGY   K00059  3-oxoacyl-[acyl-carrier protein] reductase [EC:1.1.1.100]
+            K00665  fatty acid synthase, animal type [EC:2.3.1.85]
+            K00667  fatty acid synthase subunit alpha, fungi type [EC:2.3.1.86]
+            K11533  fatty acid synthase, bacteria type [EC:2.3.1.-]
+            K11539  carbonyl reductase 4 / 3-oxoacyl-[acyl-carrier protein] reductase beta subunit [EC:1.1.1.-]
+REFERENCE   1  [PMID:25203508]
+  AUTHORS   Venkatesan R, Sah-Teli SK, Awoniyi LO, Jiang G, Prus P, Kastaniotis AJ, Hiltunen JK, Wierenga RK, Chen Z
+  TITLE     Insights into mitochondrial fatty acid synthesis from the structure of heterotetrameric 3-ketoacyl-ACP reductase/3R-hydroxyacyl-CoA dehydrogenase.
+  JOURNAL   Nat Commun 5:4805 (2014)
+            DOI:10.1038/ncomms5805
+REFERENCE   2  [PMID:30508570]
+  AUTHORS   Hiltunen JK, Kastaniotis AJ, Autio KJ, Jiang G, Chen Z, Glumoff T.
+  TITLE     17B-hydroxysteroid dehydrogenases as acyl thioester metabolizing enzymes.
+  JOURNAL   Mol Cell Endocrinol 489:107-118 (2019)
+            DOI:10.1016/j.mce.2018.11.012
+///

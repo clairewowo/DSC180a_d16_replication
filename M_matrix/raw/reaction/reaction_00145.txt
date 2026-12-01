@@ -1,0 +1,223 @@
+ENTRY       R03482                      Reaction
+NAME        N-acetyl-D-glucosaminylphosphatidylinositol acetyhydrolase
+DEFINITION  N-Acetyl-D-glucosaminylphosphatidylinositol + H2O <=> 6-(alpha-D-Glucosaminyl)-1-phosphatidyl-1D-myo-inositol + Acetate
+EQUATION    C01288 + C00001 <=> C04248 + C00033
+REMARK      Same as: R05917
+RCLASS      RC00166  C01288_C04248
+            RC00300  C00033_C01288
+ENZYME      3.5.1.89
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.1  In linear amides
+                3.5.1.89
+                 R03482  N-Acetyl-D-glucosaminylphosphatidylinositol + H2O <=> 6-(alpha-D-Glucosaminyl)-1-phosphatidyl-1D-myo-inositol + Acetate
+DBLINKS     RHEA: 11663
+///
+
+ENTRY       R03489                      Reaction
+NAME        CMP-N-acetylneuraminate:lactosylceramide alpha-2,6-N-acetylneuraminyltransferase
+DEFINITION  CMP-N-acetylneuraminate + Lactosylceramide <=> CMP + alpha-N-Acetylneuraminyl-2,6-beta-galactosyl-1,4-beta-D-glucosylceramide
+EQUATION    C00128 + C01290 <=> C00055 + C04740
+REMARK      Same as: R06121
+RCLASS      RC00009  C00055_C00128
+            RC00247  C01290_C04740
+ENZYME      2.4.3.1
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.3  Sialyltransferases
+                2.4.3.1
+                 R03489  CMP-N-acetylneuraminate + Lactosylceramide <=> CMP + alpha-N-Acetylneuraminyl-2,6-beta-galactosyl-1,4-beta-D-glucosylceramide
+DBLINKS     RHEA: 21555
+///
+
+ENTRY       R03491                      Reaction
+DEFINITION  Lactosylceramide + N-Acetylneuraminate <=> GM3 + H2O
+EQUATION    C01290 + C00270 <=> C04730 + C00001
+REMARK      Same as: R05999
+RCLASS      RC00028  C00270_C04730
+            RC00077  C01290_C04730
+ENZYME      3.2.1.18
+PATHWAY     rn00600  Sphingolipid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.18
+                 R03491  Lactosylceramide + N-Acetylneuraminate <=> GM3 + H2O
+ORTHOLOGY   K01186  sialidase-1 [EC:3.2.1.18]
+            K12357  sialidase-2/3/4 [EC:3.2.1.18]
+///
+
+ENTRY       R03492                      Reaction
+NAME        GalNAc-beta1->4Gal-beta1->4Glc-beta1->1'Cer (GA2) N-acetylhexosaminohydrolase
+DEFINITION  GA2 + H2O <=> Lactosylceramide + N-Acetyl-D-galactosamine
+EQUATION    C06135 + C00001 <=> C01290 + C01132
+REMARK      Same as: R06001
+RCLASS      RC00049  C01132_C06135  C01290_C06135
+ENZYME      3.2.1.52
+PATHWAY     rn00600  Sphingolipid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.52
+                 R03492  GA2 + H2O <=> Lactosylceramide + N-Acetyl-D-galactosamine
+ORTHOLOGY   K12373  hexosaminidase [EC:3.2.1.52]
+///
+
+ENTRY       R03493                      Reaction
+NAME        3-(4-methylpent-3-en-1-yl)-pent-2-enedioyl-CoA hydro-lyase
+DEFINITION  3-Hydroxy-3-(4-methylpent-3-en-1-yl)glutaryl-CoA <=> 3-(4-Methylpent-3-en-1-yl)pent-2-enedioyl-CoA + H2O
+EQUATION    C04675 <=> C01291 + C00001
+RCLASS      RC00941  C01291_C04675
+ENZYME      4.2.1.57
+PATHWAY     rn00907  Pinene, camphor and geraniol degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.57
+                 R03493  3-Hydroxy-3-(4-methylpent-3-en-1-yl)glutaryl-CoA <=> 3-(4-Methylpent-3-en-1-yl)pent-2-enedioyl-CoA + H2O
+ORTHOLOGY   K13779  isohexenylglutaconyl-CoA hydratase [EC:4.2.1.57]
+REFERENCE   1  [PMID:16820476]
+  AUTHORS   Forster-Fromme K, Hoschle B, Mack C, Bott M, Armbruster W, Jendrossek D
+  TITLE     Identification of genes and proteins necessary for catabolism of acyclic terpenes and leucine/isovalerate in Pseudomonas aeruginosa.
+  JOURNAL   Appl Environ Microbiol 72:4819-28 (2006)
+            DOI:10.1128/AEM.00853-06
+DBLINKS     RHEA: 24147
+///
+
+ENTRY       R03494                      Reaction
+NAME        geranoyl-CoA:carbon-dioxide ligase (ADP-forming)
+DEFINITION  ATP + Geranoyl-CoA + HCO3- <=> ADP + Orthophosphate + 3-(4-Methylpent-3-en-1-yl)pent-2-enedioyl-CoA
+EQUATION    C00002 + C01920 + C00288 <=> C00008 + C00009 + C01291
+RCLASS      RC00002  C00002_C00008
+            RC00367  C00288_C01291
+            RC00942  C01291_C01920
+ENZYME      6.4.1.5
+PATHWAY     rn00907  Pinene, camphor and geraniol degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.4  Forming carbon-carbon bonds
+               6.4.1  Ligases that form carbon-carbon bonds (only sub-subclass identified to date)
+                6.4.1.5
+                 R03494  ATP + Geranoyl-CoA + HCO3- <=> ADP + Orthophosphate + 3-(4-Methylpent-3-en-1-yl)pent-2-enedioyl-CoA
+ORTHOLOGY   K13777  geranyl-CoA carboxylase alpha subunit [EC:6.4.1.5]
+            K13778  geranyl-CoA carboxylase beta subunit [EC:6.4.1.5]
+REFERENCE   1  [PMID:16820476]
+  AUTHORS   Forster-Fromme K, Hoschle B, Mack C, Bott M, Armbruster W, Jendrossek D
+  TITLE     Identification of genes and proteins necessary for catabolism of acyclic terpenes and leucine/isovalerate in Pseudomonas aeruginosa.
+  JOURNAL   Appl Environ Microbiol 72:4819-28 (2006)
+            DOI:10.1128/AEM.00853-06
+REFERENCE   2  [PMID:16272386]
+  AUTHORS   Hoschle B, Gnau V, Jendrossek D.
+  TITLE     Methylcrotonyl-CoA and geranyl-CoA carboxylases are involved in leucine/isovalerate utilization (Liu) and acyclic terpene utilization (Atu), and are encoded by liuB/liuD and atuC/atuF, in Pseudomonas aeruginosa.
+  JOURNAL   Microbiology 151:3649-56 (2005)
+            DOI:10.1099/mic.0.28260-0
+DBLINKS     RHEA: 17704
+///
+
+ENTRY       R03503                      Reaction
+NAME        ATP:6-hydroxymethyl-7,8-dihydropterin 6'-diphosphotransferase
+DEFINITION  ATP + 6-(Hydroxymethyl)-7,8-dihydropterin <=> AMP + 6-Hydroxymethyl-7,8-dihydropterin diphosphate
+EQUATION    C00002 + C01300 <=> C00020 + C04807
+RCLASS      RC00002  C00002_C00020
+            RC00017  C01300_C04807
+ENZYME      2.7.6.3
+PATHWAY     rn00790  Folate biosynthesis
+            rn01100  Metabolic pathways
+MODULE      M00126  Tetrahydrofolate biosynthesis, GTP => THF
+            M00840  Tetrahydrofolate biosynthesis, mediated by ribA and trpF, GTP => THF
+            M00841  Tetrahydrofolate biosynthesis, mediated by PTPS, GTP => THF
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.6  Diphosphotransferases
+                2.7.6.3
+                 R03503  ATP + 6-(Hydroxymethyl)-7,8-dihydropterin <=> AMP + 6-Hydroxymethyl-7,8-dihydropterin diphosphate
+ORTHOLOGY   K00950  2-amino-4-hydroxy-6-hydroxymethyldihydropteridine diphosphokinase [EC:2.7.6.3]
+            K07142  2-amino-4-hydroxy-6-hydroxymethyldihydropteridine diphosphokinase [EC:2.7.6.3]
+            K13939  dihydroneopterin aldolase / 2-amino-4-hydroxy-6-hydroxymethyldihydropteridine diphosphokinase / dihydropteroate synthase [EC:4.1.2.25 2.7.6.3 2.5.1.15]
+            K13940  dihydroneopterin aldolase / 2-amino-4-hydroxy-6-hydroxymethyldihydropteridine diphosphokinase [EC:4.1.2.25 2.7.6.3]
+            K13941  2-amino-4-hydroxy-6-hydroxymethyldihydropteridine diphosphokinase / dihydropteroate synthase [EC:2.7.6.3 2.5.1.15]
+DBLINKS     RHEA: 11415
+///
+
+ENTRY       R03504                      Reaction
+NAME        7,8-dihydroneopterin glycolaldehyde-lyase [6-(hydroxymethyl)-7,8-dihydropterin-forming]
+DEFINITION  7,8-Dihydroneopterin <=> Glycolaldehyde + 6-(Hydroxymethyl)-7,8-dihydropterin
+EQUATION    C04874 <=> C00266 + C01300
+RCLASS      RC00721  C00266_C04874
+            RC00943  C01300_C04874
+ENZYME      4.1.2.25
+PATHWAY     rn00790  Folate biosynthesis
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00126  Tetrahydrofolate biosynthesis, GTP => THF
+            M00840  Tetrahydrofolate biosynthesis, mediated by ribA and trpF, GTP => THF
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.2  Aldehyde-lyases
+                4.1.2.25
+                 R03504  7,8-Dihydroneopterin <=> Glycolaldehyde + 6-(Hydroxymethyl)-7,8-dihydropterin
+ORTHOLOGY   K01633  7,8-dihydroneopterin aldolase/epimerase/oxygenase [EC:4.1.2.25 5.1.99.8 1.13.11.81]
+            K09739  dihydroneopterin aldolase [EC:4.1.2.25]
+            K13939  dihydroneopterin aldolase / 2-amino-4-hydroxy-6-hydroxymethyldihydropteridine diphosphokinase / dihydropteroate synthase [EC:4.1.2.25 2.7.6.3 2.5.1.15]
+            K13940  dihydroneopterin aldolase / 2-amino-4-hydroxy-6-hydroxymethyldihydropteridine diphosphokinase [EC:4.1.2.25 2.7.6.3]
+DBLINKS     RHEA: 10543
+///
+
+ENTRY       R03508                      Reaction
+NAME        1-(2-carboxyphenylamino)-1-deoxy-D-ribulose-5-phosphate carboxy-lyase(cyclizing)
+DEFINITION  1-(2-Carboxyphenylamino)-1-deoxy-D-ribulose 5-phosphate <=> Indoleglycerol phosphate + CO2 + H2O
+EQUATION    C01302 <=> C03506 + C00011 + C00001
+RCLASS      RC00944  C01302_C03506
+ENZYME      4.1.1.48
+PATHWAY     rn00400  Phenylalanine, tyrosine and tryptophan biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01230  Biosynthesis of amino acids
+MODULE      M00023  Tryptophan biosynthesis, chorismate => tryptophan
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.1  Carboxy-lyases
+                4.1.1.48
+                 R03508  1-(2-Carboxyphenylamino)-1-deoxy-D-ribulose 5-phosphate <=> Indoleglycerol phosphate + CO2 + H2O
+ORTHOLOGY   K01609  indole-3-glycerol phosphate synthase [EC:4.1.1.48]
+            K01656  anthranilate synthase / indole-3-glycerol phosphate synthase [EC:4.1.3.27 4.1.1.48]
+            K13498  indole-3-glycerol phosphate synthase / phosphoribosylanthranilate isomerase [EC:4.1.1.48 5.3.1.24]
+            K13501  anthranilate synthase / indole-3-glycerol phosphate synthase / phosphoribosylanthranilate isomerase [EC:4.1.3.27 4.1.1.48 5.3.1.24]
+DBLINKS     RHEA: 23479
+///
+
+ENTRY       R03509                      Reaction
+NAME        N-(5-phospho-beta-D-ribosyl)anthranilate ketol-isomerase
+DEFINITION  N-(5-Phospho-D-ribosyl)anthranilate <=> 1-(2-Carboxyphenylamino)-1-deoxy-D-ribulose 5-phosphate
+EQUATION    C04302 <=> C01302
+RCLASS      RC00945  C01302_C04302
+ENZYME      5.3.1.24
+PATHWAY     rn00400  Phenylalanine, tyrosine and tryptophan biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01230  Biosynthesis of amino acids
+MODULE      M00023  Tryptophan biosynthesis, chorismate => tryptophan
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.3  Intramolecular oxidoreductases
+               5.3.1  Interconverting aldoses and ketoses, and related compounds
+                5.3.1.24
+                 R03509  N-(5-Phospho-D-ribosyl)anthranilate <=> 1-(2-Carboxyphenylamino)-1-deoxy-D-ribulose 5-phosphate
+ORTHOLOGY   K01817  phosphoribosylanthranilate isomerase [EC:5.3.1.24]
+            K13498  indole-3-glycerol phosphate synthase / phosphoribosylanthranilate isomerase [EC:4.1.1.48 5.3.1.24]
+            K13501  anthranilate synthase / indole-3-glycerol phosphate synthase / phosphoribosylanthranilate isomerase [EC:4.1.3.27 4.1.1.48 5.3.1.24]
+            K24017  phosphoribosyl isomerase A [EC:5.3.1.16 5.3.1.24]
+DBLINKS     RHEA: 21543
+///

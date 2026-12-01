@@ -1,0 +1,211 @@
+ENTRY       R07953                      Reaction
+NAME        (4Z,7Z,10Z,13Z,16Z)-docosapentaenoyl-CoA:acetyl-CoA C-acyltransferase
+DEFINITION  (4Z,7Z,10Z,13Z,16Z)-Docosapentaenoyl-CoA + Acetyl-CoA <=> CoA + (6Z,9Z,12Z,15Z,18Z)-3-Oxotetracosapentaenoyl-CoA
+EQUATION    C16173 + C00024 <=> C00010 + C16389
+RCLASS      RC00004  C00010_C16173
+            RC00326  C00024_C16389
+            RC02728  C16173_C16389
+ENZYME      2.3.1.16        2.3.1.176
+PATHWAY     rn01040  Biosynthesis of unsaturated fatty acids
+            rn01100  Metabolic pathways
+            rn01212  Fatty acid metabolism
+MODULE      M00861  beta-Oxidation, peroxisome, VLCFA
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.16
+                 R07953  (4Z,7Z,10Z,13Z,16Z)-Docosapentaenoyl-CoA + Acetyl-CoA <=> CoA + (6Z,9Z,12Z,15Z,18Z)-3-Oxotetracosapentaenoyl-CoA
+                2.3.1.176
+                 R07953  (4Z,7Z,10Z,13Z,16Z)-Docosapentaenoyl-CoA + Acetyl-CoA <=> CoA + (6Z,9Z,12Z,15Z,18Z)-3-Oxotetracosapentaenoyl-CoA
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.3.1.16
+               R00391  Acyl-CoA <=> 3-Oxoacyl-CoA
+                R07953  (4Z,7Z,10Z,13Z,16Z)-Docosapentaenoyl-CoA <=> (6Z,9Z,12Z,15Z,18Z)-3-Oxotetracosapentaenoyl-CoA
+ORTHOLOGY   K07513  acetyl-CoA acyltransferase 1 [EC:2.3.1.16]
+            K08764  sterol carrier protein 2 [EC:2.3.1.176]
+///
+
+ENTRY       R07981                      Reaction
+DEFINITION  1,3,7-Trimethyluric acid + Oxygen + 2 H2O <=> 3,6,8-Trimethylallantoin + CO2 + Hydrogen peroxide
+EQUATION    C16361 + C00007 + 2 C00001 <=> C16362 + C00011 + C00027
+COMMENT     urate oxidase
+RCLASS      RC02107  C16361_C16362
+ENZYME      1.7.3.3
+PATHWAY     rn00232  Caffeine metabolism
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.7  Acting on other nitrogenous compounds as donors
+               1.7.3  With oxygen as acceptor
+                1.7.3.3
+                 R07981  1,3,7-Trimethyluric acid + Oxygen + 2 H2O <=> 3,6,8-Trimethylallantoin + CO2 + Hydrogen peroxide
+ORTHOLOGY   K00365  urate oxidase [EC:1.7.3.3]
+            K16838  urate oxidase / 2-oxo-4-hydroxy-4-carboxy-5-ureidoimidazoline decarboxylase [EC:1.7.3.3 4.1.1.97]
+///
+
+ENTRY       R07987                      Reaction
+NAME        malonyl-CoA:cinnamoyl-CoA malonyltransferase (cyclizing)
+DEFINITION  Cinnamoyl-CoA + 3 Malonyl-CoA <=> Pinocembrin chalcone + 4 CoA + 3 CO2
+EQUATION    C00540 + 3 C00083 <=> C16404 + 4 C00010 + 3 C00011
+RCLASS      RC00004  C00010_C00083  C00010_C00540
+            RC02726  C00540_C16404
+ENZYME      2.3.1.74
+PATHWAY     rn00941  Flavonoid biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.74
+                 R07987  Cinnamoyl-CoA + 3 Malonyl-CoA <=> Pinocembrin chalcone + 4 CoA + 3 CO2
+ORTHOLOGY   K00660  chalcone synthase [EC:2.3.1.74]
+///
+
+ENTRY       R07988                      Reaction
+NAME        malonyl-CoA:caffeoyl-CoA malonyltransferase (cyclizing)
+DEFINITION  Caffeoyl-CoA + 3 Malonyl-CoA <=> Eriodictyol chalcone + 4 CoA + 3 CO2
+EQUATION    C00323 + 3 C00083 <=> C15525 + 4 C00010 + 3 C00011
+RCLASS      RC00004  C00010_C00083  C00010_C00323
+            RC02726  C00323_C15525
+ENZYME      2.3.1.74
+PATHWAY     rn00941  Flavonoid biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.74
+                 R07988  Caffeoyl-CoA + 3 Malonyl-CoA <=> Eriodictyol chalcone + 4 CoA + 3 CO2
+ORTHOLOGY   K00660  chalcone synthase [EC:2.3.1.74]
+///
+
+ENTRY       R07989                      Reaction
+NAME        malonyl-CoA:feruloyl-CoA malonyltransferase (cyclizing)
+DEFINITION  Feruloyl-CoA + 3 Malonyl-CoA <=> Homoeriodictyol chalcone + 4 CoA + 3 CO2
+EQUATION    C00406 + 3 C00083 <=> C16405 + 4 C00010 + 3 C00011
+RCLASS      RC00004  C00010_C00083  C00010_C00406
+            RC02726  C00406_C16405
+ENZYME      2.3.1.74
+PATHWAY     rn00941  Flavonoid biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.74
+                 R07989  Feruloyl-CoA + 3 Malonyl-CoA <=> Homoeriodictyol chalcone + 4 CoA + 3 CO2
+ORTHOLOGY   K00660  chalcone synthase [EC:2.3.1.74]
+///
+
+ENTRY       R07998                      Reaction
+NAME        5-deoxyleucopelargonidin:NADP+ 4-oxidoreductase
+DEFINITION  5-Deoxyleucopelargonidin + NADP+ <=> Garbanzol + NADPH + H+
+EQUATION    C16415 + C00006 <=> C09751 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00235  C09751_C16415
+ENZYME      1.1.1.219
+PATHWAY     rn00941  Flavonoid biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.219
+                 R07998  5-Deoxyleucopelargonidin + NADP+ <=> Garbanzol + NADPH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.219
+               R11500  (2R,3S,4S)-Leucoanthocyanidin <=> (2R,3R)-Dihydroflavonol
+                R07998  5-Deoxyleucopelargonidin <=> Garbanzol
+ORTHOLOGY   K13082  bifunctional dihydroflavonol 4-reductase/flavanone 4-reductase [EC:1.1.1.219 1.1.1.234]
+///
+
+ENTRY       R07999                      Reaction
+NAME        5-deoxyleucocyanidin:NADP+ 4-oxidoreductase
+DEFINITION  Fisetinidol-4beta-ol + NADP+ <=> Fustin + NADPH + H+
+EQUATION    C09736 + C00006 <=> C01378 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00235  C01378_C09736
+ENZYME      1.1.1.219
+PATHWAY     rn00941  Flavonoid biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.219
+                 R07999  Fisetinidol-4beta-ol + NADP+ <=> Fustin + NADPH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.219
+               R11500  (2R,3S,4S)-Leucoanthocyanidin <=> (2R,3R)-Dihydroflavonol
+                R07999  Fisetinidol-4beta-ol <=> Fustin
+ORTHOLOGY   K13082  bifunctional dihydroflavonol 4-reductase/flavanone 4-reductase [EC:1.1.1.219 1.1.1.234]
+///
+
+ENTRY       R08034                      Reaction
+DEFINITION  2,4-Diamino-6-nitrotoluene <=> 2,4-Diamino-6-hydroxylaminotoluene
+EQUATION    C16396 <=> C16399
+COMMENT     hydrogenase, carbon-monoxide dehydrogenase, pyruvate:ferredoxin oxidoreductase
+RCLASS      RC00250  C16396_C16399
+ENZYME      1.2.7.1         1.2.7.4         1.12.99.6
+PATHWAY     rn00633  Nitrotoluene degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.7  With an iron-sulfur protein as acceptor
+                1.2.7.1
+                 R08034  2,4-Diamino-6-nitrotoluene <=> 2,4-Diamino-6-hydroxylaminotoluene
+                1.2.7.4
+                 R08034  2,4-Diamino-6-nitrotoluene <=> 2,4-Diamino-6-hydroxylaminotoluene
+              1.12  Acting on hydrogen as donor
+               1.12.99  With unknown physiological acceptors
+                1.12.99.6
+                 R08034  2,4-Diamino-6-nitrotoluene <=> 2,4-Diamino-6-hydroxylaminotoluene
+ORTHOLOGY   K00169  pyruvate ferredoxin oxidoreductase alpha subunit [EC:1.2.7.1]
+            K00170  pyruvate ferredoxin oxidoreductase beta subunit [EC:1.2.7.1]
+            K00171  pyruvate ferredoxin oxidoreductase delta subunit [EC:1.2.7.1]
+            K00172  pyruvate ferredoxin oxidoreductase gamma subunit [EC:1.2.7.1]
+            K00189  2-oxoisovalerate/pyruvate ferredoxin oxidoreductase gamma subunit [EC:1.2.7.7 1.2.7.1]
+            K00196  anaerobic carbon-monoxide dehydrogenase iron sulfur subunit
+            K00198  anaerobic carbon-monoxide dehydrogenase catalytic subunit [EC:1.2.7.4]
+            K06281  hydrogenase large subunit [EC:1.12.99.6]
+            K06282  hydrogenase small subunit [EC:1.12.99.6]
+            K23548  uptake hydrogenase small subunit [EC:1.12.99.6]
+            K23549  uptake hydrogenase large subunit [EC:1.12.99.6]
+///
+
+ENTRY       R08036                      Reaction
+NAME        acetyl-CoA:2,4-diamino-6-nitrotoluene N-acetyltransferase
+DEFINITION  2,4-Diamino-6-nitrotoluene + Acetyl-CoA <=> 4-Acetamido-2-amino-6-nitrotoluene + CoA
+EQUATION    C16396 + C00024 <=> C16420 + C00010
+RCLASS      RC00004  C00010_C00024
+            RC00416  C16396_C16420
+ENZYME      2.3.1.5
+PATHWAY     rn00633  Nitrotoluene degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.5
+                 R08036  2,4-Diamino-6-nitrotoluene + Acetyl-CoA <=> 4-Acetamido-2-amino-6-nitrotoluene + CoA
+ORTHOLOGY   K00622  arylamine N-acetyltransferase [EC:2.3.1.5]
+///
+
+ENTRY       R08056                      Reaction
+NAME        D-glucarate hydro-lyase
+DEFINITION  D-Glucarate <=> 2-Dehydro-3-deoxy-D-glucarate + H2O
+EQUATION    C00818 <=> C03921 + C00001
+RCLASS      RC00543  C00818_C03921
+ENZYME      4.2.1.40
+PATHWAY     rn00053  Ascorbate and aldarate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.40
+                 R08056  D-Glucarate <=> 2-Dehydro-3-deoxy-D-glucarate + H2O
+ORTHOLOGY   K01706  glucarate dehydratase [EC:4.2.1.40]
+///

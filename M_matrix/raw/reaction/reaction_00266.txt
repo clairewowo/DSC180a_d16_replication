@@ -1,0 +1,210 @@
+ENTRY       R08571                      Reaction
+NAME        glyceraldehyde ferredoxin oxidoreductase
+DEFINITION  D-Glyceraldehyde + H2O + Oxidized ferredoxin <=> D-Glycerate + H+ + Reduced ferredoxin
+EQUATION    C00577 + C00001 + C00139 <=> C00258 + C00080 + C00138
+RCLASS      RC00242  C00258_C00577
+ENZYME      1.2.7.5
+PATHWAY     rn00030  Pentose phosphate pathway
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+MODULE      M00309  Non-phosphorylative Entner-Doudoroff pathway, gluconate/galactonate => glycerate
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.7  With an iron-sulfur protein as acceptor
+                1.2.7.5
+                 R08571  D-Glyceraldehyde + H2O + Oxidized ferredoxin <=> D-Glycerate + H+ + Reduced ferredoxin
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.2.7.5
+               R07158  Aldehyde <=> Carboxylate
+                R08571  D-Glyceraldehyde <=> D-Glycerate
+ORTHOLOGY   K03738  aldehyde:ferredoxin oxidoreductase [EC:1.2.7.5]
+///
+
+ENTRY       R08574                      Reaction
+NAME        CTP:riboflavin 5'-phosphotransferase
+DEFINITION  CTP + Riboflavin <=> CDP + FMN
+EQUATION    C00063 + C00255 <=> C00112 + C00061
+RCLASS      RC00002  C00063_C00112
+            RC00017  C00061_C00255
+ENZYME      2.7.1.161
+PATHWAY     rn00740  Riboflavin metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.161
+                 R08574  CTP + Riboflavin <=> CDP + FMN
+ORTHOLOGY   K07732  riboflavin kinase, archaea type [EC:2.7.1.161]
+REFERENCE   1  [PMID:18245297]
+  AUTHORS   Mashhadi Z, Zhang H, Xu H, White RH
+  TITLE     Identification and characterization of an archaeon-specific riboflavin kinase.
+  JOURNAL   J Bacteriol 190:2615-8 (2008)
+            DOI:10.1128/JB.01900-07
+DBLINKS     RHEA: 25024
+///
+
+ENTRY       R08575                      Reaction
+NAME        sedoheptulose-7-phosphate:D-glyceraldehyde-3-phosphate glyceronetransferase
+DEFINITION  Sedoheptulose 7-phosphate + D-Glyceraldehyde 3-phosphate <=> D-Erythrose 4-phosphate + D-Fructose 6-phosphate
+EQUATION    C05382 + C00118 <=> C00279 + C00085
+RCLASS      RC00439  C00085_C00118
+            RC00604  C00279_C05382
+ENZYME      2.2.1.2
+PATHWAY     rn00030  Pentose phosphate pathway
+            rn00710  Carbon fixation by Calvin cycle
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+            rn01230  Biosynthesis of amino acids
+MODULE      M00004  Pentose phosphate pathway (Pentose phosphate cycle)
+            M00007  Pentose phosphate pathway, non-oxidative phase, fructose-6P => ribose-5P
+            M00165  Reductive pentose phosphate cycle (Calvin cycle)
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.2  Transferring aldehyde or ketonic groups
+               2.2.1  Transketolases and transaldolases
+                2.2.1.2
+                 R08575  Sedoheptulose 7-phosphate + D-Glyceraldehyde 3-phosphate <=> D-Erythrose 4-phosphate + D-Fructose 6-phosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.2.1.2
+               R08575  Sedoheptulose 7-phosphate <=> D-Erythrose 4-phosphate
+ORTHOLOGY   K00616  transaldolase [EC:2.2.1.2]
+            K13810  transaldolase / glucose-6-phosphate isomerase [EC:2.2.1.2 5.3.1.9]
+///
+
+ENTRY       R08576                      Reaction
+NAME        O-phospho-L-serine:tRNA(Cys) ligase (AMP-forming)
+DEFINITION  O-Phospho-L-serine + tRNA(Cys) + ATP <=> O-Phosphoseryl-tRNA(Cys) + Diphosphate + AMP
+EQUATION    C01005 + C01639 + C00002 <=> C17022 + C00013 + C00020
+COMMENT     O-phosphoseryl-tRNA synthetase
+RCLASS      RC00055  C01639_C17022
+            RC00523  C01005_C17022
+ENZYME      6.1.1.27
+PATHWAY     rn00970  Aminoacyl-tRNA biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.1  Forming carbon-oxygen bonds
+               6.1.1  Ligases forming aminoacyl-tRNA and related compounds
+                6.1.1.27
+                 R08576  O-Phospho-L-serine + tRNA(Cys) + ATP <=> O-Phosphoseryl-tRNA(Cys) + Diphosphate + AMP
+ORTHOLOGY   K07587  O-phosphoseryl-tRNA synthetase [EC:6.1.1.27]
+DBLINKS     RHEA: 25681
+///
+
+ENTRY       R08577                      Reaction
+NAME        O-phospho-L-seryl-tRNACys:hydrogen sulfide 2-aminopropanoate transferase;
+            O-phosphoseryl-tRNA(Cys):hydrogen-sulfide 2-amino-2-[tRNA(Cys)-carbonyl]ethyltransferase
+DEFINITION  O-Phosphoseryl-tRNA(Cys) + Hydrogen sulfide <=> L-Cysteinyl-tRNA(Cys) + Orthophosphate
+EQUATION    C17022 + C00283 <=> C03125 + C00009
+COMMENT     Sep-tRNA:Cys-tRNA synthetase
+RCLASS      RC02948  C03125_C17022
+ENZYME      2.5.1.73
+PATHWAY     rn00970  Aminoacyl-tRNA biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.73
+                 R08577  O-Phosphoseryl-tRNA(Cys) + Hydrogen sulfide <=> L-Cysteinyl-tRNA(Cys) + Orthophosphate
+ORTHOLOGY   K06868  Sep-tRNA:Cys-tRNA synthetase [EC:2.5.1.73]
+DBLINKS     RHEA: 25689
+///
+
+ENTRY       R08578                      Reaction
+NAME        L-pyrrolysine:tRNA(Pyl) ligase (AMP-forming)
+DEFINITION  ATP + L-Pyrrolysine + tRNA(Pyl) <=> AMP + Diphosphate + L-Pyrrolysyl-tRNA(Pyl)
+EQUATION    C00002 + C16138 + C16139 <=> C00020 + C00013 + C17027
+RCLASS      RC00055  C16139_C17027
+            RC00523  C16138_C17027
+ENZYME      6.1.1.26
+PATHWAY     rn00970  Aminoacyl-tRNA biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.1  Forming carbon-oxygen bonds
+               6.1.1  Ligases forming aminoacyl-tRNA and related compounds
+                6.1.1.26
+                 R08578  ATP + L-Pyrrolysine + tRNA(Pyl) <=> AMP + Diphosphate + L-Pyrrolysyl-tRNA(Pyl)
+ORTHOLOGY   K11627  pyrrolysyl-tRNA synthetase [EC:6.1.1.26]
+DBLINKS     RHEA: 19280
+///
+
+ENTRY       R08587                      Reaction
+NAME        futalosine ribohydrolase
+DEFINITION  Futalosine + H2O <=> Dehypoxanthine futalosine + Hypoxanthine
+EQUATION    C16999 + C00001 <=> C17010 + C00262
+RCLASS      RC00063  C00262_C16999
+            RC00318  C16999_C17010
+ENZYME      3.2.2.26
+PATHWAY     rn00130  Ubiquinone and other terpenoid-quinone biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01240  Biosynthesis of cofactors
+MODULE      M00930  Menaquinone biosynthesis, futalosine pathway
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.2  Hydrolysing N-glycosyl compounds
+                3.2.2.26
+                 R08587  Futalosine + H2O <=> Dehypoxanthine futalosine + Hypoxanthine
+ORTHOLOGY   K11783  futalosine hydrolase [EC:3.2.2.26]
+///
+
+ENTRY       R08600                      Reaction
+NAME        N-acetyl-4-O-acetylneuraminate 4-O-acetylhydrolase
+DEFINITION  N-Acetyl-4-O-acetylneuraminate + H2O <=> N-Acetylneuraminate + Acetate
+EQUATION    C04015 + C00001 <=> C00270 + C00033
+RCLASS      RC00055  C00270_C04015
+ENZYME      3.1.1.53
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.1  Carboxylic-ester hydrolases
+                3.1.1.53
+                 R08600  N-Acetyl-4-O-acetylneuraminate + H2O <=> N-Acetylneuraminate + Acetate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.1.1.53
+               R01810  N-Acetyl-O-acetylneuraminate
+                R08600  N-Acetyl-4-O-acetylneuraminate
+DBLINKS     RHEA: 25567
+///
+
+ENTRY       R08601                      Reaction
+NAME        N-acetyl-9-O-acetylneuraminate 9-O-acetylhydrolase
+DEFINITION  N-Acetyl-9-O-acetylneuraminate + H2O <=> N-Acetylneuraminate + Acetate
+EQUATION    C04017 + C00001 <=> C00270 + C00033
+RCLASS      RC00041  C00270_C04017
+ENZYME      3.1.1.53
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.1  Carboxylic-ester hydrolases
+                3.1.1.53
+                 R08601  N-Acetyl-9-O-acetylneuraminate + H2O <=> N-Acetylneuraminate + Acetate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.1.1.53
+               R01810  N-Acetyl-O-acetylneuraminate
+                R08601  N-Acetyl-9-O-acetylneuraminate
+DBLINKS     RHEA: 22603
+///
+
+ENTRY       R08612                      Reaction
+NAME        4-beta-D-mannan mannanohydrolase
+DEFINITION  1,4-beta-D-Mannan + H2O <=> 1,4-beta-D-Mannooligosaccharide + 1,4-beta-D-Mannan
+EQUATION    C02492 + C00001 <=> C17207 + C02492
+RCLASS      RC00467  C02492_C17207
+ENZYME      3.2.1.78
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.78
+                 R08612  1,4-beta-D-Mannan + H2O <=> 1,4-beta-D-Mannooligosaccharide + 1,4-beta-D-Mannan
+///

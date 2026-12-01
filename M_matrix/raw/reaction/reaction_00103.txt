@@ -1,0 +1,205 @@
+ENTRY       R02287                      Reaction
+NAME        5-formiminotetrahydrofolate:L-glutamate N-formiminotransferase
+DEFINITION  5-Formiminotetrahydrofolate + L-Glutamate <=> Tetrahydrofolate + N-Formimino-L-glutamate
+EQUATION    C00664 + C00025 <=> C00101 + C00439
+RCLASS      RC00221  C00025_C00439
+            RC00223  C00101_C00664
+ENZYME      2.1.2.5
+PATHWAY     rn00340  Histidine metabolism
+            rn00670  One carbon pool by folate
+            rn01100  Metabolic pathways
+MODULE      M00045  Histidine degradation, histidine => N-formiminoglutamate => glutamate
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.2  Hydroxymethyl-, formyl- and related transferases
+                2.1.2.5
+                 R02287  5-Formiminotetrahydrofolate + L-Glutamate <=> Tetrahydrofolate + N-Formimino-L-glutamate
+ORTHOLOGY   K00603  glutamate formiminotransferase / 5-formyltetrahydrofolate cyclo-ligase [EC:2.1.2.5 6.3.3.2]
+            K13990  glutamate formiminotransferase / formiminotetrahydrofolate cyclodeaminase [EC:2.1.2.5 4.3.1.4]
+DBLINKS     RHEA: 15100
+///
+
+ENTRY       R02288                      Reaction
+NAME        4-imidazolone-5-propanoate amidohydrolase
+DEFINITION  4-Imidazolone-5-propanoate + H2O <=> N-Formimino-L-glutamate
+EQUATION    C03680 + C00001 <=> C00439
+RCLASS      RC00683  C00439_C03680
+ENZYME      3.5.2.7
+PATHWAY     rn00340  Histidine metabolism
+            rn01100  Metabolic pathways
+MODULE      M00045  Histidine degradation, histidine => N-formiminoglutamate => glutamate
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.2  In cyclic amides
+                3.5.2.7
+                 R02288  4-Imidazolone-5-propanoate + H2O <=> N-Formimino-L-glutamate
+ORTHOLOGY   K01468  imidazolonepropionase [EC:3.5.2.7]
+DBLINKS     RHEA: 23663
+///
+
+ENTRY       R02291                      Reaction
+NAME        L-aspartate-4-semialdehyde:NADP+ oxidoreductase (phosphorylating)
+DEFINITION  L-Aspartate 4-semialdehyde + Orthophosphate + NADP+ <=> 4-Phospho-L-aspartate + NADPH + H+
+EQUATION    C00441 + C00009 + C00006 <=> C03082 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00684  C00441_C03082
+ENZYME      1.2.1.11
+PATHWAY     rn00260  Glycine, serine and threonine metabolism
+            rn00270  Cysteine and methionine metabolism
+            rn00300  Lysine biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01210  2-Oxocarboxylic acid metabolism
+            rn01230  Biosynthesis of amino acids
+MODULE      M00016  Lysine biosynthesis, succinyl-DAP pathway, aspartate => lysine
+            M00017  Methionine biosynthesis, aspartate => homoserine => methionine
+            M00018  Threonine biosynthesis, aspartate => homoserine => threonine
+            M00033  Ectoine biosynthesis, aspartate => ectoine
+            M00525  Lysine biosynthesis, acetyl-DAP pathway, aspartate => lysine
+            M00526  Lysine biosynthesis, DAP dehydrogenase pathway, aspartate => lysine
+            M00527  Lysine biosynthesis, DAP aminotransferase pathway, aspartate => lysine
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.11
+                 R02291  L-Aspartate 4-semialdehyde + Orthophosphate + NADP+ <=> 4-Phospho-L-aspartate + NADPH + H+
+ORTHOLOGY   K00133  aspartate-semialdehyde dehydrogenase [EC:1.2.1.11]
+DBLINKS     RHEA: 24287
+///
+
+ENTRY       R02293                      Reaction
+NAME        L-2,4-diaminobutanoate:pyruvate aminotransferase
+DEFINITION  L-2,4-Diaminobutanoate + Pyruvate <=> L-Aspartate 4-semialdehyde + L-Alanine
+EQUATION    C03283 + C00022 <=> C00441 + C00041
+RCLASS      RC00008  C00022_C00041
+            RC00062  C00441_C03283
+ENZYME      2.6.1.46
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.6  Transferring nitrogenous groups
+               2.6.1  Transaminases
+                2.6.1.46
+                 R02293  L-2,4-Diaminobutanoate + Pyruvate <=> L-Aspartate 4-semialdehyde + L-Alanine
+DBLINKS     RHEA: 12383
+///
+
+ENTRY       R02294                      Reaction
+NAME        N-ribosylnicotinamide:orthophosphate ribosyltransferase
+DEFINITION  Nicotinamide-beta-riboside + Orthophosphate <=> Nicotinamide + alpha-D-Ribose 1-phosphate
+EQUATION    C03150 + C00009 <=> C00153 + C00620
+RCLASS      RC00033  C00153_C03150
+ENZYME      2.4.2.1
+PATHWAY     rn00760  Nicotinate and nicotinamide metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.2  Pentosyltransferases
+                2.4.2.1
+                 R02294  Nicotinamide-beta-riboside + Orthophosphate <=> Nicotinamide + alpha-D-Ribose 1-phosphate
+ORTHOLOGY   K03783  purine-nucleoside phosphorylase [EC:2.4.2.1]
+            K03784  purine-nucleoside phosphorylase [EC:2.4.2.1]
+///
+
+ENTRY       R02295                      Reaction
+NAME        nicotinate D-ribonucleoside:orthophosphate ribosyltransferase
+DEFINITION  Nicotinate D-ribonucleoside + Orthophosphate <=> Nicotinate + alpha-D-Ribose 1-phosphate + H+
+EQUATION    C05841 + C00009 <=> C00253 + C00620 + C00080
+RCLASS      RC00033  C00253_C05841
+ENZYME      2.4.2.1
+PATHWAY     rn00760  Nicotinate and nicotinamide metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.2  Pentosyltransferases
+                2.4.2.1
+                 R02295  Nicotinate D-ribonucleoside + Orthophosphate <=> Nicotinate + alpha-D-Ribose 1-phosphate + H+
+ORTHOLOGY   K03783  purine-nucleoside phosphorylase [EC:2.4.2.1]
+            K03784  purine-nucleoside phosphorylase [EC:2.4.2.1]
+///
+
+ENTRY       R02296                      Reaction
+NAME        cytidine:orthophosphate alpha-D-ribosyltransferase
+DEFINITION  Cytidine + Orthophosphate <=> Cytosine + alpha-D-Ribose 1-phosphate
+EQUATION    C00475 + C00009 <=> C00380 + C00620
+RCLASS      RC00063  C00380_C00475
+ENZYME      2.4.2.2
+PATHWAY     rn00240  Pyrimidine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.2  Pentosyltransferases
+                2.4.2.2
+                 R02296  Cytidine + Orthophosphate <=> Cytosine + alpha-D-Ribose 1-phosphate
+ORTHOLOGY   K00756  pyrimidine-nucleoside phosphorylase [EC:2.4.2.2]
+            K09913  purine/pyrimidine-nucleoside phosphorylase [EC:2.4.2.1 2.4.2.2]
+///
+
+ENTRY       R02297                      Reaction
+NAME        xanthosine:orthophosphate ribosyltransferase
+DEFINITION  Xanthosine + Orthophosphate <=> Xanthine + alpha-D-Ribose 1-phosphate
+EQUATION    C01762 + C00009 <=> C00385 + C00620
+RCLASS      RC00122  C00385_C01762
+ENZYME      2.4.2.1
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01232  Nucleotide metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.2  Pentosyltransferases
+                2.4.2.1
+                 R02297  Xanthosine + Orthophosphate <=> Xanthine + alpha-D-Ribose 1-phosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.4.2.1
+               R08368  N-D-Ribosylpurine <=> Purine
+                R02297  Xanthosine <=> Xanthine
+ORTHOLOGY   K03783  purine-nucleoside phosphorylase [EC:2.4.2.1]
+            K03784  purine-nucleoside phosphorylase [EC:2.4.2.1]
+            K09913  purine/pyrimidine-nucleoside phosphorylase [EC:2.4.2.1 2.4.2.2]
+REFERENCE   1  [PMID:12180982]
+  AUTHORS   Stoychev G, Kierdaszuk B, Shugar D.
+  TITLE     Xanthosine and xanthine. Substrate properties with purine nucleoside phosphorylases, and relevance to other enzyme systems.
+  JOURNAL   Eur J Biochem 269:4048-57 (2002)
+            DOI:10.1046/j.1432-1033.2002.03097.x
+DBLINKS     RHEA: 27641
+///
+
+ENTRY       R02298                      Reaction
+NAME        pyrimidine-nucleoside:orthophosphate alpha-D-ribosyltransferase
+DEFINITION  Pyrimidine nucleoside + Orthophosphate <=> Pyrimidine + alpha-D-Ribose 1-phosphate + H+
+EQUATION    C03169 + C00009 <=> C00396 + C00620 + C00080
+RCLASS      RC00033  C00396_C03169
+ENZYME      2.4.2.2
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.2  Pentosyltransferases
+                2.4.2.2
+                 R02298  Pyrimidine nucleoside + Orthophosphate <=> Pyrimidine + alpha-D-Ribose 1-phosphate + H+
+///
+
+ENTRY       R02300                      Reaction
+NAME        S-aminomethyldihydrolipoylprotein:(6S)-tetrahydrofolate aminomethyltransferase (ammonia-forming)
+DEFINITION  Folinic acid <=> 5,10-Methenyltetrahydrofolate + H2O
+EQUATION    C03479 <=> C00445 + C00001
+RCLASS      RC00183  C00445_C03479
+ENZYME      2.1.2.10
+PATHWAY     rn00670  One carbon pool by folate
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.2  Hydroxymethyl-, formyl- and related transferases
+                2.1.2.10
+                 R02300  Folinic acid <=> 5,10-Methenyltetrahydrofolate + H2O
+ORTHOLOGY   K00605  glycine cleavage system T protein (aminomethyltransferase) [EC:2.1.2.10]
+///

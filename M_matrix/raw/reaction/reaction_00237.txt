@@ -1,0 +1,207 @@
+ENTRY       R07226                      Reaction
+NAME        acetyl-phosphate ammonia:thioredoxin disulfide oxidoreductase (glycine-forming)
+DEFINITION  Acetyl phosphate + Ammonia + Thioredoxin disulfide + H2O <=> Glycine + Orthophosphate + Thioredoxin
+EQUATION    C00227 + C00014 + C00343 + C00001 <=> C00037 + C00009 + C00342
+RCLASS      RC00013  C00342_C00343
+            RC02834  C00014_C00037
+ENZYME      1.21.4.2
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.21  Catalysing the reaction X-H + Y-H = X-Y
+               1.21.4  With a disulfide as acceptor
+                1.21.4.2
+                 R07226  Acetyl phosphate + Ammonia + Thioredoxin disulfide + H2O <=> Glycine + Orthophosphate + Thioredoxin
+DBLINKS     RHEA: 12235
+///
+
+ENTRY       R07227                      Reaction
+NAME        acetyl-phosphate methylamine:thioredoxin disulfide oxidoreductase (N-methylglycine-forming)
+DEFINITION  Acetyl phosphate + Methylamine + Thioredoxin disulfide + H2O <=> Sarcosine + Orthophosphate + Thioredoxin
+EQUATION    C00227 + C00218 + C00343 + C00001 <=> C00213 + C00009 + C00342
+RCLASS      RC00013  C00342_C00343
+            RC00807  C00213_C00218
+ENZYME      1.21.4.3
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.21  Catalysing the reaction X-H + Y-H = X-Y
+               1.21.4  With a disulfide as acceptor
+                1.21.4.3
+                 R07227  Acetyl phosphate + Methylamine + Thioredoxin disulfide + H2O <=> Sarcosine + Orthophosphate + Thioredoxin
+DBLINKS     RHEA: 12828
+///
+
+ENTRY       R07228                      Reaction
+NAME        acetyl-phosphate trimethylamine:thioredoxin disulfide oxidoreductase (N,N,N-trimethylglycine-forming)
+DEFINITION  Acetyl phosphate + Trimethylamine + Thioredoxin disulfide + H2O <=> Betaine + Orthophosphate + Thioredoxin
+EQUATION    C00227 + C00565 + C00343 + C00001 <=> C00719 + C00009 + C00342
+RCLASS      RC00013  C00342_C00343
+            RC01842  C00565_C00719
+ENZYME      1.21.4.4
+PATHWAY     rn00260  Glycine, serine and threonine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.21  Catalysing the reaction X-H + Y-H = X-Y
+               1.21.4  With a disulfide as acceptor
+                1.21.4.4
+                 R07228  Acetyl phosphate + Trimethylamine + Thioredoxin disulfide + H2O <=> Betaine + Orthophosphate + Thioredoxin
+ORTHOLOGY   K10670  glycine/sarcosine/betaine reductase complex component A [EC:1.21.4.2 1.21.4.3 1.21.4.4]
+            K21576  glycine/sarcosine/betaine reductase complex component C subunit alpha [EC:1.21.4.2 1.21.4.3 1.21.4.4]
+            K21577  glycine/sarcosine/betaine reductase complex component C subunit beta [EC:1.21.4.2 1.21.4.3 1.21.4.4]
+            K21578  betaine reductase complex component B subunit alpha [EC:1.21.4.4]
+            K21579  betaine reductase complex component B subunit beta [EC:1.21.4.4]
+DBLINKS     RHEA: 11851
+///
+
+ENTRY       R07229                      Reaction
+NAME        ferricytochrome c:selenite oxidoreductase
+DEFINITION  Selenite + H2O + Ferricytochrome c <=> Selenate + Ferrocytochrome c
+EQUATION    C05684 + C00001 + C00125 <=> C05697 + C00126
+RCLASS      RC02420  C05684_C05697
+ENZYME      1.97.1.9
+PATHWAY     rn00450  Selenocompound metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.97  Other oxidoreductases
+               1.97.1  Sole sub-subclass for oxidoreductases that do not belong in the other subclasses
+                1.97.1.9
+                 R07229  Selenite + H2O + Ferricytochrome c <=> Selenate + Ferrocytochrome c
+ORTHOLOGY   K07309  Tat-targeted selenate reductase subunit YnfE [EC:1.97.1.9]
+            K07310  Tat-targeted selenate reductase subunit YnfF [EC:1.97.1.9]
+            K12527  putative selenate reductase [EC:1.97.1.9]
+            K12528  putative selenate reductase molybdopterin-binding subunit
+            K12529  putative selenate reductase FAD-binding subunit
+            K17050  selenate/chlorate reductase subunit alpha [EC:1.97.1.9 1.97.1.1]
+            K17051  selenate/chlorate reductase subunit beta [EC:1.97.1.9 1.97.1.1]
+            K17052  selenate/chlorate reductase subunit gamma [EC:1.97.1.9 1.97.1.1]
+DBLINKS     RHEA: 14032
+///
+
+ENTRY       R07234                      Reaction
+NAME        S-adenosyl-L-methionine:rRNA (guanine-N2-)-methyltransferase
+DEFINITION  S-Adenosyl-L-methionine + rRNA <=> S-Adenosyl-L-homocysteine + rRNA containing N2-methylguanine
+EQUATION    C00019 + C00240 <=> C00021 + C04153
+COMMENT     general reaction
+            The enzyme ec 2.1.1.171 specifically methylates guanine966 at N2 in 16S rRNA.
+            The enzyme ec 2.1.1.172 specifically methylates guanine1207 at N2 in 16S rRNA.
+            The enzyme ec 2.1.1.173 specifically methylates guanine2445 at N2 in 23S rRNA.
+            The enzyme ec 2.1.1.174 specifically methylates guanine1835 at N2 in 23S rRNA.
+RCLASS      RC00003  C00019_C00021
+ENZYME      2.1.1.171       2.1.1.172       2.1.1.173       2.1.1.174
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.171
+                 R07234  S-Adenosyl-L-methionine + rRNA <=> S-Adenosyl-L-homocysteine + rRNA containing N2-methylguanine
+                2.1.1.172
+                 R07234  S-Adenosyl-L-methionine + rRNA <=> S-Adenosyl-L-homocysteine + rRNA containing N2-methylguanine
+                2.1.1.173
+                 R07234  S-Adenosyl-L-methionine + rRNA <=> S-Adenosyl-L-homocysteine + rRNA containing N2-methylguanine
+                2.1.1.174
+                 R07234  S-Adenosyl-L-methionine + rRNA <=> S-Adenosyl-L-homocysteine + rRNA containing N2-methylguanine
+ORTHOLOGY   K00564  16S rRNA (guanine1207-N2)-methyltransferase [EC:2.1.1.172]
+            K08316  16S rRNA (guanine966-N2)-methyltransferase [EC:2.1.1.171]
+            K11391  23S rRNA (guanine1835-N2)-methyltransferase [EC:2.1.1.174]
+            K12297  23S rRNA (guanine2069-N7)-methyltransferase / 23S rRNA (guanine2445-N2)-methyltransferase [EC:2.1.1.264 2.1.1.173]
+DBLINKS     RHEA: 23551 42739 42743 42747
+///
+
+ENTRY       R07236                      Reaction
+NAME        S-adenosyl-L-methionine:gamma-tocopherol 5-O-methyltransferase
+DEFINITION  S-Adenosyl-L-methionine + gamma-Tocopherol <=> S-Adenosyl-L-homocysteine + alpha-Tocopherol
+EQUATION    C00019 + C02483 <=> C00021 + C02477
+RCLASS      RC00003  C00019_C00021
+            RC01662  C02477_C02483
+ENZYME      2.1.1.95
+PATHWAY     rn00130  Ubiquinone and other terpenoid-quinone biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01240  Biosynthesis of cofactors
+MODULE      M00112  Tocopherol/tocotorienol biosynthesis, homogentisate + phytyl/geranylgeranyl-PP => tocopherol/tocotorienol
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.95
+                 R07236  S-Adenosyl-L-methionine + gamma-Tocopherol <=> S-Adenosyl-L-homocysteine + alpha-Tocopherol
+ORTHOLOGY   K05928  tocopherol O-methyltransferase [EC:2.1.1.95]
+DBLINKS     RHEA: 24015
+///
+
+ENTRY       R07237                      Reaction
+NAME        S-adenosyl-L-methionine:uroporphyrinogen-III C-methyltransferase
+DEFINITION  S-Adenosyl-L-methionine + Uroporphyrinogen III <=> S-Adenosyl-L-homocysteine + Precorrin 1
+EQUATION    C00019 + C01051 <=> C00021 + C15527
+COMMENT     the first step of two-step reaction (R03194, R07237+R07238), subsequently R07238
+RCLASS      RC00003  C00019_C00021
+            RC01777  C01051_C15527
+ENZYME      2.1.1.107
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.107
+                 R07237  S-Adenosyl-L-methionine + Uroporphyrinogen III <=> S-Adenosyl-L-homocysteine + Precorrin 1
+DBLINKS     RHEA: 19092
+///
+
+ENTRY       R07238                      Reaction
+NAME        S-adenosyl-L-methionine:precorrin-1 C-methyltransferase
+DEFINITION  S-Adenosyl-L-methionine + Precorrin 1 <=> S-Adenosyl-L-homocysteine + Precorrin 2
+EQUATION    C00019 + C15527 <=> C00021 + C02463
+COMMENT     the second step of two-step reaction (R03194, R07237+R07238), following after R07237
+RCLASS      RC00003  C00019_C00021
+            RC01778  C02463_C15527
+ENZYME      2.1.1.107
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.107
+                 R07238  S-Adenosyl-L-methionine + Precorrin 1 <=> S-Adenosyl-L-homocysteine + Precorrin 2
+DBLINKS     RHEA: 21975
+///
+
+ENTRY       R07244                      Reaction
+NAME        S-adenosyl-L-methionine:N,N-dimethylglycine N-methyltransferase
+DEFINITION  S-Adenosyl-L-methionine + N,N-Dimethylglycine <=> S-Adenosyl-L-homocysteine + Betaine
+EQUATION    C00019 + C01026 <=> C00021 + C00719
+RCLASS      RC00003  C00019_C00021
+            RC00496  C00719_C01026
+ENZYME      2.1.1.157       2.1.1.161       2.1.1.162
+PATHWAY     rn00260  Glycine, serine and threonine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.157
+                 R07244  S-Adenosyl-L-methionine + N,N-Dimethylglycine <=> S-Adenosyl-L-homocysteine + Betaine
+                2.1.1.161
+                 R07244  S-Adenosyl-L-methionine + N,N-Dimethylglycine <=> S-Adenosyl-L-homocysteine + Betaine
+                2.1.1.162
+                 R07244  S-Adenosyl-L-methionine + N,N-Dimethylglycine <=> S-Adenosyl-L-homocysteine + Betaine
+ORTHOLOGY   K13042  dimethylglycine N-methyltransferase [EC:2.1.1.161]
+DBLINKS     RHEA: 10075
+///
+
+ENTRY       R07245                      Reaction
+NAME        carbamoyl-phosphate:N2-acetyl-L-ornithine carbamoyltransferase
+DEFINITION  Carbamoyl phosphate + N-Acetylornithine <=> Orthophosphate + N-Acetyl-L-citrulline
+EQUATION    C00169 + C00437 <=> C00009 + C15532
+RCLASS      RC00096  C00437_C15532
+ENZYME      2.1.3.9
+PATHWAY     rn00220  Arginine biosynthesis
+            rn01100  Metabolic pathways
+            rn01230  Biosynthesis of amino acids
+MODULE      M00845  Arginine biosynthesis, glutamate => acetylcitrulline => arginine
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.3  Carboxy- and carbamoyltransferases
+                2.1.3.9
+                 R07245  Carbamoyl phosphate + N-Acetylornithine <=> Orthophosphate + N-Acetyl-L-citrulline
+ORTHOLOGY   K09065  N-acetylornithine carbamoyltransferase [EC:2.1.3.9]
+DBLINKS     RHEA: 18612
+///

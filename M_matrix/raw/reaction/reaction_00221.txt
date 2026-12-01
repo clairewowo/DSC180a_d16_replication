@@ -1,0 +1,136 @@
+ENTRY       R06228                      Reaction
+DEFINITION  Trehalose 6-phosphate + H2O <=> Trehalose + Orthophosphate
+EQUATION    G09795 + C00001 <=> G00293 + C00009
+REMARK      Same as: R02778
+ENZYME      3.1.3.12
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.3  Phosphoric-monoester hydrolases
+                3.1.3.12
+                 R06228  Trehalose 6-phosphate + H2O <=> Trehalose + Orthophosphate
+///
+
+ENTRY       R06229                      Reaction
+DEFINITION  Trehalose + Protein N(pi)-phospho-L-histidine <=> Trehalose 6-phosphate + Protein histidine
+EQUATION    G00293 + C04261 <=> G09795 + C00615
+REMARK      Same as: R02780
+ENZYME      2.7.1.201
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.201
+                 R06229  Trehalose + Protein N(pi)-phospho-L-histidine <=> Trehalose 6-phosphate + Protein histidine
+///
+
+ENTRY       R06236                      Reaction
+DEFINITION  Protein N(pi)-phospho-L-histidine + Maltose <=> Protein histidine + Maltose 6'-phosphate
+EQUATION    C04261 + G00275 <=> C00615 + G10519
+REMARK      Same as: R04111
+ENZYME      2.7.1.208
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.208
+                 R06236  Protein N(pi)-phospho-L-histidine + Maltose <=> Protein histidine + Maltose 6'-phosphate
+///
+
+ENTRY       R06237                      Reaction
+DEFINITION  Protein N(pi)-phospho-L-histidine + Lactose <=> Protein histidine + Lactose 6'-phosphate
+EQUATION    C04261 + G10504 <=> C00615 + G10517
+REMARK      Same as: R04393
+ENZYME      2.7.1.207
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.207
+                 R06237  Protein N(pi)-phospho-L-histidine + Lactose <=> Protein histidine + Lactose 6'-phosphate
+///
+
+ENTRY       R06239                      Reaction
+DEFINITION  Pectic acid(n+2) + H2O <=> G02614 + Pectic acid(n)
+EQUATION    G10506(n+2) + C00001 <=> G02614 + G10506(n)
+REMARK      Same as: R02360
+ENZYME      3.2.1.15
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.15
+                 R06239  Pectic acid(n+2) + H2O <=> G02614 + Pectic acid(n)
+///
+
+ENTRY       R06240                      Reaction
+DEFINITION  Pectic acid(n+2) <=> G10113 + Pectic acid(n)
+EQUATION    G10506(n+2) <=> G10113 + G10506(n)
+REMARK      Same as: R02361
+ENZYME      4.2.2.2         4.2.2.9
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.2  Acting on polysaccharides
+                4.2.2.2
+                 R06240  Pectic acid(n+2) <=> G10113 + Pectic acid(n)
+                4.2.2.9
+                 R06240  Pectic acid(n+2) <=> G10113 + Pectic acid(n)
+ORTHOLOGY   K01728  pectate lyase [EC:4.2.2.2]
+            K01731  pectate disaccharide-lyase [EC:4.2.2.9]
+DBLINKS     RHEA: 57107
+///
+
+ENTRY       R06241                      Reaction
+DEFINITION  beta-1,4-Poly-N-acetyl-D-glucosamine + n H2O <=> Chitosan + n Acetate
+EQUATION    G10483 + n C00001 <=> G10536 + n C00033
+REMARK      Same as: R02333
+COMMENT     Acetylation is non specific.
+ENZYME      3.5.1.41
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.1  In linear amides
+                3.5.1.41
+                 R06241  beta-1,4-Poly-N-acetyl-D-glucosamine + n H2O <=> Chitosan + n Acetate
+///
+
+ENTRY       R06242                      Reaction
+DEFINITION  Hyaluronic acid <=> n Hyaluronan-derived disaccharide
+EQUATION    G10505 <=> n G02170
+REMARK      Same as: R02465
+ENZYME      4.2.2.1
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.2  Acting on polysaccharides
+                4.2.2.1
+                 R06242  Hyaluronic acid <=> n Hyaluronan-derived disaccharide
+DBLINKS     RHEA: 50243
+///
+
+ENTRY       R06243                      Reaction
+DEFINITION  1,4-alpha-D-Glucan(n+1) <=> G10589(n)
+EQUATION    G10495(n+1) <=> G10589(n)
+REMARK      Same as: R01824
+ENZYME      5.4.99.15
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.4  Intramolecular transferases
+               5.4.99  Transferring other groups
+                5.4.99.15
+                 R06243  1,4-alpha-D-Glucan(n+1) <=> G10589(n)
+///
+
+ENTRY       R06249                      Reaction
+DEFINITION  G10113 <=> 2 5-Dehydro-4-deoxy-D-glucuronate
+EQUATION    G10113 <=> 2 C04053
+REMARK      Same as: R04382
+ENZYME      4.2.2.6
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.2  Acting on polysaccharides
+                4.2.2.6
+                 R06249  G10113 <=> 2 5-Dehydro-4-deoxy-D-glucuronate
+///

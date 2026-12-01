@@ -1,0 +1,215 @@
+ENTRY       R06863                      Reaction
+NAME        D-sedoheptulose-7-phosphate:thiamin diphosphate glycolaldehydetransferase
+DEFINITION  Sedoheptulose 7-phosphate + Thiamin diphosphate <=> alpha,beta-Dihydroxyethyl-TPP + D-Ribose 5-phosphate
+EQUATION    C05382 + C00068 <=> C13378 + C00117
+COMMENT     TPP-dependent enzyme (see R01641), subsequently R06861
+RCLASS      RC00027  C00068_C13378
+            RC00571  C00117_C05382
+ENZYME      2.2.1.1
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.2  Transferring aldehyde or ketonic groups
+               2.2.1  Transketolases and transaldolases
+                2.2.1.1
+                 R06863  Sedoheptulose 7-phosphate + Thiamin diphosphate <=> alpha,beta-Dihydroxyethyl-TPP + D-Ribose 5-phosphate
+///
+
+ENTRY       R06868                      Reaction
+NAME        S-adenosyl-L-methionine:methylethanolamine phosphate N-methyltransferase
+DEFINITION  S-Adenosyl-L-methionine + N-Methylethanolamine phosphate <=> S-Adenosyl-L-homocysteine + Phosphodimethylethanolamine
+EQUATION    C00019 + C01210 <=> C00021 + C13482
+RCLASS      RC00003  C00019_C00021
+            RC00181  C01210_C13482
+ENZYME      2.1.1.103
+PATHWAY     rn00564  Glycerophospholipid metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.103
+                 R06868  S-Adenosyl-L-methionine + N-Methylethanolamine phosphate <=> S-Adenosyl-L-homocysteine + Phosphodimethylethanolamine
+ORTHOLOGY   K05929  phosphoethanolamine N-methyltransferase [EC:2.1.1.103]
+DBLINKS     RHEA: 25324
+///
+
+ENTRY       R06869                      Reaction
+NAME        S-adenosyl-L-methionine:phosphodimethylethanolamine N-methyltransferase
+DEFINITION  S-Adenosyl-L-methionine + Phosphodimethylethanolamine <=> S-Adenosyl-L-homocysteine + Choline phosphate
+EQUATION    C00019 + C13482 <=> C00021 + C00588
+RCLASS      RC00003  C00019_C00021
+            RC00496  C00588_C13482
+ENZYME      2.1.1.103
+PATHWAY     rn00564  Glycerophospholipid metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.103
+                 R06869  S-Adenosyl-L-methionine + Phosphodimethylethanolamine <=> S-Adenosyl-L-homocysteine + Choline phosphate
+ORTHOLOGY   K05929  phosphoethanolamine N-methyltransferase [EC:2.1.1.103]
+DBLINKS     RHEA: 25328
+///
+
+ENTRY       R06895                      Reaction
+NAME        coproporphyrinogen-III:S-adenosyl-L-methionine oxidoreductase(decarboxylating)
+DEFINITION  Coproporphyrinogen III + 2 S-Adenosyl-L-methionine <=> Protoporphyrinogen IX + 2 CO2 + 2 L-Methionine + 2 5'-Deoxyadenosine
+EQUATION    C03263 + 2 C00019 <=> C01079 + 2 C00011 + 2 C00073 + 2 C05198
+RCLASS      RC00021  C00019_C00073
+            RC00884  C01079_C03263
+ENZYME      1.3.98.3
+PATHWAY     rn00860  Porphyrin metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01240  Biosynthesis of cofactors
+MODULE      M00121  Heme biosynthesis, plants and bacteria, glutamate => heme
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.98  With other, known, physiological acceptors
+                1.3.98.3
+                 R06895  Coproporphyrinogen III + 2 S-Adenosyl-L-methionine <=> Protoporphyrinogen IX + 2 CO2 + 2 L-Methionine + 2 5'-Deoxyadenosine
+ORTHOLOGY   K02495  oxygen-independent coproporphyrinogen III oxidase [EC:1.3.98.3]
+DBLINKS     RHEA: 15428
+///
+
+ENTRY       R06915                      Reaction
+NAME        salicylate,NADH:oxygen oxidoreductase (1-hydroxylating,decarboxylating)
+DEFINITION  3-Methylsalicylate + Oxygen + NADH + H+ <=> 2,3-Dihydroxytoluene + NAD+ + CO2 + H2O
+EQUATION    C14088 + C00007 + C00004 + C00080 <=> C02923 + C00003 + C00011 + C00001
+RCLASS      RC00001  C00003_C00004
+            RC00389  C02923_C14088
+ENZYME      1.14.13.1
+PATHWAY     rn00626  Naphthalene degradation
+            rn01120  Microbial metabolism in diverse environments
+            rn01220  Degradation of aromatic compounds
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.13  With NADH or NADPH as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.13.1
+                 R06915  3-Methylsalicylate + Oxygen + NADH + H+ <=> 2,3-Dihydroxytoluene + NAD+ + CO2 + H2O
+ORTHOLOGY   K00480  salicylate hydroxylase [EC:1.14.13.1]
+///
+
+ENTRY       R06917                      Reaction
+NAME        1-hydroxymethylnaphthalene:NAD+ oxidoreductase
+DEFINITION  1-Hydroxymethylnaphthalene + NAD+ <=> 1-Naphthaldehyde + NADH + H+
+EQUATION    C14089 + C00003 <=> C14090 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00116  C14089_C14090
+ENZYME      1.1.1.1
+PATHWAY     rn00626  Naphthalene degradation
+            rn01120  Microbial metabolism in diverse environments
+            rn01220  Degradation of aromatic compounds
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.1
+                 R06917  1-Hydroxymethylnaphthalene + NAD+ <=> 1-Naphthaldehyde + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.1
+               R00623  Primary alcohol <=> Aldehyde
+                R06917  1-Hydroxymethylnaphthalene <=> 1-Naphthaldehyde
+ORTHOLOGY   K00121  S-(hydroxymethyl)glutathione dehydrogenase / alcohol dehydrogenase [EC:1.1.1.284 1.1.1.1]
+            K04072  acetaldehyde dehydrogenase / alcohol dehydrogenase [EC:1.2.1.10 1.1.1.1]
+            K13953  alcohol dehydrogenase, propanol-preferring [EC:1.1.1.1]
+            K13954  alcohol dehydrogenase [EC:1.1.1.1]
+///
+
+ENTRY       R06927                      Reaction
+NAME        (2-naphthyl)methanol:NAD+ oxidoreductase
+DEFINITION  (2-Naphthyl)methanol + NAD+ <=> 2-Naphthaldehyde + NADH + H+
+EQUATION    C02909 + C00003 <=> C14099 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00116  C02909_C14099
+ENZYME      1.1.1.1
+PATHWAY     rn00626  Naphthalene degradation
+            rn01120  Microbial metabolism in diverse environments
+            rn01220  Degradation of aromatic compounds
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.1
+                 R06927  (2-Naphthyl)methanol + NAD+ <=> 2-Naphthaldehyde + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.1
+               R00623  Primary alcohol <=> Aldehyde
+                R06927  (2-Naphthyl)methanol <=> 2-Naphthaldehyde
+ORTHOLOGY   K00121  S-(hydroxymethyl)glutathione dehydrogenase / alcohol dehydrogenase [EC:1.1.1.284 1.1.1.1]
+            K04072  acetaldehyde dehydrogenase / alcohol dehydrogenase [EC:1.2.1.10 1.1.1.1]
+            K13953  alcohol dehydrogenase, propanol-preferring [EC:1.1.1.1]
+            K13954  alcohol dehydrogenase [EC:1.1.1.1]
+///
+
+ENTRY       R06936                      Reaction
+NAME        salicylate,NADH:oxygen oxidoreductase (1-hydroxylating,decarboxylating)
+DEFINITION  4-Hydroxymethylsalicylate + Oxygen + NADH + H+ <=> 4-Hydroxymethylcatechol + NAD+ + H2O + CO2
+EQUATION    C14109 + C00007 + C00004 + C00080 <=> C14110 + C00003 + C00001 + C00011
+RCLASS      RC00001  C00003_C00004
+            RC00389  C14109_C14110
+ENZYME      1.14.13.1
+PATHWAY     rn00626  Naphthalene degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.13  With NADH or NADPH as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.13.1
+                 R06936  4-Hydroxymethylsalicylate + Oxygen + NADH + H+ <=> 4-Hydroxymethylcatechol + NAD+ + H2O + CO2
+ORTHOLOGY   K00480  salicylate hydroxylase [EC:1.14.13.1]
+///
+
+ENTRY       R06939                      Reaction
+NAME        salicylate,NADH:oxygen oxidoreductase (1-hydroxylating,decarboxylating)
+DEFINITION  4-Methylsalicylate + Oxygen + NADH + H+ <=> 4-Methylcatechol + NAD+ + H2O + CO2
+EQUATION    C14103 + C00007 + C00004 + C00080 <=> C06730 + C00003 + C00001 + C00011
+RCLASS      RC00001  C00003_C00004
+            RC00389  C06730_C14103
+ENZYME      1.14.13.1
+PATHWAY     rn00626  Naphthalene degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.13  With NADH or NADPH as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.13.1
+                 R06939  4-Methylsalicylate + Oxygen + NADH + H+ <=> 4-Methylcatechol + NAD+ + H2O + CO2
+ORTHOLOGY   K00480  salicylate hydroxylase [EC:1.14.13.1]
+///
+
+ENTRY       R06941                      Reaction
+NAME        (S)-3-hydroxyacyl-CoA:NAD+ oxidoreductase
+DEFINITION  (3S)-3-Hydroxyadipyl-CoA + NAD+ <=> 3-Oxoadipyl-CoA + NADH + H+
+EQUATION    C14145 + C00003 <=> C02232 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00029  C02232_C14145
+ENZYME      1.1.1.35        1.1.1.157
+PATHWAY     rn00360  Phenylalanine metabolism
+            rn00930  Caprolactam degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+MODULE      M00878  Phenylacetate degradation, phenylaxetate => acetyl-CoA/succinyl-CoA
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.35
+                 R06941  (3S)-3-Hydroxyadipyl-CoA + NAD+ <=> 3-Oxoadipyl-CoA + NADH + H+
+                1.1.1.157
+                 R06941  (3S)-3-Hydroxyadipyl-CoA + NAD+ <=> 3-Oxoadipyl-CoA + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.35
+               R01778  (3S)-3-Hydroxyacyl-CoA <=> 3-Oxoacyl-CoA
+                R06941  (3S)-3-Hydroxyadipyl-CoA <=> 3-Oxoadipyl-CoA
+ORTHOLOGY   K00022  3-hydroxyacyl-CoA dehydrogenase [EC:1.1.1.35]
+            K00074  3-hydroxybutyryl-CoA dehydrogenase [EC:1.1.1.157]
+            K01782  3-hydroxyacyl-CoA dehydrogenase / enoyl-CoA hydratase / 3-hydroxybutyryl-CoA epimerase [EC:1.1.1.35 4.2.1.17 5.1.2.3]
+            K01825  3-hydroxyacyl-CoA dehydrogenase / enoyl-CoA hydratase / 3-hydroxybutyryl-CoA epimerase / enoyl-CoA isomerase [EC:1.1.1.35 4.2.1.17 5.1.2.3 5.3.3.8]
+            K07514  enoyl-CoA hydratase / 3-hydroxyacyl-CoA dehydrogenase / 3,2-trans-enoyl-CoA isomerase [EC:4.2.1.17 1.1.1.35 5.3.3.8]
+DBLINKS     RHEA: 34854
+///

@@ -1,0 +1,239 @@
+ENTRY       R01026                      Reaction
+NAME        acetylcholine aectylhydrolase
+DEFINITION  Acetylcholine + H2O <=> Choline + Acetate
+EQUATION    C01996 + C00001 <=> C00114 + C00033
+RCLASS      RC00020  C00033_C01996
+            RC00041  C00114_C01996
+ENZYME      3.1.1.7         3.1.1.8
+PATHWAY     rn00564  Glycerophospholipid metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.1  Carboxylic-ester hydrolases
+                3.1.1.7
+                 R01026  Acetylcholine + H2O <=> Choline + Acetate
+                3.1.1.8
+                 R01026  Acetylcholine + H2O <=> Choline + Acetate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.1.1.8
+               R01029  Acylcholine <=> Carboxylate
+                R01026  Acetylcholine <=> Acetate
+ORTHOLOGY   K01049  acetylcholinesterase [EC:3.1.1.7]
+DBLINKS     RHEA: 17564
+///
+
+ENTRY       R01028                      Reaction
+NAME        choline sulfate sulfohydrolase
+DEFINITION  Choline sulfate + H2O <=> Choline + Sulfate
+EQUATION    C00919 + C00001 <=> C00114 + C00059
+RCLASS      RC00134  C00114_C00919
+ENZYME      3.1.6.6
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.6  Sulfuric-ester hydrolases
+                3.1.6.6
+                 R01028  Choline sulfate + H2O <=> Choline + Sulfate
+DBLINKS     RHEA: 20823
+///
+
+ENTRY       R01030                      Reaction
+NAME        sn-glycero-3-phosphocholine glycerophosphohydrolase
+DEFINITION  sn-Glycero-3-phosphocholine + H2O <=> Choline + sn-Glycerol 3-phosphate
+EQUATION    C00670 + C00001 <=> C00114 + C00093
+RCLASS      RC00017  C00114_C00670
+            RC00425  C00093_C00670
+ENZYME      3.1.4.2         3.1.4.46
+PATHWAY     rn00564  Glycerophospholipid metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.4  Phosphoric-diester hydrolases
+                3.1.4.2
+                 R01030  sn-Glycero-3-phosphocholine + H2O <=> Choline + sn-Glycerol 3-phosphate
+                3.1.4.46
+                 R01030  sn-Glycero-3-phosphocholine + H2O <=> Choline + sn-Glycerol 3-phosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.1.4.46
+               R00857  Glycerophosphodiester <=> Alcohol
+                R01030  sn-Glycero-3-phosphocholine <=> Choline
+ORTHOLOGY   K01126  glycerophosphoryl diester phosphodiesterase [EC:3.1.4.46]
+            K18695  glycerophosphocholine phosphodiesterase GPCPD1 [EC:3.1.4.2]
+            K18696  glycerophosphodiester phosphodiesterase [EC:3.1.4.46]
+            K28873  glycerophosphocholine phosphodiesterase [EC:3.1.4.2]
+DBLINKS     RHEA: 16064
+///
+
+ENTRY       R01033                      Reaction
+NAME        2-chlorobenzoate,NADH:oxygen oxidoreductase (1,2-hydroxylating, dechlorinating, decarboxylating)
+DEFINITION  2-Chlorobenzoate + Oxygen + NADH <=> Cl- + Catechol + NAD+ + CO2
+EQUATION    C02357 + C00007 + C00004 <=> C00698 + C00090 + C00003 + C00011
+RCLASS      RC00001  C00003_C00004
+            RC00427  C00090_C02357
+ENZYME      1.14.12.13
+PATHWAY     rn00364  Fluorobenzoate degradation
+            rn01120  Microbial metabolism in diverse environments
+            rn01220  Degradation of aromatic compounds
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.12  With NADH or NADPH as one donor, and incorporation of two atoms of oxygen into the other donor
+                1.14.12.13
+                 R01033  2-Chlorobenzoate + Oxygen + NADH <=> Cl- + Catechol + NAD+ + CO2
+ORTHOLOGY   K08686  2-halobenzoate 1,2-dioxygenase large subunit [EC:1.14.12.13]
+            K20808  2-halobenzoate 1,2-dioxygenase small subunit [EC:1.14.12.13]
+            K20809  2-halobenzoate 1,2-dioxygenase electron transfer component [EC:1.18.1.3]
+DBLINKS     RHEA: 21655
+///
+
+ENTRY       R01034                      Reaction
+NAME        glycerol:NAD+ 2-oxidoreductase
+DEFINITION  Glycerol + NAD+ <=> Glycerone + NADH + H+
+EQUATION    C00116 + C00003 <=> C00184 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00029  C00116_C00184
+ENZYME      1.1.1.6
+PATHWAY     rn00561  Glycerolipid metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.6
+                 R01034  Glycerol + NAD+ <=> Glycerone + NADH + H+
+ORTHOLOGY   K00005  glycerol dehydrogenase [EC:1.1.1.6]
+            K22251  glycerol dehydrogenase [EC:1.1.1.6]
+DBLINKS     RHEA: 13772
+///
+
+ENTRY       R01041                      Reaction
+NAME        glycerol:NADP+ oxidoreductase
+DEFINITION  Glycerol + NADP+ <=> D-Glyceraldehyde + NADPH + H+
+EQUATION    C00116 + C00006 <=> C00577 + C00005 + C00080
+COMMENT     NAD+ (see R01036)
+RCLASS      RC00001  C00005_C00006
+            RC00099  C00116_C00577
+ENZYME      1.1.1.2         1.1.1.21        1.1.1.72        1.1.1.372
+PATHWAY     rn00561  Glycerolipid metabolism
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.2
+                 R01041  Glycerol + NADP+ <=> D-Glyceraldehyde + NADPH + H+
+                1.1.1.21
+                 R01041  Glycerol + NADP+ <=> D-Glyceraldehyde + NADPH + H+
+                1.1.1.72
+                 R01041  Glycerol + NADP+ <=> D-Glyceraldehyde + NADPH + H+
+                1.1.1.372
+                 R01041  Glycerol + NADP+ <=> D-Glyceraldehyde + NADPH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.2
+               R07328  Alcohol <=> Aldehyde
+                R01041  Glycerol <=> D-Glyceraldehyde
+              1.1.1.21
+               R02820  Alditol <=> Aldose
+                R01041  Glycerol <=> D-Glyceraldehyde
+ORTHOLOGY   K00002  alcohol dehydrogenase (NADP+) [EC:1.1.1.2]
+            K00011  aldehyde reductase [EC:1.1.1.21]
+            K13979  alcohol dehydrogenase (NADP+) [EC:1.1.1.2]
+DBLINKS     RHEA: 23595
+///
+
+ENTRY       R01047                      Reaction
+NAME        glycerol hydro-lyase (3-hydroxypropanal-forming)
+DEFINITION  Glycerol <=> 3-Hydroxypropanal + H2O
+EQUATION    C00116 <=> C00969 + C00001
+RCLASS      RC00429  C00116_C00969
+ENZYME      4.2.1.30
+PATHWAY     rn00561  Glycerolipid metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.30
+                 R01047  Glycerol <=> 3-Hydroxypropanal + H2O
+ORTHOLOGY   K06120  glycerol dehydratase large subunit [EC:4.2.1.30]
+            K06121  glycerol dehydratase medium subunit [EC:4.2.1.30]
+            K06122  glycerol dehydratase small subunit [EC:4.2.1.30]
+DBLINKS     RHEA: 19768
+///
+
+ENTRY       R01049                      Reaction
+NAME        ATP:D-ribose-5-phosphate diphosphotransferase
+DEFINITION  ATP + D-Ribose 5-phosphate <=> AMP + 5-Phospho-alpha-D-ribose 1-diphosphate
+EQUATION    C00002 + C00117 <=> C00020 + C00119
+RCLASS      RC00002  C00002_C00020
+            RC00078  C00117_C00119
+ENZYME      2.7.6.1
+PATHWAY     rn00030  Pentose phosphate pathway
+            rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+            rn01230  Biosynthesis of amino acids
+MODULE      M00005  PRPP biosynthesis, ribose-5P => PRPP
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.6  Diphosphotransferases
+                2.7.6.1
+                 R01049  ATP + D-Ribose 5-phosphate <=> AMP + 5-Phospho-alpha-D-ribose 1-diphosphate
+ORTHOLOGY   K00948  ribose-phosphate pyrophosphokinase [EC:2.7.6.1]
+DBLINKS     RHEA: 15612
+///
+
+ENTRY       R01051                      Reaction
+NAME        ATP:D-ribose 5-phosphotransferase
+DEFINITION  ATP + D-Ribose <=> ADP + D-Ribose 5-phosphate
+EQUATION    C00002 + C00121 <=> C00008 + C00117
+RCLASS      RC00002  C00002_C00008
+            RC00017  C00117_C00121
+ENZYME      2.7.1.15
+PATHWAY     rn00030  Pentose phosphate pathway
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.15
+                 R01051  ATP + D-Ribose <=> ADP + D-Ribose 5-phosphate
+ORTHOLOGY   K00852  ribokinase [EC:2.7.1.15]
+DBLINKS     RHEA: 13700
+///
+
+ENTRY       R01054                      Reaction
+NAME        ADP-ribose ribophosphohydrolase
+DEFINITION  ADP-ribose + H2O <=> AMP + D-Ribose 5-phosphate
+EQUATION    C00301 + C00001 <=> C00020 + C00117
+RCLASS      RC00002  C00020_C00301  C00117_C00301
+ENZYME      3.6.1.13        3.6.1.21        3.6.1.53        3.6.1.-
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.6  Acting on acid anhydrides
+               3.6.1  In phosphorus-containing anhydrides
+                3.6.1.13
+                 R01054  ADP-ribose + H2O <=> AMP + D-Ribose 5-phosphate
+                3.6.1.21
+                 R01054  ADP-ribose + H2O <=> AMP + D-Ribose 5-phosphate
+                3.6.1.53
+                 R01054  ADP-ribose + H2O <=> AMP + D-Ribose 5-phosphate
+                3.6.1.-
+                 R01054  ADP-ribose + H2O <=> AMP + D-Ribose 5-phosphate
+ORTHOLOGY   K01515  ADP-ribose diphosphatase [EC:3.6.1.13 3.6.1.-]
+            K01517  manganese-dependent ADP-ribose/CDP-alcohol diphosphatase [EC:3.6.1.13 3.6.1.16 3.6.1.53]
+            K08312  ADP compounds hydrolase [EC:3.6.1.-]
+            K13987  ADP-ribose diphosphatase / 8-oxo-dGDP phosphatase / ADP-D-ribose pyrophosphorylase [EC:3.6.1.13 3.6.1.58 2.7.7.96]
+            K13988  ADP-ribose diphosphatase [EC:3.6.1.13]
+            K18453  ADP-ribose/FAD diphosphatase [EC:3.6.1.13 3.6.1.18]
+            K26956  ADP-ribose/NAD+ diphosphatase [EC:3.6.1.13 3.6.1.22]
+DBLINKS     RHEA: 10415
+///

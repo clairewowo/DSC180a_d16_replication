@@ -1,0 +1,222 @@
+ENTRY       R01863                      Reaction
+NAME        inosine:phosphate alpha-D-ribosyltransferase
+DEFINITION  Inosine + Orthophosphate <=> Hypoxanthine + alpha-D-Ribose 1-phosphate
+EQUATION    C00294 + C00009 <=> C00262 + C00620
+RCLASS      RC00063  C00262_C00294
+ENZYME      2.4.2.1
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+MODULE      M00958  Adenine ribonucleotide degradation, AMP => Urate
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.2  Pentosyltransferases
+                2.4.2.1
+                 R01863  Inosine + Orthophosphate <=> Hypoxanthine + alpha-D-Ribose 1-phosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.4.2.1
+               R08368  N-D-Ribosylpurine <=> Purine
+                R01863  Inosine <=> Hypoxanthine
+ORTHOLOGY   K03783  purine-nucleoside phosphorylase [EC:2.4.2.1]
+            K03784  purine-nucleoside phosphorylase [EC:2.4.2.1]
+            K05810  purine-nucleoside/S-methyl-5'-thioadenosine phosphorylase / adenosine deaminase [EC:2.4.2.1 2.4.2.28 3.5.4.4]
+            K09913  purine/pyrimidine-nucleoside phosphorylase [EC:2.4.2.1 2.4.2.2]
+DBLINKS     RHEA: 27649
+///
+
+ENTRY       R01870                      Reaction
+NAME        orotidine-5'-phosphate:diphosphate phospho-alpha-D-ribosyl-transferase
+DEFINITION  Orotidine 5'-phosphate + Diphosphate <=> Orotate + 5-Phospho-alpha-D-ribose 1-diphosphate
+EQUATION    C01103 + C00013 <=> C00295 + C00119
+RCLASS      RC00611  C00295_C01103
+ENZYME      2.4.2.10
+PATHWAY     rn00240  Pyrimidine metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00051  De novo pyrimidine biosynthesis, glutamine (+ PRPP) => UMP
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.2  Pentosyltransferases
+                2.4.2.10
+                 R01870  Orotidine 5'-phosphate + Diphosphate <=> Orotate + 5-Phospho-alpha-D-ribose 1-diphosphate
+ORTHOLOGY   K00762  orotate phosphoribosyltransferase [EC:2.4.2.10]
+            K13421  uridine monophosphate synthetase [EC:2.4.2.10 4.1.1.23]
+DBLINKS     RHEA: 10383
+///
+
+ENTRY       R01872                      Reaction
+NAME        L-quinate:NAD+ 3-oxidoreductase;
+            quinate:NAD+ 5-oxidoreductase
+DEFINITION  Quinate + NAD+ <=> 3-Dehydroquinate + NADH + H+
+EQUATION    C00296 + C00003 <=> C00944 + C00004 + C00080
+COMMENT     3-Dehydroquinate was formerly called "5-Dehydroquinate" on old nomenclature system of numbering
+RCLASS      RC00001  C00003_C00004
+            RC00154  C00296_C00944
+ENZYME      1.1.1.24        1.1.1.282
+PATHWAY     rn00400  Phenylalanine, tyrosine and tryptophan biosynthesis
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.24
+                 R01872  Quinate + NAD+ <=> 3-Dehydroquinate + NADH + H+
+                1.1.1.282
+                 R01872  Quinate + NAD+ <=> 3-Dehydroquinate + NADH + H+
+ORTHOLOGY   K05887  quinate/shikimate dehydrogenase [EC:1.1.1.282]
+            K09484  quinate dehydrogenase [EC:1.1.1.24]
+            K25901  quinate/shikimate dehydrogenase (NAD+) [EC:1.1.1.24]
+DBLINKS     RHEA: 22367
+///
+
+ENTRY       R01874                      Reaction
+NAME        D-cysteine sulfide-lyase (deaminating; pyruvate-forming)
+DEFINITION  D-Cysteine + H2O <=> Hydrogen sulfide + Ammonia + Pyruvate
+EQUATION    C00793 + C00001 <=> C00283 + C00014 + C00022
+RCLASS      RC00382  C00022_C00793
+ENZYME      4.4.1.15
+PATHWAY     rn00270  Cysteine and methionine metabolism
+            rn00470  D-Amino acid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.4  Carbon-sulfur lyases
+               4.4.1  Carbon-sulfur lyases (only sub-subclass identified to date)
+                4.4.1.15
+                 R01874  D-Cysteine + H2O <=> Hydrogen sulfide + Ammonia + Pyruvate
+ORTHOLOGY   K05396  D-cysteine desulfhydrase [EC:4.4.1.15]
+DBLINKS     RHEA: 11271
+///
+
+ENTRY       R01876                      Reaction
+NAME        uridine:phosphate alpha-D-ribosyltransferase
+DEFINITION  Uridine + Orthophosphate <=> Uracil + alpha-D-Ribose 1-phosphate
+EQUATION    C00299 + C00009 <=> C00106 + C00620
+RCLASS      RC00063  C00106_C00299
+ENZYME      2.4.2.2         2.4.2.3
+PATHWAY     rn00240  Pyrimidine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+MODULE      M00968  Pentose bisphosphate pathway (nucleoside degradation), archaea, nucleoside/NMP => 3-PGA/glycerone phosphate
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.2  Pentosyltransferases
+                2.4.2.2
+                 R01876  Uridine + Orthophosphate <=> Uracil + alpha-D-Ribose 1-phosphate
+                2.4.2.3
+                 R01876  Uridine + Orthophosphate <=> Uracil + alpha-D-Ribose 1-phosphate
+ORTHOLOGY   K00756  pyrimidine-nucleoside phosphorylase [EC:2.4.2.2]
+            K00757  uridine phosphorylase [EC:2.4.2.3]
+            K09913  purine/pyrimidine-nucleoside phosphorylase [EC:2.4.2.1 2.4.2.2]
+DBLINKS     RHEA: 24391
+///
+
+ENTRY       R01877                      Reaction
+NAME        uridine 3'-monophosphate phosphohydrolase
+DEFINITION  3'-UMP + H2O <=> Uridine + Orthophosphate
+EQUATION    C01368 + C00001 <=> C00299 + C00009
+RCLASS      RC00078  C00299_C01368
+ENZYME      3.1.3.6
+PATHWAY     rn00240  Pyrimidine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.3  Phosphoric-monoester hydrolases
+                3.1.3.6
+                 R01877  3'-UMP + H2O <=> Uridine + Orthophosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.1.3.6
+               R03060  3'-Ribonucleotide <=> Ribonucleoside
+                R01877  3'-UMP <=> Uridine
+ORTHOLOGY   K01119  2',3'-cyclic-nucleotide 2'-phosphodiesterase / 3'-nucleotidase [EC:3.1.4.16 3.1.3.6]
+            K03787  5'/3'-nucleotidase [EC:3.1.3.5 3.1.3.6]
+            K08693  2',3'-cyclic-nucleotide 2'-phosphodiesterase / 3'-nucleotidase / 5'-nucleotidase [EC:3.1.4.16 3.1.3.6 3.1.3.5]
+DBLINKS     RHEA: 27893
+///
+
+ENTRY       R01878                      Reaction
+NAME        cytidine aminohydrolase
+DEFINITION  Cytidine + H2O <=> Uridine + Ammonia
+EQUATION    C00475 + C00001 <=> C00299 + C00014
+RCLASS      RC00074  C00299_C00475
+ENZYME      3.5.4.5
+PATHWAY     rn00240  Pyrimidine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.4  In cyclic amidines
+                3.5.4.5
+                 R01878  Cytidine + H2O <=> Uridine + Ammonia
+ORTHOLOGY   K01489  cytidine deaminase [EC:3.5.4.5]
+            K28865  cytidine deaminase [EC:3.5.4.5]
+DBLINKS     RHEA: 16072
+///
+
+ENTRY       R01883                      Reaction
+NAME        S-adenosyl-L-methionine:guanidinoacetate N-methyltransferase
+DEFINITION  S-Adenosyl-L-methionine + Guanidinoacetate <=> S-Adenosyl-L-homocysteine + Creatine
+EQUATION    C00019 + C00581 <=> C00021 + C00300
+RCLASS      RC00003  C00019_C00021
+            RC00614  C00300_C00581
+ENZYME      2.1.1.2
+PATHWAY     rn00260  Glycine, serine and threonine metabolism
+            rn00330  Arginine and proline metabolism
+            rn01100  Metabolic pathways
+MODULE      M00047  Creatine pathway
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.2
+                 R01883  S-Adenosyl-L-methionine + Guanidinoacetate <=> S-Adenosyl-L-homocysteine + Creatine
+ORTHOLOGY   K00542  guanidinoacetate N-methyltransferase [EC:2.1.1.2]
+DBLINKS     RHEA: 10659
+///
+
+ENTRY       R01884                      Reaction
+NAME        creatinine amidohydrolase
+DEFINITION  Creatinine + H2O <=> Creatine
+EQUATION    C00791 + C00001 <=> C00300
+RCLASS      RC00615  C00300_C00791
+ENZYME      3.5.2.10
+PATHWAY     rn00330  Arginine and proline metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.2  In cyclic amides
+                3.5.2.10
+                 R01884  Creatinine + H2O <=> Creatine
+ORTHOLOGY   K01470  creatinine amidohydrolase [EC:3.5.2.10]
+DBLINKS     RHEA: 14536
+///
+
+ENTRY       R01887                      Reaction
+NAME        gamma-amino-gamma-cyanobutanoate aminohydrolase
+DEFINITION  gamma-Amino-gamma-cyanobutanoate + 2 H2O <=> Glutamate + Ammonia
+EQUATION    C05715 + 2 C00001 <=> C00302 + C00014
+RCLASS      RC00617  C00302_C05715
+ENZYME      3.5.5.1
+PATHWAY     rn00460  Cyanoamino acid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.5  In nitriles
+                3.5.5.1
+                 R01887  gamma-Amino-gamma-cyanobutanoate + 2 H2O <=> Glutamate + Ammonia
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.5.5.1
+               R00540  Nitrile <=> Carboxylate
+                R01887  gamma-Amino-gamma-cyanobutanoate <=> Glutamate
+ORTHOLOGY   K01501  nitrilase [EC:3.5.5.1]
+///

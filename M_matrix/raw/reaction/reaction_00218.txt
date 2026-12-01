@@ -1,0 +1,158 @@
+ENTRY       R06147                      Reaction
+DEFINITION  Galactosylceramide + N-Acetylneuraminate <=> GM4 + H2O
+EQUATION    G11121 + C00270 <=> G00317 + C00001
+REMARK      Same as: R04018
+ENZYME      3.2.1.18
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.18
+                 R06147  Galactosylceramide + N-Acetylneuraminate <=> GM4 + H2O
+ORTHOLOGY   K01186  sialidase-1 [EC:3.2.1.18]
+            K12357  sialidase-2/3/4 [EC:3.2.1.18]
+///
+
+ENTRY       R06152                      Reaction
+DEFINITION  Stachyose + H2O <=> Raffinose + D-Galactose
+EQUATION    G00278 + C00001 <=> G00249 + C00124
+REMARK      Same as: R03634
+ENZYME      3.2.1.22
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.22
+                 R06152  Stachyose + H2O <=> Raffinose + D-Galactose
+///
+
+ENTRY       R06154                      Reaction
+NAME        methylamine:oxygen oxidoreductase (deaminating) (copper-containing)
+DEFINITION  Methylamine + Oxygen + H2O <=> Formaldehyde + Ammonia + Hydrogen peroxide
+EQUATION    C00218 + C00007 + C00001 <=> C00067 + C00014 + C00027
+RCLASS      RC00189  C00067_C00218
+            RC02755  C00007_C00027
+ENZYME      1.4.3.21
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.3  With oxygen as acceptor
+                1.4.3.21
+                 R06154  Methylamine + Oxygen + H2O <=> Formaldehyde + Ammonia + Hydrogen peroxide
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.4.3.21
+               R01853  RCH2NH2 <=> Aldehyde
+                R06154  Methylamine <=> Formaldehyde
+ORTHOLOGY   K00276  primary-amine oxidase [EC:1.4.3.21]
+DBLINKS     RHEA: 59423
+///
+
+ENTRY       R06157                      Reaction
+DEFINITION  G10544 + H2O <=> Starch + N-Acylsphingosine
+EQUATION    G10544 + C00001 <=> G10545 + C00195
+REMARK      Same as: R04118
+ENZYME      3.2.1.123
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.123
+                 R06157  G10544 + H2O <=> Starch + N-Acylsphingosine
+///
+
+ENTRY       R06160                      Reaction
+DEFINITION  Cyclomaltodextrin + H2O <=> 1,4-alpha-D-Glucan
+EQUATION    G10546 + C00001 <=> G10495
+REMARK      Same as: R03122
+ENZYME      3.2.1.54
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.54
+                 R06160  Cyclomaltodextrin + H2O <=> 1,4-alpha-D-Glucan
+DBLINKS     RHEA: 23983
+///
+
+ENTRY       R06169                      Reaction
+DEFINITION  UDP-D-galactose + Lc4Cer <=> UDP + G00038
+EQUATION    G10609 + G00037 <=> G10619 + G00038
+ENZYME      2.4.1.87
+PATHWAY     rn00601  Glycosphingolipid biosynthesis - lacto and neolacto series
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.87
+                 R06169  UDP-D-galactose + Lc4Cer <=> UDP + G00038
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.4.1.87
+               R02791  beta-D-Galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-R <=> alpha-D-Galactosyl-1,3-beta-D-galactosyl-1,4-N-acetyl-D-glucosaminyl-R
+                R06169  Lc4Cer
+            Glycosyltransferase reactions [br08203.html]
+             Galactosyltransferase reactions
+              R06169
+ORTHOLOGY   K00743  N-acetyllactosaminide 3-alpha-galactosyltransferase [EC:2.4.1.87]
+///
+
+ENTRY       R06172                      Reaction
+DEFINITION  G10551 + UDP-N-acetyl-D-glucosamine <=> G10550 + UDP
+EQUATION    G10551 + G10610 <=> G10550 + G10619
+ENZYME      2.4.1.227
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.227
+                 R06172  G10551 + UDP-N-acetyl-D-glucosamine <=> G10550 + UDP
+///
+
+ENTRY       R06173                      Reaction
+DEFINITION  G10552 + UDP-N-acetyl-D-glucosamine <=> G10553 + UDP
+EQUATION    G10552 + G10610 <=> G10553 + G10619
+REMARK      Same as: R05662
+ENZYME      2.4.1.227
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.227
+                 R06173  G10552 + UDP-N-acetyl-D-glucosamine <=> G10553 + UDP
+            Glycosyltransferase reactions [br08203.html]
+             N-Acetylglucosaminyltransferase reactions
+              R06173
+ORTHOLOGY   K02563  UDP-N-acetylglucosamine--N-acetylmuramyl-(pentapeptide) pyrophosphoryl-undecaprenol N-acetylglucosamine transferase [EC:2.4.1.227]
+///
+
+ENTRY       R06174                      Reaction
+DEFINITION  G10556 + UDP-N-acetyl-D-glucosamine <=> G10555 + UDP
+EQUATION    G10556 + G10610 <=> G10555 + G10619
+REMARK      Same as: R05032
+ENZYME      2.4.1.227
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.227
+                 R06174  G10556 + UDP-N-acetyl-D-glucosamine <=> G10555 + UDP
+            Glycosyltransferase reactions [br08203.html]
+             N-Acetylglucosaminyltransferase reactions
+              R06174
+ORTHOLOGY   K02563  UDP-N-acetylglucosamine--N-acetylmuramyl-(pentapeptide) pyrophosphoryl-undecaprenol N-acetylglucosamine transferase [EC:2.4.1.227]
+///
+
+ENTRY       R06175                      Reaction
+DEFINITION  Chitosan(n+m) + H2O <=> Chitosan(n) + Chitosan(m)
+EQUATION    G10536(n+m) + C00001 <=> G10536(n) + G10536(m)
+REMARK      Same as: R02833
+ENZYME      3.2.1.132
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.132
+                 R06175  Chitosan(n+m) + H2O <=> Chitosan(n) + Chitosan(m)
+///

@@ -1,0 +1,233 @@
+ENTRY       R00437                      Reaction
+NAME        polyribonucleotide:phosphate adenylyltransferase
+DEFINITION  RNA + Orthophosphate <=> RNA + ADP
+EQUATION    C00046 + C00009 <=> C00046 + C00008
+RCLASS      RC02795  C00008_C00046
+ENZYME      2.7.7.8
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.7  Nucleotidyltransferases
+                2.7.7.8
+                 R00437  RNA + Orthophosphate <=> RNA + ADP
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.7.7.8
+               R07282  NDP
+                R00437  ADP
+///
+
+ENTRY       R00438                      Reaction
+NAME        polyribonucleotide:phosphate uridylyltransferase
+DEFINITION  RNA + Orthophosphate <=> RNA + UDP
+EQUATION    C00046 + C00009 <=> C00046 + C00015
+RCLASS      RC02795  C00015_C00046
+ENZYME      2.7.7.8
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.7  Nucleotidyltransferases
+                2.7.7.8
+                 R00438  RNA + Orthophosphate <=> RNA + UDP
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.7.7.8
+               R07282  NDP
+                R00438  UDP
+///
+
+ENTRY       R00439                      Reaction
+NAME        polyribonucleotide:phosphate guanylyltransferase
+DEFINITION  RNA + Orthophosphate <=> RNA + GDP
+EQUATION    C00046 + C00009 <=> C00046 + C00035
+RCLASS      RC02795  C00035_C00046
+ENZYME      2.7.7.8
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.7  Nucleotidyltransferases
+                2.7.7.8
+                 R00439  RNA + Orthophosphate <=> RNA + GDP
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.7.7.8
+               R07282  NDP
+                R00439  GDP
+///
+
+ENTRY       R00440                      Reaction
+NAME        polyribonucleotide:phosphate cytidylyltransferase
+DEFINITION  RNA + Orthophosphate <=> RNA + CDP
+EQUATION    C00046 + C00009 <=> C00046 + C00112
+RCLASS      RC02795  C00046_C00112
+ENZYME      2.7.7.8
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.7  Nucleotidyltransferases
+                2.7.7.8
+                 R00440  RNA + Orthophosphate <=> RNA + CDP
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.7.7.8
+               R07282  NDP
+                R00440  CDP
+///
+
+ENTRY       R00441                      Reaction
+NAME        GTP:RNA guanylyltransferase (DNA-directed);
+            GTP:RNA guanylyltransferase (RNA-directed)
+DEFINITION  GTP + RNA <=> Diphosphate + RNA
+EQUATION    C00044 + C00046 <=> C00013 + C00046
+COMMENT     DNA-directed (ec 2.7.7.6)
+            RNA-directed (ec 2.7.7.48)
+RCLASS      RC02795  C00044_C00046
+ENZYME      2.7.7.6         2.7.7.48
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.7  Nucleotidyltransferases
+                2.7.7.6
+                 R00441  GTP + RNA <=> Diphosphate + RNA
+                2.7.7.48
+                 R00441  GTP + RNA <=> Diphosphate + RNA
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.7.7.6
+               R00444  Nucleoside triphosphate
+                R00441  GTP
+              2.7.7.48
+               R00444  Nucleoside triphosphate
+                R00441  GTP
+///
+
+ENTRY       R00442                      Reaction
+NAME        CTP:RNA cytidylyltransferase (DNA-directed);
+            CTP:RNA cytidylyltransferase (RNA-directed)
+DEFINITION  CTP + RNA <=> Diphosphate + RNA
+EQUATION    C00063 + C00046 <=> C00013 + C00046
+COMMENT     DNA-directed (ec 2.7.7.6)
+            RNA-directed (ec 2.7.7.48)
+RCLASS      RC02795  C00046_C00063
+ENZYME      2.7.7.6         2.7.7.48
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.7  Nucleotidyltransferases
+                2.7.7.6
+                 R00442  CTP + RNA <=> Diphosphate + RNA
+                2.7.7.48
+                 R00442  CTP + RNA <=> Diphosphate + RNA
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.7.7.6
+               R00444  Nucleoside triphosphate
+                R00442  CTP
+              2.7.7.48
+               R00444  Nucleoside triphosphate
+                R00442  CTP
+///
+
+ENTRY       R00443                      Reaction
+NAME        UTP:RNA uridylyltransferase
+DEFINITION  UTP + RNA <=> Diphosphate + RNA
+EQUATION    C00075 + C00046 <=> C00013 + C00046
+COMMENT     DNA-directed (ec 2.7.7.6)
+            RNA-directed (ec 2.7.7.48)
+            non-template (ec 2.7.7.52)
+RCLASS      RC02795  C00046_C00075
+ENZYME      2.7.7.6         2.7.7.48        2.7.7.52
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.7  Nucleotidyltransferases
+                2.7.7.6
+                 R00443  UTP + RNA <=> Diphosphate + RNA
+                2.7.7.48
+                 R00443  UTP + RNA <=> Diphosphate + RNA
+                2.7.7.52
+                 R00443  UTP + RNA <=> Diphosphate + RNA
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.7.7.6
+               R00444  Nucleoside triphosphate
+                R00443  UTP
+              2.7.7.48
+               R00444  Nucleoside triphosphate
+                R00443  UTP
+DBLINKS     RHEA: 14788
+///
+
+ENTRY       R00444                      Reaction
+NAME        nucleoside-triphosphate:RNA nucleotidyltransferase (DNA-directed);
+            nucleoside-triphosphate:RNA nucleotidyltransferase (RNA-directed)
+DEFINITION  Nucleoside triphosphate + RNA <=> Diphosphate + RNA
+EQUATION    C00201 + C00046 <=> C00013 + C00046
+COMMENT     DNA-directed (ec 2.7.7.6)
+            RNA-directed (ec 2.7.7.48)
+ENZYME      2.7.7.6         2.7.7.48
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.7  Nucleotidyltransferases
+                2.7.7.6
+                 R00444  Nucleoside triphosphate + RNA <=> Diphosphate + RNA
+                2.7.7.48
+                 R00444  Nucleoside triphosphate + RNA <=> Diphosphate + RNA
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.7.7.6
+               R00444  Nucleoside triphosphate
+              2.7.7.48
+               R00444  Nucleoside triphosphate
+DBLINKS     RHEA: 21251
+///
+
+ENTRY       R00448                      Reaction
+NAME        L-lysine,NADPH:oxygen oxidoreductase (6-hydroxylating)
+DEFINITION  L-Lysine + Oxygen + NADPH + H+ <=> N6-Hydroxy-L-lysine + NADP+ + H2O
+EQUATION    C00047 + C00007 + C00005 + C00080 <=> C01028 + C00006 + C00001
+RCLASS      RC00001  C00005_C00006
+            RC00298  C00047_C01028
+ENZYME      1.14.13.59
+PATHWAY     rn00975  Biosynthesis of various siderophores
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+MODULE      M00918  Aerobactin biosynthesis, lysine => aerobactin
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.13  With NADH or NADPH as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.13.59
+                 R00448  L-Lysine + Oxygen + NADPH + H+ <=> N6-Hydroxy-L-lysine + NADP+ + H2O
+ORTHOLOGY   K03897  lysine N6-hydroxylase [EC:1.14.13.59]
+DBLINKS     RHEA: 23231
+///
+
+ENTRY       R00451                      Reaction
+NAME        meso-2,6-diaminoheptanedioate carboxy-lyase (L-lysine-forming)
+DEFINITION  meso-2,6-Diaminoheptanedioate <=> L-Lysine + CO2
+EQUATION    C00680 <=> C00047 + C00011
+RCLASS      RC00299  C00047_C00680
+ENZYME      4.1.1.20
+PATHWAY     rn00300  Lysine biosynthesis
+            rn00470  D-Amino acid metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01230  Biosynthesis of amino acids
+MODULE      M00016  Lysine biosynthesis, succinyl-DAP pathway, aspartate => lysine
+            M00525  Lysine biosynthesis, acetyl-DAP pathway, aspartate => lysine
+            M00526  Lysine biosynthesis, DAP dehydrogenase pathway, aspartate => lysine
+            M00527  Lysine biosynthesis, DAP aminotransferase pathway, aspartate => lysine
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.1  Carboxy-lyases
+                4.1.1.20
+                 R00451  meso-2,6-Diaminoheptanedioate <=> L-Lysine + CO2
+ORTHOLOGY   K01586  diaminopimelate decarboxylase [EC:4.1.1.20]
+            K12526  bifunctional diaminopimelate decarboxylase / aspartate kinase [EC:4.1.1.20 2.7.2.4]
+DBLINKS     RHEA: 15104
+///

@@ -1,0 +1,235 @@
+ENTRY       R04268                      Reaction
+NAME        N-formyl-L-methionylaminoacyl-tRNA amidohydrolase
+DEFINITION  N-Formyl-L-methionylaminoacyl-tRNA + H2O <=> Formate + L-Methionylaminoacyl-tRNA
+EQUATION    C04258 + C00001 <=> C00058 + C03617
+RCLASS      RC00165  C03617_C04258
+            RC00323  C00058_C04258
+ENZYME      3.5.1.88
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.1  In linear amides
+                3.5.1.88
+                 R04268  N-Formyl-L-methionylaminoacyl-tRNA + H2O <=> Formate + L-Methionylaminoacyl-tRNA
+///
+
+ENTRY       R04273                      Reaction
+NAME        peptidylproline cis-trans-isomerase
+DEFINITION  Peptidylproline (omega=180) <=> Peptidylproline (omega=0)
+EQUATION    C03798 <=> C03633
+RCLASS      RC01113  C03633_C03798
+ENZYME      5.2.1.8
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.2  cis-trans-Isomerases
+               5.2.1  cis-trans Isomerases (only sub-subclass identified to date)
+                5.2.1.8
+                 R04273  Peptidylproline (omega=180) <=> Peptidylproline (omega=0)
+DBLINKS     RHEA: 16240
+///
+
+ENTRY       R04274                      Reaction
+NAME        RNA-3'-phosphate:RNA ligase (cyclizing, AMP-forming)
+DEFINITION  ATP + RNA 3'-terminal-phosphate <=> AMP + Diphosphate + RNA terminal-2',3'-cyclic-phosphate
+EQUATION    C00002 + C03638 <=> C00020 + C00013 + C04312
+RCLASS      RC00296  C03638_C04312
+ENZYME      6.5.1.4
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.5  Forming phosphoric-ester bonds
+               6.5.1  Ligases that form phosphoric-ester bonds (only sub-subclass identified to date)
+                6.5.1.4
+                 R04274  ATP + RNA 3'-terminal-phosphate <=> AMP + Diphosphate + RNA terminal-2',3'-cyclic-phosphate
+DBLINKS     RHEA: 23979
+///
+
+ENTRY       R04277                      Reaction
+NAME        2-pyrone-4,6-dicarboxylate lactonohydrolase
+DEFINITION  2-Pyrone-4,6-dicarboxylate + H2O <=> (1E)-4-Oxobut-1-ene-1,2,4-tricarboxylate
+EQUATION    C03671 + C00001 <=> C04434
+RCLASS      RC03110  C03671_C04434
+ENZYME      3.1.1.57
+PATHWAY     rn00362  Benzoate degradation
+            rn00627  Aminobenzoate degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.1  Carboxylic-ester hydrolases
+                3.1.1.57
+                 R04277  2-Pyrone-4,6-dicarboxylate + H2O <=> (1E)-4-Oxobut-1-ene-1,2,4-tricarboxylate
+ORTHOLOGY   K10221  2-pyrone-4,6-dicarboxylate lactonase [EC:3.1.1.57]
+DBLINKS     RHEA: 10647
+///
+
+ENTRY       R04280                      Reaction
+NAME        3-O-methylgallate:oxygen 4,5-oxidoreductase (decyclizing)
+DEFINITION  3-O-Methylgallate + Oxygen <=> 2-Pyrone-4,6-dicarboxylate + Methanol
+EQUATION    C05616 + C00007 <=> C03671 + C00132
+RCLASS      RC00233  C00132_C05616
+            RC02694  C03671_C05616
+ENZYME      1.13.11.8       1.13.11.-
+PATHWAY     rn00627  Aminobenzoate degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.13  Acting on single donors with incorporation of molecular oxygen (oxygenases)
+               1.13.11  With incorporation of two atoms of oxygen
+                1.13.11.8
+                 R04280  3-O-Methylgallate + Oxygen <=> 2-Pyrone-4,6-dicarboxylate + Methanol
+                1.13.11.-
+                 R04280  3-O-Methylgallate + Oxygen <=> 2-Pyrone-4,6-dicarboxylate + Methanol
+ORTHOLOGY   K04100  protocatechuate 4,5-dioxygenase, alpha chain [EC:1.13.11.8]
+            K04101  protocatechuate 4,5-dioxygenase, beta chain [EC:1.13.11.8]
+            K15065  3-O-methylgallate 3,4-dioxygenase [EC:1.13.11.-]
+DBLINKS     RHEA: 31130
+///
+
+ENTRY       R04285                      Reaction
+NAME        6-lactoyl-5,6,7,8-tetrahydropterin:NADP+ 2'-oxidoreductase
+DEFINITION  6-Lactoyl-5,6,7,8-tetrahydropterin + NADP+ <=> 6-Pyruvoyltetrahydropterin + NADPH + H+
+EQUATION    C04244 + C00006 <=> C03684 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00205  C03684_C04244
+ENZYME      1.1.1.21        1.1.1.184       1.1.1.220
+PATHWAY     rn00790  Folate biosynthesis
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.21
+                 R04285  6-Lactoyl-5,6,7,8-tetrahydropterin + NADP+ <=> 6-Pyruvoyltetrahydropterin + NADPH + H+
+                1.1.1.184
+                 R04285  6-Lactoyl-5,6,7,8-tetrahydropterin + NADP+ <=> 6-Pyruvoyltetrahydropterin + NADPH + H+
+                1.1.1.220
+                 R04285  6-Lactoyl-5,6,7,8-tetrahydropterin + NADP+ <=> 6-Pyruvoyltetrahydropterin + NADPH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.184
+               R03557  Secondary alcohol <=> Ketone
+                R04285  6-Lactoyl-5,6,7,8-tetrahydropterin <=> 6-Pyruvoyltetrahydropterin
+ORTHOLOGY   K00011  aldehyde reductase [EC:1.1.1.21]
+            K00079  carbonyl reductase 1 [EC:1.1.1.184 1.1.1.189 1.1.1.197]
+REFERENCE   1  [PMID:21867484]
+  AUTHORS   Werner ER, Blau N, Thony B
+  TITLE     Tetrahydrobiopterin: biochemistry and pathophysiology.
+  JOURNAL   Biochem J 438:397-414 (2011)
+            DOI:10.1042/BJ20110293
+REFERENCE   2  [PMID:9405351]
+  AUTHORS   Auerbach G, Herrmann A, Gutlich M, Fischer M, Jacob U, Bacher A, Huber R.
+  TITLE     The 1.25 A crystal structure of sepiapterin reductase reveals its binding mode to pterins and brain neurotransmitters.
+  JOURNAL   EMBO J 16:7219-30 (1997)
+            DOI:10.1093/emboj/16.24.7219
+REFERENCE   3  [PMID:3536512]
+  AUTHORS   Takikawa S, Curtius HC, Redweik U, Leimbacher W, Ghisla S.
+  TITLE     Biosynthesis of tetrahydrobiopterin. Purification and characterization of 6-pyruvoyl-tetrahydropterin synthase from human liver.
+  JOURNAL   Eur J Biochem 161:295-302 (1986)
+            DOI:10.1111/j.1432-1033.1986.tb10446.x
+DBLINKS     RHEA: 11775
+///
+
+ENTRY       R04286                      Reaction
+NAME        2-amino-4-hydroxy-6-(erythro-1,2,3-trihydroxypropyl) dihydropteridine triphosphate lyase
+DEFINITION  7,8-Dihydroneopterin 3'-triphosphate <=> 6-Pyruvoyltetrahydropterin + Triphosphate
+EQUATION    C04895 <=> C03684 + C00536
+RCLASS      RC01117  C03684_C04895
+ENZYME      4.2.3.12
+PATHWAY     rn00790  Folate biosynthesis
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00842  Tetrahydrobiopterin biosynthesis, GTP => BH4
+            M00843  L-threo-Tetrahydrobiopterin biosynthesis, GTP => L-threo-BH4
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.3  Acting on phosphates
+                4.2.3.12
+                 R04286  7,8-Dihydroneopterin 3'-triphosphate <=> 6-Pyruvoyltetrahydropterin + Triphosphate
+ORTHOLOGY   K01737  6-pyruvoyltetrahydropterin/6-carboxytetrahydropterin synthase [EC:4.2.3.12 4.1.2.50]
+            K22101  dihydroneopterin triphosphate aldolase (PTPS-III) / 6-pyruvoyltetrahydropterin synthase [EC:4.1.2.60 4.2.3.12]
+DBLINKS     RHEA: 22051
+///
+
+ENTRY       R04292                      Reaction
+NAME        glycerone phosphate:iminosuccinate alkyltransferase (cyclizing)
+DEFINITION  Quinolinate + 2 H2O + Orthophosphate <=> Iminoaspartate + Glycerone phosphate
+EQUATION    C03722 + 2 C00001 + C00009 <=> C05840 + C00111
+RCLASS      RC01119  C03722_C05840
+ENZYME      2.5.1.72
+PATHWAY     rn00760  Nicotinate and nicotinamide metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00115  NAD biosynthesis, aspartate => quinolinate => NAD
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.72
+                 R04292  Quinolinate + 2 H2O + Orthophosphate <=> Iminoaspartate + Glycerone phosphate
+ORTHOLOGY   K03517  quinolinate synthase [EC:2.5.1.72]
+DBLINKS     RHEA: 25891
+///
+
+ENTRY       R04294                      Reaction
+NAME        2'-deoxyribonucleoside diphosphate:oxidized-thioredoxin 2'-oxidoreductase
+DEFINITION  2'-Deoxyribonucleoside diphosphate + Thioredoxin disulfide + H2O <=> Ribonucleoside diphosphate + Thioredoxin
+EQUATION    C04232 + C00343 + C00001 <=> C03723 + C00342
+COMMENT     general reaction (see R02017, R02018, R02019 and R02024)
+RCLASS      RC00013  C00342_C00343
+            RC00613  C03723_C04232
+ENZYME      1.17.4.1
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.17  Acting on CH or CH2 groups
+               1.17.4  With a disulfide as acceptor
+                1.17.4.1
+                 R04294  2'-Deoxyribonucleoside diphosphate + Thioredoxin disulfide + H2O <=> Ribonucleoside diphosphate + Thioredoxin
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.17.4.1
+               R04294  2'-Deoxyribonucleoside diphosphate <=> Ribonucleoside diphosphate
+DBLINKS     RHEA: 23255
+///
+
+ENTRY       R04300                      Reaction
+NAME        4-(2-aminoethyl)-1,2-benzenediol:oxygen oxidoreductase(deaminating)(flavin-containing)
+DEFINITION  Dopamine + H2O + Oxygen <=> 3,4-Dihydroxyphenylacetaldehyde + Ammonia + Hydrogen peroxide
+EQUATION    C03758 + C00001 + C00007 <=> C04043 + C00014 + C00027
+RCLASS      RC00062  C03758_C04043
+            RC02755  C00007_C00027
+ENZYME      1.4.3.4         1.4.3.21        1.4.3.-         1.4.9.2
+PATHWAY     rn00350  Tyrosine metabolism
+            rn00950  Isoquinoline alkaloid biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.3  With oxygen as acceptor
+                1.4.3.4
+                 R04300  Dopamine + H2O + Oxygen <=> 3,4-Dihydroxyphenylacetaldehyde + Ammonia + Hydrogen peroxide
+                1.4.3.21
+                 R04300  Dopamine + H2O + Oxygen <=> 3,4-Dihydroxyphenylacetaldehyde + Ammonia + Hydrogen peroxide
+                1.4.3.-
+                 R04300  Dopamine + H2O + Oxygen <=> 3,4-Dihydroxyphenylacetaldehyde + Ammonia + Hydrogen peroxide
+               1.4.9  With a copper protein as acceptor
+                1.4.9.2
+                 R04300  Dopamine + H2O + Oxygen <=> 3,4-Dihydroxyphenylacetaldehyde + Ammonia + Hydrogen peroxide
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.4.3.4
+               R11354  RCH2NHR' <=> Aldehyde
+                R04300  Dopamine <=> 3,4-Dihydroxyphenylacetaldehyde
+              1.4.3.21
+               R01853  RCH2NH2 <=> Aldehyde
+                R04300  Dopamine <=> 3,4-Dihydroxyphenylacetaldehyde
+ORTHOLOGY   K00274  monoamine oxidase [EC:1.4.3.4]
+            K00276  primary-amine oxidase [EC:1.4.3.21]
+            K13371  aralkylamine dehydrogenase light chain [EC:1.4.9.2]
+            K13372  aralkylamine dehydrogenase heavy chain [EC:1.4.9.2]
+            K25271  tyramine oxidase subunit A [EC:1.4.3.-]
+            K25272  tyramine oxidase subunit B [EC:1.4.3.-]
+DBLINKS     RHEA: 27949
+///

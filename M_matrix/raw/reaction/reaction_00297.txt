@@ -1,0 +1,154 @@
+ENTRY       R12758                      Reaction
+DEFINITION  L-Tryptophan <=> Indole + Dehydroalanine
+EQUATION    C00078 <=> C00463 + C02218
+COMMENT     a part of multi-step reaction
+            ec 4.1.99.1 (see R00673, R12758+R08698)
+RCLASS      RC00209  C00078_C00463
+            RC01037  C00078_C02218
+ENZYME      4.1.99.1
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.99  Other carbon-carbon lyases
+                4.1.99.1
+                 R12758  L-Tryptophan <=> Indole + Dehydroalanine
+///
+
+ENTRY       R12759                      Reaction
+DEFINITION  L-Tyrosine <=> Phenol + Dehydroalanine
+EQUATION    C00082 <=> C00146 + C02218
+COMMENT     a part of multi-step reaction
+            ec 4.1.99.2 (see R00728, R12759+R08698)
+RCLASS      RC00364  C00082_C00146
+            RC01037  C00082_C02218
+ENZYME      4.1.99.2
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.99  Other carbon-carbon lyases
+                4.1.99.2
+                 R12759  L-Tyrosine <=> Phenol + Dehydroalanine
+///
+
+ENTRY       R12768                      Reaction
+NAME        aceneuramate pyruvate-lyase (N-acetyl-D-mannosamine-forming)
+DEFINITION  Aceneuramate <=> N-Acetyl-D-mannosamine + Pyruvate
+EQUATION    C22382 <=> C00645 + C00022
+RCLASS      RC00307  C00022_C22382
+            RC03560  C00645_C22382
+ENZYME      4.1.3.3
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.3  Oxo-acid-lyases
+                4.1.3.3
+                 R12768  Aceneuramate <=> N-Acetyl-D-mannosamine + Pyruvate
+ORTHOLOGY   K01639  N-acetylneuraminate lyase [EC:4.1.3.3]
+///
+
+ENTRY       R12776                      Reaction
+DEFINITION  (2,3-Dihydroxybenzoyl)adenylate + Aryl-carrier protein <=> AMP + 2,3-Dihydroxybenzoyl-[aryl-carrier protein]
+EQUATION    C04030 + C20665 <=> C00020 + C22408
+COMMENT     the second step of two-step reaction (see R12777, R01504+R12776)
+ENZYME      6.2.1.71
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.2  Forming carbon-sulfur bonds
+               6.2.1  Acid-thiol ligases
+                6.2.1.71
+                 R12776  (2,3-Dihydroxybenzoyl)adenylate + Aryl-carrier protein <=> AMP + 2,3-Dihydroxybenzoyl-[aryl-carrier protein]
+DBLINKS     RHEA: 48607
+///
+
+ENTRY       R12777                      Reaction
+NAME        2,3-dihydroxybenzoate:[aryl-carrier protein] ligase (AMP-forming)
+DEFINITION  ATP + 2,3-Dihydroxybenzoate + Aryl-carrier protein <=> AMP + Diphosphate + 2,3-Dihydroxybenzoyl-[aryl-carrier protein]
+EQUATION    C00002 + C00196 + C20665 <=> C00020 + C00013 + C22408
+COMMENT     two-step reaction (see R01504+R12776)
+ENZYME      6.2.1.71
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.2  Forming carbon-sulfur bonds
+               6.2.1  Acid-thiol ligases
+                6.2.1.71
+                 R12777  ATP + 2,3-Dihydroxybenzoate + Aryl-carrier protein <=> AMP + Diphosphate + 2,3-Dihydroxybenzoyl-[aryl-carrier protein]
+DBLINKS     RHEA: 61655
+///
+
+ENTRY       R12806                      Reaction
+NAME        CDP-glycerol:4-O-[(2R)-1-glycerophospho]-N-acetyl-beta-D-mannosaminyl-(1->4)-N-acetyl-alpha-D-glucosaminyl-diphospho-ditrans,octacis-undecaprenol glycerophosphotransferase
+DEFINITION  n CDP-glycerol + 4-O-[(2R)-1-Glycerophospho]-N-acetyl-beta-D-mannosaminyl-(1->4)-N-acetyl-alpha-D-glucosaminyl-diphospho-ditrans,octacis-undecaprenol <=> n CMP + 4-O-{Poly[(2R)-glycerophospho]-(2R)-glycerophospho}-N-acetyl-beta-D-mannosaminyl-(1->4)-N-acetyl-alpha-D-glucosaminyl-diphospho-ditrans,octacis-undecaprenol
+EQUATION    n C00513 + C21464 <=> n C00055 + C22411
+REMARK      Same as: R12861
+ENZYME      2.7.8.12
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.8  Transferases for other substituted phosphate groups
+                2.7.8.12
+                 R12806  n CDP-glycerol + 4-O-[(2R)-1-Glycerophospho]-N-acetyl-beta-D-mannosaminyl-(1->4)-N-acetyl-alpha-D-glucosaminyl-diphospho-ditrans,octacis-undecaprenol <=> n CMP + 4-O-{Poly[(2R)-glycerophospho]-(2R)-glycerophospho}-N-acetyl-beta-D-mannosaminyl-(1->4)-N-acetyl-alpha-D-glucosaminyl-diphospho-ditrans,octacis-undecaprenol
+ORTHOLOGY   K09809  CDP-glycerol glycerophosphotransferase [EC:2.7.8.12]
+///
+
+ENTRY       R12807                      Reaction
+DEFINITION  n UDP-glucose + 4-O-{Poly[(2R)-glycerophospho]-(2R)-glycerophospho}-N-acetyl-beta-D-mannosaminyl-(1->4)-N-acetyl-alpha-D-glucosaminyl-diphospho-ditrans,octacis-undecaprenol <=> n UDP + 4-O-{Poly[(2R)-2-alpha-D-glucosyl-1-glycerophospho]-(2R)-glycerophospho}-N-acetyl-beta-D-mannosaminyl-(1->4)-N-acetyl-alpha-D-glucosaminyl-diphospho-ditrans,octacis-undecaprenol
+EQUATION    n C00029 + C22411 <=> n C00015 + C22412
+REMARK      Same as: R12862
+ENZYME      2.4.1.52
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.52
+                 R12807  n UDP-glucose + 4-O-{Poly[(2R)-glycerophospho]-(2R)-glycerophospho}-N-acetyl-beta-D-mannosaminyl-(1->4)-N-acetyl-alpha-D-glucosaminyl-diphospho-ditrans,octacis-undecaprenol <=> n UDP + 4-O-{Poly[(2R)-2-alpha-D-glucosyl-1-glycerophospho]-(2R)-glycerophospho}-N-acetyl-beta-D-mannosaminyl-(1->4)-N-acetyl-alpha-D-glucosaminyl-diphospho-ditrans,octacis-undecaprenol
+ORTHOLOGY   K00712  poly(glycerol-phosphate) alpha-glucosyltransferase [EC:2.4.1.52]
+///
+
+ENTRY       R12812                      Reaction
+DEFINITION  ATP + D-Alanine + G13185 <=> AMP + Diphosphate + G13186
+EQUATION    C00002 + C00133 + G13185 <=> C00020 + C00013 + G13186
+ENZYME      6.1.1.13
+PATHWAY     rn00552  Teichoic acid biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.1  Forming carbon-oxygen bonds
+               6.1.1  Ligases forming aminoacyl-tRNA and related compounds
+                6.1.1.13
+                 R12812  ATP + D-Alanine + G13185 <=> AMP + Diphosphate + G13186
+ORTHOLOGY   K03367  D-alanine--poly(phosphoribitol) ligase subunit 1 [EC:6.1.1.13]
+            K03739  membrane protein involved in D-alanine export
+            K03740  D-alanine transfer protein
+            K14188  D-alanine--poly(phosphoribitol) ligase subunit 2 [EC:6.1.1.13]
+///
+
+ENTRY       R12851                      Reaction
+NAME        adenylosuccinate lyase
+DEFINITION  N6-Succino-2-amino-2'-deoxyadenylate <=> dZMP + Fumarate
+EQUATION    C22395 <=> C22441 + C00122
+RCLASS      RC00444  C22395_C22441
+ENZYME      4.3.2.2
+PATHWAY     rn00230  Purine metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.3  Carbon-nitrogen lyases
+               4.3.2  Amidine-lyases
+                4.3.2.2
+                 R12851  N6-Succino-2-amino-2'-deoxyadenylate <=> dZMP + Fumarate
+ORTHOLOGY   K01756  adenylosuccinate lyase [EC:4.3.2.2]
+///
+
+ENTRY       R12852                      Reaction
+NAME        guanylate kinase
+DEFINITION  dZMP + ATP <=> dZDP + ADP
+EQUATION    C22441 + C00002 <=> C22442 + C00008
+RCLASS      RC00002  C22441_C22442
+ENZYME      2.7.4.8
+PATHWAY     rn00230  Purine metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.4  Phosphotransferases with a phosphate group as acceptor
+                2.7.4.8
+                 R12852  dZMP + ATP <=> dZDP + ADP
+ORTHOLOGY   K00942  guanylate kinase [EC:2.7.4.8]
+///

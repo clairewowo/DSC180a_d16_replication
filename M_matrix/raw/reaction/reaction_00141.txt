@@ -1,0 +1,196 @@
+ENTRY       R03351                      Reaction
+NAME        CTP:3-deoxy-D-manno-octulosonate cytidylyltransferase
+DEFINITION  CTP + 3-Deoxy-D-manno-octulosonate <=> Diphosphate + CMP-3-deoxy-D-manno-octulosonate
+EQUATION    C00063 + C01187 <=> C00013 + C04121
+COMMENT     KdsB
+RCLASS      RC00910  C01187_C04121
+ENZYME      2.7.7.38
+PATHWAY     rn00541  Biosynthesis of various nucleotide sugars
+            rn01100  Metabolic pathways
+            rn01250  Biosynthesis of nucleotide sugars
+MODULE      M00063  CMP-KDO biosynthesis, ribulose-5P => CMP-KDO
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.7  Nucleotidyltransferases
+                2.7.7.38
+                 R03351  CTP + 3-Deoxy-D-manno-octulosonate <=> Diphosphate + CMP-3-deoxy-D-manno-octulosonate
+ORTHOLOGY   K00979  3-deoxy-manno-octulosonate cytidylyltransferase (CMP-KDO synthetase) [EC:2.7.7.38]
+DBLINKS     RHEA: 23451
+///
+
+ENTRY       R03352                      Reaction
+NAME        3-hydroxy-2-methylpropanoyl-CoA hydrolase
+DEFINITION  3-Hydroxy-2-methylpropanoyl-CoA + H2O <=> 3-Hydroxy-2-methylpropanoate + CoA
+EQUATION    C04047 + C00001 <=> C01188 + C00010
+RCLASS      RC00004  C00010_C04047
+            RC00137  C01188_C04047
+ENZYME      3.1.2.4
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.2  Thioester hydrolases
+                3.1.2.4
+                 R03352  3-Hydroxy-2-methylpropanoyl-CoA + H2O <=> 3-Hydroxy-2-methylpropanoate + CoA
+DBLINKS     RHEA: 20891
+///
+
+ENTRY       R03355                      Reaction
+NAME        beta-D-galactosyl-1,4-beta-D-glucosylceramide galactohydrolase
+DEFINITION  Lactosylceramide + H2O <=> Glucosylceramide + D-Galactose
+EQUATION    C01290 + C00001 <=> C01190 + C00124
+REMARK      Same as: R06099
+RCLASS      RC00049  C00124_C01290  C01190_C01290
+ENZYME      3.2.1.23
+PATHWAY     rn00600  Sphingolipid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.23
+                 R03355  Lactosylceramide + H2O <=> Glucosylceramide + D-Galactose
+ORTHOLOGY   K01190  beta-galactosidase [EC:3.2.1.23]
+            K12309  beta-galactosidase [EC:3.2.1.23]
+///
+
+ENTRY       R03364                      Reaction
+NAME        1-phosphatidyl-D-myo-inositol inositolphosphohydrolase (cyclic-phosphate-forming)
+DEFINITION  1-Phosphatidyl-D-myo-inositol <=> D-myo-Inositol 1,2-cyclic phosphate + 1,2-Diacyl-sn-glycerol
+EQUATION    C01194 <=> C04299 + C00641
+RCLASS      RC00017  C00641_C01194
+            RC00915  C01194_C04299
+ENZYME      4.6.1.13
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.6  Phosphorus-oxygen lyases
+               4.6.1  Phosphorus-oxygen lyases (only sub-subclass identified to date)
+                4.6.1.13
+                 R03364  1-Phosphatidyl-D-myo-inositol <=> D-myo-Inositol 1,2-cyclic phosphate + 1,2-Diacyl-sn-glycerol
+DBLINKS     RHEA: 17096
+///
+
+ENTRY       R03370                      Reaction
+NAME        stearoyl-[acyl-carrier protein],reduced-ferredoxin:oxygen oxidoreductase (9,10 cis-dehydrogenating)
+DEFINITION  Octadecanoyl-[acyl-carrier protein] + 2 Reduced ferredoxin + Oxygen + 2 H+ <=> Oleoyl-[acyl-carrier protein] + 2 Oxidized ferredoxin + 2 H2O
+EQUATION    C04088 + 2 C00138 + C00007 + 2 C00080 <=> C01203 + 2 C00139 + 2 C00001
+RCLASS      RC00917  C01203_C04088
+ENZYME      1.14.19.2
+PATHWAY     rn00061  Fatty acid biosynthesis
+            rn01040  Biosynthesis of unsaturated fatty acids
+            rn01212  Fatty acid metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.19  With oxidation of a pair of donors resulting in the reduction of O2 to two molecules of water
+                1.14.19.2
+                 R03370  Octadecanoyl-[acyl-carrier protein] + 2 Reduced ferredoxin + Oxygen + 2 H+ <=> Oleoyl-[acyl-carrier protein] + 2 Oxidized ferredoxin + 2 H2O
+ORTHOLOGY   K03921  acyl-[acyl-carrier protein] desaturase [EC:1.14.19.2 1.14.19.11 1.14.19.26]
+            K03922  acyl-[acyl-carrier protein] desaturase [EC:1.14.19.2 1.14.19.-]
+DBLINKS     RHEA: 11779
+///
+
+ENTRY       R03371                      Reaction
+NAME        myo-inositol-hexakisphosphate 3-phosphohydrolase
+DEFINITION  Phytic acid + H2O <=> D-myo-Inositol 1,2,4,5,6-pentakisphosphate + Orthophosphate
+EQUATION    C01204 + C00001 <=> C04563 + C00009
+RCLASS      RC00078  C01204_C04563
+ENZYME      3.1.3.8         3.1.3.62
+PATHWAY     rn00562  Inositol phosphate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.3  Phosphoric-monoester hydrolases
+                3.1.3.8
+                 R03371  Phytic acid + H2O <=> D-myo-Inositol 1,2,4,5,6-pentakisphosphate + Orthophosphate
+                3.1.3.62
+                 R03371  Phytic acid + H2O <=> D-myo-Inositol 1,2,4,5,6-pentakisphosphate + Orthophosphate
+ORTHOLOGY   K01083  3-phytase [EC:3.1.3.8]
+DBLINKS     RHEA: 16992
+///
+
+ENTRY       R03372                      Reaction
+NAME        myo-inositol-hexakisphosphate 4-phosphohydrolase
+DEFINITION  Phytic acid + H2O <=> Inositol 1,2,3,5,6-pentakisphosphate + Orthophosphate
+EQUATION    C01204 + C00001 <=> C04579 + C00009
+RCLASS      RC00078  C01204_C04579
+ENZYME      3.1.3.26
+PATHWAY     rn00562  Inositol phosphate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.3  Phosphoric-monoester hydrolases
+                3.1.3.26
+                 R03372  Phytic acid + H2O <=> Inositol 1,2,3,5,6-pentakisphosphate + Orthophosphate
+ORTHOLOGY   K01093  4-phytase / acid phosphatase [EC:3.1.3.26 3.1.3.2]
+DBLINKS     RHEA: 20963
+///
+
+ENTRY       R03384                      Reaction
+NAME        ATP:1-amino-1-deoxy-scyllo-inositol 4-phosphotransferase
+DEFINITION  ATP + 1-Amino-1-deoxy-scyllo-inositol <=> ADP + 1-Amino-1-deoxy-scyllo-inositol 4-phosphate
+EQUATION    C00002 + C01214 <=> C00008 + C01283
+RCLASS      RC00002  C00002_C00008
+            RC00078  C01214_C01283
+ENZYME      2.7.1.65
+PATHWAY     rn00521  Streptomycin biosynthesis
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.65
+                 R03384  ATP + 1-Amino-1-deoxy-scyllo-inositol <=> ADP + 1-Amino-1-deoxy-scyllo-inositol 4-phosphate
+ORTHOLOGY   K04339  scyllo-inosamine 4-kinase [EC:2.7.1.65]
+DBLINKS     RHEA: 18608
+///
+
+ENTRY       R03387                      Reaction
+NAME        ATP:2-dehydro-3-deoxy-D-galactonate 6-phosphotransferase
+DEFINITION  ATP + 2-Dehydro-3-deoxy-D-galactonate <=> ADP + 2-Dehydro-3-deoxy-6-phospho-D-galactonate
+EQUATION    C00002 + C01216 <=> C00008 + C01286
+RCLASS      RC00002  C00002_C00008
+            RC00017  C01216_C01286
+ENZYME      2.7.1.58        2.7.1.178
+PATHWAY     rn00052  Galactose metabolism
+            rn01100  Metabolic pathways
+MODULE      M00552  Galactonate degradation, De Ley-Doudoroff pathway, galactonate => glycerate-3P
+            M00633  Semi-phosphorylative Entner-Doudoroff pathway, gluconate/galactonate => glycerate-3P
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.58
+                 R03387  ATP + 2-Dehydro-3-deoxy-D-galactonate <=> ADP + 2-Dehydro-3-deoxy-6-phospho-D-galactonate
+                2.7.1.178
+                 R03387  ATP + 2-Dehydro-3-deoxy-D-galactonate <=> ADP + 2-Dehydro-3-deoxy-6-phospho-D-galactonate
+ORTHOLOGY   K00883  2-dehydro-3-deoxygalactonokinase [EC:2.7.1.58]
+            K18126  2-dehydro-3-deoxyglucono/galactono-kinase [EC:2.7.1.178]
+            K28886  2-dehydro-3-deoxyglucono/galactono-kinase [EC:2.7.1.178 2.7.1.58]
+DBLINKS     RHEA: 16528
+///
+
+ENTRY       R03390                      Reaction
+NAME        formylmethanofuran:5,6,7,8-tetrahydromethanopterin 5-formyltransferase
+DEFINITION  Formylmethanofuran + 5,6,7,8-Tetrahydromethanopterin <=> Methanofuran + 5-Formyl-5,6,7,8-tetrahydromethanopterin
+EQUATION    C01001 + C01217 <=> C00862 + C01274
+RCLASS      RC00197  C00862_C01001
+            RC00870  C01217_C01274
+            RC02881  C01001_C01274
+ENZYME      2.3.1.101
+PATHWAY     rn00680  Methane metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+MODULE      M00567  Methanogenesis, CO2 => methane
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.101
+                 R03390  Formylmethanofuran + 5,6,7,8-Tetrahydromethanopterin <=> Methanofuran + 5-Formyl-5,6,7,8-tetrahydromethanopterin
+ORTHOLOGY   K00672  formylmethanofuran--tetrahydromethanopterin N-formyltransferase [EC:2.3.1.101]
+DBLINKS     RHEA: 18064
+///

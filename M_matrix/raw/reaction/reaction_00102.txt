@@ -1,0 +1,204 @@
+ENTRY       R02263                      Reaction
+NAME        L-rhamnulose-1-phosphate lactaldehyde-lyase
+DEFINITION  L-Rhamnulose 1-phosphate <=> Glycerone phosphate + (S)-Lactaldehyde
+EQUATION    C01131 <=> C00111 + C00424
+RCLASS      RC00603  C00111_C01131
+            RC00604  C00424_C01131
+ENZYME      4.1.2.19
+PATHWAY     rn00051  Fructose and mannose metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.2  Aldehyde-lyases
+                4.1.2.19
+                 R02263  L-Rhamnulose 1-phosphate <=> Glycerone phosphate + (S)-Lactaldehyde
+ORTHOLOGY   K01629  rhamnulose-1-phosphate aldolase [EC:4.1.2.19]
+DBLINKS     RHEA: 19692
+///
+
+ENTRY       R02269                      Reaction
+NAME        5,6-dihydrouracil amidohydrolase
+DEFINITION  5,6-Dihydrouracil + H2O <=> 3-Ureidopropionate
+EQUATION    C00429 + C00001 <=> C02642
+RCLASS      RC00632  C00429_C02642
+ENZYME      3.5.2.2
+PATHWAY     rn00240  Pyrimidine metabolism
+            rn00410  beta-Alanine metabolism
+            rn00770  Pantothenate and CoA biosynthesis
+            rn01100  Metabolic pathways
+MODULE      M00046  Pyrimidine degradation, uracil => beta-alanine, thymine => 3-aminoisobutanoate
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.2  In cyclic amides
+                3.5.2.2
+                 R02269  5,6-Dihydrouracil + H2O <=> 3-Ureidopropionate
+ORTHOLOGY   K01464  dihydropyrimidinase [EC:3.5.2.2]
+DBLINKS     RHEA: 16124
+///
+
+ENTRY       R02272                      Reaction
+NAME        (S)-4-amino-5-oxopentanoate 4,5-aminomutase
+DEFINITION  5-Aminolevulinate <=> (S)-4-Amino-5-oxopentanoate
+EQUATION    C00430 <=> C03741
+COMMENT     multi-step reaction
+            intermediate [(S)-4,5-diaminopentanoate]
+RCLASS      RC00677  C00430_C03741
+ENZYME      5.4.3.8
+PATHWAY     rn00860  Porphyrin metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01240  Biosynthesis of cofactors
+MODULE      M00121  Heme biosynthesis, plants and bacteria, glutamate => heme
+            M00846  Siroheme biosynthesis, glutamyl-tRNA => siroheme
+            M00926  Heme biosynthesis, bacteria, glutamyl-tRNA => coproporphyrin III => heme
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.4  Intramolecular transferases
+               5.4.3  Transferring amino groups
+                5.4.3.8
+                 R02272  5-Aminolevulinate <=> (S)-4-Amino-5-oxopentanoate
+ORTHOLOGY   K01845  glutamate-1-semialdehyde 2,1-aminomutase [EC:5.4.3.8]
+DBLINKS     RHEA: 14268
+///
+
+ENTRY       R02278                      Reaction
+NAME        2-dehydro-3-deoxy-L-arabinonate hydro-lyase
+DEFINITION  2-Dehydro-3-deoxy-L-arabinonate <=> 2,5-Dioxopentanoate + H2O
+EQUATION    C00684 <=> C00433 + C00001
+RCLASS      RC00429  C00433_C00684
+ENZYME      4.2.1.43
+PATHWAY     rn00053  Ascorbate and aldarate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.43
+                 R02278  2-Dehydro-3-deoxy-L-arabinonate <=> 2,5-Dioxopentanoate + H2O
+ORTHOLOGY   K13876  2-keto-3-deoxy-L-arabinonate dehydratase [EC:4.2.1.43]
+DBLINKS     RHEA: 17204
+///
+
+ENTRY       R02279                      Reaction
+NAME        5-dehydro-4-deoxy-D-glucarate hydro-lyase (decarboxylating)
+DEFINITION  5-Dehydro-4-deoxy-D-glucarate <=> 2,5-Dioxopentanoate + H2O + CO2
+EQUATION    C00679 <=> C00433 + C00001 + C00011
+RCLASS      RC00678  C00433_C00679
+ENZYME      4.2.1.41
+PATHWAY     rn00053  Ascorbate and aldarate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.41
+                 R02279  5-Dehydro-4-deoxy-D-glucarate <=> 2,5-Dioxopentanoate + H2O + CO2
+ORTHOLOGY   K01707  5-dehydro-4-deoxyglucarate dehydratase [EC:4.2.1.41]
+DBLINKS     RHEA: 24611
+///
+
+ENTRY       R02281                      Reaction
+NAME        alkane,reduced-rubredoxin:oxygen 1-oxidoreductase
+DEFINITION  Alkane + 2 Reduced rubredoxin + Oxygen + 2 H+ <=> 2 Oxidized rubredoxin + Primary alcohol + H2O
+EQUATION    C01371 + 2 C00340 + C00007 + 2 C00080 <=> 2 C00435 + C00226 + C00001
+COMMENT     general reaction (see R02879)
+            Oxidized rubredoxin is re-reduced by NAD(P)H (see R02000, R02002)
+ENZYME      1.14.15.3
+PATHWAY     rn00071  Fatty acid degradation
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.15  With reduced iron-sulfur protein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.15.3
+                 R02281  Alkane + 2 Reduced rubredoxin + Oxygen + 2 H+ <=> 2 Oxidized rubredoxin + Primary alcohol + H2O
+ORTHOLOGY   K00496  alkane 1-monooxygenase [EC:1.14.15.3]
+///
+
+ENTRY       R02282                      Reaction
+NAME        N2-acetyl-L-ornithine:L-glutamate N-acetyltransferase
+DEFINITION  N-Acetylornithine + L-Glutamate <=> L-Ornithine + N-Acetyl-L-glutamate
+EQUATION    C00437 + C00025 <=> C00077 + C00624
+RCLASS      RC00064  C00025_C00624  C00077_C00437
+ENZYME      2.3.1.35
+PATHWAY     rn00220  Arginine biosynthesis
+            rn01100  Metabolic pathways
+            rn01210  2-Oxocarboxylic acid metabolism
+            rn01230  Biosynthesis of amino acids
+MODULE      M00028  Ornithine biosynthesis, glutamate => ornithine
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.35
+                 R02282  N-Acetylornithine + L-Glutamate <=> L-Ornithine + N-Acetyl-L-glutamate
+ORTHOLOGY   K00620  glutamate N-acetyltransferase / amino-acid N-acetyltransferase [EC:2.3.1.35 2.3.1.1]
+DBLINKS     RHEA: 15352
+///
+
+ENTRY       R02283                      Reaction
+NAME        N2-acetyl-L-ornithine:2-oxoglutarate aminotransferase
+DEFINITION  N-Acetylornithine + 2-Oxoglutarate <=> N-Acetyl-L-glutamate 5-semialdehyde + L-Glutamate
+EQUATION    C00437 + C00026 <=> C01250 + C00025
+RCLASS      RC00006  C00025_C00026
+            RC00062  C00437_C01250
+ENZYME      2.6.1.11
+PATHWAY     rn00220  Arginine biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01210  2-Oxocarboxylic acid metabolism
+            rn01230  Biosynthesis of amino acids
+MODULE      M00028  Ornithine biosynthesis, glutamate => ornithine
+            M00845  Arginine biosynthesis, glutamate => acetylcitrulline => arginine
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.6  Transferring nitrogenous groups
+               2.6.1  Transaminases
+                2.6.1.11
+                 R02283  N-Acetylornithine + 2-Oxoglutarate <=> N-Acetyl-L-glutamate 5-semialdehyde + L-Glutamate
+ORTHOLOGY   K00818  acetylornithine aminotransferase [EC:2.6.1.11]
+            K00821  acetylornithine/N-succinyldiaminopimelate aminotransferase [EC:2.6.1.11 2.6.1.17]
+DBLINKS     RHEA: 18052
+///
+
+ENTRY       R02285                      Reaction
+NAME        N-formimino-L-glutamate formiminohydrolase
+DEFINITION  N-Formimino-L-glutamate + H2O <=> L-Glutamate + Formamide
+EQUATION    C00439 + C00001 <=> C00025 + C00488
+RCLASS      RC00221  C00025_C00439
+            RC00681  C00439_C00488
+ENZYME      3.5.3.8
+PATHWAY     rn00340  Histidine metabolism
+            rn01100  Metabolic pathways
+MODULE      M00045  Histidine degradation, histidine => N-formiminoglutamate => glutamate
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.3  In linear amidines
+                3.5.3.8
+                 R02285  N-Formimino-L-glutamate + H2O <=> L-Glutamate + Formamide
+ORTHOLOGY   K01479  formiminoglutamase [EC:3.5.3.8]
+DBLINKS     RHEA: 22495
+///
+
+ENTRY       R02286                      Reaction
+NAME        N-formimino-L-glutamate iminohydrolase
+DEFINITION  N-Formimino-L-glutamate + H2O <=> N-Formyl-L-glutamate + Ammonia
+EQUATION    C00439 + C00001 <=> C01045 + C00014
+RCLASS      RC00682  C00439_C01045
+ENZYME      3.5.3.13
+PATHWAY     rn00340  Histidine metabolism
+            rn01100  Metabolic pathways
+MODULE      M00045  Histidine degradation, histidine => N-formiminoglutamate => glutamate
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.3  In linear amidines
+                3.5.3.13
+                 R02286  N-Formimino-L-glutamate + H2O <=> N-Formyl-L-glutamate + Ammonia
+ORTHOLOGY   K05603  formimidoylglutamate deiminase [EC:3.5.3.13]
+DBLINKS     RHEA: 22835
+///

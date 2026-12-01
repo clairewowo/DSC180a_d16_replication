@@ -1,0 +1,224 @@
+ENTRY       R04818                      Reaction
+NAME        3alpha,7alpha-dihydroxy-5beta-cholestane:NAD+ oxidoreductase (B-specific)
+DEFINITION  3alpha,7alpha-Dihydroxy-5beta-cholestane + NAD+ <=> 7alpha-Hydroxy-5beta-cholestan-3-one + NADH + H+
+EQUATION    C05452 + C00003 <=> C05451 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00144  C05451_C05452
+ENZYME      1.1.1.50
+PATHWAY     rn00120  Primary bile acid biosynthesis
+            rn01100  Metabolic pathways
+MODULE      M00104  Bile acid biosynthesis, cholesterol => cholate/chenodeoxycholate
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.50
+                 R04818  3alpha,7alpha-Dihydroxy-5beta-cholestane + NAD+ <=> 7alpha-Hydroxy-5beta-cholestan-3-one + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.50
+               R10422  3alpha-Hydroxysteroid <=> 3-Oxosteroid
+                R04818  3alpha,7alpha-Dihydroxy-5beta-cholestane <=> 7alpha-Hydroxy-5beta-cholestan-3-one
+ORTHOLOGY   K00037  3alpha-hydroxysteroid 3-dehydrogenase / chlordecone reductase [EC:1.1.1.50 1.1.1.357 1.1.1.225]
+///
+
+ENTRY       R04819                      Reaction
+NAME        3alpha,7alpha-dihydroxy-5beta-cholestane:NADP+ oxidoreductase (B-specific)
+DEFINITION  3alpha,7alpha-Dihydroxy-5beta-cholestane + NADP+ <=> 7alpha-Hydroxy-5beta-cholestan-3-one + NADPH + H+
+EQUATION    C05452 + C00006 <=> C05451 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00144  C05451_C05452
+ENZYME      1.1.1.50
+PATHWAY     rn00120  Primary bile acid biosynthesis
+            rn01100  Metabolic pathways
+MODULE      M00104  Bile acid biosynthesis, cholesterol => cholate/chenodeoxycholate
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.50
+                 R04819  3alpha,7alpha-Dihydroxy-5beta-cholestane + NADP+ <=> 7alpha-Hydroxy-5beta-cholestan-3-one + NADPH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.50
+               R10423  3alpha-Hydroxysteroid <=> 3-Oxosteroid
+                R04819  3alpha,7alpha-Dihydroxy-5beta-cholestane <=> 7alpha-Hydroxy-5beta-cholestan-3-one
+ORTHOLOGY   K00037  3alpha-hydroxysteroid 3-dehydrogenase / chlordecone reductase [EC:1.1.1.50 1.1.1.357 1.1.1.225]
+///
+
+ENTRY       R04824                      Reaction
+NAME        3alpha,7alpha,12alpha-trihydroxy-5beta-cholestane:NAD+ oxidoreductase (B-specific)
+DEFINITION  3alpha,7alpha,12alpha-Trihydroxy-5beta-cholestane + NAD+ <=> 7alpha,12alpha-Dihydroxy-5beta-cholestan-3-one + NADH + H+
+EQUATION    C05454 + C00003 <=> C05453 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00144  C05453_C05454
+ENZYME      1.1.1.50
+PATHWAY     rn00120  Primary bile acid biosynthesis
+            rn01100  Metabolic pathways
+MODULE      M00104  Bile acid biosynthesis, cholesterol => cholate/chenodeoxycholate
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.50
+                 R04824  3alpha,7alpha,12alpha-Trihydroxy-5beta-cholestane + NAD+ <=> 7alpha,12alpha-Dihydroxy-5beta-cholestan-3-one + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.50
+               R10422  3alpha-Hydroxysteroid <=> 3-Oxosteroid
+                R04824  3alpha,7alpha,12alpha-Trihydroxy-5beta-cholestane <=> 7alpha,12alpha-Dihydroxy-5beta-cholestan-3-one
+ORTHOLOGY   K00037  3alpha-hydroxysteroid 3-dehydrogenase / chlordecone reductase [EC:1.1.1.50 1.1.1.357 1.1.1.225]
+///
+
+ENTRY       R04825                      Reaction
+NAME        3alpha,7alpha,12alpha-trihydroxy-5beta-cholestane:NADP+ oxidoreductase (B-specific)
+DEFINITION  3alpha,7alpha,12alpha-Trihydroxy-5beta-cholestane + NADP+ <=> 7alpha,12alpha-Dihydroxy-5beta-cholestan-3-one + NADPH + H+
+EQUATION    C05454 + C00006 <=> C05453 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00144  C05453_C05454
+ENZYME      1.1.1.50
+PATHWAY     rn00120  Primary bile acid biosynthesis
+            rn01100  Metabolic pathways
+MODULE      M00104  Bile acid biosynthesis, cholesterol => cholate/chenodeoxycholate
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.50
+                 R04825  3alpha,7alpha,12alpha-Trihydroxy-5beta-cholestane + NADP+ <=> 7alpha,12alpha-Dihydroxy-5beta-cholestan-3-one + NADPH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.50
+               R10423  3alpha-Hydroxysteroid <=> 3-Oxosteroid
+                R04825  3alpha,7alpha,12alpha-Trihydroxy-5beta-cholestane <=> 7alpha,12alpha-Dihydroxy-5beta-cholestan-3-one
+ORTHOLOGY   K00037  3alpha-hydroxysteroid 3-dehydrogenase / chlordecone reductase [EC:1.1.1.50 1.1.1.357 1.1.1.225]
+///
+
+ENTRY       R04827                      Reaction
+NAME        3-oxo-5alpha-steroid:(acceptor) delta4-oxidoreductase
+DEFINITION  4-Cholesten-7alpha,12alpha-diol-3-one + Reduced acceptor <=> 7alpha,12alpha-Dihydroxy-5alpha-cholestan-3-one + Acceptor
+EQUATION    C17339 + C00030 <=> C05458 + C00028
+RCLASS      RC00145  C05458_C17339
+ENZYME      1.3.99.5
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.99  With unknown physiological acceptors
+                1.3.99.5
+                 R04827  4-Cholesten-7alpha,12alpha-diol-3-one + Reduced acceptor <=> 7alpha,12alpha-Dihydroxy-5alpha-cholestan-3-one + Acceptor
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.3.99.5
+               R02643  3-Oxo-5alpha-steroid <=> 3-Oxo-Delta4-steroid
+                R04827  7alpha,12alpha-Dihydroxy-5alpha-cholestan-3-one
+///
+
+ENTRY       R04829                      Reaction
+NAME        urocortisone:NAD+ oxidoreductase (B-specific)
+DEFINITION  Tetrahydrocortisone + NAD+ <=> 17alpha,21-Dihydroxy-5beta-pregnane-3,11,20-trione + NADH + H+
+EQUATION    C05470 + C00003 <=> C05469 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00144  C05469_C05470
+ENZYME      1.1.1.50
+PATHWAY     rn00140  Steroid hormone biosynthesis
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.50
+                 R04829  Tetrahydrocortisone + NAD+ <=> 17alpha,21-Dihydroxy-5beta-pregnane-3,11,20-trione + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.50
+               R10422  3alpha-Hydroxysteroid <=> 3-Oxosteroid
+                R04829  Tetrahydrocortisone <=> 17alpha,21-Dihydroxy-5beta-pregnane-3,11,20-trione
+ORTHOLOGY   K00037  3alpha-hydroxysteroid 3-dehydrogenase / chlordecone reductase [EC:1.1.1.50 1.1.1.357 1.1.1.225]
+///
+
+ENTRY       R04830                      Reaction
+NAME        urocortisone:NADP+ oxidoreductase (B-specific)
+DEFINITION  Tetrahydrocortisone + NADP+ <=> 17alpha,21-Dihydroxy-5beta-pregnane-3,11,20-trione + NADPH + H+
+EQUATION    C05470 + C00006 <=> C05469 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00144  C05469_C05470
+ENZYME      1.1.1.50
+PATHWAY     rn00140  Steroid hormone biosynthesis
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.50
+                 R04830  Tetrahydrocortisone + NADP+ <=> 17alpha,21-Dihydroxy-5beta-pregnane-3,11,20-trione + NADPH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.50
+               R10423  3alpha-Hydroxysteroid <=> 3-Oxosteroid
+                R04830  Tetrahydrocortisone <=> 17alpha,21-Dihydroxy-5beta-pregnane-3,11,20-trione
+ORTHOLOGY   K00037  3alpha-hydroxysteroid 3-dehydrogenase / chlordecone reductase [EC:1.1.1.50 1.1.1.357 1.1.1.225]
+///
+
+ENTRY       R04831                      Reaction
+NAME        cortolone:NAD+ oxidoreductase
+DEFINITION  Cortolone + NAD+ <=> Tetrahydrocortisone + NADH + H+
+EQUATION    C05481 + C00003 <=> C05470 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC01219  C05470_C05481
+ENZYME      1.1.1.53
+PATHWAY     rn00140  Steroid hormone biosynthesis
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.53
+                 R04831  Cortolone + NAD+ <=> Tetrahydrocortisone + NADH + H+
+ORTHOLOGY   K00038  3alpha(or 20beta)-hydroxysteroid dehydrogenase [EC:1.1.1.53]
+///
+
+ENTRY       R04832                      Reaction
+NAME        urocortisol:NAD+ oxidoreductase (B-specific)
+DEFINITION  Urocortisol + NAD+ <=> Dihydrocortisol + NADH + H+
+EQUATION    C05472 + C00003 <=> C05471 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00144  C05471_C05472
+ENZYME      1.1.1.50
+PATHWAY     rn00140  Steroid hormone biosynthesis
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.50
+                 R04832  Urocortisol + NAD+ <=> Dihydrocortisol + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.50
+               R10422  3alpha-Hydroxysteroid <=> 3-Oxosteroid
+                R04832  Urocortisol <=> Dihydrocortisol
+ORTHOLOGY   K00037  3alpha-hydroxysteroid 3-dehydrogenase / chlordecone reductase [EC:1.1.1.50 1.1.1.357 1.1.1.225]
+///
+
+ENTRY       R04833                      Reaction
+NAME        urocortisol:NADP+ oxidoreductase (B-specific)
+DEFINITION  Urocortisol + NADP+ <=> Dihydrocortisol + NADPH + H+
+EQUATION    C05472 + C00006 <=> C05471 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00144  C05471_C05472
+ENZYME      1.1.1.50
+PATHWAY     rn00140  Steroid hormone biosynthesis
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.50
+                 R04833  Urocortisol + NADP+ <=> Dihydrocortisol + NADPH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.50
+               R10423  3alpha-Hydroxysteroid <=> 3-Oxosteroid
+                R04833  Urocortisol <=> Dihydrocortisol
+ORTHOLOGY   K00037  3alpha-hydroxysteroid 3-dehydrogenase / chlordecone reductase [EC:1.1.1.50 1.1.1.357 1.1.1.225]
+///

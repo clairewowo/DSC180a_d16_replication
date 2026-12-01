@@ -1,0 +1,212 @@
+ENTRY       R04834                      Reaction
+NAME        cortol:NAD+ oxidoreductase
+DEFINITION  Cortol + NAD+ <=> Urocortisol + NADH + H+
+EQUATION    C05482 + C00003 <=> C05472 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC01219  C05472_C05482
+ENZYME      1.1.1.53
+PATHWAY     rn00140  Steroid hormone biosynthesis
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.53
+                 R04834  Cortol + NAD+ <=> Urocortisol + NADH + H+
+ORTHOLOGY   K00038  3alpha(or 20beta)-hydroxysteroid dehydrogenase [EC:1.1.1.53]
+///
+
+ENTRY       R04835                      Reaction
+NAME        3alpha,11beta,21-trihydroxy-20-oxo-5beta-pregnan-18-al:NAD+ oxidoreductase (B-specific)
+DEFINITION  3alpha,11beta,21-Trihydroxy-20-oxo-5beta-pregnan-18-al + NAD+ <=> 11beta,21-Dihydroxy-3,20-oxo-5beta-pregnan-18-al + NADH + H+
+EQUATION    C05474 + C00003 <=> C05473 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00144  C05473_C05474
+ENZYME      1.1.1.50
+PATHWAY     rn00140  Steroid hormone biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.50
+                 R04835  3alpha,11beta,21-Trihydroxy-20-oxo-5beta-pregnan-18-al + NAD+ <=> 11beta,21-Dihydroxy-3,20-oxo-5beta-pregnan-18-al + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.50
+               R10422  3alpha-Hydroxysteroid <=> 3-Oxosteroid
+                R04835  3alpha,11beta,21-Trihydroxy-20-oxo-5beta-pregnan-18-al <=> 11beta,21-Dihydroxy-3,20-oxo-5beta-pregnan-18-al
+ORTHOLOGY   K00037  3alpha-hydroxysteroid 3-dehydrogenase / chlordecone reductase [EC:1.1.1.50 1.1.1.357 1.1.1.225]
+///
+
+ENTRY       R04836                      Reaction
+NAME        3alpha,11beta,21-trihydroxy-20-oxo-5beta-pregnan-18-al:NADP+ oxidoreductase (B-specific)
+DEFINITION  3alpha,11beta,21-Trihydroxy-20-oxo-5beta-pregnan-18-al + NADP+ <=> 11beta,21-Dihydroxy-3,20-oxo-5beta-pregnan-18-al + NADPH + H+
+EQUATION    C05474 + C00006 <=> C05473 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00144  C05473_C05474
+ENZYME      1.1.1.50
+PATHWAY     rn00140  Steroid hormone biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.50
+                 R04836  3alpha,11beta,21-Trihydroxy-20-oxo-5beta-pregnan-18-al + NADP+ <=> 11beta,21-Dihydroxy-3,20-oxo-5beta-pregnan-18-al + NADPH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.50
+               R10423  3alpha-Hydroxysteroid <=> 3-Oxosteroid
+                R04836  3alpha,11beta,21-Trihydroxy-20-oxo-5beta-pregnan-18-al <=> 11beta,21-Dihydroxy-3,20-oxo-5beta-pregnan-18-al
+ORTHOLOGY   K00037  3alpha-hydroxysteroid 3-dehydrogenase / chlordecone reductase [EC:1.1.1.50 1.1.1.357 1.1.1.225]
+///
+
+ENTRY       R04837                      Reaction
+NAME        tetrahydrocorticosterone:NAD+ oxidoreductase (B-specific)
+DEFINITION  Tetrahydrocorticosterone + NAD+ <=> 11beta,21-Dihydroxy-5beta-pregnane-3,20-dione + NADH + H+
+EQUATION    C05476 + C00003 <=> C05475 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00144  C05475_C05476
+ENZYME      1.1.1.50
+PATHWAY     rn00140  Steroid hormone biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.50
+                 R04837  Tetrahydrocorticosterone + NAD+ <=> 11beta,21-Dihydroxy-5beta-pregnane-3,20-dione + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.50
+               R10422  3alpha-Hydroxysteroid <=> 3-Oxosteroid
+                R04837  Tetrahydrocorticosterone <=> 11beta,21-Dihydroxy-5beta-pregnane-3,20-dione
+ORTHOLOGY   K00037  3alpha-hydroxysteroid 3-dehydrogenase / chlordecone reductase [EC:1.1.1.50 1.1.1.357 1.1.1.225]
+///
+
+ENTRY       R04838                      Reaction
+NAME        tetrahydrocorticosterone:NADP+ oxidoreductase (B-specific)
+DEFINITION  Tetrahydrocorticosterone + NADP+ <=> 11beta,21-Dihydroxy-5beta-pregnane-3,20-dione + NADPH + H+
+EQUATION    C05476 + C00006 <=> C05475 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00144  C05475_C05476
+ENZYME      1.1.1.50
+PATHWAY     rn00140  Steroid hormone biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.50
+                 R04838  Tetrahydrocorticosterone + NADP+ <=> 11beta,21-Dihydroxy-5beta-pregnane-3,20-dione + NADPH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.50
+               R10423  3alpha-Hydroxysteroid <=> 3-Oxosteroid
+                R04838  Tetrahydrocorticosterone <=> 11beta,21-Dihydroxy-5beta-pregnane-3,20-dione
+ORTHOLOGY   K00037  3alpha-hydroxysteroid 3-dehydrogenase / chlordecone reductase [EC:1.1.1.50 1.1.1.357 1.1.1.225]
+///
+
+ENTRY       R04842                      Reaction
+NAME        3alpha,21-dihydroxy-5beta-pregnane-11,20-dione:NAD+ oxidoreductase (B-specific)
+DEFINITION  3alpha,21-Dihydroxy-5beta-pregnane-11,20-dione + NAD+ <=> 21-Hydroxy-5beta-pregnane-3,11,20-trione + NADH + H+
+EQUATION    C05478 + C00003 <=> C05477 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00144  C05477_C05478
+ENZYME      1.1.1.50
+PATHWAY     rn00140  Steroid hormone biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.50
+                 R04842  3alpha,21-Dihydroxy-5beta-pregnane-11,20-dione + NAD+ <=> 21-Hydroxy-5beta-pregnane-3,11,20-trione + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.50
+               R10422  3alpha-Hydroxysteroid <=> 3-Oxosteroid
+                R04842  3alpha,21-Dihydroxy-5beta-pregnane-11,20-dione <=> 21-Hydroxy-5beta-pregnane-3,11,20-trione
+ORTHOLOGY   K00037  3alpha-hydroxysteroid 3-dehydrogenase / chlordecone reductase [EC:1.1.1.50 1.1.1.357 1.1.1.225]
+///
+
+ENTRY       R04843                      Reaction
+NAME        3alpha,21-dihydroxy-5beta-pregnane-11,20-dione:NADP+ oxidoreductase (B-specific)
+DEFINITION  3alpha,21-Dihydroxy-5beta-pregnane-11,20-dione + NADP+ <=> 21-Hydroxy-5beta-pregnane-3,11,20-trione + NADPH + H+
+EQUATION    C05478 + C00006 <=> C05477 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00144  C05477_C05478
+ENZYME      1.1.1.50
+PATHWAY     rn00140  Steroid hormone biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.50
+                 R04843  3alpha,21-Dihydroxy-5beta-pregnane-11,20-dione + NADP+ <=> 21-Hydroxy-5beta-pregnane-3,11,20-trione + NADPH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.50
+               R10423  3alpha-Hydroxysteroid <=> 3-Oxosteroid
+                R04843  3alpha,21-Dihydroxy-5beta-pregnane-11,20-dione <=> 21-Hydroxy-5beta-pregnane-3,11,20-trione
+ORTHOLOGY   K00037  3alpha-hydroxysteroid 3-dehydrogenase / chlordecone reductase [EC:1.1.1.50 1.1.1.357 1.1.1.225]
+///
+
+ENTRY       R04844                      Reaction
+NAME        3alpha,20alpha,21-trihydroxy-5beta-pregnane-11-one:NAD+ oxidoreductase
+DEFINITION  3alpha,20alpha,21-Trihydroxy-5beta-pregnan-11-one + NAD+ <=> 3alpha,21-Dihydroxy-5beta-pregnane-11,20-dione + NADH + H+
+EQUATION    C05483 + C00003 <=> C05478 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC01220  C05478_C05483
+ENZYME      1.1.1.53
+PATHWAY     rn00140  Steroid hormone biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.53
+                 R04844  3alpha,20alpha,21-Trihydroxy-5beta-pregnan-11-one + NAD+ <=> 3alpha,21-Dihydroxy-5beta-pregnane-11,20-dione + NADH + H+
+ORTHOLOGY   K00038  3alpha(or 20beta)-hydroxysteroid dehydrogenase [EC:1.1.1.53]
+///
+
+ENTRY       R04845                      Reaction
+NAME        3alpha-hydroxy-5beta-pregnane-20-one:NAD+ oxidoreductase (B-specific)
+DEFINITION  Pregnanolone + NAD+ <=> 5beta-Pregnane-3,20-dione + NADH + H+
+EQUATION    C05480 + C00003 <=> C05479 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00144  C05479_C05480
+ENZYME      1.1.1.50
+PATHWAY     rn00140  Steroid hormone biosynthesis
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.50
+                 R04845  Pregnanolone + NAD+ <=> 5beta-Pregnane-3,20-dione + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.50
+               R10422  3alpha-Hydroxysteroid <=> 3-Oxosteroid
+                R04845  Pregnanolone <=> 5beta-Pregnane-3,20-dione
+ORTHOLOGY   K00037  3alpha-hydroxysteroid 3-dehydrogenase / chlordecone reductase [EC:1.1.1.50 1.1.1.357 1.1.1.225]
+///
+
+ENTRY       R04846                      Reaction
+NAME        3alpha-hydroxy-5beta-pregnane-20-one:NADP+ oxidoreductase (B-specific)
+DEFINITION  Pregnanolone + NADP+ <=> 5beta-Pregnane-3,20-dione + NADPH + H+
+EQUATION    C05480 + C00006 <=> C05479 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00144  C05479_C05480
+ENZYME      1.1.1.50
+PATHWAY     rn00140  Steroid hormone biosynthesis
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.50
+                 R04846  Pregnanolone + NADP+ <=> 5beta-Pregnane-3,20-dione + NADPH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.50
+               R10423  3alpha-Hydroxysteroid <=> 3-Oxosteroid
+                R04846  Pregnanolone <=> 5beta-Pregnane-3,20-dione
+ORTHOLOGY   K00037  3alpha-hydroxysteroid 3-dehydrogenase / chlordecone reductase [EC:1.1.1.50 1.1.1.357 1.1.1.225]
+///

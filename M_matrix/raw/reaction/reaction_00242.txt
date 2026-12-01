@@ -1,0 +1,212 @@
+ENTRY       R07395                      Reaction
+NAME        5-(methylthio)-2,3-dioxopentyl-phosphate phosphohydrolase (isomerizing)
+DEFINITION  2,3-Diketo-5-methylthiopentyl-1-phosphate + H2O <=> 1,2-Dihydroxy-5-(methylthio)pent-1-en-3-one + Orthophosphate
+EQUATION    C15650 + C00001 <=> C15606 + C00009
+COMMENT     two-step reaction (see R07393+R07394)
+RCLASS      RC02779  C15606_C15650
+ENZYME      3.1.3.77
+PATHWAY     rn00270  Cysteine and methionine metabolism
+            rn01100  Metabolic pathways
+MODULE      M00034  Methionine salvage pathway
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.3  Phosphoric-monoester hydrolases
+                3.1.3.77
+                 R07395  2,3-Diketo-5-methylthiopentyl-1-phosphate + H2O <=> 1,2-Dihydroxy-5-(methylthio)pent-1-en-3-one + Orthophosphate
+ORTHOLOGY   K09880  enolase-phosphatase E1 [EC:3.1.3.77]
+            K16054  methylthioribulose 1-phosphate dehydratase / enolase-phosphatase E1 [EC:4.2.1.109 3.1.3.77]
+DBLINKS     RHEA: 21703
+///
+
+ENTRY       R07396                      Reaction
+DEFINITION  4-Methylthio-2-oxobutanoic acid + L-Glutamate <=> L-Methionine + 2-Oxoglutarate
+EQUATION    C01180 + C00025 <=> C00073 + C00026
+RCLASS      RC00006  C00025_C00026  C00073_C01180
+ENZYME      2.6.1.5         2.6.1.57
+PATHWAY     rn00270  Cysteine and methionine metabolism
+            rn01100  Metabolic pathways
+MODULE      M00034  Methionine salvage pathway
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.6  Transferring nitrogenous groups
+               2.6.1  Transaminases
+                2.6.1.5
+                 R07396  4-Methylthio-2-oxobutanoic acid + L-Glutamate <=> L-Methionine + 2-Oxoglutarate
+                2.6.1.57
+                 R07396  4-Methylthio-2-oxobutanoic acid + L-Glutamate <=> L-Methionine + 2-Oxoglutarate
+ORTHOLOGY   K00815  tyrosine aminotransferase [EC:2.6.1.5]
+            K00832  aromatic-amino-acid transaminase [EC:2.6.1.57]
+DBLINKS     RHEA: 25799
+///
+
+ENTRY       R07398                      Reaction
+NAME        glycoprotein-phosphatidylinositol phosphatidohydrolase
+DEFINITION  6-(alpha-D-Glucosaminyl)-1-phosphatidyl-1D-myo-inositol + H2O <=> 6-(alpha-D-Glucosaminyl)-1D-myo-inositol + Phosphatidate
+EQUATION    C04248 + C00001 <=> C15658 + C00416
+REMARK      Same as: R06623
+RCLASS      RC00005  C00416_C04248
+            RC00078  C04248_C15658
+ENZYME      3.1.4.50
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.4  Phosphoric-diester hydrolases
+                3.1.4.50
+                 R07398  6-(alpha-D-Glucosaminyl)-1-phosphatidyl-1D-myo-inositol + H2O <=> 6-(alpha-D-Glucosaminyl)-1D-myo-inositol + Phosphatidate
+DBLINKS     RHEA: 10835
+///
+
+ENTRY       R07399                      Reaction
+DEFINITION  Acetyl-CoA + Pyruvate + H2O <=> (R)-2-Methylmalate + CoA
+EQUATION    C00024 + C00022 + C00001 <=> C02612 + C00010
+RCLASS      RC00004  C00010_C00024
+            RC01205  C00022_C02612
+ENZYME      2.3.3.21
+PATHWAY     rn00290  Valine, leucine and isoleucine biosynthesis
+            rn00660  C5-Branched dibasic acid metabolism
+            rn01100  Metabolic pathways
+            rn01210  2-Oxocarboxylic acid metabolism
+            rn01230  Biosynthesis of amino acids
+MODULE      M00535  Isoleucine biosynthesis, pyruvate => 2-oxobutanoate
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.3  Acyl groups converted into alkyl groups on transfer
+                2.3.3.21
+                 R07399  Acetyl-CoA + Pyruvate + H2O <=> (R)-2-Methylmalate + CoA
+ORTHOLOGY   K09011  (R)-citramalate synthase [EC:2.3.3.21]
+DBLINKS     RHEA: 19048
+///
+
+ENTRY       R07400                      Reaction
+NAME        cephalosporin C:oxygen oxidoreductase (deaminating)
+DEFINITION  Cephalosporin C + H2O + Oxygen <=> (7R)-7-(5-Carboxy-5-oxopentanoyl)aminocephalosporinate + Ammonia + Hydrogen peroxide
+EQUATION    C00916 + C00001 + C00007 <=> C04712 + C00014 + C00027
+RCLASS      RC00006  C00916_C04712
+            RC02755  C00007_C00027
+ENZYME      1.4.3.3
+PATHWAY     rn00311  Penicillin and cephalosporin biosynthesis
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.3  With oxygen as acceptor
+                1.4.3.3
+                 R07400  Cephalosporin C + H2O + Oxygen <=> (7R)-7-(5-Carboxy-5-oxopentanoyl)aminocephalosporinate + Ammonia + Hydrogen peroxide
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.4.3.3
+               R01340  D-Amino acid <=> 2-Oxo acid
+                R07400  Cephalosporin C <=> (7R)-7-(5-Carboxy-5-oxopentanoyl)aminocephalosporinate
+ORTHOLOGY   K00273  D-amino-acid oxidase [EC:1.4.3.3]
+///
+
+ENTRY       R07404                      Reaction
+NAME        5-amino-1-(5-phospho-D-ribosyl)imidazole:carbon-dioxide ligase (ADP-forming)
+DEFINITION  ATP + Aminoimidazole ribotide + HCO3- <=> ADP + Orthophosphate + 5-Carboxyamino-1-(5-phospho-D-ribosyl)imidazole
+EQUATION    C00002 + C03373 + C00288 <=> C00008 + C00009 + C15667
+RCLASS      RC00002  C00002_C00008
+            RC01927  C03373_C15667
+ENZYME      6.3.4.18
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00048  De novo purine biosynthesis, PRPP + glutamine => IMP
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.3  Forming carbon-nitrogen bonds
+               6.3.4  Other carbon-nitrogen ligases
+                6.3.4.18
+                 R07404  ATP + Aminoimidazole ribotide + HCO3- <=> ADP + Orthophosphate + 5-Carboxyamino-1-(5-phospho-D-ribosyl)imidazole
+ORTHOLOGY   K01589  5-(carboxyamino)imidazole ribonucleotide synthase [EC:6.3.4.18]
+DBLINKS     RHEA: 19320
+///
+
+ENTRY       R07405                      Reaction
+NAME        5-carboxyamino-1-(5-phospho-D-ribosyl)imidazole carboxymutase
+DEFINITION  5-Carboxyamino-1-(5-phospho-D-ribosyl)imidazole <=> 1-(5-Phospho-D-ribosyl)-5-amino-4-imidazolecarboxylate
+EQUATION    C15667 <=> C04751
+RCLASS      RC01947  C04751_C15667
+ENZYME      5.4.99.18
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00048  De novo purine biosynthesis, PRPP + glutamine => IMP
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.4  Intramolecular transferases
+               5.4.99  Transferring other groups
+                5.4.99.18
+                 R07405  5-Carboxyamino-1-(5-phospho-D-ribosyl)imidazole <=> 1-(5-Phospho-D-ribosyl)-5-amino-4-imidazolecarboxylate
+ORTHOLOGY   K01588  5-(carboxyamino)imidazole ribonucleotide mutase [EC:5.4.99.18]
+DBLINKS     RHEA: 13196
+///
+
+ENTRY       R07406                      Reaction
+DEFINITION  2-Amino-3-oxo-4-phosphonooxybutyrate <=> 3-Amino-2-oxopropyl phosphate + CO2
+EQUATION    C07335 <=> C11638 + C00011
+COMMENT     spontaneous
+            second step of two-step reaction (see R05837, R05681+R07406)
+RCLASS      RC00675  C07335_C11638
+ENZYME      1.1.1.262
+PATHWAY     rn00750  Vitamin B6 metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00124  Pyridoxal phosphate biosynthesis, erythrose-4P => pyridoxal-P
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.262
+                 R07406  2-Amino-3-oxo-4-phosphonooxybutyrate <=> 3-Amino-2-oxopropyl phosphate + CO2
+ORTHOLOGY   K00097  4-hydroxythreonine-4-phosphate dehydrogenase [EC:1.1.1.262]
+///
+
+ENTRY       R07407                      Reaction
+NAME        L-aspartate:NADP+ oxidoreductase (deaminating)
+DEFINITION  L-Aspartate + NADP+ <=> Iminoaspartate + NADPH + H+
+EQUATION    C00049 + C00006 <=> C05840 + C00005 + C00080
+COMMENT     the first step of two-step reaction (see R07165, R07407+R13023)
+RCLASS      RC00001  C00005_C00006
+            RC02566  C00049_C05840
+ENZYME      1.4.1.21
+PATHWAY     rn00760  Nicotinate and nicotinamide metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00115  NAD biosynthesis, aspartate => quinolinate => NAD
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.1  With NAD+ or NADP+ as acceptor
+                1.4.1.21
+                 R07407  L-Aspartate + NADP+ <=> Iminoaspartate + NADPH + H+
+ORTHOLOGY   K06989  aspartate dehydrogenase [EC:1.4.1.21]
+REFERENCE   1  [PMID:12496312]
+  AUTHORS   Yang Z, Savchenko A, Yakunin A, Zhang R, Edwards A, Arrowsmith C, Tong L
+  TITLE     Aspartate dehydrogenase, a novel enzyme identified from structural and functional studies of TM1643.
+  JOURNAL   J Biol Chem 278:8804-8 (2003)
+            DOI:10.1074/jbc.M211892200
+DBLINKS     RHEA: 42447
+///
+
+ENTRY       R07409                      Reaction
+NAME        choline,reduced-ferredoxin:oxygen oxidoreductase
+DEFINITION  Choline + Oxygen + 2 Reduced ferredoxin + 2 H+ <=> Betaine aldehyde + 2 H2O + 2 Oxidized ferredoxin
+EQUATION    C00114 + C00007 + 2 C00138 + 2 C00080 <=> C00576 + 2 C00001 + 2 C00139
+COMMENT     see R05739
+RCLASS      RC00087  C00114_C00576
+ENZYME      1.14.15.7
+PATHWAY     rn00260  Glycine, serine and threonine metabolism
+            rn00670  One carbon pool by folate
+            rn01100  Metabolic pathways
+MODULE      M00555  Betaine biosynthesis, choline => betaine
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.15  With reduced iron-sulfur protein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.15.7
+                 R07409  Choline + Oxygen + 2 Reduced ferredoxin + 2 H+ <=> Betaine aldehyde + 2 H2O + 2 Oxidized ferredoxin
+ORTHOLOGY   K00499  choline monooxygenase [EC:1.14.15.7]
+DBLINKS     RHEA: 17772
+///

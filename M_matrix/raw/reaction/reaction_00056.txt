@@ -1,0 +1,215 @@
+ENTRY       R01148                      Reaction
+NAME        D-alanine:2-oxoglutarate aminotransferase
+DEFINITION  D-Alanine + 2-Oxoglutarate <=> Pyruvate + D-Glutamate
+EQUATION    C00133 + C00026 <=> C00022 + C00217
+RCLASS      RC00006  C00026_C00217
+            RC00008  C00022_C00133
+ENZYME      2.6.1.21
+PATHWAY     rn00470  D-Amino acid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.6  Transferring nitrogenous groups
+               2.6.1  Transaminases
+                2.6.1.21
+                 R01148  D-Alanine + 2-Oxoglutarate <=> Pyruvate + D-Glutamate
+ORTHOLOGY   K00824  D-alanine transaminase [EC:2.6.1.21]
+DBLINKS     RHEA: 15872
+///
+
+ENTRY       R01150                      Reaction
+NAME        D-alanine:D-alanine ligase (ADP-forming)
+DEFINITION  ATP + 2 D-Alanine <=> ADP + Orthophosphate + D-Alanyl-D-alanine
+EQUATION    C00002 + 2 C00133 <=> C00008 + C00009 + C00993
+RCLASS      RC00002  C00002_C00008
+            RC00064  C00133_C00993
+            RC00141  C00133_C00993
+ENZYME      6.3.2.4
+PATHWAY     rn00470  D-Amino acid metabolism
+            rn00550  Peptidoglycan biosynthesis
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.3  Forming carbon-nitrogen bonds
+               6.3.2  Acid-D-amino-acid ligases (peptide synthases)
+                6.3.2.4
+                 R01150  ATP + 2 D-Alanine <=> ADP + Orthophosphate + D-Alanyl-D-alanine
+ORTHOLOGY   K01921  D-alanine-D-alanine ligase [EC:6.3.2.4]
+DBLINKS     RHEA: 11227
+///
+
+ENTRY       R01151                      Reaction
+NAME        putrescine:oxygen oxidoreductase (deaminating)
+DEFINITION  Putrescine + Oxygen + H2O <=> 4-Aminobutyraldehyde + Ammonia + Hydrogen peroxide
+EQUATION    C00134 + C00007 + C00001 <=> C00555 + C00014 + C00027
+RCLASS      RC00062  C00134_C00555
+            RC02755  C00007_C00027
+ENZYME      1.4.3.10        1.4.3.22
+PATHWAY     rn00330  Arginine and proline metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.3  With oxygen as acceptor
+                1.4.3.10
+                 R01151  Putrescine + Oxygen + H2O <=> 4-Aminobutyraldehyde + Ammonia + Hydrogen peroxide
+                1.4.3.22
+                 R01151  Putrescine + Oxygen + H2O <=> 4-Aminobutyraldehyde + Ammonia + Hydrogen peroxide
+ORTHOLOGY   K03343  putrescine oxidase [EC:1.4.3.10]
+            K11182  diamine oxidase [EC:1.4.3.22]
+DBLINKS     RHEA: 18276
+///
+
+ENTRY       R01152                      Reaction
+NAME        N-carbamoylputrescine amidohydrolase
+DEFINITION  N-Carbamoylputrescine + H2O <=> Putrescine + CO2 + Ammonia
+EQUATION    C00436 + C00001 <=> C00134 + C00011 + C00014
+RCLASS      RC00096  C00134_C00436
+ENZYME      3.5.1.53
+PATHWAY     rn00330  Arginine and proline metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.1  In linear amides
+                3.5.1.53
+                 R01152  N-Carbamoylputrescine + H2O <=> Putrescine + CO2 + Ammonia
+ORTHOLOGY   K12251  N-carbamoylputrescine amidase [EC:3.5.1.53]
+DBLINKS     RHEA: 22287
+///
+
+ENTRY       R01154                      Reaction
+NAME        acetyl-CoA:putrescine N-acetyltransferase
+DEFINITION  Acetyl-CoA + Putrescine <=> CoA + N-Acetylputrescine
+EQUATION    C00024 + C00134 <=> C00010 + C02714
+RCLASS      RC00004  C00010_C00024
+            RC00096  C00134_C02714
+ENZYME      2.3.1.57
+PATHWAY     rn00330  Arginine and proline metabolism
+            rn01100  Metabolic pathways
+MODULE      M00135  GABA biosynthesis, eukaryotes, putrescine => GABA
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.57
+                 R01154  Acetyl-CoA + Putrescine <=> CoA + N-Acetylputrescine
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.3.1.57
+               R03910  Alkane-alpha,omega-diamine <=> N-Acetyldiamine
+                R01154  Putrescine <=> N-Acetylputrescine
+ORTHOLOGY   K00657  diamine N-acetyltransferase [EC:2.3.1.57]
+DBLINKS     RHEA: 25184
+///
+
+ENTRY       R01155                      Reaction
+NAME        putrescine:2-oxoglutarate aminotransferase
+DEFINITION  Putrescine + 2-Oxoglutarate <=> 4-Aminobutyraldehyde + L-Glutamate
+EQUATION    C00134 + C00026 <=> C00555 + C00025
+RCLASS      RC00006  C00025_C00026
+            RC00062  C00134_C00555
+ENZYME      2.6.1.29        2.6.1.82
+PATHWAY     rn00330  Arginine and proline metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.6  Transferring nitrogenous groups
+               2.6.1  Transaminases
+                2.6.1.29
+                 R01155  Putrescine + 2-Oxoglutarate <=> 4-Aminobutyraldehyde + L-Glutamate
+                2.6.1.82
+                 R01155  Putrescine + 2-Oxoglutarate <=> 4-Aminobutyraldehyde + L-Glutamate
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.6.1.29
+               R07275  alpha,omega-Diamine <=> omega-Aminoaldehyde
+                R01155  Putrescine <=> 4-Aminobutyraldehyde
+ORTHOLOGY   K09251  putrescine aminotransferase [EC:2.6.1.82]
+DBLINKS     RHEA: 23819
+///
+
+ENTRY       R01157                      Reaction
+NAME        agmatine amidinohydrolase
+DEFINITION  Agmatine + H2O <=> Putrescine + Urea
+EQUATION    C00179 + C00001 <=> C00134 + C00086
+RCLASS      RC00024  C00134_C00179
+            RC00329  C00086_C00179
+ENZYME      3.5.3.11
+PATHWAY     rn00330  Arginine and proline metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00133  Polyamine biosynthesis, arginine => agmatine => putrescine => spermidine
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.3  In linear amidines
+                3.5.3.11
+                 R01157  Agmatine + H2O <=> Putrescine + Urea
+ORTHOLOGY   K01480  agmatinase [EC:3.5.3.11]
+DBLINKS     RHEA: 13932
+///
+
+ENTRY       R01158                      Reaction
+NAME        L-histidinol:NAD+ oxidoreductase
+DEFINITION  L-Histidinol + 2 NAD+ + H2O <=> L-Histidine + 2 NADH + 2 H+
+EQUATION    C00860 + 2 C00003 + C00001 <=> C00135 + 2 C00004 + 2 C00080
+COMMENT     two-step reaction (see R03012+R01163)
+RCLASS      RC00001  C00003_C00004
+            RC00463  C00135_C00860
+ENZYME      1.1.1.23
+PATHWAY     rn01230  Biosynthesis of amino acids
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.23
+                 R01158  L-Histidinol + 2 NAD+ + H2O <=> L-Histidine + 2 NADH + 2 H+
+ORTHOLOGY   K00013  histidinol dehydrogenase [EC:1.1.1.23]
+            K14152  phosphoribosyl-ATP pyrophosphohydrolase / phosphoribosyl-AMP cyclohydrolase / histidinol dehydrogenase [EC:3.6.1.31 3.5.4.19 1.1.1.23]
+DBLINKS     RHEA: 20644
+///
+
+ENTRY       R01163                      Reaction
+NAME        L-histidinal:NAD+ oxidoreductase
+DEFINITION  L-Histidinal + H2O + NAD+ <=> L-Histidine + NADH + H+
+EQUATION    C01929 + C00001 + C00003 <=> C00135 + C00004 + C00080
+COMMENT     the second step of two-step reaction (see R01158, R03012+R01163)
+            following after R03012
+RCLASS      RC00001  C00003_C00004
+            RC00242  C00135_C01929
+ENZYME      1.1.1.23
+PATHWAY     rn00340  Histidine metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00026  Histidine biosynthesis, PRPP => histidine
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.23
+                 R01163  L-Histidinal + H2O + NAD+ <=> L-Histidine + NADH + H+
+ORTHOLOGY   K00013  histidinol dehydrogenase [EC:1.1.1.23]
+            K14152  phosphoribosyl-ATP pyrophosphohydrolase / phosphoribosyl-AMP cyclohydrolase / histidinol dehydrogenase [EC:3.6.1.31 3.5.4.19 1.1.1.23]
+DBLINKS     RHEA: 33806
+///
+
+ENTRY       R01167                      Reaction
+NAME        L-histidine carboxy-lyase (histamine-forming)
+DEFINITION  L-Histidine <=> Histamine + CO2
+EQUATION    C00135 <=> C00388 + C00011
+RCLASS      RC00299  C00135_C00388
+ENZYME      4.1.1.22
+PATHWAY     rn00340  Histidine metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.1  Carboxy-lyases
+                4.1.1.22
+                 R01167  L-Histidine <=> Histamine + CO2
+ORTHOLOGY   K01590  histidine decarboxylase [EC:4.1.1.22]
+DBLINKS     RHEA: 20843
+///

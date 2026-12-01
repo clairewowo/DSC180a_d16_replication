@@ -1,0 +1,223 @@
+ENTRY       R00185                      Reaction
+NAME        ATP:adenosine 5'-phosphotransferase
+DEFINITION  ATP + Adenosine <=> ADP + AMP
+EQUATION    C00002 + C00212 <=> C00008 + C00020
+RCLASS      RC00002  C00002_C00008
+            RC00017  C00020_C00212
+ENZYME      2.7.1.20
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.20
+                 R00185  ATP + Adenosine <=> ADP + AMP
+ORTHOLOGY   K00856  adenosine kinase [EC:2.7.1.20]
+DBLINKS     RHEA: 20827
+///
+
+ENTRY       R00188                      Reaction
+NAME        adenosine-3',5'-bisphosphate 3'-phosphohydrolase
+DEFINITION  Adenosine 3',5'-bisphosphate + H2O <=> AMP + Orthophosphate
+EQUATION    C00054 + C00001 <=> C00020 + C00009
+RCLASS      RC00078  C00020_C00054
+ENZYME      3.1.3.7         3.1.3.97
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.3  Phosphoric-monoester hydrolases
+                3.1.3.7
+                 R00188  Adenosine 3',5'-bisphosphate + H2O <=> AMP + Orthophosphate
+                3.1.3.97
+                 R00188  Adenosine 3',5'-bisphosphate + H2O <=> AMP + Orthophosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.1.3.97
+               R11188  Nucleoside 3',5'-bisphosphate <=> Nucleoside 5'-phosphate
+                R00188  Adenosine 3',5'-bisphosphate <=> AMP
+ORTHOLOGY   K01082  3'(2'), 5'-bisphosphate nucleotidase [EC:3.1.3.7]
+            K06881  bifunctional oligoribonuclease and PAP phosphatase NrnA [EC:3.1.3.7 3.1.13.3]
+            K07053  3',5'-nucleoside bisphosphate phosphatase [EC:3.1.3.97]
+            K15422  3'(2'), 5'-bisphosphate nucleotidase / inositol polyphosphate 1-phosphatase [EC:3.1.3.7 3.1.3.57]
+            K15759  Golgi-resident PAP phosphatase [EC:3.1.3.7]
+DBLINKS     RHEA: 10043
+///
+
+ENTRY       R00189                      Reaction
+NAME        deamido-NAD+:ammonia ligase (AMP-forming)
+DEFINITION  ATP + Deamino-NAD+ + Ammonia <=> AMP + Diphosphate + NAD+
+EQUATION    C00002 + C00857 + C00014 <=> C00020 + C00013 + C00003
+RCLASS      RC00100  C00003_C00857
+ENZYME      6.3.1.5         6.3.5.1
+PATHWAY     rn00760  Nicotinate and nicotinamide metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00115  NAD biosynthesis, aspartate => quinolinate => NAD
+            M00912  NAD biosynthesis, tryptophan => quinolinate => NAD
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.3  Forming carbon-nitrogen bonds
+               6.3.1  Acid-D-ammonia (or amine) ligases (amide synthases)
+                6.3.1.5
+                 R00189  ATP + Deamino-NAD+ + Ammonia <=> AMP + Diphosphate + NAD+
+               6.3.5  Carbon-nitrogen ligases with glutamine as amido-N-donor
+                6.3.5.1
+                 R00189  ATP + Deamino-NAD+ + Ammonia <=> AMP + Diphosphate + NAD+
+ORTHOLOGY   K01916  NAD+ synthase [EC:6.3.1.5]
+DBLINKS     RHEA: 21191
+///
+
+ENTRY       R00190                      Reaction
+NAME        AMP:diphosphate phospho-D-ribosyltransferase
+DEFINITION  AMP + Diphosphate <=> Adenine + 5-Phospho-alpha-D-ribose 1-diphosphate
+EQUATION    C00020 + C00013 <=> C00147 + C00119
+RCLASS      RC00063  C00020_C00147
+ENZYME      2.4.2.7
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.2  Pentosyltransferases
+                2.4.2.7
+                 R00190  AMP + Diphosphate <=> Adenine + 5-Phospho-alpha-D-ribose 1-diphosphate
+ORTHOLOGY   K00759  adenine phosphoribosyltransferase [EC:2.4.2.7]
+DBLINKS     RHEA: 16612
+///
+
+ENTRY       R00191                      Reaction
+NAME        adenosine 3',5'-phosphate 5'-nucleotidohydrolase
+DEFINITION  3',5'-Cyclic AMP + H2O <=> AMP
+EQUATION    C00575 + C00001 <=> C00020
+RCLASS      RC00296  C00020_C00575
+ENZYME      3.1.4.17        3.1.4.53
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.4  Phosphoric-diester hydrolases
+                3.1.4.17
+                 R00191  3',5'-Cyclic AMP + H2O <=> AMP
+                3.1.4.53
+                 R00191  3',5'-Cyclic AMP + H2O <=> AMP
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.1.4.17
+               R03259  3',5'-Cyclic nucleotide <=> Nucleoside 5'-phosphate
+                R00191  3',5'-Cyclic AMP <=> AMP
+ORTHOLOGY   K01120  3',5'-cyclic-nucleotide phosphodiesterase [EC:3.1.4.17]
+            K03651  3',5'-cyclic-AMP phosphodiesterase [EC:3.1.4.53]
+            K07097  3',5'-cyclic-nucleotide phosphodiesterase [EC:3.1.4.17]
+            K13293  cAMP-specific phosphodiesterase 4 [EC:3.1.4.53]
+            K13294  cAMP-specific phosphodiesterase [EC:3.1.4.53]
+            K13296  cGMP-inhibited 3',5'-cyclic phosphodiesterase B [EC:3.1.4.17]
+            K13298  dual 3',5'-cyclic-AMP and -GMP phosphodiesterase 11 [EC:3.1.4.17 3.1.4.35]
+            K13755  calcium/calmodulin-dependent 3',5'-cyclic nucleotide phosphodiesterase [EC:3.1.4.17]
+            K18283  cGMP-dependent 3',5'-cyclic phosphodiesterase [EC:3.1.4.17]
+            K18436  high affinity cAMP-specific 3',5'-cyclic phosphodiesterase 7 [EC:3.1.4.53]
+            K18437  high affinity cAMP-specific and IBMX-insensitive 3',5'-cyclic phosphodiesterase 8 [EC:3.1.4.53]
+            K18438  cAMP and cAMP-inhibited cGMP 3',5'-cyclic phosphodiesterase 10 [EC:3.1.4.17 3.1.4.35]
+            K19021  cGMP-inhibited 3',5'-cyclic phosphodiesterase A [EC:3.1.4.17]
+DBLINKS     RHEA: 25280
+///
+
+ENTRY       R00192                      Reaction
+NAME        S-adenosyl-L-homocysteine hydrolase
+DEFINITION  S-Adenosyl-L-homocysteine + H2O <=> Adenosine + L-Homocysteine
+EQUATION    C00021 + C00001 <=> C00212 + C00155
+COMMENT     multi-step reaction
+RCLASS      RC00069  C00021_C00155
+            RC01161  C00021_C00212
+ENZYME      3.13.2.1
+PATHWAY     rn00270  Cysteine and methionine metabolism
+            rn00670  One carbon pool by folate
+            rn01100  Metabolic pathways
+MODULE      M00035  Methionine degradation
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.13  Acting on carbon-sulfur bonds
+               3.13.2  Thioether and trialkylsulfonium hydrolases
+                3.13.2.1
+                 R00192  S-Adenosyl-L-homocysteine + H2O <=> Adenosine + L-Homocysteine
+ORTHOLOGY   K01251  adenosylhomocysteinase [EC:3.13.2.1]
+DBLINKS     RHEA: 21711
+///
+
+ENTRY       R00194                      Reaction
+NAME        S-adenosyl-L-homocysteine homocysteinylribohydrolase
+DEFINITION  S-Adenosyl-L-homocysteine + H2O <=> S-Ribosyl-L-homocysteine + Adenine
+EQUATION    C00021 + C00001 <=> C03539 + C00147
+RCLASS      RC00063  C00021_C00147
+            RC00318  C00021_C03539
+ENZYME      3.2.2.9
+PATHWAY     rn00270  Cysteine and methionine metabolism
+            rn01100  Metabolic pathways
+            rn01230  Biosynthesis of amino acids
+MODULE      M00609  Cysteine biosynthesis, methionine => cysteine
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.2  Hydrolysing N-glycosyl compounds
+                3.2.2.9
+                 R00194  S-Adenosyl-L-homocysteine + H2O <=> S-Ribosyl-L-homocysteine + Adenine
+ORTHOLOGY   K01243  adenosylhomocysteine nucleosidase [EC:3.2.2.9]
+            K18284  adenosylhomocysteine/aminodeoxyfutalosine nucleosidase [EC:3.2.2.9 3.2.2.30]
+DBLINKS     RHEA: 17808
+///
+
+ENTRY       R00195                      Reaction
+NAME        2,3-diaminopropanoate ammonia-lyase (adding water; pyruvate-forming)
+DEFINITION  2,3-Diaminopropanoate + H2O <=> Pyruvate + 2 Ammonia
+EQUATION    C06393 + C00001 <=> C00022 + 2 C00014
+RCLASS      RC01176  C00022_C06393
+ENZYME      4.3.1.15
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.3  Carbon-nitrogen lyases
+               4.3.1  Ammonia-lyases
+                4.3.1.15
+                 R00195  2,3-Diaminopropanoate + H2O <=> Pyruvate + 2 Ammonia
+DBLINKS     RHEA: 22087
+///
+
+ENTRY       R00196                      Reaction
+NAME        (S)-lactate:ferricytochrome-c 2-oxidoreductase
+DEFINITION  (S)-Lactate + 2 Ferricytochrome c <=> Pyruvate + 2 Ferrocytochrome c + 2 H+
+EQUATION    C00186 + 2 C00125 <=> C00022 + 2 C00126 + 2 C00080
+RCLASS      RC00016  C00125_C00126
+            RC00044  C00022_C00186
+ENZYME      1.1.2.3
+PATHWAY     rn00620  Pyruvate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.2  With a cytochrome as acceptor
+                1.1.2.3
+                 R00196  (S)-Lactate + 2 Ferricytochrome c <=> Pyruvate + 2 Ferrocytochrome c + 2 H+
+ORTHOLOGY   K00101  L-lactate dehydrogenase (cytochrome) [EC:1.1.2.3]
+DBLINKS     RHEA: 19912
+///
+
+ENTRY       R00197                      Reaction
+NAME        (R)-lactate:ferricytochrome-c 2-oxidoreductase
+DEFINITION  (R)-Lactate + 2 Ferricytochrome c <=> Pyruvate + 2 Ferrocytochrome c + 2 H+
+EQUATION    C00256 + 2 C00125 <=> C00022 + 2 C00126 + 2 C00080
+RCLASS      RC00016  C00125_C00126
+            RC00044  C00022_C00256
+ENZYME      1.1.2.4
+PATHWAY     rn00620  Pyruvate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.2  With a cytochrome as acceptor
+                1.1.2.4
+                 R00197  (R)-Lactate + 2 Ferricytochrome c <=> Pyruvate + 2 Ferrocytochrome c + 2 H+
+ORTHOLOGY   K00102  D-lactate dehydrogenase (cytochrome) [EC:1.1.2.4]
+DBLINKS     RHEA: 13524
+///

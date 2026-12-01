@@ -1,0 +1,252 @@
+ENTRY       R04170                      Reaction
+NAME        (S)-3-hydroxydodecanoyl-CoA hydro-lyase
+DEFINITION  (S)-3-Hydroxydodecanoyl-CoA <=> 2-trans-Dodecenoyl-CoA + H2O
+EQUATION    C05262 <=> C03221 + C00001
+RCLASS      RC01095  C03221_C05262
+ENZYME      4.2.1.17        4.2.1.74
+PATHWAY     rn00062  Fatty acid elongation
+            rn00071  Fatty acid degradation
+            rn01100  Metabolic pathways
+            rn01212  Fatty acid metabolism
+MODULE      M00085  Fatty acid elongation in mitochondria
+            M00087  beta-Oxidation
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.17
+                 R04170  (S)-3-Hydroxydodecanoyl-CoA <=> 2-trans-Dodecenoyl-CoA + H2O
+                4.2.1.74
+                 R04170  (S)-3-Hydroxydodecanoyl-CoA <=> 2-trans-Dodecenoyl-CoA + H2O
+            IUBMB reaction hierarchy [BR:br08202]
+             4. Lyase reactions
+              4.2.1.17
+               R02685  (3S)-3-Hydroxyacyl-CoA <=> trans-2,3-Dehydroacyl-CoA
+                R04170  (S)-3-Hydroxydodecanoyl-CoA <=> 2-trans-Dodecenoyl-CoA
+              4.2.1.74
+               R02685  (3S)-3-Hydroxyacyl-CoA <=> trans-2,3-Dehydroacyl-CoA
+                R04170  (S)-3-Hydroxydodecanoyl-CoA <=> 2-trans-Dodecenoyl-CoA
+ORTHOLOGY   K01692  enoyl-CoA hydratase [EC:4.2.1.17]
+            K01782  3-hydroxyacyl-CoA dehydrogenase / enoyl-CoA hydratase / 3-hydroxybutyryl-CoA epimerase [EC:1.1.1.35 4.2.1.17 5.1.2.3]
+            K01825  3-hydroxyacyl-CoA dehydrogenase / enoyl-CoA hydratase / 3-hydroxybutyryl-CoA epimerase / enoyl-CoA isomerase [EC:1.1.1.35 4.2.1.17 5.1.2.3 5.3.3.8]
+            K07511  enoyl-CoA hydratase [EC:4.2.1.17]
+            K07514  enoyl-CoA hydratase / 3-hydroxyacyl-CoA dehydrogenase / 3,2-trans-enoyl-CoA isomerase [EC:4.2.1.17 1.1.1.35 5.3.3.8]
+            K07515  enoyl-CoA hydratase / long-chain 3-hydroxyacyl-CoA dehydrogenase [EC:4.2.1.17 1.1.1.211]
+            K10527  enoyl-CoA hydratase/3-hydroxyacyl-CoA dehydrogenase [EC:4.2.1.17 1.1.1.35 1.1.1.211]
+            K13767  enoyl-CoA hydratase [EC:4.2.1.17]
+DBLINKS     RHEA: 31078
+///
+
+ENTRY       R04173                      Reaction
+NAME        3-phosphoserine:2-oxoglutarate aminotransferase
+DEFINITION  O-Phospho-L-serine + 2-Oxoglutarate <=> 3-Phosphonooxypyruvate + L-Glutamate
+EQUATION    C01005 + C00026 <=> C03232 + C00025
+RCLASS      RC00006  C00025_C00026  C01005_C03232
+ENZYME      2.6.1.52
+PATHWAY     rn00260  Glycine, serine and threonine metabolism
+            rn00270  Cysteine and methionine metabolism
+            rn00680  Methane metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+            rn01230  Biosynthesis of amino acids
+MODULE      M00020  Serine biosynthesis, glycerate-3P => serine
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.6  Transferring nitrogenous groups
+               2.6.1  Transaminases
+                2.6.1.52
+                 R04173  O-Phospho-L-serine + 2-Oxoglutarate <=> 3-Phosphonooxypyruvate + L-Glutamate
+ORTHOLOGY   K00831  phosphoserine aminotransferase [EC:2.6.1.52]
+            K28205  phosphoserine transaminase [EC:2.6.1.52]
+DBLINKS     RHEA: 14332
+///
+
+ENTRY       R04184                      Reaction
+NAME        globoside N-acetylhexosaminohydrolase
+DEFINITION  alpha-D-Galactosyl-(1->4)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1)-ceramide + N-Acetyl-D-galactosamine <=> Globoside + H2O
+EQUATION    C04737 + C01132 <=> C03272 + C00001
+REMARK      Same as: R05963
+RCLASS      RC00049  C01132_C03272  C03272_C04737
+ENZYME      3.2.1.52
+PATHWAY     rn00600  Sphingolipid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.52
+                 R04184  alpha-D-Galactosyl-(1->4)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1)-ceramide + N-Acetyl-D-galactosamine <=> Globoside + H2O
+ORTHOLOGY   K12373  hexosaminidase [EC:3.2.1.52]
+///
+
+ENTRY       R04187                      Reaction
+NAME        L-alanine:3-oxopropanoate aminotransferase
+DEFINITION  L-Alanine + (S)-Methylmalonate semialdehyde <=> Pyruvate + L-3-Aminoisobutanoate
+EQUATION    C00041 + C06002 <=> C00022 + C03284
+RCLASS      RC00008  C00022_C00041
+            RC00160  C03284_C06002
+ENZYME      2.6.1.18
+PATHWAY     rn00280  Valine, leucine and isoleucine degradation
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.6  Transferring nitrogenous groups
+               2.6.1  Transaminases
+                2.6.1.18
+                 R04187  L-Alanine + (S)-Methylmalonate semialdehyde <=> Pyruvate + L-3-Aminoisobutanoate
+ORTHOLOGY   K00822  beta-alanine--pyruvate transaminase [EC:2.6.1.18]
+DBLINKS     RHEA: 31074
+///
+
+ENTRY       R04189                      Reaction
+NAME        N2-succinyl-L-arginine iminohydrolase (decarboxylating)
+DEFINITION  N2-Succinyl-L-arginine + 2 H2O <=> N2-Succinyl-L-ornithine + CO2 + 2 Ammonia
+EQUATION    C03296 + 2 C00001 <=> C03415 + C00011 + 2 C00014
+RCLASS      RC00024  C03296_C03415
+ENZYME      3.5.3.23
+PATHWAY     rn00330  Arginine and proline metabolism
+            rn01100  Metabolic pathways
+MODULE      M00879  Arginine succinyltransferase pathway, arginine => glutamate
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.3  In linear amidines
+                3.5.3.23
+                 R04189  N2-Succinyl-L-arginine + 2 H2O <=> N2-Succinyl-L-ornithine + CO2 + 2 Ammonia
+ORTHOLOGY   K01484  succinylarginine dihydrolase [EC:3.5.3.23]
+DBLINKS     RHEA: 19536
+///
+
+ENTRY       R04190                      Reaction
+NAME        S-adenosyl-L-methionine:protein-L-isoaspartate O-methyltransferase
+DEFINITION  S-Adenosyl-L-methionine + Protein L-isoaspartate <=> S-Adenosyl-L-homocysteine + Protein L-isoaspartate methyl ester
+EQUATION    C00019 + C03306 <=> C00021 + C04311
+RCLASS      RC00003  C00019_C00021
+            RC00460  C03306_C04311
+ENZYME      2.1.1.77
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.77
+                 R04190  S-Adenosyl-L-methionine + Protein L-isoaspartate <=> S-Adenosyl-L-homocysteine + Protein L-isoaspartate methyl ester
+DBLINKS     RHEA: 12708
+///
+
+ENTRY       R04198                      Reaction
+NAME        2,3,4,5-tetrahydrodipicolinate:NAD+ 4-oxidoreductase
+DEFINITION  2,3,4,5-Tetrahydrodipicolinate + NAD+ + H2O <=> (2S,4S)-4-Hydroxy-2,3,4,5-tetrahydrodipicolinate + NADH + H+
+EQUATION    C03972 + C00003 + C00001 <=> C20258 + C00004 + C00080
+COMMENT     NADP+ (see R04199)
+RCLASS      RC00001  C00003_C00004
+            RC00478  C03972_C20258
+ENZYME      1.17.1.8
+PATHWAY     rn00261  Monobactam biosynthesis
+            rn00300  Lysine biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01230  Biosynthesis of amino acids
+MODULE      M00016  Lysine biosynthesis, succinyl-DAP pathway, aspartate => lysine
+            M00525  Lysine biosynthesis, acetyl-DAP pathway, aspartate => lysine
+            M00526  Lysine biosynthesis, DAP dehydrogenase pathway, aspartate => lysine
+            M00527  Lysine biosynthesis, DAP aminotransferase pathway, aspartate => lysine
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.17  Acting on CH or CH2 groups
+               1.17.1  With NAD+ or NADP+ as acceptor
+                1.17.1.8
+                 R04198  2,3,4,5-Tetrahydrodipicolinate + NAD+ + H2O <=> (2S,4S)-4-Hydroxy-2,3,4,5-tetrahydrodipicolinate + NADH + H+
+ORTHOLOGY   K00215  4-hydroxy-tetrahydrodipicolinate reductase [EC:1.17.1.8]
+DBLINKS     RHEA: 35326
+///
+
+ENTRY       R04199                      Reaction
+NAME        2,3,4,5-tetrahydrodipicolinate:NADP+ 4-oxidoreductase
+DEFINITION  2,3,4,5-Tetrahydrodipicolinate + NADP+ + H2O <=> (2S,4S)-4-Hydroxy-2,3,4,5-tetrahydrodipicolinate + NADPH + H+
+EQUATION    C03972 + C00006 + C00001 <=> C20258 + C00005 + C00080
+COMMENT     NAD+ (see R04198)
+RCLASS      RC00001  C00005_C00006
+            RC00478  C03972_C20258
+ENZYME      1.17.1.8
+PATHWAY     rn00261  Monobactam biosynthesis
+            rn00300  Lysine biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01230  Biosynthesis of amino acids
+MODULE      M00016  Lysine biosynthesis, succinyl-DAP pathway, aspartate => lysine
+            M00525  Lysine biosynthesis, acetyl-DAP pathway, aspartate => lysine
+            M00526  Lysine biosynthesis, DAP dehydrogenase pathway, aspartate => lysine
+            M00527  Lysine biosynthesis, DAP aminotransferase pathway, aspartate => lysine
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.17  Acting on CH or CH2 groups
+               1.17.1  With NAD+ or NADP+ as acceptor
+                1.17.1.8
+                 R04199  2,3,4,5-Tetrahydrodipicolinate + NADP+ + H2O <=> (2S,4S)-4-Hydroxy-2,3,4,5-tetrahydrodipicolinate + NADPH + H+
+ORTHOLOGY   K00215  4-hydroxy-tetrahydrodipicolinate reductase [EC:1.17.1.8]
+DBLINKS     RHEA: 35334
+///
+
+ENTRY       R04203                      Reaction
+NAME        (2S,3S)-3-hydroxy-2-methylbutanoyl-CoA:NAD+ oxidoreductase
+DEFINITION  (2S,3S)-3-Hydroxy-2-methylbutanoyl-CoA + NAD+ <=> 2-Methylacetoacetyl-CoA + NADH + H+
+EQUATION    C04405 + C00003 <=> C03344 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00525  C03344_C04405
+ENZYME      1.1.1.35        1.1.1.178
+PATHWAY     rn00280  Valine, leucine and isoleucine degradation
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.35
+                 R04203  (2S,3S)-3-Hydroxy-2-methylbutanoyl-CoA + NAD+ <=> 2-Methylacetoacetyl-CoA + NADH + H+
+                1.1.1.178
+                 R04203  (2S,3S)-3-Hydroxy-2-methylbutanoyl-CoA + NAD+ <=> 2-Methylacetoacetyl-CoA + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.35
+               R01778  (3S)-3-Hydroxyacyl-CoA <=> 3-Oxoacyl-CoA
+                R04203  (2S,3S)-3-Hydroxy-2-methylbutanoyl-CoA <=> 2-Methylacetoacetyl-CoA
+ORTHOLOGY   K00022  3-hydroxyacyl-CoA dehydrogenase [EC:1.1.1.35]
+            K01782  3-hydroxyacyl-CoA dehydrogenase / enoyl-CoA hydratase / 3-hydroxybutyryl-CoA epimerase [EC:1.1.1.35 4.2.1.17 5.1.2.3]
+            K01825  3-hydroxyacyl-CoA dehydrogenase / enoyl-CoA hydratase / 3-hydroxybutyryl-CoA epimerase / enoyl-CoA isomerase [EC:1.1.1.35 4.2.1.17 5.1.2.3 5.3.3.8]
+            K07514  enoyl-CoA hydratase / 3-hydroxyacyl-CoA dehydrogenase / 3,2-trans-enoyl-CoA isomerase [EC:4.2.1.17 1.1.1.35 5.3.3.8]
+            K08683  3-hydroxyacyl-CoA dehydrogenase / 3-hydroxy-2-methylbutyryl-CoA dehydrogenase [EC:1.1.1.35 1.1.1.178]
+DBLINKS     RHEA: 13284
+///
+
+ENTRY       R04204                      Reaction
+NAME        (2S,3S)-3-hydroxy-2-methylbutanoyl-CoA hydro-liase
+DEFINITION  (2S,3S)-3-Hydroxy-2-methylbutanoyl-CoA <=> 2-Methylbut-2-enoyl-CoA + H2O
+EQUATION    C04405 <=> C03345 + C00001
+RCLASS      RC01098  C03345_C04405
+ENZYME      4.2.1.17
+PATHWAY     rn00280  Valine, leucine and isoleucine degradation
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.17
+                 R04204  (2S,3S)-3-Hydroxy-2-methylbutanoyl-CoA <=> 2-Methylbut-2-enoyl-CoA + H2O
+            IUBMB reaction hierarchy [BR:br08202]
+             4. Lyase reactions
+              4.2.1.17
+               R02685  (3S)-3-Hydroxyacyl-CoA <=> trans-2,3-Dehydroacyl-CoA
+                R04204  (2S,3S)-3-Hydroxy-2-methylbutanoyl-CoA <=> 2-Methylbut-2-enoyl-CoA
+ORTHOLOGY   K01692  enoyl-CoA hydratase [EC:4.2.1.17]
+            K01782  3-hydroxyacyl-CoA dehydrogenase / enoyl-CoA hydratase / 3-hydroxybutyryl-CoA epimerase [EC:1.1.1.35 4.2.1.17 5.1.2.3]
+            K01825  3-hydroxyacyl-CoA dehydrogenase / enoyl-CoA hydratase / 3-hydroxybutyryl-CoA epimerase / enoyl-CoA isomerase [EC:1.1.1.35 4.2.1.17 5.1.2.3 5.3.3.8]
+            K07511  enoyl-CoA hydratase [EC:4.2.1.17]
+            K07514  enoyl-CoA hydratase / 3-hydroxyacyl-CoA dehydrogenase / 3,2-trans-enoyl-CoA isomerase [EC:4.2.1.17 1.1.1.35 5.3.3.8]
+            K07515  enoyl-CoA hydratase / long-chain 3-hydroxyacyl-CoA dehydrogenase [EC:4.2.1.17 1.1.1.211]
+DBLINKS     RHEA: 31122
+///

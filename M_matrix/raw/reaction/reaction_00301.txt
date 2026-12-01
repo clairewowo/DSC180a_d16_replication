@@ -1,0 +1,205 @@
+ENTRY       R13081                      Reaction
+NAME        naringenin 7-O-beta-D-glucoside glucohydrolase
+DEFINITION  Naringenin 7-O-beta-D-glucoside + H2O <=> Naringenin + beta-D-Glucose
+EQUATION    C09099 + C00001 <=> C00509 + C00221
+RCLASS      RC00171  C00509_C09099
+ENZYME      3.2.1.21
+PATHWAY     rn00946  Degradation of flavonoids
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.21
+                 R13081  Naringenin 7-O-beta-D-glucoside + H2O <=> Naringenin + beta-D-Glucose
+ORTHOLOGY   K05349  beta-glucosidase [EC:3.2.1.21]
+            K05350  beta-glucosidase [EC:3.2.1.21]
+REFERENCE   1  [PMID:34444848]
+  AUTHORS   Goris T, Cuadrat RRC, Braune A.
+  TITLE     Flavonoid-Modifying Capabilities of the Human Gut Microbiome-An In Silico Study.
+  JOURNAL   Nutrients 13:2688 (2021)
+            DOI:10.3390/nu13082688
+///
+
+ENTRY       R13148                      Reaction
+DEFINITION  L-Glutamate 5-semialdehyde + NADP+ + H2O <=> L-Glutamate + NADPH + H+
+EQUATION    C01165 + C00006 + C00001 <=> C00025 + C00005 + C00080
+COMMENT     the second step of two-step reaction (see R00708, R03314+R13148)
+            following after R03314
+RCLASS      RC00080  C00025_C01165
+ENZYME      1.2.1.88
+PATHWAY     rn00330  Arginine and proline metabolism
+            rn01100  Metabolic pathways
+MODULE      M00970  Proline degradation, proline => glutamate
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.88
+                 R13148  L-Glutamate 5-semialdehyde + NADP+ + H2O <=> L-Glutamate + NADPH + H+
+ORTHOLOGY   K00294  1-pyrroline-5-carboxylate dehydrogenase [EC:1.2.1.88]
+            K13821  RHH-type transcriptional regulator, proline utilization regulon repressor / proline dehydrogenase / delta 1-pyrroline-5-carboxylate dehydrogenase [EC:1.5.5.2 1.2.1.88]
+DBLINKS     RHEA: 68415
+///
+
+ENTRY       R13176                      Reaction
+NAME        NADPH:NAD+ oxidoreductase (H+-transporting)
+DEFINITION  NADPH + NAD+ + H+ <=> NADP+ + NADH + H+
+EQUATION    C00005 + C00003 + C00080 <=> C00006 + C00004 + C00080
+RCLASS      RC00001  C00005_C00006
+ENZYME      7.1.1.1
+PATHWAY     rn00760  Nicotinate and nicotinamide metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             7. Translocase reactions
+              7.1  Catalysing the translocation of protons
+               7.1.1  Linked to oxidoreductase reactions
+                7.1.1.1
+                 R13176  NADPH + NAD+ + H+ <=> NADP+ + NADH + H+
+ORTHOLOGY   K00323  proton-translocating NAD(P)+ transhydrogenase [EC:7.1.1.1]
+            K00324  proton-translocating NAD(P)+ transhydrogenase subunit alpha [EC:7.1.1.1]
+            K00325  proton-translocating NAD(P)+ transhydrogenase subunit beta [EC:7.1.1.1]
+///
+
+ENTRY       R13178                      Reaction
+NAME        D-glucosylsphingosine glucohydrolase
+DEFINITION  D-Glucosylsphingosine + H2O <=> D-Glucose + Sphingosine
+EQUATION    C03108 + C00001 <=> C00031 + C00319
+RCLASS      RC00059  C00319_C03108
+            RC00451  C00031_C03108
+ENZYME      3.2.1.45
+PATHWAY     rn00600  Sphingolipid metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.45
+                 R13178  D-Glucosylsphingosine + H2O <=> D-Glucose + Sphingosine
+ORTHOLOGY   K01201  glucosylceramidase [EC:3.2.1.45]
+            K17108  non-lysosomal glucosylceramidase [EC:3.2.1.45]
+///
+
+ENTRY       R13198                      Reaction
+DEFINITION  Digalacturonate <=> 4-Deoxy-L-threo-hex-4-enopyranuronate + D-Galacturonate
+EQUATION    C02273 <=> C22712 + C00333
+ENZYME      4.2.2.6
+PATHWAY     rn00040  Pentose and glucuronate interconversions
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.2  Acting on polysaccharides
+                4.2.2.6
+                 R13198  Digalacturonate <=> 4-Deoxy-L-threo-hex-4-enopyranuronate + D-Galacturonate
+ORTHOLOGY   K01730  oligogalacturonide lyase [EC:4.2.2.6]
+REFERENCE   1  [PMID:10601263]
+  AUTHORS   Kester HC, Magaud D, Roy C, Anker D, Doutheau A, Shevchik V, Hugouvieux-Cotte-Pattat N, Benen JA, Visser J.
+  TITLE     Performance of selected microbial pectinases on synthetic monomethyl-esterified  di- and trigalacturonates.
+  JOURNAL   J Biol Chem 274:37053-9 (1999)
+///
+
+ENTRY       R13199                      Reaction
+NAME        alpha-D-glucose-6-phosphate aldose-ketose-isomerase
+DEFINITION  alpha-D-Glucose 6-phosphate <=> D-Fructose 6-phosphate
+EQUATION    C00668 <=> C00085
+RCLASS      RC00376  C00085_C00668
+ENZYME      5.3.1.9
+PATHWAY     rn00010  Glycolysis / Gluconeogenesis
+            rn00030  Pentose phosphate pathway
+            rn00520  Amino sugar and nucleotide sugar metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+            rn01250  Biosynthesis of nucleotide sugars
+MODULE      M00001  Glycolysis (Embden-Meyerhof pathway), glucose => pyruvate
+            M00004  Pentose phosphate pathway (Pentose phosphate cycle)
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.3  Intramolecular oxidoreductases
+               5.3.1  Interconverting aldoses and ketoses, and related compounds
+                5.3.1.9
+                 R13199  alpha-D-Glucose 6-phosphate <=> D-Fructose 6-phosphate
+            Overall reaction [br08210.html]
+             Oxygenic photosynthesis
+              R13199
+ORTHOLOGY   K01810  glucose-6-phosphate isomerase [EC:5.3.1.9]
+            K06859  glucose-6-phosphate isomerase, archaeal [EC:5.3.1.9]
+            K13810  transaldolase / glucose-6-phosphate isomerase [EC:2.2.1.2 5.3.1.9]
+            K15916  glucose/mannose-6-phosphate isomerase [EC:5.3.1.9 5.3.1.8]
+///
+
+ENTRY       R13202                      Reaction
+NAME        ATP:D-fructose-6-phosphate 2-phosphotransferase
+DEFINITION  ATP + D-Fructose 6-phosphate <=> ADP + beta-D-Fructose 2,6-bisphosphate
+EQUATION    C00002 + C00085 <=> C00008 + C00665
+RCLASS      RC00152  C00085_C00665
+ENZYME      2.7.1.105
+PATHWAY     rn00051  Fructose and mannose metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.105
+                 R13202  ATP + D-Fructose 6-phosphate <=> ADP + beta-D-Fructose 2,6-bisphosphate
+ORTHOLOGY   K00900  6-phosphofructo-2-kinase [EC:2.7.1.105]
+///
+
+ENTRY       R13203                      Reaction
+NAME        ATP:D-fructose-phosphate 6-phosphotransferase
+DEFINITION  ATP + D-Fructose 1-phosphate <=> ADP + D-Fructose 1,6-bisphosphate
+EQUATION    C00002 + C01094 <=> C00008 + C00354
+ENZYME      2.7.1.56
+PATHWAY     rn00051  Fructose and mannose metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.56
+                 R13203  ATP + D-Fructose 1-phosphate <=> ADP + D-Fructose 1,6-bisphosphate
+ORTHOLOGY   K00882  1-phosphofructokinase [EC:2.7.1.56]
+///
+
+ENTRY       R13219                      Reaction
+NAME        androstan-3alpha,17beta-diol:NADP+ 17-oxidoreductase
+DEFINITION  Androsterone + NADPH + H+ <=> Androstan-3alpha,17beta-diol + NADP+
+EQUATION    C00523 + C00005 + C00080 <=> C03852 + C00006
+RCLASS      RC00127  C00523_C03852
+ENZYME      1.1.1.51        1.1.1.64
+PATHWAY     rn00140  Steroid hormone biosynthesis
+            rn01100  Metabolic pathways
+MODULE      M00977  C19-Steroid hormone biosynthesis (androgen backdoor pathway), pregnenolone => androsterone => dihydrotestosterone
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.51
+                 R13219  Androsterone + NADPH + H+ <=> Androstan-3alpha,17beta-diol + NADP+
+                1.1.1.64
+                 R13219  Androsterone + NADPH + H+ <=> Androstan-3alpha,17beta-diol + NADP+
+ORTHOLOGY   K04119  aldo-keto reductase family 1 member C3 [EC:1.1.1.51 1.1.1.188 1.1.1.213 1.1.1.357]
+            K10207  testosterone 17beta-dehydrogenase (NADP+) [EC:1.1.1.64]
+///
+
+ENTRY       R13220                      Reaction
+NAME        dihydrotestosterone:NADP+ 17-oxidoreductase
+DEFINITION  5alpha-Androstane-3,17-dione + NADPH + H+ <=> Dihydrotestosterone + NADP+
+EQUATION    C00674 + C00005 + C00080 <=> C03917 + C00006
+RCLASS      RC00127  C00674_C03917
+ENZYME      1.1.1.51        1.1.1.64
+PATHWAY     rn00140  Steroid hormone biosynthesis
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.51
+                 R13220  5alpha-Androstane-3,17-dione + NADPH + H+ <=> Dihydrotestosterone + NADP+
+                1.1.1.64
+                 R13220  5alpha-Androstane-3,17-dione + NADPH + H+ <=> Dihydrotestosterone + NADP+
+ORTHOLOGY   K04119  aldo-keto reductase family 1 member C3 [EC:1.1.1.51 1.1.1.188 1.1.1.213 1.1.1.357]
+            K10207  testosterone 17beta-dehydrogenase (NADP+) [EC:1.1.1.64]
+///

@@ -1,0 +1,199 @@
+ENTRY       R03940                      Reaction
+NAME        10-formyltetrahydrofolate:L-methionyl-tRNA N-formyltransferase
+DEFINITION  L-Methionyl-tRNA + 10-Formyltetrahydrofolate <=> Tetrahydrofolate + N-Formylmethionyl-tRNA
+EQUATION    C02430 + C00234 <=> C00101 + C03294
+RCLASS      RC00026  C00101_C00234
+            RC00165  C02430_C03294
+ENZYME      2.1.2.9
+PATHWAY     rn00970  Aminoacyl-tRNA biosynthesis
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.2  Hydroxymethyl-, formyl- and related transferases
+                2.1.2.9
+                 R03940  L-Methionyl-tRNA + 10-Formyltetrahydrofolate <=> Tetrahydrofolate + N-Formylmethionyl-tRNA
+ORTHOLOGY   K00604  methionyl-tRNA formyltransferase [EC:2.1.2.9]
+DBLINKS     RHEA: 24383
+///
+
+ENTRY       R03947                      Reaction
+NAME        S-adenosyl-L-methionine:uroporphyrin-III C-methyltransferase
+DEFINITION  Precorrin 2 + NAD+ <=> Sirohydrochlorin + NADH + H+
+EQUATION    C02463 + C00003 <=> C05778 + C00004 + C00080
+COMMENT     multifunctional enzyme: siroheme synthase: precorrin-2 dehydrogenase (R03194+R03947+R02864)
+            following after R03194, subsequently R02864
+RCLASS      RC00001  C00003_C00004
+            RC01034  C02463_C05778
+ENZYME      1.3.1.76
+PATHWAY     rn00860  Porphyrin metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01240  Biosynthesis of cofactors
+MODULE      M00846  Siroheme biosynthesis, glutamyl-tRNA => siroheme
+            M00924  Cobalamin biosynthesis, anaerobic, uroporphyrinogen III => sirohydrochlorin => cobyrinate a,c-diamide
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.1  With NAD+ or NADP+ as acceptor
+                1.3.1.76
+                 R03947  Precorrin 2 + NAD+ <=> Sirohydrochlorin + NADH + H+
+ORTHOLOGY   K02302  uroporphyrin-III C-methyltransferase / precorrin-2 dehydrogenase / sirohydrochlorin ferrochelatase [EC:2.1.1.107 1.3.1.76 4.99.1.4]
+            K02304  precorrin-2 dehydrogenase / sirohydrochlorin ferrochelatase [EC:1.3.1.76 4.99.1.4]
+            K24866  precorrin-2 dehydrogenase [EC:1.3.1.76]
+DBLINKS     RHEA: 15616
+///
+
+ENTRY       R03948                      Reaction
+NAME        S-adenosyl-L-methionine:precorrin-4 C20-methyltransferase
+DEFINITION  S-Adenosyl-L-methionine + Precorrin 2 <=> S-Adenosyl-L-homocysteine + Precorrin 3A + H+
+EQUATION    C00019 + C02463 <=> C00021 + C05772 + C00080
+RCLASS      RC00003  C00019_C00021
+            RC01035  C02463_C05772
+ENZYME      2.1.1.130
+PATHWAY     rn00860  Porphyrin metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00925  Cobalamin biosynthesis, aerobic, uroporphyrinogen III => precorrin 2 => cobyrinate a,c-diamide
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.130
+                 R03948  S-Adenosyl-L-methionine + Precorrin 2 <=> S-Adenosyl-L-homocysteine + Precorrin 3A + H+
+ORTHOLOGY   K03394  precorrin-2/cobalt-factor-2 C20-methyltransferase [EC:2.1.1.130 2.1.1.151]
+            K13540  precorrin-2 C20-methyltransferase / precorrin-3B C17-methyltransferase [EC:2.1.1.130 2.1.1.131]
+DBLINKS     RHEA: 16844
+///
+
+ENTRY       R03950                      Reaction
+NAME        S-adenosyl-L-methionine:uroporphyrin-III C-methyltransferase
+DEFINITION  2 S-Adenosyl-L-methionine + Uroporphyrin III <=> 2 S-Adenosyl-L-homocysteine + Sirohydrochlorin
+EQUATION    2 C00019 + C02469 <=> 2 C00021 + C05778
+COMMENT     incomplete reaction, possibly incorrect (see R03194)
+RCLASS      RC00003  C00019_C00021
+            RC01036  C02469_C05778
+ENZYME      2.1.1.107
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.107
+                 R03950  2 S-Adenosyl-L-methionine + Uroporphyrin III <=> 2 S-Adenosyl-L-homocysteine + Sirohydrochlorin
+///
+
+ENTRY       R03959                      Reaction
+NAME        2,5-dihydro-5-oxofuran-2-acetate lyase (decyclizing)
+DEFINITION  2,5-Dihydro-5-oxofuran-2-acetate <=> cis,cis-Muconate
+EQUATION    C04105 <=> C02480
+RCLASS      RC01038  C02480_C04105
+ENZYME      5.5.1.1
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.5  Intramolecular lyases
+               5.5.1  Intramolecular lyases (only sub-subclass identified to date)
+                5.5.1.1
+                 R03959  2,5-Dihydro-5-oxofuran-2-acetate <=> cis,cis-Muconate
+            IUBMB reaction hierarchy [BR:br08202]
+             5. Isomerase reactions
+              5.5.1.1
+               R03959  2,5-Dihydro-5-oxofuran-2-acetate
+///
+
+ENTRY       R03968                      Reaction
+NAME        2-isopropylmalate hydro-lyase
+DEFINITION  alpha-Isopropylmalate <=> 2-Isopropylmaleate + H2O
+EQUATION    C02504 <=> C02631 + C00001
+RCLASS      RC01041  C02504_C02631
+ENZYME      4.2.1.33
+PATHWAY     rn00290  Valine, leucine and isoleucine biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01210  2-Oxocarboxylic acid metabolism
+MODULE      M00432  Leucine biosynthesis, 2-oxoisovalerate => 2-oxoisocaproate
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.33
+                 R03968  alpha-Isopropylmalate <=> 2-Isopropylmaleate + H2O
+ORTHOLOGY   K01702  3-isopropylmalate dehydratase [EC:4.2.1.33]
+            K01703  3-isopropylmalate/(R)-2-methylmalate dehydratase large subunit [EC:4.2.1.33 4.2.1.35]
+            K01704  3-isopropylmalate/(R)-2-methylmalate dehydratase small subunit [EC:4.2.1.33 4.2.1.35]
+            K21359  3-isopropylmalate/methylthioalkylmalate dehydratase small subunit [EC:4.2.1.33 4.2.1.170]
+DBLINKS     RHEA: 16296
+///
+
+ENTRY       R03970                      Reaction
+NAME        (5-glutamyl)-peptide:amino-acid 5-glutamyltransferase
+DEFINITION  3-Cyano-L-alanine + L-Glutamate <=> gamma-Glutamyl-beta-cyanoalanine + H2O
+EQUATION    C02512 + C00025 <=> C05711 + C00001
+RCLASS      RC00064  C02512_C05711
+            RC00090  C00025_C05711
+ENZYME      2.3.2.2
+PATHWAY     rn00460  Cyanoamino acid metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.2  Aminoacyltransferases
+                2.3.2.2
+                 R03970  3-Cyano-L-alanine + L-Glutamate <=> gamma-Glutamyl-beta-cyanoalanine + H2O
+ORTHOLOGY   K00681  gamma-glutamyltranspeptidase / glutathione hydrolase [EC:2.3.2.2 3.4.19.13]
+            K18592  gamma-glutamyltranspeptidase / glutathione hydrolase / leukotriene-C4 hydrolase [EC:2.3.2.2 3.4.19.13 3.4.19.14]
+///
+
+ENTRY       R03971                      Reaction
+NAME        gamma-glutamyl-beta-aminopropiononitrile amidohydrolase
+DEFINITION  3-Aminopropiononitrile + L-Glutamate <=> gamma-Glutamyl-beta-aminopropiononitrile + H2O
+EQUATION    C05670 + C00025 <=> C06114 + C00001
+RCLASS      RC00090  C00025_C06114
+            RC00096  C05670_C06114
+ENZYME      2.3.2.2
+PATHWAY     rn00460  Cyanoamino acid metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.2  Aminoacyltransferases
+                2.3.2.2
+                 R03971  3-Aminopropiononitrile + L-Glutamate <=> gamma-Glutamyl-beta-aminopropiononitrile + H2O
+ORTHOLOGY   K00681  gamma-glutamyltranspeptidase / glutathione hydrolase [EC:2.3.2.2 3.4.19.13]
+            K18592  gamma-glutamyltranspeptidase / glutathione hydrolase / leukotriene-C4 hydrolase [EC:2.3.2.2 3.4.19.13 3.4.19.14]
+///
+
+ENTRY       R03975                      Reaction
+NAME        glycochenodeoxycholate amidohydrolase
+DEFINITION  Glycochenodeoxycholate + H2O <=> Chenodeoxycholate + Glycine
+EQUATION    C05466 + C00001 <=> C02528 + C00037
+RCLASS      RC00090  C02528_C05466
+            RC00096  C00037_C05466
+ENZYME      3.5.1.24
+PATHWAY     rn00120  Primary bile acid biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.1  In linear amides
+                3.5.1.24
+                 R03975  Glycochenodeoxycholate + H2O <=> Chenodeoxycholate + Glycine
+ORTHOLOGY   K01442  choloylglycine hydrolase [EC:3.5.1.24]
+///
+
+ENTRY       R03977                      Reaction
+NAME        chenodeoxycholoyltaurine amidohydrolase
+DEFINITION  Taurochenodeoxycholate + H2O <=> Chenodeoxycholate + Taurine
+EQUATION    C05465 + C00001 <=> C02528 + C00245
+RCLASS      RC00090  C02528_C05465
+            RC00096  C00245_C05465
+ENZYME      3.5.1.24        3.5.1.74
+PATHWAY     rn00120  Primary bile acid biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.1  In linear amides
+                3.5.1.24
+                 R03977  Taurochenodeoxycholate + H2O <=> Chenodeoxycholate + Taurine
+                3.5.1.74
+                 R03977  Taurochenodeoxycholate + H2O <=> Chenodeoxycholate + Taurine
+ORTHOLOGY   K01442  choloylglycine hydrolase [EC:3.5.1.24]
+DBLINKS     RHEA: 16312
+///

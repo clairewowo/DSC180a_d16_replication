@@ -1,0 +1,231 @@
+ENTRY       R07084                      Reaction
+NAME        7,8-dihydro-7-hydroxy-8-S-glutathionyl-benzo[a]pyrene hydrolase
+DEFINITION  Benzo[a]pyrene-7,8-dihydrodiol + Glutathione <=> 7,8-Dihydro-7-hydroxy-8-S-glutathionyl-benzo[a]pyrene + H2O
+EQUATION    C14852 + C00051 <=> C14856 + C00001
+COMMENT     glutathione S-transferase
+RCLASS      RC01704  C00051_C14856
+            RC01767  C14852_C14856
+ENZYME      2.5.1.18
+PATHWAY     rn00980  Metabolism of xenobiotics by cytochrome P450
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.18
+                 R07084  Benzo[a]pyrene-7,8-dihydrodiol + Glutathione <=> 7,8-Dihydro-7-hydroxy-8-S-glutathionyl-benzo[a]pyrene + H2O
+ORTHOLOGY   K00799  glutathione S-transferase [EC:2.5.1.18]
+            K04097  prostaglandin-H2 D-isomerase / glutathione transferase [EC:5.3.99.2 2.5.1.18]
+            K13299  glutathione S-transferase kappa 1 [EC:2.5.1.18]
+            K23790  glutathione S-transferase P [EC:2.5.1.18]
+///
+
+ENTRY       R07085                      Reaction
+NAME        benzo[a]pyrene-7,8-diol,NADPH:oxygen oxidoreductase (RH-hydroxylating or -epoxidizing)
+DEFINITION  Benzo[a]pyrene-7,8-dihydrodiol + NADPH + Oxygen + H+ <=> Benzo[a]pyrene-7,8-dihydrodiol-9,10-oxide + NADP+ + H2O
+EQUATION    C14852 + C00005 + C00007 + C00080 <=> C14853 + C00006 + C00001
+COMMENT     CYP1A1, CYP1B1, CYP2C9, CYP3A4
+RCLASS      RC00001  C00005_C00006
+            RC01727  C14852_C14853
+ENZYME      1.14.14.1       1.14.14.-
+PATHWAY     rn00980  Metabolism of xenobiotics by cytochrome P450
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.1
+                 R07085  Benzo[a]pyrene-7,8-dihydrodiol + NADPH + Oxygen + H+ <=> Benzo[a]pyrene-7,8-dihydrodiol-9,10-oxide + NADP+ + H2O
+                1.14.14.-
+                 R07085  Benzo[a]pyrene-7,8-dihydrodiol + NADPH + Oxygen + H+ <=> Benzo[a]pyrene-7,8-dihydrodiol-9,10-oxide + NADP+ + H2O
+ORTHOLOGY   K07408  cytochrome P450 family 1 subfamily A1 [EC:1.14.14.1]
+            K07410  cytochrome P450 family 1 subfamily B1 [EC:1.14.14.1]
+            K17689  cytochrome P450 family 3 subfamily A4 [EC:1.14.13.32 1.14.14.55 1.14.14.56 1.14.14.57 1.14.14.73 1.14.14.-]
+            K17719  cytochrome P450 family 2 subfamily C9 [EC:1.14.14.51 1.14.14.52 1.14.14.53 1.14.14.-]
+///
+
+ENTRY       R07087                      Reaction
+NAME        9-hydroxybenzo[a]pyrene,NADPH:oxygen oxidoreductase (RH-hydroxylating or -epoxidizing)
+DEFINITION  9-Hydroxybenzo[a]pyrene + NADPH + Oxygen + H+ <=> 9-Hydroxybenzo[a]pyrene-4,5-oxide + NADP+ + H2O
+EQUATION    C14556 + C00005 + C00007 + C00080 <=> C14854 + C00006 + C00001
+COMMENT     CYP1A1, CYP1B1, CYP2C9, CYP3A4
+RCLASS      RC00001  C00005_C00006
+            RC01444  C14556_C14854
+ENZYME      1.14.14.1       1.14.14.-
+PATHWAY     rn00980  Metabolism of xenobiotics by cytochrome P450
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.1
+                 R07087  9-Hydroxybenzo[a]pyrene + NADPH + Oxygen + H+ <=> 9-Hydroxybenzo[a]pyrene-4,5-oxide + NADP+ + H2O
+                1.14.14.-
+                 R07087  9-Hydroxybenzo[a]pyrene + NADPH + Oxygen + H+ <=> 9-Hydroxybenzo[a]pyrene-4,5-oxide + NADP+ + H2O
+ORTHOLOGY   K07408  cytochrome P450 family 1 subfamily A1 [EC:1.14.14.1]
+            K07410  cytochrome P450 family 1 subfamily B1 [EC:1.14.14.1]
+            K17689  cytochrome P450 family 3 subfamily A4 [EC:1.14.13.32 1.14.14.55 1.14.14.56 1.14.14.57 1.14.14.73 1.14.14.-]
+            K17719  cytochrome P450 family 2 subfamily C9 [EC:1.14.14.51 1.14.14.52 1.14.14.53 1.14.14.-]
+///
+
+ENTRY       R07091                      Reaction
+NAME        S-(2,2-dichloro-1-hydroxy)ethyl-glutathione 2,2-dichloroacetaldehyde-lyase (glutathione-forming)
+DEFINITION  2,2-Dichloroacetaldehyde + Glutathione <=> S-(2,2-Dichloro-1-hydroxy)ethyl glutathione
+EQUATION    C14858 + C00051 <=> C14861
+COMMENT     glutathione S-transferase
+RCLASS      RC00840  C00051_C14861
+            RC01769  C14858_C14861
+ENZYME      2.5.1.18
+PATHWAY     rn00980  Metabolism of xenobiotics by cytochrome P450
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.18
+                 R07091  2,2-Dichloroacetaldehyde + Glutathione <=> S-(2,2-Dichloro-1-hydroxy)ethyl glutathione
+ORTHOLOGY   K00799  glutathione S-transferase [EC:2.5.1.18]
+            K04097  prostaglandin-H2 D-isomerase / glutathione transferase [EC:5.3.99.2 2.5.1.18]
+            K13299  glutathione S-transferase kappa 1 [EC:2.5.1.18]
+            K23790  glutathione S-transferase P [EC:2.5.1.18]
+///
+
+ENTRY       R07092                      Reaction
+NAME        1,1-dichloroethylene-epoxide:glutathione S-(chloroepoxyethyl)transferase [2-(S-glutathionyl)acetyl-chloride-forming]
+DEFINITION  1,1-Dichloroethylene epoxide + Glutathione <=> 2-(S-Glutathionyl)acetyl chloride + Hydrochloric acid
+EQUATION    C14857 + C00051 <=> C14865 + C01327
+RCLASS      RC00069  C00051_C14865
+            RC02942  C14857_C14865
+ENZYME      2.5.1.18
+PATHWAY     rn00980  Metabolism of xenobiotics by cytochrome P450
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.18
+                 R07092  1,1-Dichloroethylene epoxide + Glutathione <=> 2-(S-Glutathionyl)acetyl chloride + Hydrochloric acid
+ORTHOLOGY   K00799  glutathione S-transferase [EC:2.5.1.18]
+            K04097  prostaglandin-H2 D-isomerase / glutathione transferase [EC:5.3.99.2 2.5.1.18]
+            K13299  glutathione S-transferase kappa 1 [EC:2.5.1.18]
+            K23790  glutathione S-transferase P [EC:2.5.1.18]
+///
+
+ENTRY       R07093                      Reaction
+NAME        chloroacetyl-chloride:glutathione S-chloroacetyltransferase
+DEFINITION  Chloroacetyl chloride + Glutathione <=> S-(2-Chloroacetyl)glutathione + Hydrochloric acid
+EQUATION    C14859 + C00051 <=> C14864 + C01327
+RCLASS      RC00004  C00051_C14864
+            RC02943  C14859_C14864
+ENZYME      2.5.1.18
+PATHWAY     rn00980  Metabolism of xenobiotics by cytochrome P450
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.18
+                 R07093  Chloroacetyl chloride + Glutathione <=> S-(2-Chloroacetyl)glutathione + Hydrochloric acid
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.5.1.18
+               R03522  RX <=> R-S-Glutathione
+                R07093  Chloroacetyl chloride <=> Hydrochloric acid
+ORTHOLOGY   K00799  glutathione S-transferase [EC:2.5.1.18]
+            K04097  prostaglandin-H2 D-isomerase / glutathione transferase [EC:5.3.99.2 2.5.1.18]
+            K13299  glutathione S-transferase kappa 1 [EC:2.5.1.18]
+            K23790  glutathione S-transferase P [EC:2.5.1.18]
+///
+
+ENTRY       R07094                      Reaction
+NAME        2-(S-glutathionyl)acetyl-chloride:glutathione 2-(S-glutathionyl)acetyltransferase
+DEFINITION  2-(S-Glutathionyl)acetyl chloride + Glutathione <=> 2-(S-Glutathionyl)acetyl glutathione + Hydrochloric acid
+EQUATION    C14865 + C00051 <=> C14863 + C01327
+RCLASS      RC00004  C00051_C14863
+            RC02943  C14863_C14865
+ENZYME      2.5.1.18
+PATHWAY     rn00980  Metabolism of xenobiotics by cytochrome P450
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.18
+                 R07094  2-(S-Glutathionyl)acetyl chloride + Glutathione <=> 2-(S-Glutathionyl)acetyl glutathione + Hydrochloric acid
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.5.1.18
+               R03522  RX <=> R-S-Glutathione
+                R07094  2-(S-Glutathionyl)acetyl chloride <=> Hydrochloric acid
+ORTHOLOGY   K00799  glutathione S-transferase [EC:2.5.1.18]
+            K04097  prostaglandin-H2 D-isomerase / glutathione transferase [EC:5.3.99.2 2.5.1.18]
+            K13299  glutathione S-transferase kappa 1 [EC:2.5.1.18]
+            K23790  glutathione S-transferase P [EC:2.5.1.18]
+///
+
+ENTRY       R07098                      Reaction
+NAME        trichloroethene,NADPH:oxygen oxidoreductase (RH-hydroxylating or -epoxidizing)
+DEFINITION  Trichloroethene + NADPH + Oxygen + H+ <=> TCE epoxide + NADP+ + H2O
+EQUATION    C06790 + C00005 + C00007 + C00080 <=> C11148 + C00006 + C00001
+COMMENT     CYP2E1, CYP2F2/4, CYP2B1 (ec 1.14.14.1), CYP1A1/2
+            Soluble methane monooxygenase (ec 1.14.13.25)
+            NADH (ec 1.14.13.25, see R09141)
+RCLASS      RC00001  C00005_C00006
+            RC01732  C06790_C11148
+ENZYME      1.14.13.25      1.14.14.1       1.14.14.-
+PATHWAY     rn00980  Metabolism of xenobiotics by cytochrome P450
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.13  With NADH or NADPH as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.13.25
+                 R07098  Trichloroethene + NADPH + Oxygen + H+ <=> TCE epoxide + NADP+ + H2O
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.1
+                 R07098  Trichloroethene + NADPH + Oxygen + H+ <=> TCE epoxide + NADP+ + H2O
+                1.14.14.-
+                 R07098  Trichloroethene + NADPH + Oxygen + H+ <=> TCE epoxide + NADP+ + H2O
+ORTHOLOGY   K07408  cytochrome P450 family 1 subfamily A1 [EC:1.14.14.1]
+            K07409  cytochrome P450 family 1 subfamily A2 [EC:1.14.14.1]
+            K07415  cytochrome P450 family 2 subfamily E1 [EC:1.14.14.-]
+///
+
+ENTRY       R07099                      Reaction
+NAME        trichloroethene,NADPH:oxygen oxidoreductase (RH-hydroxylating or -epoxidizing)
+DEFINITION  Trichloroethene + NADPH + Oxygen + H+ <=> Chloral + NADP+ + H2O
+EQUATION    C06790 + C00005 + C00007 + C00080 <=> C14866 + C00006 + C00001
+COMMENT     CYP2E1, CYP2F2/4, CYP2B1, CYP1A1/2
+RCLASS      RC00001  C00005_C00006
+            RC01733  C06790_C14866
+ENZYME      1.14.14.1       1.14.14.-
+PATHWAY     rn00980  Metabolism of xenobiotics by cytochrome P450
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.1
+                 R07099  Trichloroethene + NADPH + Oxygen + H+ <=> Chloral + NADP+ + H2O
+                1.14.14.-
+                 R07099  Trichloroethene + NADPH + Oxygen + H+ <=> Chloral + NADP+ + H2O
+ORTHOLOGY   K07408  cytochrome P450 family 1 subfamily A1 [EC:1.14.14.1]
+            K07409  cytochrome P450 family 1 subfamily A2 [EC:1.14.14.1]
+            K07415  cytochrome P450 family 2 subfamily E1 [EC:1.14.14.-]
+///
+
+ENTRY       R07100                      Reaction
+NAME        trichloroethene:glutathione S-(1,2-dichlorovinyl)transferase
+DEFINITION  Trichloroethene + Glutathione <=> S-(1,2-Dichlorovinyl)glutathione + Hydrochloric acid
+EQUATION    C06790 + C00051 <=> C14868 + C01327
+RCLASS      RC01705  C00051_C14868
+            RC02939  C06790_C14868
+ENZYME      2.5.1.18
+PATHWAY     rn00980  Metabolism of xenobiotics by cytochrome P450
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.18
+                 R07100  Trichloroethene + Glutathione <=> S-(1,2-Dichlorovinyl)glutathione + Hydrochloric acid
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.5.1.18
+               R03522  RX <=> R-S-Glutathione
+                R07100  Trichloroethene <=> Hydrochloric acid
+ORTHOLOGY   K00799  glutathione S-transferase [EC:2.5.1.18]
+            K04097  prostaglandin-H2 D-isomerase / glutathione transferase [EC:5.3.99.2 2.5.1.18]
+            K13299  glutathione S-transferase kappa 1 [EC:2.5.1.18]
+            K23790  glutathione S-transferase P [EC:2.5.1.18]
+///

@@ -1,0 +1,193 @@
+ENTRY       R07358                      Reaction
+NAME        NADH:quinone oxidoreductase
+DEFINITION  NADH + H+ + Quinone <=> NAD+ + Hydroquinone
+EQUATION    C00004 + C00080 + C15602 <=> C00003 + C15603
+RCLASS      RC00001  C00003_C00004
+ENZYME      1.6.5.2         1.6.5.9
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.6  Acting on NADH or NADPH
+               1.6.5  With a quinone or similar compound as acceptor
+                1.6.5.2
+                 R07358  NADH + H+ + Quinone <=> NAD+ + Hydroquinone
+                1.6.5.9
+                 R07358  NADH + H+ + Quinone <=> NAD+ + Hydroquinone
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.6.5.2
+               R07358  Quinone <=> Hydroquinone
+              1.6.5.9
+               R07358  Quinone <=> Hydroquinone
+DBLINKS     RHEA: 46163
+///
+
+ENTRY       R07359                      Reaction
+NAME        NADPH:quinone oxidoreductase
+DEFINITION  NADPH + H+ + Quinone <=> NADP+ + Hydroquinone
+EQUATION    C00005 + C00080 + C15602 <=> C00006 + C15603
+RCLASS      RC00001  C00005_C00006
+ENZYME      1.6.5.2         1.6.5.10
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.6  Acting on NADH or NADPH
+               1.6.5  With a quinone or similar compound as acceptor
+                1.6.5.2
+                 R07359  NADPH + H+ + Quinone <=> NADP+ + Hydroquinone
+                1.6.5.10
+                 R07359  NADPH + H+ + Quinone <=> NADP+ + Hydroquinone
+DBLINKS     RHEA: 46167
+///
+
+ENTRY       R07361                      Reaction
+NAME        1-(beta-D-ribofuranosyl)-1,4-dihydronicotinamide:quinone oxidoreductase
+DEFINITION  1-(beta-D-Ribofuranosyl)-1,4-dihydronicotinamide + Quinone <=> Nicotinamide-beta-riboside + Hydroquinone
+EQUATION    C15497 + C15602 <=> C03150 + C15603
+ENZYME      1.10.5.1
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.10  Acting on diphenols and related substances as donors
+               1.10.5  With a quinone or related compound as acceptor
+                1.10.5.1
+                 R07361  1-(beta-D-Ribofuranosyl)-1,4-dihydronicotinamide + Quinone <=> Nicotinamide-beta-riboside + Hydroquinone
+DBLINKS     RHEA: 12367
+///
+
+ENTRY       R07362                      Reaction
+NAME        D-tryptophan:oxygen 2,3-oxidoreductase (decyclizing)
+DEFINITION  D-Tryptophan + Oxygen <=> N-Formyl-D-kynurenine
+EQUATION    C00525 + C00007 <=> C15605
+RCLASS      RC00356  C00525_C15605
+ENZYME      1.13.11.52
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.13  Acting on single donors with incorporation of molecular oxygen (oxygenases)
+               1.13.11  With incorporation of two atoms of oxygen
+                1.13.11.52
+                 R07362  D-Tryptophan + Oxygen <=> N-Formyl-D-kynurenine
+DBLINKS     RHEA: 14192
+///
+
+ENTRY       R07363                      Reaction
+NAME        1,2-dihydroxy-5-(methylthio)pent-1-en-3-one:oxygen oxidoreductase (formate- and CO-forming)
+DEFINITION  1,2-Dihydroxy-5-(methylthio)pent-1-en-3-one + Oxygen <=> 3-(Methylthio)propanoate + Formate + CO
+EQUATION    C15606 + C00007 <=> C08276 + C00058 + C00237
+RCLASS      RC02018  C08276_C15606
+            RC02118  C00058_C15606
+ENZYME      1.13.11.53
+PATHWAY     rn00270  Cysteine and methionine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.13  Acting on single donors with incorporation of molecular oxygen (oxygenases)
+               1.13.11  With incorporation of two atoms of oxygen
+                1.13.11.53
+                 R07363  1,2-Dihydroxy-5-(methylthio)pent-1-en-3-one + Oxygen <=> 3-(Methylthio)propanoate + Formate + CO
+ORTHOLOGY   K08967  1,2-dihydroxy-3-keto-5-methylthiopentene dioxygenase [EC:1.13.11.53 1.13.11.54]
+DBLINKS     RHEA: 14164
+///
+
+ENTRY       R07381                      Reaction
+NAME        plasmenylethanolamine ethanolamine phosphohydrolase
+DEFINITION  O-1-Alk-1-enyl-2-acyl-sn-glycero-3-phosphoethanolamine + H2O <=> 1-Alkenyl-2-acylglycerol + Ethanolamine phosphate
+EQUATION    C04756 + C00001 <=> C03454 + C00346
+RCLASS      RC00017  C03454_C04756
+            RC00425  C00346_C04756
+ENZYME      3.1.4.3
+PATHWAY     rn00565  Ether lipid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.4  Phosphoric-diester hydrolases
+                3.1.4.3
+                 R07381  O-1-Alk-1-enyl-2-acyl-sn-glycero-3-phosphoethanolamine + H2O <=> 1-Alkenyl-2-acylglycerol + Ethanolamine phosphate
+ORTHOLOGY   K01114  phospholipase C [EC:3.1.4.3]
+            K16619  phospholipase C / alpha-toxin [EC:3.1.4.3]
+DBLINKS     RHEA: 36226
+///
+
+ENTRY       R07385                      Reaction
+DEFINITION  O-1-Alk-1-enyl-2-acyl-sn-glycero-3-phosphoethanolamine + H2O <=> 2-Acyl-1-(1-alkenyl)-sn-glycero-3-phosphate + Ethanolamine
+EQUATION    C04756 + C00001 <=> C15647 + C00189
+RCLASS      RC00017  C00189_C04756
+            RC00425  C04756_C15647
+ENZYME      3.1.4.4
+PATHWAY     rn00565  Ether lipid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.4  Phosphoric-diester hydrolases
+                3.1.4.4
+                 R07385  O-1-Alk-1-enyl-2-acyl-sn-glycero-3-phosphoethanolamine + H2O <=> 2-Acyl-1-(1-alkenyl)-sn-glycero-3-phosphate + Ethanolamine
+ORTHOLOGY   K01115  phospholipase D1/2 [EC:3.1.4.4]
+            K16860  phospholipase D3/4 [EC:3.1.4.4]
+            K17717  phospholipase D [EC:3.1.4.4]
+///
+
+ENTRY       R07392                      Reaction
+NAME        S-methyl-5-thio-D-ribulose-1-phosphate hydro-lyase
+DEFINITION  S-Methyl-5-thio-D-ribulose 1-phosphate <=> 2,3-Diketo-5-methylthiopentyl-1-phosphate + H2O
+EQUATION    C04582 <=> C15650 + C00001
+RCLASS      RC01939  C04582_C15650
+ENZYME      4.2.1.109
+PATHWAY     rn00270  Cysteine and methionine metabolism
+            rn01100  Metabolic pathways
+MODULE      M00034  Methionine salvage pathway
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.109
+                 R07392  S-Methyl-5-thio-D-ribulose 1-phosphate <=> 2,3-Diketo-5-methylthiopentyl-1-phosphate + H2O
+ORTHOLOGY   K08964  methylthioribulose-1-phosphate dehydratase [EC:4.2.1.109]
+            K16054  methylthioribulose 1-phosphate dehydratase / enolase-phosphatase E1 [EC:4.2.1.109 3.1.3.77]
+DBLINKS     RHEA: 15552
+///
+
+ENTRY       R07393                      Reaction
+NAME        2,3-diketo-5-methylthiopentyl-1-phosphate keto---enol-isomerase
+DEFINITION  2,3-Diketo-5-methylthiopentyl-1-phosphate <=> 2-Hydroxy-3-keto-5-methylthiopentenyl-1-phosphate
+EQUATION    C15650 <=> C15651
+COMMENT     the first step of two-step reaction (see R07395, R07393+R07394) in some species.
+RCLASS      RC02421  C15650_C15651
+ENZYME      3.1.3.77        5.3.2.5
+PATHWAY     rn00270  Cysteine and methionine metabolism
+            rn01100  Metabolic pathways
+MODULE      M00034  Methionine salvage pathway
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.3  Phosphoric-monoester hydrolases
+                3.1.3.77
+                 R07393  2,3-Diketo-5-methylthiopentyl-1-phosphate <=> 2-Hydroxy-3-keto-5-methylthiopentenyl-1-phosphate
+             5. Isomerase reactions
+              5.3  Intramolecular oxidoreductases
+               5.3.2  Interconverting keto- and enol-groups
+                5.3.2.5
+                 R07393  2,3-Diketo-5-methylthiopentyl-1-phosphate <=> 2-Hydroxy-3-keto-5-methylthiopentenyl-1-phosphate
+ORTHOLOGY   K08965  2,3-diketo-5-methylthiopentyl-1-phosphate enolase [EC:5.3.2.5]
+DBLINKS     RHEA: 18772
+///
+
+ENTRY       R07394                      Reaction
+NAME        2-hydroxy-5-(methylthio)-3-oxopent-1-enyl phosphate phosphohydrolase
+DEFINITION  2-Hydroxy-3-keto-5-methylthiopentenyl-1-phosphate + H2O <=> 1,2-Dihydroxy-5-(methylthio)pent-1-en-3-one + Orthophosphate
+EQUATION    C15651 + C00001 <=> C15606 + C00009
+COMMENT     the second step of two-step reaction (see R07395, R07393+R07394)
+RCLASS      RC02074  C15606_C15651
+ENZYME      3.1.3.77        3.1.3.87
+PATHWAY     rn00270  Cysteine and methionine metabolism
+            rn01100  Metabolic pathways
+MODULE      M00034  Methionine salvage pathway
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.3  Phosphoric-monoester hydrolases
+                3.1.3.77
+                 R07394  2-Hydroxy-3-keto-5-methylthiopentenyl-1-phosphate + H2O <=> 1,2-Dihydroxy-5-(methylthio)pent-1-en-3-one + Orthophosphate
+                3.1.3.87
+                 R07394  2-Hydroxy-3-keto-5-methylthiopentenyl-1-phosphate + H2O <=> 1,2-Dihydroxy-5-(methylthio)pent-1-en-3-one + Orthophosphate
+ORTHOLOGY   K08966  2-hydroxy-3-keto-5-methylthiopentenyl-1-phosphate phosphatase [EC:3.1.3.87]
+DBLINKS     RHEA: 14484
+///

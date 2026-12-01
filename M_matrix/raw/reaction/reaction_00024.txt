@@ -1,0 +1,233 @@
+ENTRY       R00481                      Reaction
+NAME        L-aspartate:oxygen oxidoreductase
+DEFINITION  L-Aspartate + Oxygen <=> Iminoaspartate + Hydrogen peroxide
+EQUATION    C00049 + C00007 <=> C05840 + C00027
+COMMENT     iminoaspartate can either be hydrolysed (see R00357) or can be used by ec 2.5.1.72 (see R04292)
+RCLASS      RC02566  C00049_C05840
+            RC02755  C00007_C00027
+ENZYME      1.4.3.16
+PATHWAY     rn00760  Nicotinate and nicotinamide metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00115  NAD biosynthesis, aspartate => quinolinate => NAD
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.3  With oxygen as acceptor
+                1.4.3.16
+                 R00481  L-Aspartate + Oxygen <=> Iminoaspartate + Hydrogen peroxide
+ORTHOLOGY   K00278  L-aspartate oxidase [EC:1.4.3.16]
+DBLINKS     RHEA: 25879
+///
+
+ENTRY       R00483                      Reaction
+NAME        L-aspartate:ammonia ligase (AMP-forming)
+DEFINITION  ATP + L-Aspartate + Ammonia <=> AMP + Diphosphate + L-Asparagine
+EQUATION    C00002 + C00049 + C00014 <=> C00020 + C00013 + C00152
+COMMENT     second step of multi-step reaction (ec 6.3.5.4, see R00578, R00256+R00483)
+RCLASS      RC00010  C00049_C00152
+            RC02798  C00014_C00152
+ENZYME      6.3.1.1         6.3.5.4
+PATHWAY     rn00250  Alanine, aspartate and glutamate metabolism
+            rn00460  Cyanoamino acid metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01230  Biosynthesis of amino acids
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.3  Forming carbon-nitrogen bonds
+               6.3.1  Acid-D-ammonia (or amine) ligases (amide synthases)
+                6.3.1.1
+                 R00483  ATP + L-Aspartate + Ammonia <=> AMP + Diphosphate + L-Asparagine
+               6.3.5  Carbon-nitrogen ligases with glutamine as amido-N-donor
+                6.3.5.4
+                 R00483  ATP + L-Aspartate + Ammonia <=> AMP + Diphosphate + L-Asparagine
+ORTHOLOGY   K01914  aspartate--ammonia ligase [EC:6.3.1.1]
+DBLINKS     RHEA: 11375
+///
+
+ENTRY       R00485                      Reaction
+NAME        L-asparagine amidohydrolase
+DEFINITION  L-Asparagine + H2O <=> L-Aspartate + Ammonia
+EQUATION    C00152 + C00001 <=> C00049 + C00014
+RCLASS      RC00010  C00049_C00152
+            RC02798  C00014_C00152
+ENZYME      3.5.1.1         3.5.1.38        3.5.5.4
+PATHWAY     rn00250  Alanine, aspartate and glutamate metabolism
+            rn00460  Cyanoamino acid metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.1  In linear amides
+                3.5.1.1
+                 R00485  L-Asparagine + H2O <=> L-Aspartate + Ammonia
+                3.5.1.38
+                 R00485  L-Asparagine + H2O <=> L-Aspartate + Ammonia
+               3.5.5  In nitriles
+                3.5.5.4
+                 R00485  L-Asparagine + H2O <=> L-Aspartate + Ammonia
+ORTHOLOGY   K01424  L-asparaginase [EC:3.5.1.1]
+            K05597  glutamin-(asparagin-)ase [EC:3.5.1.38]
+            K13051  L-asparaginase / beta-aspartyl-peptidase [EC:3.5.1.1 3.4.19.5]
+DBLINKS     RHEA: 21019
+///
+
+ENTRY       R00488                      Reaction
+NAME        N-acetyl-L-aspartate amidohydrolase
+DEFINITION  N-Acetyl-L-aspartate + H2O <=> Acetate + L-Aspartate
+EQUATION    C01042 + C00001 <=> C00033 + C00049
+RCLASS      RC00064  C00049_C01042
+            RC00300  C00033_C01042
+ENZYME      3.5.1.15
+PATHWAY     rn00250  Alanine, aspartate and glutamate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.1  In linear amides
+                3.5.1.15
+                 R00488  N-Acetyl-L-aspartate + H2O <=> Acetate + L-Aspartate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.5.1.15
+               R00546  N-Acyl-L-aspartate <=> Carboxylate
+                R00488  N-Acetyl-L-aspartate <=> Acetate
+ORTHOLOGY   K01437  aspartoacylase [EC:3.5.1.15]
+DBLINKS     RHEA: 59411
+///
+
+ENTRY       R00489                      Reaction
+NAME        L-aspartate 1-carboxy-lyase (beta-alanine-forming)
+DEFINITION  L-Aspartate <=> beta-Alanine + CO2
+EQUATION    C00049 <=> C00099 + C00011
+RCLASS      RC00299  C00049_C00099
+ENZYME      4.1.1.11        4.1.1.15
+PATHWAY     rn00410  beta-Alanine metabolism
+            rn00770  Pantothenate and CoA biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01240  Biosynthesis of cofactors
+MODULE      M00119  Pantothenate biosynthesis, valine/L-aspartate => pantothenate
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.1  Carboxy-lyases
+                4.1.1.11
+                 R00489  L-Aspartate <=> beta-Alanine + CO2
+                4.1.1.15
+                 R00489  L-Aspartate <=> beta-Alanine + CO2
+ORTHOLOGY   K01579  aspartate 1-decarboxylase [EC:4.1.1.11]
+            K01580  glutamate decarboxylase [EC:4.1.1.15]
+            K18933  tyrosine decarboxylase / aspartate 1-decarboxylase [EC:4.1.1.25 4.1.1.11]
+            K18966  sulfinoalanine decarboxylase / aspartate 1-decarboxylase [EC:4.1.1.29 4.1.1.11]
+            K24264  aspartate 1-decarboxylase [EC:4.1.1.11]
+DBLINKS     RHEA: 19500
+///
+
+ENTRY       R00490                      Reaction
+NAME        L-aspartate ammonia-lyase (fumarate-forming)
+DEFINITION  L-Aspartate <=> Fumarate + Ammonia
+EQUATION    C00049 <=> C00122 + C00014
+RCLASS      RC00316  C00049_C00122
+            RC02799  C00014_C00049
+ENZYME      4.3.1.1
+PATHWAY     rn00250  Alanine, aspartate and glutamate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.3  Carbon-nitrogen lyases
+               4.3.1  Ammonia-lyases
+                4.3.1.1
+                 R00490  L-Aspartate <=> Fumarate + Ammonia
+ORTHOLOGY   K01744  aspartate ammonia-lyase [EC:4.3.1.1]
+DBLINKS     RHEA: 16604
+///
+
+ENTRY       R00491                      Reaction
+NAME        aspartate racemase
+DEFINITION  L-Aspartate <=> D-Aspartate
+EQUATION    C00049 <=> C00402
+RCLASS      RC00302  C00049_C00402
+ENZYME      5.1.1.13
+PATHWAY     rn00250  Alanine, aspartate and glutamate metabolism
+            rn00470  D-Amino acid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.1  Racemases and epimerases
+               5.1.1  Acting on amino acids and derivatives
+                5.1.1.13
+                 R00491  L-Aspartate <=> D-Aspartate
+ORTHOLOGY   K01779  aspartate racemase [EC:5.1.1.13]
+DBLINKS     RHEA: 14976
+///
+
+ENTRY       R00497                      Reaction
+NAME        gamma-L-glutamyl-L-cysteine:glycine ligase (ADP-forming)
+DEFINITION  ATP + gamma-L-Glutamyl-L-cysteine + Glycine <=> ADP + Orthophosphate + Glutathione
+EQUATION    C00002 + C00669 + C00037 <=> C00008 + C00009 + C00051
+RCLASS      RC00002  C00002_C00008
+            RC00096  C00037_C00051
+            RC00141  C00051_C00669
+ENZYME      6.3.2.3
+PATHWAY     rn00480  Glutathione metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00118  Glutathione biosynthesis, glutamate => glutathione
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.3  Forming carbon-nitrogen bonds
+               6.3.2  Acid-D-amino-acid ligases (peptide synthases)
+                6.3.2.3
+                 R00497  ATP + gamma-L-Glutamyl-L-cysteine + Glycine <=> ADP + Orthophosphate + Glutathione
+ORTHOLOGY   K01920  glutathione synthase [EC:6.3.2.3]
+            K21456  glutathione synthase [EC:6.3.2.3]
+            K28983  glutamate---cysteine ligase / glutathione synthase [EC:6.3.2.2 6.3.2.3]
+DBLINKS     RHEA: 13560
+///
+
+ENTRY       R00505                      Reaction
+NAME        UDP-alpha-D-galactopyranose furanomutase
+DEFINITION  UDP-alpha-D-galactose <=> UDP-alpha-D-galactofuranose
+EQUATION    C00052 <=> C03733
+RCLASS      RC00317  C00052_C03733
+ENZYME      5.4.99.9
+PATHWAY     rn00052  Galactose metabolism
+            rn00520  Amino sugar and nucleotide sugar metabolism
+            rn01100  Metabolic pathways
+            rn01250  Biosynthesis of nucleotide sugars
+MODULE      M01004  UDP-Galf biosynthesis, UDP-Glc => UDP-Galf
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.4  Intramolecular transferases
+               5.4.99  Transferring other groups
+                5.4.99.9
+                 R00505  UDP-alpha-D-galactose <=> UDP-alpha-D-galactofuranose
+ORTHOLOGY   K01854  UDP-galactopyranose mutase [EC:5.4.99.9]
+            K28214  UDP-galactopyranose mutase [EC:5.4.99.9]
+DBLINKS     RHEA: 24135
+///
+
+ENTRY       R00508                      Reaction
+NAME        3'-phospho-5'-adenylyl sulfate 3'-phosphohydrolase
+DEFINITION  3'-Phosphoadenylyl sulfate + H2O <=> Adenylyl sulfate + Orthophosphate
+EQUATION    C00053 + C00001 <=> C00224 + C00009
+RCLASS      RC00078  C00053_C00224
+ENZYME      3.1.3.7
+PATHWAY     rn00920  Sulfur metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.3  Phosphoric-monoester hydrolases
+                3.1.3.7
+                 R00508  3'-Phosphoadenylyl sulfate + H2O <=> Adenylyl sulfate + Orthophosphate
+ORTHOLOGY   K01082  3'(2'), 5'-bisphosphate nucleotidase [EC:3.1.3.7]
+            K06881  bifunctional oligoribonuclease and PAP phosphatase NrnA [EC:3.1.3.7 3.1.13.3]
+            K15422  3'(2'), 5'-bisphosphate nucleotidase / inositol polyphosphate 1-phosphatase [EC:3.1.3.7 3.1.3.57]
+            K15759  Golgi-resident PAP phosphatase [EC:3.1.3.7]
+DBLINKS     RHEA: 77642
+///

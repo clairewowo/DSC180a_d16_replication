@@ -1,0 +1,206 @@
+ENTRY       R04224                      Reaction
+NAME        (S)-3-hydroxyisobutyryl-CoA hydro-lyase
+DEFINITION  2-Methylprop-2-enoyl-CoA + H2O <=> (S)-3-Hydroxyisobutyryl-CoA
+EQUATION    C03460 + C00001 <=> C06000
+RCLASS      RC01103  C03460_C06000
+ENZYME      4.2.1.17
+PATHWAY     rn00280  Valine, leucine and isoleucine degradation
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.17
+                 R04224  2-Methylprop-2-enoyl-CoA + H2O <=> (S)-3-Hydroxyisobutyryl-CoA
+            IUBMB reaction hierarchy [BR:br08202]
+             4. Lyase reactions
+              4.2.1.17
+               R02685  (3S)-3-Hydroxyacyl-CoA <=> trans-2,3-Dehydroacyl-CoA
+                R04224  (S)-3-Hydroxyisobutyryl-CoA <=> 2-Methylprop-2-enoyl-CoA
+ORTHOLOGY   K01692  enoyl-CoA hydratase [EC:4.2.1.17]
+            K01782  3-hydroxyacyl-CoA dehydrogenase / enoyl-CoA hydratase / 3-hydroxybutyryl-CoA epimerase [EC:1.1.1.35 4.2.1.17 5.1.2.3]
+            K01825  3-hydroxyacyl-CoA dehydrogenase / enoyl-CoA hydratase / 3-hydroxybutyryl-CoA epimerase / enoyl-CoA isomerase [EC:1.1.1.35 4.2.1.17 5.1.2.3 5.3.3.8]
+            K07511  enoyl-CoA hydratase [EC:4.2.1.17]
+            K07514  enoyl-CoA hydratase / 3-hydroxyacyl-CoA dehydrogenase / 3,2-trans-enoyl-CoA isomerase [EC:4.2.1.17 1.1.1.35 5.3.3.8]
+            K07515  enoyl-CoA hydratase / long-chain 3-hydroxyacyl-CoA dehydrogenase [EC:4.2.1.17 1.1.1.211]
+DBLINKS     RHEA: 31178
+///
+
+ENTRY       R04225                      Reaction
+NAME        (S)-3-methyl-2-oxopentanoate:[dihydrolipoyllysine-residue (2-methylpropanoyl)transferase] lipoyllysine 2-oxidoreductase (decarboxylating, acceptor-2-methylpropanoylating)
+DEFINITION  (S)-3-Methyl-2-oxopentanoic acid + Enzyme N6-(lipoyl)lysine <=> [Dihydrolipoyllysine-residue (2-methylpropanoyl)transferase] S-(2-methylbutanoyl)dihydrolipoyllysine + CO2
+EQUATION    C00671 + C15972 <=> C15979 + C00011
+COMMENT     3-methyl-2-oxobutanoate dehydrogenase complexes:3-methyl-2-oxobutanoate dehydrogenase
+            a part of multi-step reaction (see R04225+R03174+R07618, possibly identical to R03171)
+            subsequently R03174
+            TPP-dependent enzyme (see R07603+R07604)
+RCLASS      RC00627  C15972_C15979
+            RC02856  C00671_C15979
+ENZYME      1.2.4.4
+PATHWAY     rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.4  With a disulfide as acceptor
+                1.2.4.4
+                 R04225  (S)-3-Methyl-2-oxopentanoic acid + Enzyme N6-(lipoyl)lysine <=> [Dihydrolipoyllysine-residue (2-methylpropanoyl)transferase] S-(2-methylbutanoyl)dihydrolipoyllysine + CO2
+ORTHOLOGY   K00166  2-oxoisovalerate dehydrogenase E1 component subunit alpha [EC:1.2.4.4]
+            K00167  2-oxoisovalerate dehydrogenase E1 component subunit beta [EC:1.2.4.4]
+            K11381  2-oxoisovalerate dehydrogenase E1 component [EC:1.2.4.4]
+///
+
+ENTRY       R04231                      Reaction
+NAME        (R)-4'-phosphopantothenate:L-cysteine ligase
+DEFINITION  CTP + D-4'-Phosphopantothenate + L-Cysteine <=> CMP + Diphosphate + (R)-4'-Phosphopantothenoyl-L-cysteine
+EQUATION    C00063 + C03492 + C00097 <=> C00055 + C00013 + C04352
+RCLASS      RC00002  C00055_C00063
+            RC00064  C00097_C04352
+            RC00090  C03492_C04352
+ENZYME      6.3.2.5
+PATHWAY     rn00770  Pantothenate and CoA biosynthesis
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00120  Coenzyme A biosynthesis, pantothenate => CoA
+            M00914  Coenzyme A biosynthesis, archaea, 2-oxoisovalerate => 4-phosphopantoate => CoA
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.3  Forming carbon-nitrogen bonds
+               6.3.2  Acid-D-amino-acid ligases (peptide synthases)
+                6.3.2.5
+                 R04231  CTP + D-4'-Phosphopantothenate + L-Cysteine <=> CMP + Diphosphate + (R)-4'-Phosphopantothenoyl-L-cysteine
+ORTHOLOGY   K13038  phosphopantothenoylcysteine decarboxylase / phosphopantothenate---cysteine ligase [EC:4.1.1.36 6.3.2.5]
+            K21977  phosphopantothenate---cysteine ligase (CTP) [EC:6.3.2.5]
+DBLINKS     RHEA: 19400
+///
+
+ENTRY       R04237                      Reaction
+NAME        S-adenosyl-L-methionine:magnesium-protoporphyrin-IX O-methyltransferase
+DEFINITION  S-Adenosyl-L-methionine + Magnesium protoporphyrin <=> S-Adenosyl-L-homocysteine + Magnesium protoporphyrin monomethyl ester
+EQUATION    C00019 + C03516 <=> C00021 + C04536
+RCLASS      RC00003  C00019_C00021
+            RC00460  C03516_C04536
+ENZYME      2.1.1.11
+PATHWAY     rn00860  Porphyrin metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.11
+                 R04237  S-Adenosyl-L-methionine + Magnesium protoporphyrin <=> S-Adenosyl-L-homocysteine + Magnesium protoporphyrin monomethyl ester
+ORTHOLOGY   K03428  magnesium-protoporphyrin O-methyltransferase [EC:2.1.1.11]
+DBLINKS     RHEA: 17812
+///
+
+ENTRY       R04238                      Reaction
+NAME        aminoacyl-tRNA aminoacylhydrolase
+DEFINITION  N-Substituted aminoacyl-tRNA + H2O <=> N-Substituted amino acid + tRNA
+EQUATION    C03880 + C00001 <=> C03523 + C00066
+RCLASS      RC00055  C00066_C03880
+            RC00523  C03523_C03880
+ENZYME      3.1.1.29
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.1  Carboxylic-ester hydrolases
+                3.1.1.29
+                 R04238  N-Substituted aminoacyl-tRNA + H2O <=> N-Substituted amino acid + tRNA
+DBLINKS     RHEA: 54451
+///
+
+ENTRY       R04241                      Reaction
+NAME        tetrahydropteroyl-gamma-polyglutamate:L-glutamate gamma-ligase (ADP-forming)
+DEFINITION  ATP + THF-polyglutamate(n) + L-Glutamate <=> ADP + Orthophosphate + THF-polyglutamate(n+1)
+EQUATION    C00002 + C03541(n) + C00025 <=> C00008 + C00009 + C03541(n+1)
+RCLASS      RC00002  C00002_C00008
+            RC00064  C00025_C03541
+ENZYME      6.3.2.17
+PATHWAY     rn00790  Folate biosynthesis
+            rn01240  Biosynthesis of cofactors
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.3  Forming carbon-nitrogen bonds
+               6.3.2  Acid-D-amino-acid ligases (peptide synthases)
+                6.3.2.17
+                 R04241  ATP + THF-polyglutamate(n) + L-Glutamate <=> ADP + Orthophosphate + THF-polyglutamate(n+1)
+            IUBMB reaction hierarchy [BR:br08202]
+             6. Ligase reactions
+              6.3.2.17
+               R04241  THF-polyglutamate <=> THF-polyglutamate
+ORTHOLOGY   K01930  folylpolyglutamate synthase [EC:6.3.2.17]
+            K11754  dihydrofolate synthase / folylpolyglutamate synthase [EC:6.3.2.12 6.3.2.17]
+            K22099  dihydrofolate synthase / folylpolyglutamate synthase [EC:6.3.2.12 6.3.2.17]
+DBLINKS     RHEA: 10583
+///
+
+ENTRY       R04258                      Reaction
+DEFINITION  4-Chlorocatechol + Oxygen <=> 3-Chloro-cis,cis-muconate
+EQUATION    C02375 + C00007 <=> C03585
+COMMENT     catechol 1,2-dioxygenase
+RCLASS      RC00388  C02375_C03585
+ENZYME      1.13.11.1
+PATHWAY     rn00361  Chlorocyclohexane and chlorobenzene degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.13  Acting on single donors with incorporation of molecular oxygen (oxygenases)
+               1.13.11  With incorporation of two atoms of oxygen
+                1.13.11.1
+                 R04258  4-Chlorocatechol + Oxygen <=> 3-Chloro-cis,cis-muconate
+ORTHOLOGY   K03381  catechol 1,2-dioxygenase [EC:1.13.11.1]
+DBLINKS     RHEA: 48579
+///
+
+ENTRY       R04259                      Reaction
+NAME        (2R)-2-chloro-2,5-dihydro-5-oxofuran-2-acetate lyase (ring-opening)
+DEFINITION  2-Chloro-2,5-dihydro-5-oxofuran-2-acetate <=> 3-Chloro-cis,cis-muconate
+EQUATION    C04522 <=> C03585
+RCLASS      RC01108  C03585_C04522
+ENZYME      5.5.1.7
+PATHWAY     rn00361  Chlorocyclohexane and chlorobenzene degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.5  Intramolecular lyases
+               5.5.1  Intramolecular lyases (only sub-subclass identified to date)
+                5.5.1.7
+                 R04259  2-Chloro-2,5-dihydro-5-oxofuran-2-acetate <=> 3-Chloro-cis,cis-muconate
+ORTHOLOGY   K01860  chloromuconate cycloisomerase [EC:5.5.1.7]
+DBLINKS     RHEA: 11035
+///
+
+ENTRY       R04260                      Reaction
+NAME        5-oxo-2,5-dihydrofuran-2-acetate delta3-delat2-isomerase
+DEFINITION  2,5-Dihydro-5-oxofuran-2-acetate <=> 2-Oxo-2,3-dihydrofuran-5-acetate
+EQUATION    C04105 <=> C03586
+RCLASS      RC01109  C03586_C04105
+ENZYME      5.3.3.4
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.3  Intramolecular oxidoreductases
+               5.3.3  Transposing C=C bonds
+                5.3.3.4
+                 R04260  2,5-Dihydro-5-oxofuran-2-acetate <=> 2-Oxo-2,3-dihydrofuran-5-acetate
+///
+
+ENTRY       R04266                      Reaction
+NAME        CDP-3,6-dideoxy-D-glucose 2-epimerase
+DEFINITION  CDP-3,6-dideoxy-D-glucose <=> CDP-3,6-dideoxy-D-mannose
+EQUATION    C03598 <=> C03599
+RCLASS      RC00528  C03598_C03599
+ENZYME      5.1.3.10
+PATHWAY     rn00541  Biosynthesis of various nucleotide sugars
+            rn01100  Metabolic pathways
+            rn01250  Biosynthesis of nucleotide sugars
+MODULE      M01029  CDP-Tyv biosynthesis, Glc-1P => CDP-Par => CDP-Tyv
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.1  Racemases and epimerases
+               5.1.3  Acting on carbohydrates and derivatives
+                5.1.3.10
+                 R04266  CDP-3,6-dideoxy-D-glucose <=> CDP-3,6-dideoxy-D-mannose
+ORTHOLOGY   K12454  CDP-paratose 2-epimerase [EC:5.1.3.10]
+DBLINKS     RHEA: 21659
+///

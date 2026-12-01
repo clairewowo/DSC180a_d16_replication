@@ -1,0 +1,200 @@
+ENTRY       R06529                      Reaction
+NAME        adenosylcobyric acid:(R)-1-aminopropan-2-yl phosphate ligase
+DEFINITION  Adenosyl cobyrinate hexaamide + D-1-Aminopropan-2-ol O-phosphate + ATP <=> Adenosyl cobinamide phosphate + ADP + Orthophosphate
+EQUATION    C06507 + C04122 + C00002 <=> C06509 + C00008 + C00009
+RCLASS      RC00002  C00002_C00008
+            RC00090  C06507_C06509
+            RC00096  C04122_C06509
+ENZYME      6.3.1.10
+PATHWAY     rn00860  Porphyrin metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00122  Cobalamin biosynthesis, cobyrinate a,c-diamide => cobalamin
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.3  Forming carbon-nitrogen bonds
+               6.3.1  Acid-D-ammonia (or amine) ligases (amide synthases)
+                6.3.1.10
+                 R06529  Adenosyl cobyrinate hexaamide + D-1-Aminopropan-2-ol O-phosphate + ATP <=> Adenosyl cobinamide phosphate + ADP + Orthophosphate
+ORTHOLOGY   K02225  cobalamin biosynthesis protein CobC
+            K02227  adenosylcobinamide-phosphate synthase [EC:6.3.1.10]
+DBLINKS     RHEA: 21899
+///
+
+ENTRY       R06530                      Reaction
+NAME        L-threonine-O-3-phosphate carboxy-lyase
+DEFINITION  L-Threonine O-3-phosphate <=> D-1-Aminopropan-2-ol O-phosphate + CO2
+EQUATION    C12147 <=> C04122 + C00011
+RCLASS      RC00517  C04122_C12147
+ENZYME      4.1.1.81
+PATHWAY     rn00860  Porphyrin metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.1  Carboxy-lyases
+                4.1.1.81
+                 R06530  L-Threonine O-3-phosphate <=> D-1-Aminopropan-2-ol O-phosphate + CO2
+ORTHOLOGY   K04720  threonine-phosphate decarboxylase [EC:4.1.1.81]
+DBLINKS     RHEA: 11495
+///
+
+ENTRY       R06558                      Reaction
+DEFINITION  Adenosyl cobinamide + GTP <=> Adenosyl cobinamide phosphate + GDP
+EQUATION    C06508 + C00044 <=> C06509 + C00035
+RCLASS      RC00002  C00035_C00044
+            RC00428  C06508_C06509
+ENZYME      2.7.1.156
+PATHWAY     rn00860  Porphyrin metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00122  Cobalamin biosynthesis, cobyrinate a,c-diamide => cobalamin
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.156
+                 R06558  Adenosyl cobinamide + GTP <=> Adenosyl cobinamide phosphate + GDP
+ORTHOLOGY   K02231  adenosylcobinamide kinase / adenosylcobinamide-phosphate guanylyltransferase [EC:2.7.1.156 2.7.7.62]
+DBLINKS     RHEA: 15768
+///
+
+ENTRY       R06562                      Reaction
+NAME        vestitone:NADP+ oxidoreductase
+DEFINITION  2'-Hydroxyformononetin + NADPH + H+ <=> (-)-Vestitone + NADP+
+EQUATION    C02920 + C00005 + C00080 <=> C00786 + C00006
+COMMENT     isoflavone reductase
+RCLASS      RC00001  C00005_C00006
+            RC00805  C00786_C02920
+ENZYME      1.3.1.45
+PATHWAY     rn00943  Isoflavonoid biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00942  Pterocarpan biosynthesis, daidzein => medicarpin
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.1  With NAD+ or NADP+ as acceptor
+                1.3.1.45
+                 R06562  2'-Hydroxyformononetin + NADPH + H+ <=> (-)-Vestitone + NADP+
+ORTHOLOGY   K05281  2'-hydroxyisoflavone reductase [EC:1.3.1.45]
+DBLINKS     RHEA: 22563
+///
+
+ENTRY       R06563                      Reaction
+NAME        ferreirin:NADP+ oxidoreductase
+DEFINITION  2'-Hydroxybiochanin A + NADPH + H+ <=> Ferreirin + NADP+
+EQUATION    C12135 + C00005 + C00080 <=> C10419 + C00006
+COMMENT     isoflavone reductase
+RCLASS      RC00001  C00005_C00006
+            RC00805  C10419_C12135
+ENZYME      1.3.1.45
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.1  With NAD+ or NADP+ as acceptor
+                1.3.1.45
+                 R06563  2'-Hydroxybiochanin A + NADPH + H+ <=> Ferreirin + NADP+
+ORTHOLOGY   K05281  2'-hydroxyisoflavone reductase [EC:1.3.1.45]
+///
+
+ENTRY       R06570                      Reaction
+NAME        cinnamyl-alcohol:NADP+ oxidoreductase
+DEFINITION  5-Hydroxyconiferaldehyde + NADPH + H+ <=> 5-Hydroxyconiferyl alcohol + NADP+
+EQUATION    C12204 + C00005 + C00080 <=> C12205 + C00006
+COMMENT     cinnamyl alcohol dehydrogenase
+RCLASS      RC00001  C00005_C00006
+            RC00649  C12204_C12205
+ENZYME      1.1.1.195
+PATHWAY     rn00940  Phenylpropanoid biosynthesis
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.195
+                 R06570  5-Hydroxyconiferaldehyde + NADPH + H+ <=> 5-Hydroxyconiferyl alcohol + NADP+
+ORTHOLOGY   K00083  cinnamyl-alcohol dehydrogenase [EC:1.1.1.195]
+            K22395  cinnamyl-alcohol dehydrogenase [EC:1.1.1.195]
+///
+
+ENTRY       R06571                      Reaction
+NAME        cinnamyl-alcohol:NADP+ oxidoreductase
+DEFINITION  Caffeic aldehyde + NADPH + H+ <=> Caffeyl alcohol + NADP+
+EQUATION    C10945 + C00005 + C00080 <=> C12206 + C00006
+COMMENT     cinnamyl alcohol dehydrogenase
+RCLASS      RC00001  C00005_C00006
+            RC00649  C10945_C12206
+ENZYME      1.1.1.195
+PATHWAY     rn00940  Phenylpropanoid biosynthesis
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.195
+                 R06571  Caffeic aldehyde + NADPH + H+ <=> Caffeyl alcohol + NADP+
+ORTHOLOGY   K00083  cinnamyl-alcohol dehydrogenase [EC:1.1.1.195]
+DBLINKS     RHEA: 45731
+///
+
+ENTRY       R06578                      Reaction
+NAME        S-adenosyl-L-methionine:caffeoyl-CoA 3-O-methyltransferase
+DEFINITION  5-Hydroxyferuloyl-CoA + S-Adenosyl-L-methionine <=> Sinapoyl-CoA + S-Adenosyl-L-homocysteine
+EQUATION    C12203 + C00019 <=> C00411 + C00021
+COMMENT     caffeoyl-CoA 3-O-methyltransferase
+RCLASS      RC00003  C00019_C00021
+            RC00392  C00411_C12203
+ENZYME      2.1.1.104
+PATHWAY     rn00940  Phenylpropanoid biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.104
+                 R06578  5-Hydroxyferuloyl-CoA + S-Adenosyl-L-methionine <=> Sinapoyl-CoA + S-Adenosyl-L-homocysteine
+ORTHOLOGY   K00588  caffeoyl-CoA O-methyltransferase [EC:2.1.1.104]
+DBLINKS     RHEA: 64863
+///
+
+ENTRY       R06583                      Reaction
+NAME        4-coumarate:CoA ligase (AMP-forming)
+DEFINITION  5-Hydroxyferulic acid + CoA + ATP <=> 5-Hydroxyferuloyl-CoA + AMP + Diphosphate
+EQUATION    C05619 + C00010 + C00002 <=> C12203 + C00020 + C00013
+COMMENT     4-Coumarate: CoA ligase
+RCLASS      RC00004  C00010_C12203
+            RC00131  C05619_C12203
+ENZYME      6.2.1.12
+PATHWAY     rn00940  Phenylpropanoid biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.2  Forming carbon-sulfur bonds
+               6.2.1  Acid-thiol ligases
+                6.2.1.12
+                 R06583  5-Hydroxyferulic acid + CoA + ATP <=> 5-Hydroxyferuloyl-CoA + AMP + Diphosphate
+ORTHOLOGY   K01904  4-coumarate--CoA ligase [EC:6.2.1.12]
+///
+
+ENTRY       R06590                      Reaction
+NAME        sedoheptulose-7-phosphate:D-glyceraldehyde-3-phosphate glycolaldehydetransferase;
+            sedoheptulose-7-phosphate:D-glyceraldehyde-3-phosphate glycolaldehydetransferase
+DEFINITION  Aminofructose 6-phosphate + D-Ribose 5-phosphate <=> Iminoerythrose 4-phosphate + Sedoheptulose 7-phosphate
+EQUATION    C12214 + C00117 <=> C12215 + C05382
+COMMENT     transketorase
+RCLASS      RC00571  C00117_C05382
+            RC01560  C12214_C12215
+ENZYME      2.2.1.1
+PATHWAY     rn01051  Biosynthesis of ansamycins
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.2  Transferring aldehyde or ketonic groups
+               2.2.1  Transketolases and transaldolases
+                2.2.1.1
+                 R06590  Aminofructose 6-phosphate + D-Ribose 5-phosphate <=> Iminoerythrose 4-phosphate + Sedoheptulose 7-phosphate
+ORTHOLOGY   K00615  transketolase [EC:2.2.1.1]
+///

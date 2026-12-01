@@ -1,0 +1,228 @@
+ENTRY       R06286                      Reaction
+NAME        chlorophyllide-a:NADP+ 7,8-oxidoreductase
+DEFINITION  Divinyl chlorophyllide a + NADP+ <=> Divinylprotochlorophyllide + NADPH + H+
+EQUATION    C11832 + C00006 <=> C11831 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC01008  C11831_C11832
+ENZYME      1.3.1.33
+PATHWAY     rn00860  Porphyrin metabolism
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.1  With NAD+ or NADP+ as acceptor
+                1.3.1.33
+                 R06286  Divinyl chlorophyllide a + NADP+ <=> Divinylprotochlorophyllide + NADPH + H+
+ORTHOLOGY   K00218  protochlorophyllide reductase [EC:1.3.1.33]
+///
+
+ENTRY       R06361                      Reaction
+NAME        acyl-CoA:isopenicillin N N-acyltransferase
+DEFINITION  Isopenicillin N + Acyl-CoA + H2O <=> Penicillin + CoA + L-2-Aminoadipate
+EQUATION    C05557 + C00040 + C00001 <=> C00395 + C00010 + C00956
+COMMENT     specific reaction: R04868
+RCLASS      RC00004  C00010_C00040
+            RC00090  C00956_C05557
+            RC02908  C00395_C05557
+ENZYME      2.3.1.164
+PATHWAY     rn00311  Penicillin and cephalosporin biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00672  Penicillin biosynthesis, aminoadipate + cycteine + valine => penicillin
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.164
+                 R06361  Isopenicillin N + Acyl-CoA + H2O <=> Penicillin + CoA + L-2-Aminoadipate
+ORTHOLOGY   K10852  isopenicillin-N N-acyltransferase [EC:2.3.1.164]
+///
+
+ENTRY       R06363                      Reaction
+NAME        penicillin hydrolase
+DEFINITION  Penicillin + H2O <=> Penicilloic acid
+EQUATION    C00395 + C00001 <=> C06567
+RCLASS      RC01499  C00395_C06567
+ENZYME      3.5.2.6
+PATHWAY     rn00311  Penicillin and cephalosporin biosynthesis
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.2  In cyclic amides
+                3.5.2.6
+                 R06363  Penicillin + H2O <=> Penicilloic acid
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.5.2.6
+               R03743  beta-Lactam <=> Substituted beta-amino acid
+                R06363  Penicillin <=> Penicilloic acid
+ORTHOLOGY   K01467  beta-lactamase class C [EC:3.5.2.6]
+            K17836  beta-lactamase class A [EC:3.5.2.6]
+            K17837  metallo-beta-lactamase class B [EC:3.5.2.6]
+            K17838  beta-lactamase class D [EC:3.5.2.6]
+            K18698  beta-lactamase class A TEM [EC:3.5.2.6]
+            K18699  beta-lactamase class A SHV [EC:3.5.2.6]
+            K18766  beta-lactamase class A BlaZ [EC:3.5.2.6]
+            K18767  beta-lactamase class A CTX-M [EC:3.5.2.6]
+///
+
+ENTRY       R06366                      Reaction
+NAME        aldehyde:NAD+ oxidoreductase
+DEFINITION  Perillyl aldehyde + H2O + NAD+ <=> Perillic acid + NADH + H+
+EQUATION    C02576 + C00001 + C00003 <=> C11924 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC01500  C02576_C11924
+ENZYME      1.2.1.3
+PATHWAY     rn00903  Limonene degradation
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.3
+                 R06366  Perillyl aldehyde + H2O + NAD+ <=> Perillic acid + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.2.1.3
+               R00538  Aldehyde <=> Carboxylate
+                R06366  Perillyl aldehyde <=> Perillic acid
+ORTHOLOGY   K00128  aldehyde dehydrogenase (NAD+) [EC:1.2.1.3]
+DBLINKS     RHEA: 31302
+///
+
+ENTRY       R06411                      Reaction
+NAME        3-hydroxy-2,6-dimethyl-5-methylene-heptanoyl-CoA hydro-lyase
+DEFINITION  cis-2-Methyl-5-isopropylhexa-2,5-dienoyl-CoA + H2O <=> 3-Hydroxy-2,6-dimethyl-5-methylene-heptanoyl-CoA
+EQUATION    C11946 + C00001 <=> C11947
+COMMENT     unclear reaction
+RCLASS      RC01217  C11946_C11947
+ENZYME      4.2.1.17
+PATHWAY     rn00907  Pinene, camphor and geraniol degradation
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.17
+                 R06411  cis-2-Methyl-5-isopropylhexa-2,5-dienoyl-CoA + H2O <=> 3-Hydroxy-2,6-dimethyl-5-methylene-heptanoyl-CoA
+ORTHOLOGY   K01692  enoyl-CoA hydratase [EC:4.2.1.17]
+            K01782  3-hydroxyacyl-CoA dehydrogenase / enoyl-CoA hydratase / 3-hydroxybutyryl-CoA epimerase [EC:1.1.1.35 4.2.1.17 5.1.2.3]
+            K01825  3-hydroxyacyl-CoA dehydrogenase / enoyl-CoA hydratase / 3-hydroxybutyryl-CoA epimerase / enoyl-CoA isomerase [EC:1.1.1.35 4.2.1.17 5.1.2.3 5.3.3.8]
+///
+
+ENTRY       R06412                      Reaction
+NAME        trans-2-methyl-5-isopropylhexa-2,5-dienoyl-CoA hydro-lyase
+DEFINITION  trans-2-Methyl-5-isopropylhexa-2,5-dienoyl-CoA + H2O <=> 3-Hydroxy-2,6-dimethyl-5-methylene-heptanoyl-CoA
+EQUATION    C11945 + C00001 <=> C11947
+COMMENT     unclear reaction
+RCLASS      RC01217  C11945_C11947
+ENZYME      4.2.1.17
+PATHWAY     rn00907  Pinene, camphor and geraniol degradation
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.17
+                 R06412  trans-2-Methyl-5-isopropylhexa-2,5-dienoyl-CoA + H2O <=> 3-Hydroxy-2,6-dimethyl-5-methylene-heptanoyl-CoA
+ORTHOLOGY   K01692  enoyl-CoA hydratase [EC:4.2.1.17]
+            K01782  3-hydroxyacyl-CoA dehydrogenase / enoyl-CoA hydratase / 3-hydroxybutyryl-CoA epimerase [EC:1.1.1.35 4.2.1.17 5.1.2.3]
+            K01825  3-hydroxyacyl-CoA dehydrogenase / enoyl-CoA hydratase / 3-hydroxybutyryl-CoA epimerase / enoyl-CoA isomerase [EC:1.1.1.35 4.2.1.17 5.1.2.3 5.3.3.8]
+///
+
+ENTRY       R06447                      Reaction
+NAME        (2E,6E)-farnesyl-diphosphate:isopentenyl-diphosphate cistransferase (adding 8 isopentenyl units)
+DEFINITION  trans,trans-Farnesyl diphosphate + 8 Isopentenyl diphosphate <=> di-trans,poly-cis-Undecaprenyl diphosphate + 8 Diphosphate
+EQUATION    C00448 + 8 C00129 <=> C04574 + 8 C00013
+COMMENT     8-step reaction (see R05555+R08748+R08749+R08750+R08751+R08752+R08753+R07269)
+RCLASS      RC00279  C00129_C04574
+            RC02839  C00448_C04574
+ENZYME      2.5.1.31
+PATHWAY     rn00550  Peptidoglycan biosynthesis
+            rn00900  Terpenoid backbone biosynthesis
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.31
+                 R06447  trans,trans-Farnesyl diphosphate + 8 Isopentenyl diphosphate <=> di-trans,poly-cis-Undecaprenyl diphosphate + 8 Diphosphate
+ORTHOLOGY   K00806  undecaprenyl diphosphate synthase [EC:2.5.1.31]
+DBLINKS     RHEA: 27554
+///
+
+ENTRY       R06513                      Reaction
+NAME        dTDPglucose 4,6-hydro-lyase
+DEFINITION  dTDP-glucose <=> dTDP-4-oxo-6-deoxy-D-glucose + H2O
+EQUATION    C00842 <=> C11907 + C00001
+RCLASS      RC00402  C00842_C11907
+ENZYME      4.2.1.46
+PATHWAY     rn00521  Streptomycin biosynthesis
+            rn00523  Polyketide sugar unit biosynthesis
+            rn00525  Acarbose and validamycin biosynthesis
+            rn00541  Biosynthesis of various nucleotide sugars
+            rn01055  Biosynthesis of vancomycin group antibiotics
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01250  Biosynthesis of nucleotide sugars
+MODULE      M00793  dTDP-L-Rha biosynthesis, Glc-1P => dTDP-L-Rha
+            M01022  dTDP-6-deoxy-L-Tal biosynthesis, Glc-1P => dTDP-6-deoxy-L-Tal
+            M01023  dTDP-D-Fuc3NAc biosynthesis, Glc-1P => dTDP-D-Fuc3NAc
+            M01024  dTDP-Qui3NAc biosynthesis, Glc-1P => dTDP-Qui3NAc
+            M01025  dTDP-D-Fuc4NAc biosynthesis, Glc-1P => dTDP-D-Fuc4NAc
+            M01026  dTDP-Qui4NAc biosynthesis, Glc-1P => dTDP-Qui4NAc
+            M01027  dTDP-D-Fucf biosynthesis, Glc-1P => dTDP-D-Fucf
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.46
+                 R06513  dTDP-glucose <=> dTDP-4-oxo-6-deoxy-D-glucose + H2O
+ORTHOLOGY   K01710  dTDP-glucose 4,6-dehydratase [EC:4.2.1.46]
+DBLINKS     RHEA: 17224
+///
+
+ENTRY       R06514                      Reaction
+NAME        dTDP-4-dehydro-6-deoxy-alpha-D-glucose 3,5-epimerase;
+            dTDP-4-dehydro-6-deoxy-D-glucose 3,5-epimerase
+DEFINITION  dTDP-4-oxo-6-deoxy-D-glucose <=> dTDP-4-dehydro-beta-L-rhamnose
+EQUATION    C11907 <=> C00688
+RCLASS      RC01531  C00688_C11907
+ENZYME      5.1.3.13
+PATHWAY     rn00521  Streptomycin biosynthesis
+            rn00523  Polyketide sugar unit biosynthesis
+            rn00541  Biosynthesis of various nucleotide sugars
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01250  Biosynthesis of nucleotide sugars
+MODULE      M00793  dTDP-L-Rha biosynthesis, Glc-1P => dTDP-L-Rha
+            M01022  dTDP-6-deoxy-L-Tal biosynthesis, Glc-1P => dTDP-6-deoxy-L-Tal
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.1  Racemases and epimerases
+               5.1.3  Acting on carbohydrates and derivatives
+                5.1.3.13
+                 R06514  dTDP-4-oxo-6-deoxy-D-glucose <=> dTDP-4-dehydro-beta-L-rhamnose
+ORTHOLOGY   K01790  dTDP-4-dehydrorhamnose 3,5-epimerase [EC:5.1.3.13]
+            K23987  dTDP-4-dehydrorhamnose 3,5-epimerase/reductase [EC:5.1.3.13 1.1.1.133]
+DBLINKS     RHEA: 16972
+///
+
+ENTRY       R06516                      Reaction
+NAME        sphingosine-1-phosphate palmitaldehyde-lyase (phosphoethanolamine-forming)
+DEFINITION  Sphingosine 1-phosphate <=> Ethanolamine phosphate + Hexadecenal
+EQUATION    C06124 <=> C00346 + C06123
+RCLASS      RC00264  C00346_C06124
+            RC01266  C06123_C06124
+ENZYME      4.1.2.27        4.1.2.-
+PATHWAY     rn00600  Sphingolipid metabolism
+            rn01100  Metabolic pathways
+MODULE      M00100  Sphingosine degradation
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.2  Aldehyde-lyases
+                4.1.2.27
+                 R06516  Sphingosine 1-phosphate <=> Ethanolamine phosphate + Hexadecenal
+                4.1.2.-
+                 R06516  Sphingosine 1-phosphate <=> Ethanolamine phosphate + Hexadecenal
+ORTHOLOGY   K01634  sphinganine-1-phosphate aldolase [EC:4.1.2.27]
+///

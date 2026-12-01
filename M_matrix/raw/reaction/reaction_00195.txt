@@ -1,0 +1,226 @@
+ENTRY       R05241                      Reaction
+NAME        cis-2,3-dihydro-2,3-dihydroxy-4'-chlorobiphenyl:NAD+ oxidoreductase
+DEFINITION  cis-2,3-Dihydro-2,3-dihydroxy-4'-chlorobiphenyl + NAD+ <=> 2,3-Dihydroxy-4'-chlorobiphenyl + NADH + H+
+EQUATION    C06585 + C00003 <=> C06586 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00534  C06585_C06586
+ENZYME      1.3.1.56
+PATHWAY     rn00621  Dioxin degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01220  Degradation of aromatic compounds
+MODULE      M00543  Biphenyl degradation, biphenyl => 2-oxopent-4-enoate + benzoate
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.1  With NAD+ or NADP+ as acceptor
+                1.3.1.56
+                 R05241  cis-2,3-Dihydro-2,3-dihydroxy-4'-chlorobiphenyl + NAD+ <=> 2,3-Dihydroxy-4'-chlorobiphenyl + NADH + H+
+ORTHOLOGY   K08690  cis-2,3-dihydrobiphenyl-2,3-diol dehydrogenase [EC:1.3.1.56]
+///
+
+ENTRY       R05245                      Reaction
+NAME        2,3-dihydroxy-4'-chlorobiphenyl:oxygen 1,2-oxidoreductase (decyclizing)
+DEFINITION  2,3-Dihydroxy-4'-chlorobiphenyl + Oxygen <=> 2-Hydroxy-6-oxo-6-(4'-chlorophenyl)-hexa-2,4-dienoate
+EQUATION    C06586 + C00007 <=> C06587
+RCLASS      RC01306  C06586_C06587
+ENZYME      1.13.11.39
+PATHWAY     rn00621  Dioxin degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01220  Degradation of aromatic compounds
+MODULE      M00543  Biphenyl degradation, biphenyl => 2-oxopent-4-enoate + benzoate
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.13  Acting on single donors with incorporation of molecular oxygen (oxygenases)
+               1.13.11  With incorporation of two atoms of oxygen
+                1.13.11.39
+                 R05245  2,3-Dihydroxy-4'-chlorobiphenyl + Oxygen <=> 2-Hydroxy-6-oxo-6-(4'-chlorophenyl)-hexa-2,4-dienoate
+ORTHOLOGY   K00462  biphenyl-2,3-diol 1,2-dioxygenase [EC:1.13.11.39]
+///
+
+ENTRY       R05259                      Reaction
+NAME        parathion,NADPH---hemoprotein reductase:oxygen oxidoreductase (paraoxon-forming)
+DEFINITION  Parathion + [Reduced NADPH---hemoprotein reductase] + Oxygen <=> Paraoxon + [Oxidized NADPH---hemoprotein reductase] + Sulfur + H2O
+EQUATION    C06604 + C03024 + C00007 <=> C06606 + C03161 + C00087 + C00001
+COMMENT     The product sulfur is reactive (e.g. forming hydrodisulfide with cysteine residue)
+RCLASS      RC01311  C06604_C06606
+ENZYME      1.14.14.1
+PATHWAY     rn00627  Aminobenzoate degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.1
+                 R05259  Parathion + [Reduced NADPH---hemoprotein reductase] + Oxygen <=> Paraoxon + [Oxidized NADPH---hemoprotein reductase] + Sulfur + H2O
+ORTHOLOGY   K14338  cytochrome P450 / NADPH-cytochrome P450 reductase [EC:1.14.14.1 1.6.2.4]
+///
+
+ENTRY       R05261                      Reaction
+NAME        biphenyl,NADH:oxygen oxidoreductase (2,3-hydroxylating)
+DEFINITION  4-Chlorobiphenyl + Oxygen + NADH + H+ <=> cis-2,3-Dihydro-2,3-dihydroxy-4'-chlorobiphenyl + NAD+
+EQUATION    C06584 + C00007 + C00004 + C00080 <=> C06585 + C00003
+RCLASS      RC00001  C00003_C00004
+            RC00098  C06584_C06585
+ENZYME      1.14.12.18
+PATHWAY     rn00621  Dioxin degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01220  Degradation of aromatic compounds
+MODULE      M00543  Biphenyl degradation, biphenyl => 2-oxopent-4-enoate + benzoate
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.12  With NADH or NADPH as one donor, and incorporation of two atoms of oxygen into the other donor
+                1.14.12.18
+                 R05261  4-Chlorobiphenyl + Oxygen + NADH + H+ <=> cis-2,3-Dihydro-2,3-dihydroxy-4'-chlorobiphenyl + NAD+
+ORTHOLOGY   K08689  biphenyl 2,3-dioxygenase subunit alpha [EC:1.14.12.18]
+            K15750  biphenyl 2,3-dioxygenase subunit beta [EC:1.14.12.18]
+            K18087  biphenyl 2,3-dioxygenase ferredoxin component
+            K18088  biphenyl 2,3-dioxygenase ferredoxin reductase component [EC:1.18.1.3]
+///
+
+ENTRY       R05262                      Reaction
+DEFINITION  4-Chlorobiphenyl + Oxygen + NADPH + H+ <=> cis-2,3-Dihydro-2,3-dihydroxy-4'-chlorobiphenyl + NADP+
+EQUATION    C06584 + C00007 + C00005 + C00080 <=> C06585 + C00006
+RCLASS      RC00001  C00005_C00006
+            RC00098  C06584_C06585
+ENZYME      1.14.12.18
+PATHWAY     rn00621  Dioxin degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01220  Degradation of aromatic compounds
+MODULE      M00543  Biphenyl degradation, biphenyl => 2-oxopent-4-enoate + benzoate
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.12  With NADH or NADPH as one donor, and incorporation of two atoms of oxygen into the other donor
+                1.14.12.18
+                 R05262  4-Chlorobiphenyl + Oxygen + NADPH + H+ <=> cis-2,3-Dihydro-2,3-dihydroxy-4'-chlorobiphenyl + NADP+
+ORTHOLOGY   K08689  biphenyl 2,3-dioxygenase subunit alpha [EC:1.14.12.18]
+            K15750  biphenyl 2,3-dioxygenase subunit beta [EC:1.14.12.18]
+            K18087  biphenyl 2,3-dioxygenase ferredoxin component
+            K18088  biphenyl 2,3-dioxygenase ferredoxin reductase component [EC:1.18.1.3]
+///
+
+ENTRY       R05263                      Reaction
+NAME        biphenyl,NADH2:oxygen oxidoreductase (2,3-hydroxylating)
+DEFINITION  Biphenyl + Oxygen + NADH + H+ <=> cis-2,3-Dihydro-2,3-dihydroxybiphenyl + NAD+
+EQUATION    C06588 + C00007 + C00004 + C00080 <=> C06589 + C00003
+RCLASS      RC00001  C00003_C00004
+            RC00098  C06588_C06589
+ENZYME      1.14.12.18
+PATHWAY     rn00621  Dioxin degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01220  Degradation of aromatic compounds
+MODULE      M00543  Biphenyl degradation, biphenyl => 2-oxopent-4-enoate + benzoate
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.12  With NADH or NADPH as one donor, and incorporation of two atoms of oxygen into the other donor
+                1.14.12.18
+                 R05263  Biphenyl + Oxygen + NADH + H+ <=> cis-2,3-Dihydro-2,3-dihydroxybiphenyl + NAD+
+ORTHOLOGY   K08689  biphenyl 2,3-dioxygenase subunit alpha [EC:1.14.12.18]
+            K15750  biphenyl 2,3-dioxygenase subunit beta [EC:1.14.12.18]
+            K18087  biphenyl 2,3-dioxygenase ferredoxin component
+            K18088  biphenyl 2,3-dioxygenase ferredoxin reductase component [EC:1.18.1.3]
+DBLINKS     RHEA: 18168
+///
+
+ENTRY       R05264                      Reaction
+NAME        biphenyl,NADH:oxygen oxidoreductase (2,3-hydroxylating)
+DEFINITION  Biphenyl + Oxygen + NADPH + H+ <=> cis-2,3-Dihydro-2,3-dihydroxybiphenyl + NADP+
+EQUATION    C06588 + C00007 + C00005 + C00080 <=> C06589 + C00006
+RCLASS      RC00001  C00005_C00006
+            RC00098  C06588_C06589
+ENZYME      1.14.12.18
+PATHWAY     rn00621  Dioxin degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01220  Degradation of aromatic compounds
+MODULE      M00543  Biphenyl degradation, biphenyl => 2-oxopent-4-enoate + benzoate
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.12  With NADH or NADPH as one donor, and incorporation of two atoms of oxygen into the other donor
+                1.14.12.18
+                 R05264  Biphenyl + Oxygen + NADPH + H+ <=> cis-2,3-Dihydro-2,3-dihydroxybiphenyl + NADP+
+ORTHOLOGY   K08689  biphenyl 2,3-dioxygenase subunit alpha [EC:1.14.12.18]
+            K15750  biphenyl 2,3-dioxygenase subunit beta [EC:1.14.12.18]
+            K18087  biphenyl 2,3-dioxygenase ferredoxin component
+            K18088  biphenyl 2,3-dioxygenase ferredoxin reductase component [EC:1.18.1.3]
+///
+
+ENTRY       R05274                      Reaction
+NAME        vanillate:oxygen oxidoreductase (demethylating)
+DEFINITION  Vanillate + Oxygen + NADH + H+ <=> 3,4-Dihydroxybenzoate + NAD+ + H2O + Formaldehyde
+EQUATION    C06672 + C00007 + C00004 + C00080 <=> C00230 + C00003 + C00001 + C00067
+RCLASS      RC00001  C00003_C00004
+            RC00392  C00230_C06672
+            RC01533  C00067_C06672
+ENZYME      1.14.13.82
+PATHWAY     rn00627  Aminobenzoate degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.13  With NADH or NADPH as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.13.82
+                 R05274  Vanillate + Oxygen + NADH + H+ <=> 3,4-Dihydroxybenzoate + NAD+ + H2O + Formaldehyde
+ORTHOLOGY   K03862  vanillate monooxygenase [EC:1.14.13.82]
+            K03863  vanillate monooxygenase ferredoxin subunit
+DBLINKS     RHEA: 13024
+///
+
+ENTRY       R05282                      Reaction
+NAME        4-methylbenzyl alcohol:NAD+ oxidoreductase
+DEFINITION  4-Methylbenzyl alcohol + NAD+ <=> p-Tolualdehyde + NADH + H+
+EQUATION    C06757 + C00003 <=> C06758 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00116  C06757_C06758
+ENZYME      1.1.1.90
+PATHWAY     rn00622  Xylene degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01220  Degradation of aromatic compounds
+MODULE      M00537  Xylene degradation, xylene => methylbenzoate
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.90
+                 R05282  4-Methylbenzyl alcohol + NAD+ <=> p-Tolualdehyde + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.90
+               R01487  Aromatic primary alcohol <=> Aromatic aldehyde
+                R05282  4-Methylbenzyl alcohol <=> p-Tolualdehyde
+ORTHOLOGY   K00055  aryl-alcohol dehydrogenase [EC:1.1.1.90]
+///
+
+ENTRY       R05284                      Reaction
+NAME        1,2-dichloroethane halidohydrolase
+DEFINITION  1,2-Dichloroethane + H2O <=> 2-Chloroethanol + Hydrochloric acid
+EQUATION    C06752 + C00001 <=> C06753 + C01327
+RCLASS      RC01317  C06752_C06753
+ENZYME      3.8.1.5
+PATHWAY     rn00625  Chloroalkane and chloroalkene degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.8  Acting on halide bonds
+               3.8.1  In carbon-halide compounds
+                3.8.1.5
+                 R05284  1,2-Dichloroethane + H2O <=> 2-Chloroethanol + Hydrochloric acid
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.8.1.5
+               R02337  1-Haloalkane <=> Primary alcohol
+                R05284  1,2-Dichloroethane <=> 2-Chloroethanol
+ORTHOLOGY   K01563  haloalkane dehalogenase [EC:3.8.1.5]
+DBLINKS     RHEA: 25188
+///

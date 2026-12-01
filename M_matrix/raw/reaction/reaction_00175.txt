@@ -1,0 +1,212 @@
+ENTRY       R04567                      Reaction
+NAME        (R)-3-hydroxytetradecanoly-[acyl-carrier-protein]:UDP-N-acetyl-glucosamine 3-O-(3-hydroxytetradecanoyl)transferase
+DEFINITION  (3R)-3-Hydroxytetradecanoyl-[acyl-carrier protein] + UDP-N-acetyl-alpha-D-glucosamine <=> Acyl-carrier protein + UDP-3-O-(3-hydroxytetradecanoyl)-N-acetylglucosamine
+EQUATION    C04688 + C00043 <=> C00229 + C04738
+RCLASS      RC00039  C00229_C04688
+            RC00055  C00043_C04738
+ENZYME      2.3.1.129
+PATHWAY     rn00540  Lipopolysaccharide biosynthesis
+            rn01100  Metabolic pathways
+MODULE      M00060  KDO2-lipid A biosynthesis, Raetz pathway, LpxL-LpxM type
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.129
+                 R04567  (3R)-3-Hydroxytetradecanoyl-[acyl-carrier protein] + UDP-N-acetyl-alpha-D-glucosamine <=> Acyl-carrier protein + UDP-3-O-(3-hydroxytetradecanoyl)-N-acetylglucosamine
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.3.1.129
+               R12920  (3R)-3-Hydroxyacyl-[acyl-carrier protein] <=> UDP-3-O-[(3R)-3-hydroxyacyl]-N-acetyl-alpha-D-glucosamine
+                R04567  (3R)-3-Hydroxytetradecanoyl-[acyl-carrier protein] <=> UDP-3-O-(3-hydroxytetradecanoyl)-N-acetylglucosamine
+ORTHOLOGY   K00677  UDP-N-acetylglucosamine acyltransferase [EC:2.3.1.129]
+DBLINKS     RHEA: 13928
+///
+
+ENTRY       R04573                      Reaction
+NAME        UDP-N-acetylmuramoyl-L-alanyl-D-glutamyl-L-lysine:alanyl-D-alanine ligase (ADP-forming)
+DEFINITION  ATP + UDP-N-acetylmuramoyl-L-alanyl-gamma-D-glutamyl-L-lysine + D-Alanyl-D-alanine <=> ADP + Orthophosphate + UDPMurNAc(oyl-L-Ala-D-gamma-Glu-L-Lys-D-Ala-D-Ala)
+EQUATION    C00002 + C05892 + C00993 <=> C00008 + C00009 + C04702
+RCLASS      RC00002  C00002_C00008
+            RC00064  C00993_C04702
+            RC00141  C04702_C05892
+ENZYME      6.3.2.10
+PATHWAY     rn00550  Peptidoglycan biosynthesis
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.3  Forming carbon-nitrogen bonds
+               6.3.2  Acid-D-amino-acid ligases (peptide synthases)
+                6.3.2.10
+                 R04573  ATP + UDP-N-acetylmuramoyl-L-alanyl-gamma-D-glutamyl-L-lysine + D-Alanyl-D-alanine <=> ADP + Orthophosphate + UDPMurNAc(oyl-L-Ala-D-gamma-Glu-L-Lys-D-Ala-D-Ala)
+ORTHOLOGY   K01798  Alr-MurF fusion protein [EC:5.1.1.1 6.3.2.10]
+            K01929  UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D-alanine ligase [EC:6.3.2.10]
+DBLINKS     RHEA: 16088
+///
+
+ENTRY       R04586                      Reaction
+NAME        N-acetyl-D-galactosaminyl-(N-acetylneuraminyl)-D-galactosyl-D-glucosylceramide N-acetylhexosaminohydrolase
+DEFINITION  N-Acetyl-D-galactosaminyl-(N-acetylneuraminyl)-D-galactosyl-D-glucosylceramide + H2O <=> GM3 + N-Acetyl-D-galactosamine
+EQUATION    C04884 + C00001 <=> C04730 + C01132
+REMARK      Same as: R06004
+RCLASS      RC00049  C01132_C04884  C04730_C04884
+ENZYME      3.2.1.52
+PATHWAY     rn00600  Sphingolipid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.52
+                 R04586  N-Acetyl-D-galactosaminyl-(N-acetylneuraminyl)-D-galactosyl-D-glucosylceramide + H2O <=> GM3 + N-Acetyl-D-galactosamine
+ORTHOLOGY   K12373  hexosaminidase [EC:3.2.1.52]
+///
+
+ENTRY       R04591                      Reaction
+NAME        1-(5-phosphoribosyl)-5-amino-4-carboxyimidazole:L-aspartate ligase (ADP-forming)
+DEFINITION  ATP + 1-(5-Phospho-D-ribosyl)-5-amino-4-imidazolecarboxylate + L-Aspartate <=> ADP + Orthophosphate + 1-(5'-Phosphoribosyl)-5-amino-4-(N-succinocarboxamide)-imidazole
+EQUATION    C00002 + C04751 + C00049 <=> C00008 + C00009 + C04823
+RCLASS      RC00002  C00002_C00008
+            RC00064  C00049_C04823
+            RC00162  C04751_C04823
+ENZYME      6.3.2.6
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00048  De novo purine biosynthesis, PRPP + glutamine => IMP
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.3  Forming carbon-nitrogen bonds
+               6.3.2  Acid-D-amino-acid ligases (peptide synthases)
+                6.3.2.6
+                 R04591  ATP + 1-(5-Phospho-D-ribosyl)-5-amino-4-imidazolecarboxylate + L-Aspartate <=> ADP + Orthophosphate + 1-(5'-Phosphoribosyl)-5-amino-4-(N-succinocarboxamide)-imidazole
+ORTHOLOGY   K01587  phosphoribosylaminoimidazole carboxylase / phosphoribosylaminoimidazole-succinocarboxamide synthase [EC:4.1.1.21 6.3.2.6]
+            K01923  phosphoribosylaminoimidazole-succinocarboxamide synthase [EC:6.3.2.6]
+            K13713  fusion protein PurCD [EC:6.3.2.6 6.3.4.13]
+DBLINKS     RHEA: 22631
+///
+
+ENTRY       R04594                      Reaction
+DEFINITION  N1-(5-Phospho-alpha-D-ribosyl)-5,6-dimethylbenzimidazole + H2O <=> alpha-Ribazole + Orthophosphate
+EQUATION    C04778 + C00001 <=> C05775 + C00009
+RCLASS      RC00017  C04778_C05775
+ENZYME      3.1.3.73
+PATHWAY     rn00860  Porphyrin metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00122  Cobalamin biosynthesis, cobyrinate a,c-diamide => cobalamin
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.3  Phosphoric-monoester hydrolases
+                3.1.3.73
+                 R04594  N1-(5-Phospho-alpha-D-ribosyl)-5,6-dimethylbenzimidazole + H2O <=> alpha-Ribazole + Orthophosphate
+ORTHOLOGY   K02226  alpha-ribazole phosphatase [EC:3.1.3.73]
+            K22316  ribonuclease H / adenosylcobalamin/alpha-ribazole phosphatase [EC:3.1.26.4 3.1.3.73]
+DBLINKS     RHEA: 24459 30370
+///
+
+ENTRY       R04603                      Reaction
+NAME        UDP-N-acetyl-D-galactosamine:D-glucuronyl-N-acetyl-1,3-beta-D-galactosaminylproteoglycan beta-1,4-N-acetylgalactosaminyltransferase
+DEFINITION  UDP-N-acetyl-D-galactosamine + D-Glucuronyl-N-acetyl-1,3-beta-D-galactosaminylproteoglycan <=> UDP + N-Acetyl-beta-D-galactosaminyl-1,4-beta-D-glucuronyl-N-acetyl-1,3-beta-D-galactosaminylproteoglycan
+EQUATION    C00203 + C04800 <=> C00015 + C04913
+REMARK      Same as: R05932
+RCLASS      RC00005  C00015_C00203
+            RC00049  C04800_C04913
+ENZYME      2.4.1.175
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.175
+                 R04603  UDP-N-acetyl-D-galactosamine + D-Glucuronyl-N-acetyl-1,3-beta-D-galactosaminylproteoglycan <=> UDP + N-Acetyl-beta-D-galactosaminyl-1,4-beta-D-glucuronyl-N-acetyl-1,3-beta-D-galactosaminylproteoglycan
+ORTHOLOGY   K00747  chondroitin polymerizing factor [EC:2.4.1.175 2.4.1.226]
+            K13499  chondroitin sulfate synthase [EC:2.4.1.175 2.4.1.226]
+            K13500  chondroitin synthase [EC:2.4.1.175 2.4.1.226]
+DBLINKS     RHEA: 20803
+///
+
+ENTRY       R04606                      Reaction
+NAME        UDP-2,3-bis(3-hydroxytetradecanoyl)glucosamine:2,3-bis-(3-hydroxytetradecanoyl)-alpha-D-glucosaminyl-1-phosphate 2,3-bis(3-hydroxytetradecanoyl)-glucosaminyltransferase
+DEFINITION  UDP-2,3-bis(3-hydroxytetradecanoyl)glucosamine + Lipid X <=> UDP + Lipid A disaccharide
+EQUATION    C04652 + C04824 <=> C00015 + C04932
+RCLASS      RC00005  C00015_C04652
+            RC00059  C04824_C04932
+ENZYME      2.4.1.182
+PATHWAY     rn00540  Lipopolysaccharide biosynthesis
+            rn01100  Metabolic pathways
+MODULE      M00060  KDO2-lipid A biosynthesis, Raetz pathway, LpxL-LpxM type
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.182
+                 R04606  UDP-2,3-bis(3-hydroxytetradecanoyl)glucosamine + Lipid X <=> UDP + Lipid A disaccharide
+            Glycosyltransferase reactions [br08203.html]
+             Other reactions
+              R04606
+ORTHOLOGY   K00748  lipid-A-disaccharide synthase [EC:2.4.1.182]
+DBLINKS     RHEA: 22671
+///
+
+ENTRY       R04617                      Reaction
+NAME        UDP-N-acetylmuramoyl-L-alanyl-D-glutamyl-meso-2,6-diaminoheptanedioate:D-alanyl-D-alanine ligase (ADP-forming)
+DEFINITION  ATP + UDP-N-acetylmuramoyl-L-alanyl-gamma-D-glutamyl-meso-2,6-diaminopimelate + D-Alanyl-D-alanine <=> ADP + Orthophosphate + UDP-N-acetylmuramoyl-L-alanyl-D-glutamyl-6-carboxy-L-lysyl-D-alanyl-D-alanine
+EQUATION    C00002 + C04877 + C00993 <=> C00008 + C00009 + C04882
+RCLASS      RC00002  C00002_C00008
+            RC00064  C00993_C04882
+            RC00141  C04877_C04882
+ENZYME      6.3.2.10
+PATHWAY     rn00300  Lysine biosynthesis
+            rn00550  Peptidoglycan biosynthesis
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.3  Forming carbon-nitrogen bonds
+               6.3.2  Acid-D-amino-acid ligases (peptide synthases)
+                6.3.2.10
+                 R04617  ATP + UDP-N-acetylmuramoyl-L-alanyl-gamma-D-glutamyl-meso-2,6-diaminopimelate + D-Alanyl-D-alanine <=> ADP + Orthophosphate + UDP-N-acetylmuramoyl-L-alanyl-D-glutamyl-6-carboxy-L-lysyl-D-alanyl-D-alanine
+ORTHOLOGY   K01798  Alr-MurF fusion protein [EC:5.1.1.1 6.3.2.10]
+            K01929  UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D-alanine ligase [EC:6.3.2.10]
+            K15792  MurE/MurF fusion protein [EC:6.3.2.13 6.3.2.10]
+DBLINKS     RHEA: 28377
+///
+
+ENTRY       R04620                      Reaction
+NAME        7,8-dihydroneopterin-3'-triphosphate phosphohydrolase (alkaline optimum)
+DEFINITION  7,8-Dihydroneopterin 3'-triphosphate + 3 H2O <=> 7,8-Dihydroneopterin + 3 Orthophosphate
+EQUATION    C04895 + 3 C00001 <=> C04874 + 3 C00009
+RCLASS      RC00017  C04874_C04895
+ENZYME      3.1.3.1
+PATHWAY     rn00790  Folate biosynthesis
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00126  Tetrahydrofolate biosynthesis, GTP => THF
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.3  Phosphoric-monoester hydrolases
+                3.1.3.1
+                 R04620  7,8-Dihydroneopterin 3'-triphosphate + 3 H2O <=> 7,8-Dihydroneopterin + 3 Orthophosphate
+ORTHOLOGY   K01077  alkaline phosphatase [EC:3.1.3.1]
+            K01113  alkaline phosphatase D [EC:3.1.3.1]
+///
+
+ENTRY       R04633                      Reaction
+NAME        D-galactosyl-N-acetyl-D-galactosaminyl-(N-acetylneuraminyl)-D- galactosyl-D-glucosylceramide galactohydrolase
+DEFINITION  D-Galactosyl-N-acetyl-D-galactosaminyl-(N-acetylneuraminyl)-D-galactosyl-D-glucosylceramide + H2O <=> N-Acetyl-D-galactosaminyl-(N-acetylneuraminyl)-D-galactosyl-D-glucosylceramide + D-Galactose
+EQUATION    C04911 + C00001 <=> C04884 + C00124
+REMARK      Same as: R06010
+RCLASS      RC00049  C00124_C04911  C04884_C04911
+ENZYME      3.2.1.23
+PATHWAY     rn00600  Sphingolipid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.23
+                 R04633  D-Galactosyl-N-acetyl-D-galactosaminyl-(N-acetylneuraminyl)-D-galactosyl-D-glucosylceramide + H2O <=> N-Acetyl-D-galactosaminyl-(N-acetylneuraminyl)-D-galactosyl-D-glucosylceramide + D-Galactose
+ORTHOLOGY   K12309  beta-galactosidase [EC:3.2.1.23]
+DBLINKS     RHEA: 48051
+///

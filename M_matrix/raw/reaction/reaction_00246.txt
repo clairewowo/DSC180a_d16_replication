@@ -1,0 +1,209 @@
+ENTRY       R07607                      Reaction
+NAME        peptide-methionine:thioredoxin-disulfide S-oxidoreductase
+DEFINITION  Peptide-L-methionine + Thioredoxin disulfide + H2O <=> Peptide-L-methionine (R)-S-oxide + Thioredoxin
+EQUATION    C03023 + C00343 + C00001 <=> C15653 + C00342
+RCLASS      RC00013  C00342_C00343
+            RC00639  C03023_C15653
+ENZYME      1.8.4.12
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.8  Acting on a sulfur group of donors
+               1.8.4  With a disulfide as acceptor
+                1.8.4.12
+                 R07607  Peptide-L-methionine + Thioredoxin disulfide + H2O <=> Peptide-L-methionine (R)-S-oxide + Thioredoxin
+DBLINKS     RHEA: 24167
+///
+
+ENTRY       R07613                      Reaction
+NAME        LL-2,6-diaminoheptanedioate:2-oxoglutarate aminotransferase
+DEFINITION  LL-2,6-Diaminoheptanedioate + 2-Oxoglutarate <=> 2,3,4,5-Tetrahydrodipicolinate + L-Glutamate + H2O
+EQUATION    C00666 + C00026 <=> C03972 + C00025 + C00001
+RCLASS      RC00006  C00025_C00026
+            RC01847  C00666_C03972
+ENZYME      2.6.1.83
+PATHWAY     rn00300  Lysine biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01230  Biosynthesis of amino acids
+MODULE      M00527  Lysine biosynthesis, DAP aminotransferase pathway, aspartate => lysine
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.6  Transferring nitrogenous groups
+               2.6.1  Transaminases
+                2.6.1.83
+                 R07613  LL-2,6-Diaminoheptanedioate + 2-Oxoglutarate <=> 2,3,4,5-Tetrahydrodipicolinate + L-Glutamate + H2O
+ORTHOLOGY   K10206  LL-diaminopimelate aminotransferase [EC:2.6.1.83]
+DBLINKS     RHEA: 23991
+///
+
+ENTRY       R07618                      Reaction
+NAME        enzyme N6-(dihydrolipoyl)lysine:NAD+ oxidoreductase
+DEFINITION  Enzyme N6-(dihydrolipoyl)lysine + NAD+ <=> Enzyme N6-(lipoyl)lysine + NADH + H+
+EQUATION    C15973 + C00003 <=> C15972 + C00004 + C00080
+COMMENT     Oxo-acid dehydrogenase complexes, dihydrolipoyl dehydrogenase
+RCLASS      RC00001  C00003_C00004
+            RC00583  C15972_C15973
+ENZYME      1.8.1.4
+PATHWAY     rn00010  Glycolysis / Gluconeogenesis
+            rn00020  Citrate cycle (TCA cycle)
+            rn00280  Valine, leucine and isoleucine degradation
+            rn00310  Lysine degradation
+            rn00620  Pyruvate metabolism
+            rn00640  Propanoate metabolism
+            rn00785  Lipoic acid metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01240  Biosynthesis of cofactors
+MODULE      M00009  Citrate cycle (TCA cycle, Krebs cycle)
+            M00011  Citrate cycle, second carbon oxidation, 2-oxoglutarate => oxaloacetate
+            M00032  Lysine degradation, lysine => saccharopine => acetoacetyl-CoA
+            M00036  Leucine degradation, leucine => acetoacetate + acetyl-CoA
+            M00307  Pyruvate oxidation, pyruvate => acetyl-CoA
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.8  Acting on a sulfur group of donors
+               1.8.1  With NAD+ or NADP+ as acceptor
+                1.8.1.4
+                 R07618  Enzyme N6-(dihydrolipoyl)lysine + NAD+ <=> Enzyme N6-(lipoyl)lysine + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.8.1.4
+               R08550  [Protein]-N6-[(R)-dihydrolipoyl]-L-lysine <=> Protein N6-(lipoyl)lysine
+                R07618  Enzyme N6-(dihydrolipoyl)lysine <=> Enzyme N6-(lipoyl)lysine
+ORTHOLOGY   K00382  dihydrolipoyl dehydrogenase [EC:1.8.1.4]
+DBLINKS     RHEA: 15048
+///
+
+ENTRY       R07627                      Reaction
+NAME        cis-stilbene-oxide hydrolase
+DEFINITION  cis-Stilbene oxide + H2O <=> (+)-(1R,2R)-1,2-Diphenylethane-1,2-diol
+EQUATION    C16014 + C00001 <=> C16015
+RCLASS      RC02087  C16014_C16015
+ENZYME      3.3.2.9
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.3  Acting on ether bonds
+               3.3.2  Ether hydrolases
+                3.3.2.9
+                 R07627  cis-Stilbene oxide + H2O <=> (+)-(1R,2R)-1,2-Diphenylethane-1,2-diol
+DBLINKS     RHEA: 23903
+///
+
+ENTRY       R07641                      Reaction
+DEFINITION  2 ATP + HCO3- + Ammonia <=> 2 ADP + Orthophosphate + Carbamoyl phosphate
+EQUATION    2 C00002 + C00288 + C00014 <=> 2 C00008 + C00009 + C00169
+COMMENT     multi-step reaction
+RCLASS      RC00002  C00002_C00008
+            RC02804  C00014_C00169
+ENZYME      6.3.5.5
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.3  Forming carbon-nitrogen bonds
+               6.3.5  Carbon-nitrogen ligases with glutamine as amido-N-donor
+                6.3.5.5
+                 R07641  2 ATP + HCO3- + Ammonia <=> 2 ADP + Orthophosphate + Carbamoyl phosphate
+DBLINKS     RHEA: 18032
+///
+
+ENTRY       R07647                      Reaction
+NAME        2-trans,6-trans-farnesyl-diphosphate diphosphate-lyase [(1E,4S,5E,7R)-germacra-1(10),5-dien-11-ol-forming]
+DEFINITION  trans,trans-Farnesyl diphosphate + H2O <=> (1E,4S,5E,7R)-Germacra-1(10),5-dien-11-ol + Diphosphate
+EQUATION    C00448 + C00001 <=> C16143 + C00013
+RCLASS      RC01832  C00448_C16143
+ENZYME      4.2.3.22
+PATHWAY     rn00909  Sesquiterpenoid and triterpenoid biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.3  Acting on phosphates
+                4.2.3.22
+                 R07647  trans,trans-Farnesyl diphosphate + H2O <=> (1E,4S,5E,7R)-Germacra-1(10),5-dien-11-ol + Diphosphate
+ORTHOLOGY   K10187  germacradienol/geosmin synthase [EC:4.2.3.22 4.2.3.75 4.1.99.16]
+DBLINKS     RHEA: 22439
+///
+
+ENTRY       R07650                      Reaction
+NAME        L-2,4-diaminobutanoate carboxy-lyase
+DEFINITION  L-2,4-Diaminobutanoate <=> 1,3-Diaminopropane + CO2
+EQUATION    C03283 <=> C00986 + C00011
+RCLASS      RC00299  C00986_C03283
+ENZYME      4.1.1.86
+PATHWAY     rn00260  Glycine, serine and threonine metabolism
+            rn00975  Biosynthesis of various siderophores
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+MODULE      M01054  Schizokinen biosynthesis, glutamate => schizokinen
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.1  Carboxy-lyases
+                4.1.1.86
+                 R07650  L-2,4-Diaminobutanoate <=> 1,3-Diaminopropane + CO2
+ORTHOLOGY   K13745  L-2,4-diaminobutyrate decarboxylase [EC:4.1.1.86]
+DBLINKS     RHEA: 15692
+///
+
+ENTRY       R07657                      Reaction
+NAME        1-hydroxy-2-naphthoate:oxygen 1,2-oxidoreductase (decyclizing)
+DEFINITION  1-Hydroxy-2-naphthoate + Oxygen <=> (3Z)-4-(2-Carboxyphenyl)-2-oxobut-3-enoate
+EQUATION    C03203 + C00007 <=> C16149
+COMMENT     PhdI
+RCLASS      RC00937  C03203_C16149
+ENZYME      1.13.11.38
+PATHWAY     rn00624  Polycyclic aromatic hydrocarbon degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.13  Acting on single donors with incorporation of molecular oxygen (oxygenases)
+               1.13.11  With incorporation of two atoms of oxygen
+                1.13.11.38
+                 R07657  1-Hydroxy-2-naphthoate + Oxygen <=> (3Z)-4-(2-Carboxyphenyl)-2-oxobut-3-enoate
+ORTHOLOGY   K11948  1-hydroxy-2-naphthoate dioxygenase [EC:1.13.11.38]
+DBLINKS     RHEA: 14752
+///
+
+ENTRY       R07667                      Reaction
+NAME        3-hydroxybenzaldehyde:NAD+ oxidoreductase
+DEFINITION  3-Hydroxybenzaldehyde + NAD+ + H2O <=> 3-Hydroxybenzoate + NADH + H+
+EQUATION    C03067 + C00003 + C00001 <=> C00587 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00075  C00587_C03067
+ENZYME      1.2.1.28        1.2.1.64
+PATHWAY     rn00623  Toluene degradation
+            rn01120  Microbial metabolism in diverse environments
+            rn01220  Degradation of aromatic compounds
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.28
+                 R07667  3-Hydroxybenzaldehyde + NAD+ + H2O <=> 3-Hydroxybenzoate + NADH + H+
+                1.2.1.64
+                 R07667  3-Hydroxybenzaldehyde + NAD+ + H2O <=> 3-Hydroxybenzoate + NADH + H+
+ORTHOLOGY   K00141  benzaldehyde dehydrogenase (NAD) [EC:1.2.1.28]
+///
+
+ENTRY       R07669                      Reaction
+NAME        beta-hexachlorocyclohexane halidohydrolase
+DEFINITION  beta-1,2,3,4,5,6-Hexachlorocyclohexane + H2O <=> beta-2,3,4,5,6-Pentachlorocyclohexanol + Hydrochloric acid
+EQUATION    C06988 + C00001 <=> C16181 + C01327
+RCLASS      RC02013  C06988_C16181
+ENZYME      3.8.1.5
+PATHWAY     rn00361  Chlorocyclohexane and chlorobenzene degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.8  Acting on halide bonds
+               3.8.1  In carbon-halide compounds
+                3.8.1.5
+                 R07669  beta-1,2,3,4,5,6-Hexachlorocyclohexane + H2O <=> beta-2,3,4,5,6-Pentachlorocyclohexanol + Hydrochloric acid
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.8.1.5
+               R02337  1-Haloalkane <=> Primary alcohol
+                R07669  beta-1,2,3,4,5,6-Hexachlorocyclohexane <=> beta-2,3,4,5,6-Pentachlorocyclohexanol
+ORTHOLOGY   K01563  haloalkane dehalogenase [EC:3.8.1.5]
+///

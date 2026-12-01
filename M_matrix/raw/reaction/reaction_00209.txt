@@ -1,0 +1,187 @@
+ENTRY       R05809                      Reaction
+DEFINITION  Cobalt-precorrin 3 + S-Adenosyl-L-methionine <=> Cobalt-precorrin 4 + S-Adenosyl-L-homocysteine
+EQUATION    C11539 + C00019 <=> C11540 + C00021
+COMMENT     multi-step reaction
+RCLASS      RC00003  C00019_C00021
+            RC03471  C11539_C11540
+ENZYME      2.1.1.131
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.131
+                 R05809  Cobalt-precorrin 3 + S-Adenosyl-L-methionine <=> Cobalt-precorrin 4 + S-Adenosyl-L-homocysteine
+ORTHOLOGY   K05934  precorrin-3B C17-methyltransferase / cobalt-factor III methyltransferase [EC:2.1.1.131 2.1.1.272]
+            K13540  precorrin-2 C20-methyltransferase / precorrin-3B C17-methyltransferase [EC:2.1.1.130 2.1.1.131]
+            K13541  cobalt-precorrin 5A hydrolase / cobalt-factor III methyltransferase / precorrin-3B C17-methyltransferase [EC:3.7.1.12 2.1.1.272 2.1.1.131]
+DBLINKS     RHEA: 26276
+///
+
+ENTRY       R05817                      Reaction
+NAME        (3Z)-phycocyanobilin:ferredoxin oxidoreductase
+DEFINITION  Biliverdin + 4 Reduced ferredoxin <=> (3Z)-Phycocyanobilin + 4 Oxidized ferredoxin
+EQUATION    C00500 + 4 C00138 <=> C05786 + 4 C00139
+RCLASS      RC01573  C00500_C05786
+ENZYME      1.3.7.5
+PATHWAY     rn00860  Porphyrin metabolism
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.7  With an iron-sulfur protein as acceptor
+                1.3.7.5
+                 R05817  Biliverdin + 4 Reduced ferredoxin <=> (3Z)-Phycocyanobilin + 4 Oxidized ferredoxin
+ORTHOLOGY   K05371  phycocyanobilin:ferredoxin oxidoreductase [EC:1.3.7.5]
+DBLINKS     RHEA: 15312
+///
+
+ENTRY       R05818                      Reaction
+NAME        15,16-dihydrobiliverdin:ferredoxin oxidoreductase
+DEFINITION  Biliverdin + Reduced ferredoxin <=> 15,16-Dihydrobiliverdin + Oxidized ferredoxin
+EQUATION    C00500 + C00138 <=> C11630 + C00139
+RCLASS      RC01474  C00500_C11630
+ENZYME      1.3.7.2
+PATHWAY     rn00860  Porphyrin metabolism
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.7  With an iron-sulfur protein as acceptor
+                1.3.7.2
+                 R05818  Biliverdin + Reduced ferredoxin <=> 15,16-Dihydrobiliverdin + Oxidized ferredoxin
+ORTHOLOGY   K05369  15,16-dihydrobiliverdin:ferredoxin oxidoreductase [EC:1.3.7.2]
+DBLINKS     RHEA: 10171
+///
+
+ENTRY       R05819                      Reaction
+NAME        (3Z)-phycoerythrobilin:ferredoxin oxidoreductase
+DEFINITION  15,16-Dihydrobiliverdin + Reduced ferredoxin <=> (3Z)-Phycoerythrobilin + Oxidized ferredoxin
+EQUATION    C11630 + C00138 <=> C05912 + C00139
+RCLASS      RC01574  C05912_C11630
+ENZYME      1.3.7.3
+PATHWAY     rn00860  Porphyrin metabolism
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.7  With an iron-sulfur protein as acceptor
+                1.3.7.3
+                 R05819  15,16-Dihydrobiliverdin + Reduced ferredoxin <=> (3Z)-Phycoerythrobilin + Oxidized ferredoxin
+ORTHOLOGY   K05370  phycoerythrobilin:ferredoxin oxidoreductase [EC:1.3.7.3]
+DBLINKS     RHEA: 22095
+///
+
+ENTRY       R05820                      Reaction
+NAME        protein-N(pi)-phosphohistidine:D-sorbitol 6-phosphotransferase
+DEFINITION  Protein N(pi)-phospho-L-histidine + D-Sorbitol <=> Protein histidine + Sorbitol 6-phosphate
+EQUATION    C04261 + C00794 <=> C00615 + C01096
+RCLASS      RC00017  C00794_C01096
+            RC03206  C00615_C04261
+ENZYME      2.7.1.198
+PATHWAY     rn00051  Fructose and mannose metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.198
+                 R05820  Protein N(pi)-phospho-L-histidine + D-Sorbitol <=> Protein histidine + Sorbitol 6-phosphate
+ORTHOLOGY   K02781  glucitol/sorbitol PTS system EIIA component [EC:2.7.1.198]
+            K02782  glucitol/sorbitol PTS system EIIB component [EC:2.7.1.198]
+            K02783  glucitol/sorbitol PTS system EIIC component
+DBLINKS     RHEA: 42487
+///
+
+ENTRY       R05823                      Reaction
+NAME        2-dehydro-D-gluconate:NADP+ 2-oxidoreductase
+DEFINITION  2-Keto-D-gluconic acid + NADP+ <=> 2,5-Didehydro-D-gluconate + NADPH + H+
+EQUATION    C06473 + C00006 <=> C02780 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00089  C02780_C06473
+ENZYME      1.1.1.274
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.274
+                 R05823  2-Keto-D-gluconic acid + NADP+ <=> 2,5-Didehydro-D-gluconate + NADPH + H+
+DBLINKS     RHEA: 23831
+///
+
+ENTRY       R05835                      Reaction
+NAME        glycocholate amidohydrolase
+DEFINITION  Glycocholate + H2O <=> Cholic acid + Glycine
+EQUATION    C01921 + C00001 <=> C00695 + C00037
+RCLASS      RC00090  C00695_C01921
+            RC00096  C00037_C01921
+ENZYME      3.5.1.24
+PATHWAY     rn00120  Primary bile acid biosynthesis
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.1  In linear amides
+                3.5.1.24
+                 R05835  Glycocholate + H2O <=> Cholic acid + Glycine
+ORTHOLOGY   K01442  choloylglycine hydrolase [EC:3.5.1.24]
+DBLINKS     RHEA: 19356
+///
+
+ENTRY       R05837                      Reaction
+NAME        4-(phosphonooxy)threonine:NAD oxidoreductase
+DEFINITION  O-Phospho-4-hydroxy-L-threonine + NAD+ <=> 3-Amino-2-oxopropyl phosphate + NADH + H+ + CO2
+EQUATION    C06055 + C00003 <=> C11638 + C00004 + C00080 + C00011
+COMMENT     two-step reaction (see R05681+R07406)
+RCLASS      RC00001  C00003_C00004
+            RC01475  C06055_C11638
+ENZYME      1.1.1.262
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.262
+                 R05837  O-Phospho-4-hydroxy-L-threonine + NAD+ <=> 3-Amino-2-oxopropyl phosphate + NADH + H+ + CO2
+ORTHOLOGY   K00097  4-hydroxythreonine-4-phosphate dehydrogenase [EC:1.1.1.262]
+DBLINKS     RHEA: 32278
+///
+
+ENTRY       R05838                      Reaction
+NAME        pyridoxine 5'-phosphate synthase
+DEFINITION  3-Amino-2-oxopropyl phosphate + 1-Deoxy-D-xylulose 5-phosphate <=> Pyridoxine phosphate + Orthophosphate + 2 H2O
+EQUATION    C11638 + C11437 <=> C00627 + C00009 + 2 C00001
+RCLASS      RC01476  C00627_C11638
+ENZYME      2.6.99.2
+PATHWAY     rn00750  Vitamin B6 metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00124  Pyridoxal phosphate biosynthesis, erythrose-4P => pyridoxal-P
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.6  Transferring nitrogenous groups
+               2.6.99  Transferring other nitrogenous groups
+                2.6.99.2
+                 R05838  3-Amino-2-oxopropyl phosphate + 1-Deoxy-D-xylulose 5-phosphate <=> Pyridoxine phosphate + Orthophosphate + 2 H2O
+ORTHOLOGY   K03474  pyridoxine 5-phosphate synthase [EC:2.6.99.2]
+DBLINKS     RHEA: 15268
+///
+
+ENTRY       R05850                      Reaction
+NAME        L-ribulose-5-phosphate 4-epimerase
+DEFINITION  L-Ribulose 5-phosphate <=> D-Xylulose 5-phosphate
+EQUATION    C01101 <=> C00231
+RCLASS      RC01479  C00231_C01101
+ENZYME      5.1.3.4
+PATHWAY     rn00040  Pentose and glucuronate interconversions
+            rn00053  Ascorbate and aldarate metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+MODULE      M00550  Ascorbate degradation, ascorbate => D-xylulose-5P
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.1  Racemases and epimerases
+               5.1.3  Acting on carbohydrates and derivatives
+                5.1.3.4
+                 R05850  L-Ribulose 5-phosphate <=> D-Xylulose 5-phosphate
+ORTHOLOGY   K03077  L-ribulose-5-phosphate 4-epimerase [EC:5.1.3.4]
+DBLINKS     RHEA: 22371
+///

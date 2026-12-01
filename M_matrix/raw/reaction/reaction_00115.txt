@@ -1,0 +1,194 @@
+ENTRY       R02611                      Reaction
+NAME        phenylethylalcohol:NAD+ oxidoreductase
+DEFINITION  Phenylethyl alcohol + NAD+ <=> Phenylacetaldehyde + NADH + H+
+EQUATION    C05853 + C00003 <=> C00601 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00087  C00601_C05853
+ENZYME      1.1.1.90
+PATHWAY     rn00360  Phenylalanine metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.90
+                 R02611  Phenylethyl alcohol + NAD+ <=> Phenylacetaldehyde + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.90
+               R01487  Aromatic primary alcohol <=> Aromatic aldehyde
+                R02611  Phenylethyl alcohol <=> Phenylacetaldehyde
+ORTHOLOGY   K00055  aryl-alcohol dehydrogenase [EC:1.1.1.90]
+///
+
+ENTRY       R02613                      Reaction
+NAME        phenethylamine:oxygen oxidoreductase (deaminating)
+DEFINITION  Phenethylamine + Oxygen + H2O <=> Phenylacetaldehyde + Ammonia + Hydrogen peroxide
+EQUATION    C05332 + C00007 + C00001 <=> C00601 + C00014 + C00027
+COMMENT     see R02612 (1.4.99.4)
+RCLASS      RC00062  C00601_C05332
+            RC02755  C00007_C00027
+ENZYME      1.4.3.4         1.4.3.21
+PATHWAY     rn00360  Phenylalanine metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.3  With oxygen as acceptor
+                1.4.3.4
+                 R02613  Phenethylamine + Oxygen + H2O <=> Phenylacetaldehyde + Ammonia + Hydrogen peroxide
+                1.4.3.21
+                 R02613  Phenethylamine + Oxygen + H2O <=> Phenylacetaldehyde + Ammonia + Hydrogen peroxide
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.4.3.4
+               R11354  RCH2NHR' <=> Aldehyde
+                R02613  Phenethylamine <=> Phenylacetaldehyde
+              1.4.3.21
+               R01853  RCH2NH2 <=> Aldehyde
+                R02613  Phenethylamine <=> Phenylacetaldehyde
+ORTHOLOGY   K00274  monoamine oxidase [EC:1.4.3.4]
+            K00276  primary-amine oxidase [EC:1.4.3.21]
+DBLINKS     RHEA: 25268
+///
+
+ENTRY       R02616                      Reaction
+NAME        acyl-CoA:beta-D-galactoside 6-acetyltransferase
+DEFINITION  Acetyl-CoA + beta-D-Galactoside <=> CoA + 6-Acetyl-beta-D-galactoside
+EQUATION    C00024 + C00602 <=> C00010 + C03773
+RCLASS      RC00004  C00010_C00024
+            RC00041  C00602_C03773
+ENZYME      2.3.1.18
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.18
+                 R02616  Acetyl-CoA + beta-D-Galactoside <=> CoA + 6-Acetyl-beta-D-galactoside
+DBLINKS     RHEA: 15716
+///
+
+ENTRY       R02617                      Reaction
+NAME        2,3-dehydroacyl-CoA:sn-glycerol-3-phosphate O-acyltransferase
+DEFINITION  2,3-Dehydroacyl-CoA + sn-Glycerol 3-phosphate <=> CoA + 1-Acyl-sn-glycerol 3-phosphate
+EQUATION    C00605 + C00093 <=> C00010 + C00681
+RCLASS      RC00004  C00010_C00605
+            RC00041  C00093_C00681
+ENZYME      2.3.1.15
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.15
+                 R02617  2,3-Dehydroacyl-CoA + sn-Glycerol 3-phosphate <=> CoA + 1-Acyl-sn-glycerol 3-phosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.3.1.15
+               R00851  Acyl-CoA
+                R02617  2,3-Dehydroacyl-CoA
+///
+
+ENTRY       R02619                      Reaction
+NAME        3-sulfino-L-alanine:2-oxoglutarate aminotransferase
+DEFINITION  3-Sulfino-L-alanine + 2-Oxoglutarate <=> 3-Sulfinylpyruvate + L-Glutamate
+EQUATION    C00606 + C00026 <=> C05527 + C00025
+RCLASS      RC00006  C00025_C00026  C00606_C05527
+ENZYME      2.6.1.1
+PATHWAY     rn00270  Cysteine and methionine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.6  Transferring nitrogenous groups
+               2.6.1  Transaminases
+                2.6.1.1
+                 R02619  3-Sulfino-L-alanine + 2-Oxoglutarate <=> 3-Sulfinylpyruvate + L-Glutamate
+ORTHOLOGY   K00811  aspartate aminotransferase, chloroplastic [EC:2.6.1.1]
+            K00812  aspartate aminotransferase [EC:2.6.1.1]
+            K00813  aspartate aminotransferase [EC:2.6.1.1]
+            K11358  aspartate aminotransferase [EC:2.6.1.1]
+            K14454  aspartate aminotransferase, cytoplasmic [EC:2.6.1.1]
+            K14455  aspartate aminotransferase, mitochondrial [EC:2.6.1.1]
+DBLINKS     RHEA: 70298
+///
+
+ENTRY       R02620                      Reaction
+NAME        long-chain-aldehyde:NADP+ oxidoreductase (acyl-CoA-forming)
+DEFINITION  Long-chain aldehyde + CoA + NADP+ <=> Long-chain acyl-CoA + NADPH + H+
+EQUATION    C00609 + C00010 + C00006 <=> C02843 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00004  C00010_C02843
+            RC00184  C00609_C02843
+ENZYME      1.2.1.50        1.2.1.-
+PATHWAY     rn00073  Cutin, suberine and wax biosynthesis
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.50
+                 R02620  Long-chain aldehyde + CoA + NADP+ <=> Long-chain acyl-CoA + NADPH + H+
+                1.2.1.-
+                 R02620  Long-chain aldehyde + CoA + NADP+ <=> Long-chain acyl-CoA + NADPH + H+
+ORTHOLOGY   K28140  fatty acyl-CoA reductase [EC:1.2.1.-]
+DBLINKS     RHEA: 15440
+///
+
+ENTRY       R02621                      Reaction
+NAME        protein arginine iminohydrolase
+DEFINITION  Protein-L-arginine + H2O <=> Protein L-citrulline + Ammonia
+EQUATION    C00613 + C00001 <=> C03022 + C00014
+RCLASS      RC00177  C00613_C03022
+ENZYME      3.5.3.15
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.3  In linear amidines
+                3.5.3.15
+                 R02621  Protein-L-arginine + H2O <=> Protein L-citrulline + Ammonia
+DBLINKS     RHEA: 18092
+///
+
+ENTRY       R02622                      Reaction
+NAME        protein glutamine amidohydrolase
+DEFINITION  Protein glutamine + H2O <=> Protein glutamate + Ammonia
+EQUATION    C02583 + C00001 <=> C00614 + C00014
+RCLASS      RC00010  C00614_C02583
+ENZYME      3.5.1.44
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.1  In linear amides
+                3.5.1.44
+                 R02622  Protein glutamine + H2O <=> Protein glutamate + Ammonia
+DBLINKS     RHEA: 16444
+///
+
+ENTRY       R02623                      Reaction
+NAME        S-adenosyl-L-methionine:protein-L-glutamate O-methyltransferase
+DEFINITION  S-Adenosyl-L-methionine + Protein glutamate <=> S-Adenosyl-L-homocysteine + Protein glutamate methyl ester
+EQUATION    C00019 + C00614 <=> C00021 + C04142
+RCLASS      RC00003  C00019_C00021
+            RC00460  C00614_C04142
+ENZYME      2.1.1.80
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.80
+                 R02623  S-Adenosyl-L-methionine + Protein glutamate <=> S-Adenosyl-L-homocysteine + Protein glutamate methyl ester
+DBLINKS     RHEA: 24455
+///
+
+ENTRY       R02624                      Reaction
+NAME        protein-L-glutamate-O4-methyl-ester acylhydrolase
+DEFINITION  Protein glutamate methyl ester + H2O <=> Protein glutamate + Methanol
+EQUATION    C04142 + C00001 <=> C00614 + C00132
+RCLASS      RC00460  C00614_C04142
+            RC00461  C00132_C04142
+ENZYME      3.1.1.61
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.1  Carboxylic-ester hydrolases
+                3.1.1.61
+                 R02624  Protein glutamate methyl ester + H2O <=> Protein glutamate + Methanol
+DBLINKS     RHEA: 23239
+///

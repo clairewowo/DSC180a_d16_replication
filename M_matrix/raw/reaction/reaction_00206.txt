@@ -1,0 +1,182 @@
+ENTRY       R05708                      Reaction
+NAME        N6-dimethylallyladenine:(acceptor) oxidoreductase
+DEFINITION  N6-(Delta2-Isopentenyl)-adenine + H2O + Acceptor <=> Adenine + 3-Methyl-2-butenal + Reduced acceptor
+EQUATION    C04083 + C00001 + C00028 <=> C00147 + C07330 + C00030
+RCLASS      RC00121  C00147_C04083
+            RC01455  C04083_C07330
+ENZYME      1.5.99.12
+PATHWAY     rn00908  Zeatin biosynthesis
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.5  Acting on the CH-NH group of donors
+               1.5.99  With unknown physiological acceptors
+                1.5.99.12
+                 R05708  N6-(Delta2-Isopentenyl)-adenine + H2O + Acceptor <=> Adenine + 3-Methyl-2-butenal + Reduced acceptor
+ORTHOLOGY   K00279  cytokinin dehydrogenase [EC:1.5.99.12]
+DBLINKS     RHEA: 13628
+///
+
+ENTRY       R05711                      Reaction
+NAME        N,N-dimethyl-1,4-phenylenediamine,aniline:NADP+ oxidoreductase
+DEFINITION  N,N-Dimethyl-1,4-phenylenediamine + Aniline + 2 NADP+ <=> para-(Dimethylamino)azobenzene + 2 NADPH + 2 H+
+EQUATION    C04203 + C00292 + 2 C00006 <=> C03764 + 2 C00005 + 2 C00080
+RCLASS      RC00001  C00005_C00006
+            RC00252  C00292_C03764  C03764_C04203
+ENZYME      1.7.1.6
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.7  Acting on other nitrogenous compounds as donors
+               1.7.1  With NAD+ or NADP+ as acceptor
+                1.7.1.6
+                 R05711  N,N-Dimethyl-1,4-phenylenediamine + Aniline + 2 NADP+ <=> para-(Dimethylamino)azobenzene + 2 NADPH + 2 H+
+DBLINKS     RHEA: 16272
+///
+
+ENTRY       R05712                      Reaction
+NAME        ammonia:ferricytochrome-c oxidoreductase
+DEFINITION  Ammonia + 2 H2O + 6 Ferricytochrome c <=> Nitrite + 6 Ferrocytochrome c + 6 H+
+EQUATION    C00014 + 2 C00001 + 6 C00125 <=> C00088 + 6 C00126 + 6 C00080
+RCLASS      RC00016  C00125_C00126
+            RC00176  C00014_C00088
+ENZYME      1.7.2.2
+PATHWAY     rn00910  Nitrogen metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01310  Nitrogen cycle
+MODULE      M00530  Dissimilatory nitrate reduction, nitrate => ammonia
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.7  Acting on other nitrogenous compounds as donors
+               1.7.2  With a cytochrome as acceptor
+                1.7.2.2
+                 R05712  Ammonia + 2 H2O + 6 Ferricytochrome c <=> Nitrite + 6 Ferrocytochrome c + 6 H+
+ORTHOLOGY   K03385  nitrite reductase (cytochrome c-552) [EC:1.7.2.2]
+            K04016  cytochrome c-type biogenesis protein NrfE
+            K15876  cytochrome c nitrite reductase small subunit
+DBLINKS     RHEA: 13092
+///
+
+ENTRY       R05722                      Reaction
+NAME        phytanoyl-CoA,2-oxoglutarate:oxygen oxidoreductase (2-hydroxylating)
+DEFINITION  Phytanoyl-CoA + 2-Oxoglutarate + Oxygen <=> 2-Hydroxyphytanoyl-CoA + Succinate + CO2
+EQUATION    C02060 + C00026 + C00007 <=> C07343 + C00042 + C00011
+RCLASS      RC01897  C02060_C07343
+ENZYME      1.14.11.18
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.11  With 2-oxoglutarate as one donor, and incorporation of one atom of oxygen into each donor
+                1.14.11.18
+                 R05722  Phytanoyl-CoA + 2-Oxoglutarate + Oxygen <=> 2-Hydroxyphytanoyl-CoA + Succinate + CO2
+DBLINKS     RHEA: 16068
+///
+
+ENTRY       R05724                      Reaction
+NAME        nitric oxide,NAD(P)H2:oxygen oxidoreductase
+DEFINITION  2 Nitric oxide + 2 Oxygen + NADH + H+ <=> 2 Nitrate + NAD+
+EQUATION    2 C00533 + 2 C00007 + C00004 + C00080 <=> 2 C00244 + C00003
+COMMENT     see R05725 (NADPH)
+RCLASS      RC00001  C00003_C00004
+ENZYME      1.14.12.17
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.12  With NADH or NADPH as one donor, and incorporation of two atoms of oxygen into the other donor
+                1.14.12.17
+                 R05724  2 Nitric oxide + 2 Oxygen + NADH + H+ <=> 2 Nitrate + NAD+
+DBLINKS     RHEA: 19472
+///
+
+ENTRY       R05725                      Reaction
+NAME        nitric oxide,NADPH2:oxygen oxidoreductase
+DEFINITION  2 Nitric oxide + 2 Oxygen + NADPH + H+ <=> 2 Nitrate + NADP+
+EQUATION    2 C00533 + 2 C00007 + C00005 + C00080 <=> 2 C00244 + C00006
+COMMENT     see R05724 (NADH)
+RCLASS      RC00001  C00005_C00006
+ENZYME      1.14.12.17
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.12  With NADH or NADPH as one donor, and incorporation of two atoms of oxygen into the other donor
+                1.14.12.17
+                 R05725  2 Nitric oxide + 2 Oxygen + NADPH + H+ <=> 2 Nitrate + NADP+
+DBLINKS     RHEA: 19468
+///
+
+ENTRY       R05731                      Reaction
+NAME        obtusifoliol,[reduced NADPH---hemoprotein reductase]:oxygen oxidoreductase (14-methyl cleaving)
+DEFINITION  Obtusifoliol + 3 [Reduced NADPH---hemoprotein reductase] + 3 Oxygen <=> 4alpha-Methyl-5alpha-ergosta-8,14,24(28)-trien-3beta-ol + Formate + 3 [Oxidized NADPH---hemoprotein reductase] + 4 H2O
+EQUATION    C01943 + 3 C03024 + 3 C00007 <=> C11508 + C00058 + 3 C03161 + 4 C00001
+RCLASS      RC01442  C01943_C11508
+ENZYME      1.14.14.154
+PATHWAY     rn00100  Steroid biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00917  Phytosterol biosynthesis, squalene 2,3-epoxide => campesterol/sitosterol
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.154
+                 R05731  Obtusifoliol + 3 [Reduced NADPH---hemoprotein reductase] + 3 Oxygen <=> 4alpha-Methyl-5alpha-ergosta-8,14,24(28)-trien-3beta-ol + Formate + 3 [Oxidized NADPH---hemoprotein reductase] + 4 H2O
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.14.14.154
+               R12118  14alpha-Methylsteroid <=> Delta14-Steroid
+                R05731  Obtusifoliol <=> 4alpha-Methyl-5alpha-ergosta-8,14,24(28)-trien-3beta-ol
+ORTHOLOGY   K05917  sterol 14alpha-demethylase [EC:1.14.14.154 1.14.15.36]
+DBLINKS     RHEA: 14920
+///
+
+ENTRY       R05735                      Reaction
+NAME        acetone:carbon-dioxide ligase (AMP-forming)
+DEFINITION  Acetone + HCO3- + 2 ATP + 3 H2O <=> Acetoacetate + 2 AMP + 4 Orthophosphate
+EQUATION    C00207 + C00288 + 2 C00002 + 3 C00001 <=> C00164 + 2 C00020 + 4 C00009
+RCLASS      RC00002  C00002_C00020
+            RC00040  C00164_C00207
+            RC00367  C00164_C00288
+ENZYME      6.4.1.6
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.4  Forming carbon-carbon bonds
+               6.4.1  Ligases that form carbon-carbon bonds (only sub-subclass identified to date)
+                6.4.1.6
+                 R05735  Acetone + HCO3- + 2 ATP + 3 H2O <=> Acetoacetate + 2 AMP + 4 Orthophosphate
+ORTHOLOGY   K10854  acetone carboxylase, alpha subunit [EC:6.4.1.6]
+            K10855  acetone carboxylase, beta subunit [EC:6.4.1.6]
+            K10856  acetone carboxylase, gamma subunit [EC:6.4.1.6]
+DBLINKS     RHEA: 18388
+///
+
+ENTRY       R05739                      Reaction
+NAME        choline,reduced-ferredoxin:oxygen oxidoreductase
+DEFINITION  Choline + Oxygen + 2 Reduced ferredoxin + 2 H+ <=> Betaine aldehyde hydrate + H2O + 2 Oxidized ferredoxin
+EQUATION    C00114 + C00007 + 2 C00138 + 2 C00080 <=> C07345 + C00001 + 2 C00139
+RCLASS      RC01461  C00114_C07345
+ENZYME      1.14.15.7
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.15  With reduced iron-sulfur protein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.15.7
+                 R05739  Choline + Oxygen + 2 Reduced ferredoxin + 2 H+ <=> Betaine aldehyde hydrate + H2O + 2 Oxidized ferredoxin
+DBLINKS     RHEA: 17772
+///
+
+ENTRY       R05740                      Reaction
+NAME        linoleate,ferrocytochrome-b5:oxygen oxidoreductase (12,13-dehydrogenating)
+DEFINITION  Linoleate + 2 Ferrocytochrome b5 + Oxygen + 2 H+ <=> Crepenynate + 2 Ferricytochrome b5 + 2 H2O
+EQUATION    C01595 + 2 C00999 + C00007 + 2 C00080 <=> C07289 + 2 C00996 + 2 C00001
+RCLASS      RC01462  C01595_C07289
+ENZYME      1.14.19.39
+PATHWAY     rn00591  Linoleic acid metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.19  With oxidation of a pair of donors resulting in the reduction of O2 to two molecules of water
+                1.14.19.39
+                 R05740  Linoleate + 2 Ferrocytochrome b5 + Oxygen + 2 H+ <=> Crepenynate + 2 Ferricytochrome b5 + 2 H2O
+ORTHOLOGY   K08262  acyl-lipid delta12-acetylenase [EC:1.14.19.39]
+DBLINKS     RHEA: 23459
+///

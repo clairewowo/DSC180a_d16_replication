@@ -1,0 +1,223 @@
+ENTRY       R04391                      Reaction
+NAME        ATP:pantothenate 4'-phosphotransferase
+DEFINITION  ATP + N-((R)-Pantothenoyl)-L-cysteine <=> ADP + (R)-4'-Phosphopantothenoyl-L-cysteine
+EQUATION    C00002 + C04079 <=> C00008 + C04352
+RCLASS      RC00002  C00002_C00008
+            RC00017  C04079_C04352
+ENZYME      2.7.1.33
+PATHWAY     rn00770  Pantothenate and CoA biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.33
+                 R04391  ATP + N-((R)-Pantothenoyl)-L-cysteine <=> ADP + (R)-4'-Phosphopantothenoyl-L-cysteine
+ORTHOLOGY   K00867  type I pantothenate kinase [EC:2.7.1.33]
+            K01947  biotin---[acetyl-CoA-carboxylase] ligase / type III pantothenate kinase [EC:6.3.4.15 2.7.1.33]
+            K03525  type III pantothenate kinase [EC:2.7.1.33]
+            K09680  type II pantothenate kinase [EC:2.7.1.33]
+///
+
+ENTRY       R04393                      Reaction
+NAME        protein-N(pi)-phosphohistidine:lactose 6-phosphotransferase
+DEFINITION  Protein N(pi)-phospho-L-histidine + Lactose <=> Protein histidine + Lactose 6'-phosphate
+EQUATION    C04261 + C00243 <=> C00615 + C05396
+REMARK      Same as: R06237
+RCLASS      RC00017  C00243_C05396
+            RC03206  C00615_C04261
+ENZYME      2.7.1.207
+PATHWAY     rn00052  Galactose metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.207
+                 R04393  Protein N(pi)-phospho-L-histidine + Lactose <=> Protein histidine + Lactose 6'-phosphate
+ORTHOLOGY   K02786  lactose PTS system EIIA component [EC:2.7.1.207]
+            K02788  lactose PTS system EIICB component [EC:2.7.1.207]
+DBLINKS     RHEA: 42403
+///
+
+ENTRY       R04401                      Reaction
+NAME        ATP:[isocitrate dehydrogenase (NADP+)] phosphotransferase
+DEFINITION  ATP + [Isocitrate dehydrogenase (NADP+)] <=> ADP + [Isocitrate dehydrogenase (NADP+)] phosphate
+EQUATION    C00002 + C04125 <=> C00008 + C04564
+RCLASS      RC00002  C00002_C00008
+            RC00017  C04125_C04564
+ENZYME      2.7.11.5
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.11  Protein-serine/threonine kinases
+                2.7.11.5
+                 R04401  ATP + [Isocitrate dehydrogenase (NADP+)] <=> ADP + [Isocitrate dehydrogenase (NADP+)] phosphate
+DBLINKS     RHEA: 43543
+///
+
+ENTRY       R04405                      Reaction
+NAME        5-methyltetrahydropteroyltri-L-glutamate:L-homocysteine S-methyltransferase
+DEFINITION  5-Methyltetrahydropteroyltri-L-glutamate + L-Homocysteine <=> Tetrahydropteroyltri-L-glutamate + L-Methionine
+EQUATION    C04489 + C00155 <=> C04144 + C00073
+RCLASS      RC00035  C00073_C00155
+            RC00113  C04144_C04489
+ENZYME      2.1.1.14
+PATHWAY     rn00270  Cysteine and methionine metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01230  Biosynthesis of amino acids
+MODULE      M00017  Methionine biosynthesis, aspartate => homoserine => methionine
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.14
+                 R04405  5-Methyltetrahydropteroyltri-L-glutamate + L-Homocysteine <=> Tetrahydropteroyltri-L-glutamate + L-Methionine
+ORTHOLOGY   K00549  5-methyltetrahydropteroyltriglutamate--homocysteine methyltransferase [EC:2.1.1.14]
+DBLINKS     RHEA: 21199
+///
+
+ENTRY       R04418                      Reaction
+NAME        5-carboxymethyl-2-hydroxymuconic-semialdehyde:NAD+ oxidoreductase
+DEFINITION  2-Hydroxy-5-carboxymethylmuconate semialdehyde + NAD+ + H2O <=> 5-Carboxymethyl-2-hydroxymuconate + NADH + H+
+EQUATION    C04642 + C00003 + C00001 <=> C04186 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00254  C04186_C04642
+ENZYME      1.1.1.312       1.2.1.60
+PATHWAY     rn00350  Tyrosine metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01220  Degradation of aromatic compounds
+MODULE      M00533  Homoprotocatechuate degradation, homoprotocatechuate => 2-oxohept-3-enedioate
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.312
+                 R04418  2-Hydroxy-5-carboxymethylmuconate semialdehyde + NAD+ + H2O <=> 5-Carboxymethyl-2-hydroxymuconate + NADH + H+
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.60
+                 R04418  2-Hydroxy-5-carboxymethylmuconate semialdehyde + NAD+ + H2O <=> 5-Carboxymethyl-2-hydroxymuconate + NADH + H+
+ORTHOLOGY   K00151  5-carboxymethyl-2-hydroxymuconic-semialdehyde dehydrogenase [EC:1.2.1.60]
+            K10219  2-hydroxy-4-carboxymuconate semialdehyde hemiacetal dehydrogenase [EC:1.1.1.312]
+DBLINKS     RHEA: 15684
+///
+
+ENTRY       R04420                      Reaction
+NAME        5-methylthio-5-deoxy-D-ribose-1-phosphate ketol-isomerase
+DEFINITION  S-Methyl-5-thio-D-ribose 1-phosphate <=> S-Methyl-5-thio-D-ribulose 1-phosphate
+EQUATION    C04188 <=> C04582
+RCLASS      RC01151  C04188_C04582
+ENZYME      5.3.1.23
+PATHWAY     rn00270  Cysteine and methionine metabolism
+            rn01100  Metabolic pathways
+MODULE      M00034  Methionine salvage pathway
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.3  Intramolecular oxidoreductases
+               5.3.1  Interconverting aldoses and ketoses, and related compounds
+                5.3.1.23
+                 R04420  S-Methyl-5-thio-D-ribose 1-phosphate <=> S-Methyl-5-thio-D-ribulose 1-phosphate
+ORTHOLOGY   K08963  methylthioribose-1-phosphate isomerase [EC:5.3.1.23]
+DBLINKS     RHEA: 19992
+///
+
+ENTRY       R04424                      Reaction
+NAME        (2S,3S)-2-hydroxybutane-1,2,3-tricarboxylate hydro-lyase [(Z)-but-2-ene-1,2,3-tricarboxylate-forming]
+DEFINITION  2-Methylcitrate <=> (Z)-But-2-ene-1,2,3-tricarboxylate + H2O
+EQUATION    C02225 <=> C04225 + C00001
+RCLASS      RC01152  C02225_C04225
+ENZYME      4.2.1.79
+PATHWAY     rn00640  Propanoate metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+MODULE      M00982  Methylcitrate cycle
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.79
+                 R04424  2-Methylcitrate <=> (Z)-But-2-ene-1,2,3-tricarboxylate + H2O
+ORTHOLOGY   K01720  2-methylcitrate dehydratase [EC:4.2.1.79]
+DBLINKS     RHEA: 17728
+///
+
+ENTRY       R04426                      Reaction
+NAME        (2R,3S)-3-isopropylmalate:NAD+ oxidoreductase
+DEFINITION  (2R,3S)-3-Isopropylmalate + NAD+ <=> (2S)-2-Isopropyl-3-oxosuccinate + NADH + H+
+EQUATION    C04411 + C00003 <=> C04236 + C00004 + C00080
+COMMENT     subsequently R01652
+RCLASS      RC00001  C00003_C00004
+            RC00084  C04236_C04411
+ENZYME      1.1.1.85
+PATHWAY     rn00290  Valine, leucine and isoleucine biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01210  2-Oxocarboxylic acid metabolism
+MODULE      M00432  Leucine biosynthesis, 2-oxoisovalerate => 2-oxoisocaproate
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.85
+                 R04426  (2R,3S)-3-Isopropylmalate + NAD+ <=> (2S)-2-Isopropyl-3-oxosuccinate + NADH + H+
+ORTHOLOGY   K00052  3-isopropylmalate dehydrogenase [EC:1.1.1.85]
+            K21360  3-isopropylmalate/methylthioalkylmalate dehydrogenase [EC:1.1.1.85 1.1.1.-]
+DBLINKS     RHEA: 10895
+///
+
+ENTRY       R04427                      Reaction
+NAME        S-adenosyl-L-methionine:zymosterol C-methyltransferase
+DEFINITION  S-Adenosyl-L-methionine + Zymosterol <=> S-Adenosyl-L-homocysteine + Fecosterol
+EQUATION    C00019 + C05437 <=> C00021 + C04525
+RCLASS      RC00003  C00019_C00021
+            RC01154  C04525_C05437
+ENZYME      2.1.1.41
+PATHWAY     rn00100  Steroid biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00102  Ergocalciferol biosynthesis, FPP => ergosterol/ergocalciferol
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.41
+                 R04427  S-Adenosyl-L-methionine + Zymosterol <=> S-Adenosyl-L-homocysteine + Fecosterol
+ORTHOLOGY   K00559  sterol 24-C-methyltransferase [EC:2.1.1.41]
+DBLINKS     RHEA: 21131
+///
+
+ENTRY       R04429                      Reaction
+NAME        butyryl-[acp]:NAD+ trans-2-oxidoreductase
+DEFINITION  Butyryl-[acp] + NAD+ <=> But-2-enoyl-[acyl-carrier protein] + NADH + H+
+EQUATION    C05745 + C00003 <=> C04246 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00076  C04246_C05745
+ENZYME      1.3.1.9         2.3.1.-
+PATHWAY     rn00061  Fatty acid biosynthesis
+            rn01100  Metabolic pathways
+            rn01212  Fatty acid metabolism
+MODULE      M00083  Fatty acid biosynthesis, elongation
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.1  With NAD+ or NADP+ as acceptor
+                1.3.1.9
+                 R04429  Butyryl-[acp] + NAD+ <=> But-2-enoyl-[acyl-carrier protein] + NADH + H+
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.-
+                 R04429  Butyryl-[acp] + NAD+ <=> But-2-enoyl-[acyl-carrier protein] + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.3.1.9
+               R01403  Acyl-[acyl-carrier protein] <=> trans-2,3-Dehydroacyl-[acyl-carrier protein]
+                R04429  Butyryl-[acp] <=> But-2-enoyl-[acyl-carrier protein]
+ORTHOLOGY   K00208  enoyl-[acyl-carrier protein] reductase I [EC:1.3.1.9 1.3.1.10]
+            K00209  enoyl-[acyl-carrier protein] reductase / trans-2-enoyl-CoA reductase (NAD+) [EC:1.3.1.9 1.3.1.44]
+            K02371  enoyl-[acyl-carrier protein] reductase II [EC:1.3.1.9]
+            K11533  fatty acid synthase, bacteria type [EC:2.3.1.-]
+///

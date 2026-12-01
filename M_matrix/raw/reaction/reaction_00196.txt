@@ -1,0 +1,210 @@
+ENTRY       R05285                      Reaction
+NAME        2-chloroethanol:cytochrome c oxidoreductase
+DEFINITION  2-Chloroethanol + 2 Ferricytochrome c <=> Chloroacetaldehyde + 2 Ferrocytochrome c + 2 H+
+EQUATION    C06753 + 2 C00125 <=> C06754 + 2 C00126 + 2 C00080
+RCLASS      RC00016  C00125_C00126
+            RC00087  C06753_C06754
+ENZYME      1.1.2.8
+PATHWAY     rn00625  Chloroalkane and chloroalkene degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.2  With a cytochrome as acceptor
+                1.1.2.8
+                 R05285  2-Chloroethanol + 2 Ferricytochrome c <=> Chloroacetaldehyde + 2 Ferrocytochrome c + 2 H+
+ORTHOLOGY   K00114  alcohol dehydrogenase (cytochrome c) [EC:1.1.2.8]
+DBLINKS     RHEA: 55947
+///
+
+ENTRY       R05286                      Reaction
+NAME        chloroacetaldehyde:NAD+ oxidoreductase
+DEFINITION  Chloroacetaldehyde + NAD+ + H2O <=> Chloroacetic acid + NADH + H+
+EQUATION    C06754 + C00003 + C00001 <=> C06755 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00080  C06754_C06755
+ENZYME      1.2.1.3
+PATHWAY     rn00625  Chloroalkane and chloroalkene degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.3
+                 R05286  Chloroacetaldehyde + NAD+ + H2O <=> Chloroacetic acid + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.2.1.3
+               R00538  Aldehyde <=> Carboxylate
+                R05286  Chloroacetaldehyde <=> Chloroacetic acid
+ORTHOLOGY   K00128  aldehyde dehydrogenase (NAD+) [EC:1.2.1.3]
+DBLINKS     RHEA: 30050
+///
+
+ENTRY       R05287                      Reaction
+NAME        chloroacetic acid halidohydrolase
+DEFINITION  Chloroacetic acid + H2O <=> Glycolate + Hydrochloric acid
+EQUATION    C06755 + C00001 <=> C00160 + C01327
+RCLASS      RC00697  C00160_C06755
+ENZYME      3.8.1.2         3.8.1.3
+PATHWAY     rn00361  Chlorocyclohexane and chlorobenzene degradation
+            rn00625  Chloroalkane and chloroalkene degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.8  Acting on halide bonds
+               3.8.1  In carbon-halide compounds
+                3.8.1.2
+                 R05287  Chloroacetic acid + H2O <=> Glycolate + Hydrochloric acid
+                3.8.1.3
+                 R05287  Chloroacetic acid + H2O <=> Glycolate + Hydrochloric acid
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.8.1.2
+               R03830  (S)-2-Haloacid <=> (R)-2-Hydroxyacid
+                R05287  Chloroacetic acid <=> Glycolate
+              3.8.1.3
+               R02336  Haloacetate <=> Halide
+                R05287  Chloroacetic acid <=> Hydrochloric acid
+ORTHOLOGY   K01560  2-haloacid dehalogenase [EC:3.8.1.2]
+            K01561  haloacetate dehalogenase [EC:3.8.1.3]
+DBLINKS     RHEA: 25192
+///
+
+ENTRY       R05289                      Reaction
+NAME        p-methylbenzaldehyde:NADP+ oxidoreductase
+DEFINITION  p-Tolualdehyde + NADP+ + H2O <=> Toluate + NADPH + H+
+EQUATION    C06758 + C00006 + C00001 <=> C01454 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00075  C01454_C06758
+ENZYME      1.2.1.7         1.2.1.28
+PATHWAY     rn00622  Xylene degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01220  Degradation of aromatic compounds
+MODULE      M00537  Xylene degradation, xylene => methylbenzoate
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.7
+                 R05289  p-Tolualdehyde + NADP+ + H2O <=> Toluate + NADPH + H+
+                1.2.1.28
+                 R05289  p-Tolualdehyde + NADP+ + H2O <=> Toluate + NADPH + H+
+ORTHOLOGY   K00141  benzaldehyde dehydrogenase (NAD) [EC:1.2.1.28]
+///
+
+ENTRY       R05295                      Reaction
+NAME        4-methylcatechol:oxygen 2,3-oxidoreductase(decyclizing)
+DEFINITION  4-Methylcatechol + Oxygen <=> 2-Hydroxy-5-methyl-cis,cis-muconic semialdehyde
+EQUATION    C06730 + C00007 <=> C06760
+RCLASS      RC00643  C06730_C06760
+ENZYME      1.13.11.2
+PATHWAY     rn00622  Xylene degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01220  Degradation of aromatic compounds
+MODULE      M00569  Catechol meta-cleavage, catechol => acetyl-CoA / 4-methylcatechol => propanoyl-CoA
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.13  Acting on single donors with incorporation of molecular oxygen (oxygenases)
+               1.13.11  With incorporation of two atoms of oxygen
+                1.13.11.2
+                 R05295  4-Methylcatechol + Oxygen <=> 2-Hydroxy-5-methyl-cis,cis-muconic semialdehyde
+ORTHOLOGY   K00446  catechol 2,3-dioxygenase [EC:1.13.11.2]
+            K07104  catechol 2,3-dioxygenase [EC:1.13.11.2]
+///
+
+ENTRY       R05297                      Reaction
+DEFINITION  (4E)-2-Oxohexenoic acid + H2O <=> 4-Hydroxy-2-oxohexanoic acid
+EQUATION    C06761 + C00001 <=> C06762
+COMMENT     XylJ
+RCLASS      RC01320  C06761_C06762
+ENZYME      4.2.1.80
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.80
+                 R05297  (4E)-2-Oxohexenoic acid + H2O <=> 4-Hydroxy-2-oxohexanoic acid
+///
+
+ENTRY       R05299                      Reaction
+NAME        4-methylcatechol:oxygen 1,2-oxidoreductase(decyclizing)
+DEFINITION  4-Methylcatechol + Oxygen <=> 3-Methyl-cis,cis-hexadienedioate
+EQUATION    C06730 + C00007 <=> C04112
+RCLASS      RC00388  C04112_C06730
+ENZYME      1.13.11.1
+PATHWAY     rn00623  Toluene degradation
+            rn01120  Microbial metabolism in diverse environments
+            rn01220  Degradation of aromatic compounds
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.13  Acting on single donors with incorporation of molecular oxygen (oxygenases)
+               1.13.11  With incorporation of two atoms of oxygen
+                1.13.11.1
+                 R05299  4-Methylcatechol + Oxygen <=> 3-Methyl-cis,cis-hexadienedioate
+ORTHOLOGY   K03381  catechol 1,2-dioxygenase [EC:1.13.11.1]
+///
+
+ENTRY       R05300                      Reaction
+NAME        4-methylmuconolactone lyase (decyclizing)
+DEFINITION  4-Methylmuconolactone <=> 3-Methyl-cis,cis-hexadienedioate
+EQUATION    C04559 <=> C04112
+RCLASS      RC01321  C04112_C04559
+ENZYME      5.5.1.1
+PATHWAY     rn00623  Toluene degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.5  Intramolecular lyases
+               5.5.1  Intramolecular lyases (only sub-subclass identified to date)
+                5.5.1.1
+                 R05300  4-Methylmuconolactone <=> 3-Methyl-cis,cis-hexadienedioate
+ORTHOLOGY   K01856  muconate cycloisomerase [EC:5.5.1.1]
+///
+
+ENTRY       R05305                      Reaction
+NAME        3-hydroxypimeloyl-CoA:NAD+ oxidoreductase
+DEFINITION  3-Hydroxypimeloyl-CoA + NAD+ <=> 3-Oxopimeloyl-CoA + NADH + H+
+EQUATION    C06714 + C00003 <=> C06715 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00029  C06714_C06715
+ENZYME      1.1.1.35        1.1.1.259
+PATHWAY     rn00362  Benzoate degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.35
+                 R05305  3-Hydroxypimeloyl-CoA + NAD+ <=> 3-Oxopimeloyl-CoA + NADH + H+
+                1.1.1.259
+                 R05305  3-Hydroxypimeloyl-CoA + NAD+ <=> 3-Oxopimeloyl-CoA + NADH + H+
+ORTHOLOGY   K01782  3-hydroxyacyl-CoA dehydrogenase / enoyl-CoA hydratase / 3-hydroxybutyryl-CoA epimerase [EC:1.1.1.35 4.2.1.17 5.1.2.3]
+            K01825  3-hydroxyacyl-CoA dehydrogenase / enoyl-CoA hydratase / 3-hydroxybutyryl-CoA epimerase / enoyl-CoA isomerase [EC:1.1.1.35 4.2.1.17 5.1.2.3 5.3.3.8]
+            K07516  3-hydroxyacyl-CoA dehydrogenase [EC:1.1.1.35]
+DBLINKS     RHEA: 11171
+///
+
+ENTRY       R05320                      Reaction
+NAME        taurine,2-oxoglutarate:O2 oxidoreductase (sulfite-forming)
+DEFINITION  Taurine + 2-Oxoglutarate + Oxygen <=> Sulfite + Aminoacetaldehyde + Succinate + CO2
+EQUATION    C00245 + C00026 + C00007 <=> C00094 + C06735 + C00042 + C00011
+RCLASS      RC01331  C00245_C06735
+ENZYME      1.14.11.17
+PATHWAY     rn00430  Taurine and hypotaurine metabolism
+            rn00920  Sulfur metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.11  With 2-oxoglutarate as one donor, and incorporation of one atom of oxygen into each donor
+                1.14.11.17
+                 R05320  Taurine + 2-Oxoglutarate + Oxygen <=> Sulfite + Aminoacetaldehyde + Succinate + CO2
+ORTHOLOGY   K03119  taurine dioxygenase [EC:1.14.11.17]
+DBLINKS     RHEA: 15912
+///

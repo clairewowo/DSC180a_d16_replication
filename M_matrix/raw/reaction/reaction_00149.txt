@@ -1,0 +1,194 @@
+ENTRY       R03632                      Reaction
+NAME        ATP:protamine O-phosphotransferase
+DEFINITION  ATP + Protamine <=> ADP + O-Phosphoprotamine
+EQUATION    C00002 + C01609 <=> C00008 + C02729
+RCLASS      RC00002  C00002_C00008
+ENZYME      2.7.11.1
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.11  Protein-serine/threonine kinases
+                2.7.11.1
+                 R03632  ATP + Protamine <=> ADP + O-Phosphoprotamine
+///
+
+ENTRY       R03634                      Reaction
+DEFINITION  Stachyose + H2O <=> Raffinose + D-Galactose
+EQUATION    C01613 + C00001 <=> C00492 + C00124
+REMARK      Same as: R06152
+RCLASS      RC00059  C00492_C01613
+            RC00451  C00124_C01613
+ENZYME      3.2.1.22
+PATHWAY     rn00052  Galactose metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.22
+                 R03634  Stachyose + H2O <=> Raffinose + D-Galactose
+ORTHOLOGY   K01189  alpha-galactosidase [EC:3.2.1.22]
+            K07406  alpha-galactosidase [EC:3.2.1.22]
+            K07407  alpha-galactosidase [EC:3.2.1.22]
+DBLINKS     RHEA: 70282
+///
+
+ENTRY       R03635                      Reaction
+NAME        stachyose fructohydrolase
+DEFINITION  Stachyose + H2O <=> D-Gal alpha 1->6D-Gal alpha 1->6D-Glucose + D-Fructose
+EQUATION    C01613 + C00001 <=> C05404 + C00095
+REMARK      Same as: R06101
+RCLASS      RC00028  C00095_C01613
+            RC00077  C01613_C05404
+ENZYME      3.2.1.26
+PATHWAY     rn00052  Galactose metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.26
+                 R03635  Stachyose + H2O <=> D-Gal alpha 1->6D-Gal alpha 1->6D-Glucose + D-Fructose
+ORTHOLOGY   K01193  beta-fructofuranosidase [EC:3.2.1.26]
+            K28898  beta-fructofuranosidase [EC:3.2.1.26]
+///
+
+ENTRY       R03636                      Reaction
+NAME        leucocyanidin:NADP+ 4-oxidoreductase
+DEFINITION  Leucocyanidin + NADP+ <=> Taxifolin + NADPH + H+
+EQUATION    C05906 + C00006 <=> C01617 + C00005 + C00080
+COMMENT     dihydrokaempferol 4-reductase
+RCLASS      RC00001  C00005_C00006
+            RC00235  C01617_C05906
+ENZYME      1.1.1.219
+PATHWAY     rn00941  Flavonoid biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.219
+                 R03636  Leucocyanidin + NADP+ <=> Taxifolin + NADPH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.219
+               R11500  (2R,3S,4S)-Leucoanthocyanidin <=> (2R,3R)-Dihydroflavonol
+                R03636  Leucocyanidin <=> Taxifolin
+ORTHOLOGY   K13082  bifunctional dihydroflavonol 4-reductase/flavanone 4-reductase [EC:1.1.1.219 1.1.1.234]
+///
+
+ENTRY       R03643                      Reaction
+NAME        NADH:(quinone-acceptor) oxidoreductase
+DEFINITION  Vitamin K + NADH + H+ <=> Reduced Vitamin K + NAD+
+EQUATION    C01628 + C00004 + C00080 <=> C05850 + C00003
+RCLASS      RC00001  C00003_C00004
+            RC00819  C01628_C05850
+ENZYME      1.6.5.2
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.6  Acting on NADH or NADPH
+               1.6.5  With a quinone or similar compound as acceptor
+                1.6.5.2
+                 R03643  Vitamin K + NADH + H+ <=> Reduced Vitamin K + NAD+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.6.5.2
+               R07358  Quinone <=> Hydroquinone
+                R03643  Vitamin K <=> Reduced Vitamin K
+ORTHOLOGY   K00355  NAD(P)H dehydrogenase (quinone) [EC:1.6.5.2]
+            K03809  NAD(P)H dehydrogenase (quinone) [EC:1.6.5.2]
+            K19267  NAD(P)H dehydrogenase (quinone) [EC:1.6.5.2]
+///
+
+ENTRY       R03646                      Reaction
+NAME        L-arginine:tRNA(Arg) ligase (AMP-forming)
+DEFINITION  ATP + L-Arginine + tRNA(Arg) <=> AMP + Diphosphate + L-Arginyl-tRNA(Arg)
+EQUATION    C00002 + C00062 + C01636 <=> C00020 + C00013 + C02163
+RCLASS      RC00055  C01636_C02163
+            RC00523  C00062_C02163
+ENZYME      6.1.1.19
+PATHWAY     rn00970  Aminoacyl-tRNA biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.1  Forming carbon-oxygen bonds
+               6.1.1  Ligases forming aminoacyl-tRNA and related compounds
+                6.1.1.19
+                 R03646  ATP + L-Arginine + tRNA(Arg) <=> AMP + Diphosphate + L-Arginyl-tRNA(Arg)
+ORTHOLOGY   K01887  arginyl-tRNA synthetase [EC:6.1.1.19]
+DBLINKS     RHEA: 20304
+///
+
+ENTRY       R03647                      Reaction
+NAME        L-aspartate:tRNAAsp ligase (AMP-forming)
+DEFINITION  ATP + L-Aspartate + tRNA(Asn) <=> AMP + Diphosphate + L-Aspartyl-tRNA(Asn)
+EQUATION    C00002 + C00049 + C01637 <=> C00020 + C00013 + C06113
+RCLASS      RC00055  C01637_C06113
+            RC00523  C00049_C06113
+ENZYME      6.1.1.23
+PATHWAY     rn00970  Aminoacyl-tRNA biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.1  Forming carbon-oxygen bonds
+               6.1.1  Ligases forming aminoacyl-tRNA and related compounds
+                6.1.1.23
+                 R03647  ATP + L-Aspartate + tRNA(Asn) <=> AMP + Diphosphate + L-Aspartyl-tRNA(Asn)
+ORTHOLOGY   K09759  nondiscriminating aspartyl-tRNA synthetase [EC:6.1.1.23]
+DBLINKS     RHEA: 18352
+///
+
+ENTRY       R03648                      Reaction
+NAME        L-asparagine:tRNA(Asn) ligase (AMP-forming)
+DEFINITION  ATP + L-Asparagine + tRNA(Asn) <=> AMP + Diphosphate + L-Asparaginyl-tRNA(Asn)
+EQUATION    C00002 + C00152 + C01637 <=> C00020 + C00013 + C03402
+RCLASS      RC00055  C01637_C03402
+            RC00523  C00152_C03402
+ENZYME      6.1.1.22
+PATHWAY     rn00970  Aminoacyl-tRNA biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.1  Forming carbon-oxygen bonds
+               6.1.1  Ligases forming aminoacyl-tRNA and related compounds
+                6.1.1.22
+                 R03648  ATP + L-Asparagine + tRNA(Asn) <=> AMP + Diphosphate + L-Asparaginyl-tRNA(Asn)
+ORTHOLOGY   K01893  asparaginyl-tRNA synthetase [EC:6.1.1.22]
+DBLINKS     RHEA: 11183
+///
+
+ENTRY       R03650                      Reaction
+NAME        L-cysteine:tRNA(Cys) ligase (AMP-forming)
+DEFINITION  ATP + L-Cysteine + tRNA(Cys) <=> AMP + Diphosphate + L-Cysteinyl-tRNA(Cys)
+EQUATION    C00002 + C00097 + C01639 <=> C00020 + C00013 + C03125
+RCLASS      RC00055  C01639_C03125
+            RC00523  C00097_C03125
+ENZYME      6.1.1.16
+PATHWAY     rn00970  Aminoacyl-tRNA biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.1  Forming carbon-oxygen bonds
+               6.1.1  Ligases forming aminoacyl-tRNA and related compounds
+                6.1.1.16
+                 R03650  ATP + L-Cysteine + tRNA(Cys) <=> AMP + Diphosphate + L-Cysteinyl-tRNA(Cys)
+ORTHOLOGY   K01883  cysteinyl-tRNA synthetase [EC:6.1.1.16]
+            K01884  cysteinyl-tRNA synthetase, unknown class [EC:6.1.1.16]
+DBLINKS     RHEA: 17776
+///
+
+ENTRY       R03651                      Reaction
+NAME        L-glutamate:tRNA(Gln) ligase (AMP-forming)
+DEFINITION  ATP + L-Glutamate + tRNA(Gln) <=> AMP + Diphosphate + L-Glutamyl-tRNA(Gln)
+EQUATION    C00002 + C00025 + C01640 <=> C00020 + C00013 + C06112
+RCLASS      RC00055  C01640_C06112
+            RC00523  C00025_C06112
+ENZYME      6.1.1.24
+PATHWAY     rn00970  Aminoacyl-tRNA biosynthesis
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.1  Forming carbon-oxygen bonds
+               6.1.1  Ligases forming aminoacyl-tRNA and related compounds
+                6.1.1.24
+                 R03651  ATP + L-Glutamate + tRNA(Gln) <=> AMP + Diphosphate + L-Glutamyl-tRNA(Gln)
+ORTHOLOGY   K09698  nondiscriminating glutamyl-tRNA synthetase [EC:6.1.1.24]
+DBLINKS     RHEA: 18400 64615
+///

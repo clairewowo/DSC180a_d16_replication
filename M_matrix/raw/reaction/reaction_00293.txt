@@ -1,0 +1,173 @@
+ENTRY       R12167                      Reaction
+NAME        oleoyl-CoA,ferrocytochrome-b5:oxygen oxidoreductase (6,7 cis-dehydrogenating)
+DEFINITION  Oleoyl-CoA + 2 Ferrocytochrome b5 + Oxygen + 2 H+ <=> (6Z,9Z)-Octadecadienoyl-CoA + 2 Ferricytochrome b5 + 2 H2O
+EQUATION    C00510 + 2 C00999 + C00007 + 2 C00080 <=> C21935 + 2 C00996 + 2 C00001
+RCLASS      RC00917  C00510_C21935
+ENZYME      1.14.19.3
+PATHWAY     rn01040  Biosynthesis of unsaturated fatty acids
+            rn01212  Fatty acid metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.19  With oxidation of a pair of donors resulting in the reduction of O2 to two molecules of water
+                1.14.19.3
+                 R12167  Oleoyl-CoA + 2 Ferrocytochrome b5 + Oxygen + 2 H+ <=> (6Z,9Z)-Octadecadienoyl-CoA + 2 Ferricytochrome b5 + 2 H2O
+ORTHOLOGY   K10226  acyl-CoA 6-desaturase (Delta-6 desaturase) [EC:1.14.19.3]
+///
+
+ENTRY       R12168                      Reaction
+NAME        icosenoyl-CoA,ferrocytochrome-b5:oxygen oxidoreductase (8,9 cis-dehydrogenating)
+DEFINITION  Icosenoyl-CoA + 2 Ferrocytochrome b5 + Oxygen + 2 H+ <=> (8Z,11Z)-Icosadienoyl-CoA + 2 Ferricytochrome b5 + 2 H2O
+EQUATION    C16530 + 2 C00999 + C00007 + 2 C00080 <=> C21937 + 2 C00996 + 2 C00001
+RCLASS      RC00917  C16530_C21937
+ENZYME      1.14.19.3
+PATHWAY     rn01040  Biosynthesis of unsaturated fatty acids
+            rn01212  Fatty acid metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.19  With oxidation of a pair of donors resulting in the reduction of O2 to two molecules of water
+                1.14.19.3
+                 R12168  Icosenoyl-CoA + 2 Ferrocytochrome b5 + Oxygen + 2 H+ <=> (8Z,11Z)-Icosadienoyl-CoA + 2 Ferricytochrome b5 + 2 H2O
+ORTHOLOGY   K10226  acyl-CoA 6-desaturase (Delta-6 desaturase) [EC:1.14.19.3]
+///
+
+ENTRY       R12170                      Reaction
+NAME        (11Z,14Z,17Z)-icosatrienoyl-CoA,ferrocytochrome-b5:oxygen oxidoreductase (8,9 cis-dehydrogenating)
+DEFINITION  (11Z,14Z,17Z)-Icosatrienoyl-CoA + 2 Ferrocytochrome b5 + Oxygen + 2 H+ <=> (8Z,11Z,14Z,17Z)-Icosatetraenoyl-CoA + 2 Ferricytochrome b5 + 2 H2O
+EQUATION    C16179 + 2 C00999 + C00007 + 2 C00080 <=> C16164 + 2 C00996 + 2 C00001
+RCLASS      RC00917  C16164_C16179
+ENZYME      1.14.19.3
+PATHWAY     rn01040  Biosynthesis of unsaturated fatty acids
+            rn01212  Fatty acid metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.19  With oxidation of a pair of donors resulting in the reduction of O2 to two molecules of water
+                1.14.19.3
+                 R12170  (11Z,14Z,17Z)-Icosatrienoyl-CoA + 2 Ferrocytochrome b5 + Oxygen + 2 H+ <=> (8Z,11Z,14Z,17Z)-Icosatetraenoyl-CoA + 2 Ferricytochrome b5 + 2 H2O
+ORTHOLOGY   K10226  acyl-CoA 6-desaturase (Delta-6 desaturase) [EC:1.14.19.3]
+///
+
+ENTRY       R12171                      Reaction
+NAME        (11Z,14Z)-icosadienoyl-CoA,ferrocytochrome b5:oxygen oxidoreductase (8,9 cis-dehydrogenating)
+DEFINITION  (11Z,14Z)-Icosadienoyl-CoA + 2 Ferrocytochrome b5 + Oxygen + 2 H+ <=> 8,11,14-Eicosatrienoyl-CoA + 2 Ferricytochrome b5 + 2 H2O
+EQUATION    C16180 + 2 C00999 + C00007 + 2 C00080 <=> C03595 + 2 C00996 + 2 C00001
+RCLASS      RC00917  C03595_C16180
+ENZYME      1.14.19.3
+PATHWAY     rn01040  Biosynthesis of unsaturated fatty acids
+            rn01212  Fatty acid metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.19  With oxidation of a pair of donors resulting in the reduction of O2 to two molecules of water
+                1.14.19.3
+                 R12171  (11Z,14Z)-Icosadienoyl-CoA + 2 Ferrocytochrome b5 + Oxygen + 2 H+ <=> 8,11,14-Eicosatrienoyl-CoA + 2 Ferricytochrome b5 + 2 H2O
+ORTHOLOGY   K10226  acyl-CoA 6-desaturase (Delta-6 desaturase) [EC:1.14.19.3]
+///
+
+ENTRY       R12172                      Reaction
+NAME        palmitoyl-CoA,ferrocytochrome-b5:oxygen oxidoreductase (6,7 cis-dehydrogenating)
+DEFINITION  Palmitoyl-CoA + 2 Ferrocytochrome b5 + Oxygen + 2 H+ <=> Sapienoyl-CoA + 2 Ferricytochrome b5 + 2 H2O
+EQUATION    C00154 + 2 C00999 + C00007 + 2 C00080 <=> C21943 + 2 C00996 + 2 C00001
+RCLASS      RC00917  C00154_C21943
+ENZYME      1.14.19.3
+PATHWAY     rn01040  Biosynthesis of unsaturated fatty acids
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.19  With oxidation of a pair of donors resulting in the reduction of O2 to two molecules of water
+                1.14.19.3
+                 R12172  Palmitoyl-CoA + 2 Ferrocytochrome b5 + Oxygen + 2 H+ <=> Sapienoyl-CoA + 2 Ferricytochrome b5 + 2 H2O
+ORTHOLOGY   K10226  acyl-CoA 6-desaturase (Delta-6 desaturase) [EC:1.14.19.3]
+///
+
+ENTRY       R12173                      Reaction
+NAME        palmitoyl-CoA,ferrocytochrome-b5:oxygen oxidoreductase (9,10-dehydrogenating)
+DEFINITION  Palmitoyl-CoA + 2 Ferrocytochrome b5 + Oxygen + 2 H+ <=> Palmitoleoyl-CoA + 2 Ferricytochrome b5 + 2 H2O
+EQUATION    C00154 + 2 C00999 + C00007 + 2 C00080 <=> C21072 + 2 C00996 + 2 C00001
+RCLASS      RC00917  C00154_C21072
+ENZYME      1.14.19.1
+PATHWAY     rn01040  Biosynthesis of unsaturated fatty acids
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.19  With oxidation of a pair of donors resulting in the reduction of O2 to two molecules of water
+                1.14.19.1
+                 R12173  Palmitoyl-CoA + 2 Ferrocytochrome b5 + Oxygen + 2 H+ <=> Palmitoleoyl-CoA + 2 Ferricytochrome b5 + 2 H2O
+ORTHOLOGY   K00507  stearoyl-CoA desaturase (Delta-9 desaturase) [EC:1.14.19.1]
+///
+
+ENTRY       R12183                      Reaction
+NAME        ATP:cob(II)alamin Cobeta-adenosyltransferase
+DEFINITION  2 ATP + 2 Cob(II)alamin + [Reduced NADPH---hemoprotein reductase] <=> 2 Triphosphate + 2 Cobamide coenzyme + [Oxidized NADPH---hemoprotein reductase]
+EQUATION    2 C00002 + 2 C00541 + C03024 <=> 2 C00536 + 2 C00194 + C03161
+ENZYME      2.5.1.17
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.17
+                 R12183  2 ATP + 2 Cob(II)alamin + [Reduced NADPH---hemoprotein reductase] <=> 2 Triphosphate + 2 Cobamide coenzyme + [Oxidized NADPH---hemoprotein reductase]
+///
+
+ENTRY       R12184                      Reaction
+NAME        ATP:Cob(II)yrinate diamide Cobeta-adenosyltransferase
+DEFINITION  2 ATP + 2 Cob(II)yrinate a,c diamide + [Reduced NADPH---hemoprotein reductase] <=> 2 Triphosphate + 2 Adenosyl cobyrinate a,c diamide + [Oxidized NADPH---hemoprotein reductase]
+EQUATION    2 C00002 + 2 C06504 + C03024 <=> 2 C00536 + 2 C06506 + C03161
+ENZYME      2.5.1.17
+PATHWAY     rn00860  Porphyrin metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00122  Cobalamin biosynthesis, cobyrinate a,c-diamide => cobalamin
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.17
+                 R12184  2 ATP + 2 Cob(II)yrinate a,c diamide + [Reduced NADPH---hemoprotein reductase] <=> 2 Triphosphate + 2 Adenosyl cobyrinate a,c diamide + [Oxidized NADPH---hemoprotein reductase]
+ORTHOLOGY   K00798  cob(I)alamin adenosyltransferase [EC:2.5.1.17]
+            K19221  cob(I)alamin adenosyltransferase [EC:2.5.1.17]
+///
+
+ENTRY       R12185                      Reaction
+DEFINITION  Ammonia + HCO3- <=> Carbamate + H2O
+EQUATION    C00014 + C00288 <=> C01563 + C00001
+COMMENT     spontaneous
+            the second step of the two-step reaction (see R00150, R01395+R12185, ec 2.7.2.2)
+            the second step of the two-step reaction (see R13420, R13421+R12185, ec 3.5.1.5)
+ENZYME      2.7.2.2         3.5.1.5
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.2  Phosphotransferases with a carboxy group as acceptor
+                2.7.2.2
+                 R12185  Ammonia + HCO3- <=> Carbamate + H2O
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.1  In linear amides
+                3.5.1.5
+                 R12185  Ammonia + HCO3- <=> Carbamate + H2O
+///
+
+ENTRY       R12188                      Reaction
+NAME        L-cysteine-S-conjugate thiol-lyase (deaminating; 2-aminoprop-2-enoate-forming)
+DEFINITION  L-Cysteine-S-conjugate + H2O <=> Thiol + Ammonia + Pyruvate
+EQUATION    C02882 + C00001 <=> C00145 + C00014 + C00022
+RCLASS      RC00488  C00022_C02882
+            RC00815  C00145_C02882
+ENZYME      4.4.1.13
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.4  Carbon-sulfur lyases
+               4.4.1  Carbon-sulfur lyases (only sub-subclass identified to date)
+                4.4.1.13
+                 R12188  L-Cysteine-S-conjugate + H2O <=> Thiol + Ammonia + Pyruvate
+            IUBMB reaction hierarchy [BR:br08202]
+             4. Lyase reactions
+              4.4.1.13
+               R12188  L-Cysteine-S-conjugate <=> Thiol
+ORTHOLOGY   K00816  kynurenine---oxoglutarate transaminase / cysteine-S-conjugate beta-lyase / glutamine---phenylpyruvate transaminase [EC:2.6.1.7 4.4.1.13 2.6.1.64]
+            K01760  cysteine-S-conjugate beta-lyase [EC:4.4.1.13]
+            K14155  cysteine-S-conjugate beta-lyase [EC:4.4.1.13]
+///

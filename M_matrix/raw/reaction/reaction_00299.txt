@@ -1,0 +1,192 @@
+ENTRY       R12902                      Reaction
+DEFINITION  UDP-D-glucose + 1,2-Diacyl-sn-glycerol <=> UDP + alpha-Glc-DAG
+EQUATION    G10608 + C00641 <=> G10619 + G13187
+REMARK      Same as: R10850
+ENZYME      2.4.1.337
+PATHWAY     rn00552  Teichoic acid biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.337
+                 R12902  UDP-D-glucose + 1,2-Diacyl-sn-glycerol <=> UDP + alpha-Glc-DAG
+            Glycosyltransferase reactions [br08203.html]
+             Glucosyltransferase reactions
+              R12902
+ORTHOLOGY   K19002  1,2-diacylglycerol 3-alpha-glucosyltransferase [EC:2.4.1.337]
+///
+
+ENTRY       R12904                      Reaction
+DEFINITION  ATP + D-Alanine + G13192 <=> AMP + Diphosphate + G13193
+EQUATION    C00002 + C00133 + G13192 <=> C00020 + C00013 + G13193
+ENZYME      6.1.1.13
+PATHWAY     rn00552  Teichoic acid biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.1  Forming carbon-oxygen bonds
+               6.1.1  Ligases forming aminoacyl-tRNA and related compounds
+                6.1.1.13
+                 R12904  ATP + D-Alanine + G13192 <=> AMP + Diphosphate + G13193
+ORTHOLOGY   K03367  D-alanine--poly(phosphoribitol) ligase subunit 1 [EC:6.1.1.13]
+            K03739  membrane protein involved in D-alanine export
+            K03740  D-alanine transfer protein
+            K14188  D-alanine--poly(phosphoribitol) ligase subunit 2 [EC:6.1.1.13]
+///
+
+ENTRY       R12915                      Reaction
+NAME        malonyl-CoA:1-methylpyrrolinium malonyltransferase
+DEFINITION  1-Methylpyrrolinium + 2 Malonyl-CoA + H2O <=> 4-(1-Methyl-2-pyrrolidinyl)-3-oxobutanoate + 2 CoA + 2 CO2 + H+
+EQUATION    C06178 + 2 C00083 + C00001 <=> C22421 + 2 C00010 + 2 C00011 + C00080
+ENZYME      2.3.1.74
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.74
+                 R12915  1-Methylpyrrolinium + 2 Malonyl-CoA + H2O <=> 4-(1-Methyl-2-pyrrolidinyl)-3-oxobutanoate + 2 CoA + 2 CO2 + H+
+ORTHOLOGY   K00660  chalcone synthase [EC:2.3.1.74]
+///
+
+ENTRY       R12920                      Reaction
+NAME        (3R)-3-hydroxyacyl-[acyl-carrier protein]:UDP-N-acetyl-alpha-D-glucosamine 3-O-(3-hydroxyacyl)transferase
+DEFINITION  (3R)-3-Hydroxyacyl-[acyl-carrier protein] + UDP-N-acetyl-alpha-D-glucosamine <=> Acyl-carrier protein + UDP-3-O-[(3R)-3-hydroxyacyl]-N-acetyl-alpha-D-glucosamine
+EQUATION    C01271 + C00043 <=> C00229 + C22418
+RCLASS      RC00039  C00229_C01271
+            RC00055  C00043_C22418
+ENZYME      2.3.1.129
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.129
+                 R12920  (3R)-3-Hydroxyacyl-[acyl-carrier protein] + UDP-N-acetyl-alpha-D-glucosamine <=> Acyl-carrier protein + UDP-3-O-[(3R)-3-hydroxyacyl]-N-acetyl-alpha-D-glucosamine
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.3.1.129
+               R12920  (3R)-3-Hydroxyacyl-[acyl-carrier protein] <=> UDP-3-O-[(3R)-3-hydroxyacyl]-N-acetyl-alpha-D-glucosamine
+///
+
+ENTRY       R12933                      Reaction
+DEFINITION  7,8-Diaminononanoate + CO2 <=> 8-Amino-7-(carboxyamino)nonanoate
+EQUATION    C01037 + C00011 <=> C22458
+COMMENT     the first step of two-step reaction (see R03182, R12933+R12934)
+ENZYME      6.3.3.3
+PATHWAY     rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.3  Forming carbon-nitrogen bonds
+               6.3.3  Cyclo-ligases
+                6.3.3.3
+                 R12933  7,8-Diaminononanoate + CO2 <=> 8-Amino-7-(carboxyamino)nonanoate
+ORTHOLOGY   K01935  dethiobiotin synthetase [EC:6.3.3.3]
+            K19562  bifunctional dethiobiotin synthetase / spermidine---8-amino-7-oxononanoate transaminase [EC:6.3.3.3 2.6.1.127]
+DBLINKS     RHEA: 63683
+///
+
+ENTRY       R12934                      Reaction
+DEFINITION  8-Amino-7-(carboxyamino)nonanoate + ATP <=> Dethiobiotin + ADP + Orthophosphate
+EQUATION    C22458 + C00002 <=> C01909 + C00008 + C00009
+COMMENT     the second step of two-step reaction (see R03182, R12933+R12934)
+ENZYME      6.3.3.3
+PATHWAY     rn00780  Biotin metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00950  Biotin biosynthesis, BioU pathway, pimeloyl-ACP/CoA => biotin
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.3  Forming carbon-nitrogen bonds
+               6.3.3  Cyclo-ligases
+                6.3.3.3
+                 R12934  8-Amino-7-(carboxyamino)nonanoate + ATP <=> Dethiobiotin + ADP + Orthophosphate
+ORTHOLOGY   K01935  dethiobiotin synthetase [EC:6.3.3.3]
+            K19562  bifunctional dethiobiotin synthetase / spermidine---8-amino-7-oxononanoate transaminase [EC:6.3.3.3 2.6.1.127]
+///
+
+ENTRY       R12958                      Reaction
+NAME        dIMP phosphohydrolase
+DEFINITION  2'-Deoxyinosine 5'-phosphate + H2O <=> Deoxyinosine + Orthophosphate
+EQUATION    C06196 + C00001 <=> C05512 + C00009
+RCLASS      RC00017  C05512_C06196
+ENZYME      3.1.3.5         3.1.3.89
+PATHWAY     rn01232  Nucleotide metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.3  Phosphoric-monoester hydrolases
+                3.1.3.5
+                 R12958  2'-Deoxyinosine 5'-phosphate + H2O <=> Deoxyinosine + Orthophosphate
+                3.1.3.89
+                 R12958  2'-Deoxyinosine 5'-phosphate + H2O <=> Deoxyinosine + Orthophosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.1.3.89
+               R10776  Deoxynucleoside 5'-phosphate <=> Deoxynucleoside
+                R12958  2'-Deoxyinosine 5'-phosphate <=> Deoxyinosine
+ORTHOLOGY   K01081  5'-nucleotidase [EC:3.1.3.5]
+            K02566  5'-nucleotidase [EC:3.1.3.5]
+            K03787  5'/3'-nucleotidase [EC:3.1.3.5 3.1.3.6]
+            K06952  5'-nucleotidase [EC:3.1.3.89]
+            K07023  5'-deoxynucleotidase [EC:3.1.3.89]
+            K08693  2',3'-cyclic-nucleotide 2'-phosphodiesterase / 3'-nucleotidase / 5'-nucleotidase [EC:3.1.4.16 3.1.3.6 3.1.3.5]
+            K08722  5'-deoxynucleotidase [EC:3.1.3.89]
+            K11751  5'-nucleotidase / UDP-sugar diphosphatase [EC:3.1.3.5 3.6.1.45]
+            K19970  5'-nucleotidase [EC:3.1.3.5]
+///
+
+ENTRY       R12961                      Reaction
+NAME        lactosylceramide-sulfate sulfohydrolase
+DEFINITION  Lactosylceramide sulfate + H2O <=> Lactosylceramide + Sulfate
+EQUATION    C03405 + C00001 <=> C01290 + C00059
+RCLASS      RC00231  C01290_C03405
+ENZYME      3.1.6.8
+PATHWAY     rn00600  Sphingolipid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.6  Sulfuric-ester hydrolases
+                3.1.6.8
+                 R12961  Lactosylceramide sulfate + H2O <=> Lactosylceramide + Sulfate
+ORTHOLOGY   K01134  arylsulfatase A [EC:3.1.6.8]
+///
+
+ENTRY       R12963                      Reaction
+NAME        gangliotriaosylceramide-II3-sulfate N-acetylgalactosaminohydrolase
+DEFINITION  Gangliotriaosylceramide-II3 sulfate + H2O <=> Lactosylceramide sulfate + N-Acetyl-D-galactosamine
+EQUATION    C22467 + C00001 <=> C03405 + C01132
+RCLASS      RC00049  C01132_C22467  C03405_C22467
+ENZYME      3.2.1.52
+PATHWAY     rn00600  Sphingolipid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.52
+                 R12963  Gangliotriaosylceramide-II3 sulfate + H2O <=> Lactosylceramide sulfate + N-Acetyl-D-galactosamine
+ORTHOLOGY   K12373  hexosaminidase [EC:3.2.1.52]
+///
+
+ENTRY       R12986                      Reaction
+NAME        alpha-D-xylopyranose aldose-ketose-isomerase
+DEFINITION  alpha-D-Xylose <=> alpha-D-Xylulofuranose
+EQUATION    C02205 <=> C22501
+RCLASS      RC00516  C02205_C22501
+ENZYME      5.3.1.5
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.3  Intramolecular oxidoreductases
+               5.3.1  Interconverting aldoses and ketoses, and related compounds
+                5.3.1.5
+                 R12986  alpha-D-Xylose <=> alpha-D-Xylulofuranose
+ORTHOLOGY   K01805  xylose isomerase [EC:5.3.1.5]
+REFERENCE   1  [PMID:5550812]
+  AUTHORS   Schray KJ, Rose IA.
+  TITLE     Anomeric specificity and mechanism of two pentose isomerases.
+  JOURNAL   Biochemistry 10:1058-62 (1971)
+            DOI:10.1021/bi00782a019
+REFERENCE   2  [PMID:2229064]
+  AUTHORS   Lee CY, Bagdasarian M, Meng MH, Zeikus JG.
+  TITLE     Catalytic mechanism of xylose (glucose) isomerase from Clostridium thermosulfurogenes. Characterization of the structural gene and function of active site histidine.
+  JOURNAL   J Biol Chem 265:19082-90 (1990)
+///

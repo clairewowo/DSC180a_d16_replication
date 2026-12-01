@@ -1,0 +1,206 @@
+ENTRY       R00765                      Reaction
+NAME        D-glucosamine-6-phosphate aminohydrolase (ketol isomerizing);
+            D-glucosamine-6-phosphate ketol-isomerase(deaminating)
+DEFINITION  D-Glucosamine 6-phosphate + H2O <=> D-Fructose 6-phosphate + Ammonia
+EQUATION    C00352 + C00001 <=> C00085 + C00014
+RCLASS      RC00163  C00085_C00352
+ENZYME      3.5.99.6
+PATHWAY     rn00520  Amino sugar and nucleotide sugar metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.99  In other compounds
+                3.5.99.6
+                 R00765  D-Glucosamine 6-phosphate + H2O <=> D-Fructose 6-phosphate + Ammonia
+ORTHOLOGY   K02564  glucosamine-6-phosphate deaminase [EC:3.5.99.6]
+DBLINKS     RHEA: 12175
+///
+
+ENTRY       R00766                      Reaction
+NAME        UDP-glucose:D-fructose-6-phosphate 2-alpha-D-glucosyltransferase
+DEFINITION  UDP-glucose + D-Fructose 6-phosphate <=> UDP + Sucrose 6'-phosphate
+EQUATION    C00029 + C00085 <=> C00015 + C02591
+REMARK      Same as: R06073
+RCLASS      RC00005  C00015_C00029
+            RC00028  C00085_C02591
+            RC02748  C00029_C02591
+ENZYME      2.4.1.14
+PATHWAY     rn00500  Starch and sucrose metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.14
+                 R00766  UDP-glucose + D-Fructose 6-phosphate <=> UDP + Sucrose 6'-phosphate
+ORTHOLOGY   K00696  sucrose-phosphate synthase [EC:2.4.1.14]
+DBLINKS     RHEA: 22175
+///
+
+ENTRY       R00767                      Reaction
+NAME        CTP:D-fructose-6-phosphate 1-phosphotransferase
+DEFINITION  CTP + D-Fructose 6-phosphate <=> CDP + D-Fructose 1,6-bisphosphate
+EQUATION    C00063 + C00085 <=> C00112 + C00354
+RCLASS      RC00002  C00063_C00112
+            RC00017  C00085_C00354
+ENZYME      2.7.1.11
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.11
+                 R00767  CTP + D-Fructose 6-phosphate <=> CDP + D-Fructose 1,6-bisphosphate
+///
+
+ENTRY       R00768                      Reaction
+NAME        L-glutamine:D-fructose-6-phosphate isomerase (deaminating);
+            L-glutamine:D-fructose-6-phosphate aminotransferase (hexose isomerizing)
+DEFINITION  L-Glutamine + D-Fructose 6-phosphate <=> L-Glutamate + D-Glucosamine 6-phosphate
+EQUATION    C00064 + C00085 <=> C00025 + C00352
+RCLASS      RC00010  C00025_C00064
+            RC00163  C00085_C00352
+            RC02752  C00064_C00352
+ENZYME      2.6.1.16
+PATHWAY     rn00250  Alanine, aspartate and glutamate metabolism
+            rn00520  Amino sugar and nucleotide sugar metabolism
+            rn01100  Metabolic pathways
+            rn01250  Biosynthesis of nucleotide sugars
+MODULE      M00892  UDP-GlcNAc biosynthesis, eukaryotes, Fru-6P => UDP-GlcNAc
+            M00909  UDP-GlcNAc biosynthesis, prokaryotes, Fru-6P => UDP-GlcNAc
+            M00995  UDP-MurNAc biosynthesis, Fru-6P => UDP-MurNAc
+            M01002  UDP-GalNAc biosynthesis, Fru-6P => UDP-GalNAc
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.6  Transferring nitrogenous groups
+               2.6.1  Transaminases
+                2.6.1.16
+                 R00768  L-Glutamine + D-Fructose 6-phosphate <=> L-Glutamate + D-Glucosamine 6-phosphate
+ORTHOLOGY   K00820  glutamine---fructose-6-phosphate transaminase (isomerizing) [EC:2.6.1.16]
+DBLINKS     RHEA: 13240
+///
+
+ENTRY       R00769                      Reaction
+NAME        UTP:D-fructose-6-phosphate 1-phosphotransferase
+DEFINITION  UTP + D-Fructose 6-phosphate <=> UDP + D-Fructose 1,6-bisphosphate
+EQUATION    C00075 + C00085 <=> C00015 + C00354
+RCLASS      RC00002  C00015_C00075
+            RC00017  C00085_C00354
+ENZYME      2.7.1.11
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.11
+                 R00769  UTP + D-Fructose 6-phosphate <=> UDP + D-Fructose 1,6-bisphosphate
+///
+
+ENTRY       R00770                      Reaction
+NAME        ITP:D-fructose-6-phosphate 1-phosphotransferase
+DEFINITION  ITP + D-Fructose 6-phosphate <=> IDP + D-Fructose 1,6-bisphosphate
+EQUATION    C00081 + C00085 <=> C00104 + C00354
+RCLASS      RC00002  C00081_C00104
+            RC00017  C00085_C00354
+ENZYME      2.7.1.11
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.11
+                 R00770  ITP + D-Fructose 6-phosphate <=> IDP + D-Fructose 1,6-bisphosphate
+///
+
+ENTRY       R00771                      Reaction
+NAME        D-glucose-6-phosphate aldose-ketose-isomerase
+DEFINITION  D-Glucose 6-phosphate <=> D-Fructose 6-phosphate
+EQUATION    C00092 <=> C00085
+RCLASS      RC00376  C00085_C00092
+ENZYME      5.3.1.9
+PATHWAY     rn00500  Starch and sucrose metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.3  Intramolecular oxidoreductases
+               5.3.1  Interconverting aldoses and ketoses, and related compounds
+                5.3.1.9
+                 R00771  D-Glucose 6-phosphate <=> D-Fructose 6-phosphate
+ORTHOLOGY   K01810  glucose-6-phosphate isomerase [EC:5.3.1.9]
+            K06859  glucose-6-phosphate isomerase, archaeal [EC:5.3.1.9]
+            K13810  transaldolase / glucose-6-phosphate isomerase [EC:2.2.1.2 5.3.1.9]
+            K15916  glucose/mannose-6-phosphate isomerase [EC:5.3.1.9 5.3.1.8]
+DBLINKS     RHEA: 11819
+///
+
+ENTRY       R00772                      Reaction
+NAME        D-mannose-6-phosphate aldose-ketose-isomerase
+DEFINITION  D-Mannose 6-phosphate <=> D-Fructose 6-phosphate
+EQUATION    C00275 <=> C00085
+RCLASS      RC00376  C00085_C00275
+ENZYME      5.3.1.8
+PATHWAY     rn00051  Fructose and mannose metabolism
+            rn00520  Amino sugar and nucleotide sugar metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01240  Biosynthesis of cofactors
+            rn01250  Biosynthesis of nucleotide sugars
+MODULE      M00114  Ascorbate biosynthesis, plants, fructose-6P => ascorbate
+            M01000  GDP-Man biosynthesis, Fru-6P => GDP-Man
+            M01006  GDP-D-Rha4N biosynthesis, Fru-6P => GDP-D-Rha4N
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.3  Intramolecular oxidoreductases
+               5.3.1  Interconverting aldoses and ketoses, and related compounds
+                5.3.1.8
+                 R00772  D-Mannose 6-phosphate <=> D-Fructose 6-phosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             5. Isomerase reactions
+              5.3.1.8
+               R00772  D-Fructose 6-phosphate
+ORTHOLOGY   K01809  mannose-6-phosphate isomerase [EC:5.3.1.8]
+            K15916  glucose/mannose-6-phosphate isomerase [EC:5.3.1.9 5.3.1.8]
+            K16011  mannose-1-phosphate guanylyltransferase / mannose-6-phosphate isomerase [EC:2.7.7.13 5.3.1.8]
+            K28465  mannose-6-phosphate isomerase [EC:5.3.1.8]
+DBLINKS     RHEA: 12359
+///
+
+ENTRY       R00774                      Reaction
+NAME        urea:carbon-dioxide ligase (ADP-forming)
+DEFINITION  ATP + Urea + HCO3- <=> ADP + Orthophosphate + Urea-1-carboxylate
+EQUATION    C00002 + C00086 + C00288 <=> C00008 + C00009 + C01010
+RCLASS      RC00002  C00002_C00008
+            RC00378  C00086_C01010
+ENZYME      6.3.4.6
+PATHWAY     rn00220  Arginine biosynthesis
+            rn00791  Atrazine degradation
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.3  Forming carbon-nitrogen bonds
+               6.3.4  Other carbon-nitrogen ligases
+                6.3.4.6
+                 R00774  ATP + Urea + HCO3- <=> ADP + Orthophosphate + Urea-1-carboxylate
+ORTHOLOGY   K01941  urea/guanidine carboxylase [EC:6.3.4.6 6.3.4.26]
+            K14541  urea carboxylase / allophanate hydrolase [EC:6.3.4.6 3.5.1.54]
+DBLINKS     RHEA: 20899
+///
+
+ENTRY       R00778                      Reaction
+NAME        urea hydro-lyase (cyanamide-forming)
+DEFINITION  Urea <=> Cyanamide + H2O
+EQUATION    C00086 <=> C01566 + C00001
+RCLASS      RC00381  C00086_C01566
+ENZYME      4.2.1.69
+PATHWAY     rn00791  Atrazine degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.69
+                 R00778  Urea <=> Cyanamide + H2O
+ORTHOLOGY   K06035  cyanamide hydratase [EC:4.2.1.69]
+DBLINKS     RHEA: 23059
+///

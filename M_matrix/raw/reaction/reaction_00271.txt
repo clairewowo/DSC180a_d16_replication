@@ -1,0 +1,221 @@
+ENTRY       R08947                      Reaction
+NAME        GDP-mannose: D-fructose-6-phosphate 2-alpha-D-mannosyltransferase
+DEFINITION  GDP-mannose + D-Fructose 6-phosphate <=> GDP + beta-D-Fructofuranosyl-alpha-D-mannopyranoside 6F-phosphate
+EQUATION    C00096 + C00085 <=> C00035 + C18050
+RCLASS      RC00005  C00035_C00096
+            RC00028  C00085_C18050
+ENZYME      2.4.1.246
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.246
+                 R08947  GDP-mannose + D-Fructose 6-phosphate <=> GDP + beta-D-Fructofuranosyl-alpha-D-mannopyranoside 6F-phosphate
+ORTHOLOGY   K13058  mannosylfructose-phosphate synthase [EC:2.4.1.246]
+DBLINKS     RHEA: 26042
+///
+
+ENTRY       R08956                      Reaction
+NAME        (2S)-2-amino-4-deoxychorismate:L-glutamate aminotransferase
+DEFINITION  2-Amino-2-deoxyisochorismate + L-Glutamate <=> Chorismate + L-Glutamine
+EQUATION    C18054 + C00025 <=> C00251 + C00064
+RCLASS      RC00010  C00025_C00064
+            RC02387  C00251_C18054
+ENZYME      2.6.1.86
+PATHWAY     rn00405  Phenazine biosynthesis
+            rn01059  Biosynthesis of enediyne antibiotics
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00826  C-1027 benzoxazolinate moiety biosynthesis, chorismate => benzoxazolinyl-CoA
+            M00835  Pyocyanine biosynthesis, chorismate => pyocyanine
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.6  Transferring nitrogenous groups
+               2.6.1  Transaminases
+                2.6.1.86
+                 R08956  2-Amino-2-deoxyisochorismate + L-Glutamate <=> Chorismate + L-Glutamine
+ORTHOLOGY   K13063  2-amino-4-deoxychorismate synthase [EC:2.6.1.86]
+            K20159  2-amino-4-deoxychorismate synthase [EC:2.6.1.86]
+            K21175  2-amino-4-deoxychorismate synthase, glutamine amidotransferase component [EC:2.6.1.86]
+DBLINKS     RHEA: 25515
+///
+
+ENTRY       R08962                      Reaction
+NAME        ATP:N-acetyl-D-hexosamine 1-phosphotransferase
+DEFINITION  ATP + N-Acetyl-D-hexosamine <=> ADP + N-Acetyl-alpha-D-hexosamine 1-phosphate
+EQUATION    C00002 + C03136 <=> C00008 + C18055
+RCLASS      RC00002  C00002_C00008
+            RC00078  C03136_C18055
+ENZYME      2.7.1.162
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.162
+                 R08962  ATP + N-Acetyl-D-hexosamine <=> ADP + N-Acetyl-alpha-D-hexosamine 1-phosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.7.1.162
+               R08962  N-Acetyl-D-hexosamine <=> N-Acetyl-alpha-D-hexosamine 1-phosphate
+ORTHOLOGY   K13059  N-acetylhexosamine 1-kinase [EC:2.7.1.162]
+DBLINKS     RHEA: 25431
+///
+
+ENTRY       R08963                      Reaction
+NAME        androstan-3alpha,17beta-diol:NADP+ oxidoreductase
+DEFINITION  Androstan-3alpha,17beta-diol + NADP+ <=> Dihydrotestosterone + NADPH + H+
+EQUATION    C03852 + C00006 <=> C03917 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00144  C03852_C03917
+ENZYME      1.1.1.50        1.1.1.357
+PATHWAY     rn00140  Steroid hormone biosynthesis
+            rn01100  Metabolic pathways
+MODULE      M00977  C19-Steroid hormone biosynthesis (androgen backdoor pathway), pregnenolone => androsterone => dihydrotestosterone
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.50
+                 R08963  Androstan-3alpha,17beta-diol + NADP+ <=> Dihydrotestosterone + NADPH + H+
+                1.1.1.357
+                 R08963  Androstan-3alpha,17beta-diol + NADP+ <=> Dihydrotestosterone + NADPH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.50
+               R10423  3alpha-Hydroxysteroid <=> 3-Oxosteroid
+                R08963  Androstan-3alpha,17beta-diol <=> Dihydrotestosterone
+              1.1.1.357
+               R10423  3alpha-Hydroxysteroid <=> 3-Oxosteroid
+                R08963  Androstan-3alpha,17beta-diol <=> Dihydrotestosterone
+ORTHOLOGY   K00037  3alpha-hydroxysteroid 3-dehydrogenase / chlordecone reductase [EC:1.1.1.50 1.1.1.357 1.1.1.225]
+            K00089  3alpha-hydroxysteroid 3-dehydrogenase [EC:1.1.1.213 1.1.1.357]
+///
+
+ENTRY       R08967                      Reaction
+NAME        ATP:N-acetyl-D-galactosamine 1-phosphotransferase
+DEFINITION  N-Acetyl-D-galactosamine + ATP <=> N-Acetyl-alpha-D-galactosamine 1-phosphate + ADP
+EQUATION    C01132 + C00002 <=> C18060 + C00008
+RCLASS      RC00002  C00002_C00008
+            RC00078  C01132_C18060
+ENZYME      2.7.1.157       2.7.1.162
+PATHWAY     rn00520  Amino sugar and nucleotide sugar metabolism
+            rn01100  Metabolic pathways
+            rn01250  Biosynthesis of nucleotide sugars
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.157
+                 R08967  N-Acetyl-D-galactosamine + ATP <=> N-Acetyl-alpha-D-galactosamine 1-phosphate + ADP
+                2.7.1.162
+                 R08967  N-Acetyl-D-galactosamine + ATP <=> N-Acetyl-alpha-D-galactosamine 1-phosphate + ADP
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.7.1.162
+               R08962  N-Acetyl-D-hexosamine <=> N-Acetyl-alpha-D-hexosamine 1-phosphate
+                R08967  N-Acetyl-D-galactosamine <=> N-Acetyl-alpha-D-galactosamine 1-phosphate
+ORTHOLOGY   K18674  N-acetylgalactosamine kinase [EC:2.7.1.157]
+DBLINKS     RHEA: 12620
+///
+
+ENTRY       R08968                      Reaction
+NAME        ATP:N-acetyl-D-glucosamine 1-phosphotransferase
+DEFINITION  N-Acetyl-D-glucosamine + ATP <=> N-Acetyl-alpha-D-glucosamine 1-phosphate + ADP
+EQUATION    C00140 + C00002 <=> C04501 + C00008
+RCLASS      RC00002  C00002_C00008
+            RC00078  C00140_C04501
+ENZYME      2.7.1.162       2.7.1.-
+PATHWAY     rn00520  Amino sugar and nucleotide sugar metabolism
+            rn01100  Metabolic pathways
+            rn01250  Biosynthesis of nucleotide sugars
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.162
+                 R08968  N-Acetyl-D-glucosamine + ATP <=> N-Acetyl-alpha-D-glucosamine 1-phosphate + ADP
+                2.7.1.-
+                 R08968  N-Acetyl-D-glucosamine + ATP <=> N-Acetyl-alpha-D-glucosamine 1-phosphate + ADP
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.7.1.162
+               R08962  N-Acetyl-D-hexosamine <=> N-Acetyl-alpha-D-hexosamine 1-phosphate
+                R08968  N-Acetyl-D-glucosamine <=> N-Acetyl-alpha-D-glucosamine 1-phosphate
+ORTHOLOGY   K07102  N-acetylmuramate 1-kinase [EC:2.7.1.221]
+DBLINKS     RHEA: 53727
+///
+
+ENTRY       R08970                      Reaction
+NAME        N-acyl-L-homoserine-lactone lactonohydrolase
+DEFINITION  N-Acyl-L-homoserine lactone + H2O <=> N-Acyl-L-homoserine
+EQUATION    C18049 + C00001 <=> C18061
+RCLASS      RC00713  C18049_C18061
+ENZYME      3.1.1.81
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.1  Carboxylic-ester hydrolases
+                3.1.1.81
+                 R08970  N-Acyl-L-homoserine lactone + H2O <=> N-Acyl-L-homoserine
+ORTHOLOGY   K13075  N-acyl homoserine lactone hydrolase [EC:3.1.1.81]
+DBLINKS     RHEA: 22579
+///
+
+ENTRY       R08980                      Reaction
+NAME        11beta,17beta-dihydroxy-4-androsten-3-one:NADP+ 17-oxidoreductase
+DEFINITION  11beta,17beta-Dihydroxy-4-androsten-3-one + NADP+ <=> 11beta-Hydroxyandrost-4-ene-3,17-dione + NADPH + H+
+EQUATION    C18075 + C00006 <=> C05284 + C00005 + C00080
+COMMENT     NAD+ (see R08945)
+RCLASS      RC00001  C00005_C00006
+            RC00127  C05284_C18075
+ENZYME      1.1.1.62
+PATHWAY     rn00140  Steroid hormone biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.62
+                 R08980  11beta,17beta-Dihydroxy-4-androsten-3-one + NADP+ <=> 11beta-Hydroxyandrost-4-ene-3,17-dione + NADPH + H+
+ORTHOLOGY   K00044  17beta-estradiol 17-dehydrogenase [EC:1.1.1.62]
+            K10251  17beta-estradiol 17-dehydrogenase / very-long-chain 3-oxoacyl-CoA reductase [EC:1.1.1.62 1.1.1.330]
+            K13368  17beta-estradiol 17-dehydrogenase / 3alpha(17beta)-hydroxysteroid dehydrogenase (NAD+) [EC:1.1.1.62 1.1.1.239]
+            K13369  17beta-estradiol 17-dehydrogenase / all-trans-retinol dehydrogenase (NAD+) / 3alpha(17beta)-hydroxysteroid dehydrogenase (NAD+) [EC:1.1.1.62 1.1.1.105 1.1.1.239]
+            K13370  17beta-estradiol 17-dehydrogenase / 3alpha(17beta)-hydroxysteroid dehydrogenase (NAD+) / 3-oxoacyl-[acyl-carrier protein] reductase alpha subunit [EC:1.1.1.62 1.1.1.239]
+            K13373  17beta-estradiol 17-dehydrogenase / 3beta-hydroxysteroid 3-dehydrogenase [EC:1.1.1.62 1.1.1.270]
+///
+
+ENTRY       R08981                      Reaction
+NAME        1-phosphatidyl-1D-myo-inositol-4,5-bisphosphate 4-phosphohydrolase
+DEFINITION  1-Phosphatidyl-D-myo-inositol 4,5-bisphosphate + H2O <=> 1-Phosphatidyl-1D-myo-inositol 5-phosphate + Orthophosphate
+EQUATION    C04637 + C00001 <=> C11557 + C00009
+RCLASS      RC00078  C04637_C11557
+ENZYME      3.1.3.78
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.3  Phosphoric-monoester hydrolases
+                3.1.3.78
+                 R08981  1-Phosphatidyl-D-myo-inositol 4,5-bisphosphate + H2O <=> 1-Phosphatidyl-1D-myo-inositol 5-phosphate + Orthophosphate
+ORTHOLOGY   K13084  phosphatidylinositol-4,5-bisphosphate 4-phosphatase [EC:3.1.3.78]
+            K13085  phosphatidylinositol-4,5-bisphosphate 4-phosphatase [EC:3.1.3.78]
+DBLINKS     RHEA: 25677
+///
+
+ENTRY       R08991                      Reaction
+NAME        cyclic bis(3->5')diguanylate 3-guanylylhydrolase
+DEFINITION  3',5'-Cyclic diGMP + H2O <=> 5'-Phosphoguanylyl(3'->5')guanosine
+EQUATION    C16463 + C00001 <=> C18076
+RCLASS      RC00296  C16463_C18076
+ENZYME      3.1.4.52
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.4  Phosphoric-diester hydrolases
+                3.1.4.52
+                 R08991  3',5'-Cyclic diGMP + H2O <=> 5'-Phosphoguanylyl(3'->5')guanosine
+ORTHOLOGY   K13243  c-di-GMP-specific phosphodiesterase [EC:3.1.4.52]
+            K13244  c-di-GMP-specific phosphodiesterase [EC:3.1.4.52]
+            K13245  c-di-GMP-specific phosphodiesterase [EC:3.1.4.52]
+            K13246  c-di-GMP phosphodiesterase [EC:3.1.4.52]
+DBLINKS     RHEA: 24905
+///

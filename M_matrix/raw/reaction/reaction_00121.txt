@@ -1,0 +1,231 @@
+ENTRY       R02748                      Reaction
+NAME        deoxyinosine:orthophosphate ribosyltransferase
+DEFINITION  Deoxyinosine + Orthophosphate <=> Hypoxanthine + 2-Deoxy-D-ribose 1-phosphate
+EQUATION    C05512 + C00009 <=> C00262 + C00672
+RCLASS      RC00063  C00262_C05512
+ENZYME      2.4.2.1         2.4.2.4
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.2  Pentosyltransferases
+                2.4.2.1
+                 R02748  Deoxyinosine + Orthophosphate <=> Hypoxanthine + 2-Deoxy-D-ribose 1-phosphate
+                2.4.2.4
+                 R02748  Deoxyinosine + Orthophosphate <=> Hypoxanthine + 2-Deoxy-D-ribose 1-phosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.4.2.1
+               R10244  Purine deoxyribonucleoside <=> Purine
+                R02748  Deoxyinosine <=> Hypoxanthine
+ORTHOLOGY   K03783  purine-nucleoside phosphorylase [EC:2.4.2.1]
+            K03784  purine-nucleoside phosphorylase [EC:2.4.2.1]
+DBLINKS     RHEA: 27753
+///
+
+ENTRY       R02749                      Reaction
+NAME        2-deoxy-D-ribose 1-phosphate 1,5-phosphomutase
+DEFINITION  2-Deoxy-D-ribose 1-phosphate <=> 2-Deoxy-D-ribose 5-phosphate
+EQUATION    C00672 <=> C00673
+COMMENT     intermediate (see [CPD:C04175])
+RCLASS      RC00408  C00672_C00673
+ENZYME      5.4.2.7
+PATHWAY     rn00030  Pentose phosphate pathway
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.4  Intramolecular transferases
+               5.4.2  Phosphotransferases (phosphomutases)
+                5.4.2.7
+                 R02749  2-Deoxy-D-ribose 1-phosphate <=> 2-Deoxy-D-ribose 5-phosphate
+ORTHOLOGY   K01839  phosphopentomutase [EC:5.4.2.7]
+            K15779  phosphoglucomutase / phosphopentomutase [EC:5.4.2.2 5.4.2.7]
+            K22199  phosphopentomutase [EC:5.4.2.7]
+DBLINKS     RHEA: 27661
+///
+
+ENTRY       R02750                      Reaction
+NAME        ATP:2-deoxy-D-ribose 5-phosphotransferase
+DEFINITION  2-Deoxy-D-ribose 5-phosphate + ADP <=> Deoxyribose + ATP
+EQUATION    C00673 + C00008 <=> C01801 + C00002
+RCLASS      RC00002  C00002_C00008
+            RC00017  C00673_C01801
+ENZYME      2.7.1.15        2.7.1.229
+PATHWAY     rn00030  Pentose phosphate pathway
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.15
+                 R02750  2-Deoxy-D-ribose 5-phosphate + ADP <=> Deoxyribose + ATP
+                2.7.1.229
+                 R02750  2-Deoxy-D-ribose 5-phosphate + ADP <=> Deoxyribose + ATP
+ORTHOLOGY   K00852  ribokinase [EC:2.7.1.15]
+            K28747  deoxyribokinase [EC:2.7.1.229]
+DBLINKS     RHEA: 30874
+///
+
+ENTRY       R02752                      Reaction
+NAME        D-glucarate hydro-lyase
+DEFINITION  D-Glucarate <=> 5-Dehydro-4-deoxy-D-glucarate + H2O
+EQUATION    C00818 <=> C00679 + C00001
+RCLASS      RC00543  C00679_C00818
+ENZYME      4.2.1.40
+PATHWAY     rn00053  Ascorbate and aldarate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.40
+                 R02752  D-Glucarate <=> 5-Dehydro-4-deoxy-D-glucarate + H2O
+ORTHOLOGY   K01706  glucarate dehydratase [EC:4.2.1.40]
+DBLINKS     RHEA: 14576
+///
+
+ENTRY       R02754                      Reaction
+NAME        5-dehydro-4-deoxy-D-glucarate tartronate-semialdehyde-lyase
+DEFINITION  5-Dehydro-4-deoxy-D-glucarate <=> Pyruvate + 2-Hydroxy-3-oxopropanoate
+EQUATION    C00679 <=> C00022 + C01146
+RCLASS      RC00307  C00022_C00679
+            RC00435  C00679_C01146
+ENZYME      4.1.2.20
+PATHWAY     rn00053  Ascorbate and aldarate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.2  Aldehyde-lyases
+                4.1.2.20
+                 R02754  5-Dehydro-4-deoxy-D-glucarate <=> Pyruvate + 2-Hydroxy-3-oxopropanoate
+ORTHOLOGY   K01630  2-dehydro-3-deoxyglucarate aldolase [EC:4.1.2.20]
+DBLINKS     RHEA: 27729
+///
+
+ENTRY       R02755                      Reaction
+NAME        meso-2,6-diaminoheptanedioate:NADP+ oxidoreductase (deaminating)
+DEFINITION  meso-2,6-Diaminoheptanedioate + NADP+ + H2O <=> L-2-Amino-6-oxoheptanedioate + Ammonia + NADPH + H+
+EQUATION    C00680 + C00006 + C00001 <=> C03871 + C00014 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00006  C00680_C03871
+ENZYME      1.4.1.16
+PATHWAY     rn00300  Lysine biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01230  Biosynthesis of amino acids
+MODULE      M00526  Lysine biosynthesis, DAP dehydrogenase pathway, aspartate => lysine
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.1  With NAD+ or NADP+ as acceptor
+                1.4.1.16
+                 R02755  meso-2,6-Diaminoheptanedioate + NADP+ + H2O <=> L-2-Amino-6-oxoheptanedioate + Ammonia + NADPH + H+
+ORTHOLOGY   K03340  diaminopimelate dehydrogenase [EC:1.4.1.16]
+DBLINKS     RHEA: 13564
+///
+
+ENTRY       R02760                      Reaction
+NAME        2,3-dehydroacyl-CoA:1-acyl-sn-glycerol-3-phosphate 2-O-acyltransferase
+DEFINITION  2,3-Dehydroacyl-CoA + 1-Acyl-sn-glycerol 3-phosphate <=> CoA + Phosphatidate
+EQUATION    C00605 + C00681 <=> C00010 + C00416
+RCLASS      RC00004  C00010_C00605
+            RC00037  C00416_C00681
+ENZYME      2.3.1.51
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.51
+                 R02760  2,3-Dehydroacyl-CoA + 1-Acyl-sn-glycerol 3-phosphate <=> CoA + Phosphatidate
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.3.1.51
+               R02241  Acyl-CoA
+                R02760  2,3-Dehydroacyl-CoA
+///
+
+ENTRY       R02765                      Reaction
+NAME        methylmalonyl-CoA epimerase
+DEFINITION  (R)-Methylmalonyl-CoA <=> (S)-Methylmalonyl-CoA
+EQUATION    C01213 <=> C00683
+RCLASS      RC00780  C00683_C01213
+ENZYME      5.1.99.1
+PATHWAY     rn00280  Valine, leucine and isoleucine degradation
+            rn00630  Glyoxylate and dicarboxylate metabolism
+            rn00640  Propanoate metabolism
+            rn00720  Other carbon fixation pathways
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+MODULE      M00373  Ethylmalonyl pathway
+            M00375  Hydroxypropionate-hydroxybutylate cycle
+            M00376  3-Hydroxypropionate bi-cycle
+            M00741  Propanoyl-CoA metabolism, propanoyl-CoA => succinyl-CoA
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.1  Racemases and epimerases
+               5.1.99  Acting on other compounds
+                5.1.99.1
+                 R02765  (R)-Methylmalonyl-CoA <=> (S)-Methylmalonyl-CoA
+            Overall reaction [br08210.html]
+             Carbon fixation
+              R02765
+ORTHOLOGY   K05606  methylmalonyl-CoA/ethylmalonyl-CoA epimerase [EC:5.1.99.1]
+DBLINKS     RHEA: 20556
+///
+
+ENTRY       R02767                      Reaction
+NAME        (3R)-3-hydroxyacyl-[acyl-carrier-protein]:NADP+ oxidoreductase
+DEFINITION  (3R)-3-Hydroxyacyl-[acyl-carrier protein] + NADP+ <=> 3-Oxoacyl-[acyl-carrier protein] + NADPH + H+
+EQUATION    C01271 + C00006 <=> C00685 + C00005 + C00080
+COMMENT     general reaction (see R04533, R04534, R04536, R04543, R04566, R04953, R04964 and R07763)
+RCLASS      RC00001  C00005_C00006
+            RC00103  C00685_C01271
+ENZYME      1.1.1.100       1.1.1.-
+PATHWAY     rn00061  Fatty acid biosynthesis
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.100
+                 R02767  (3R)-3-Hydroxyacyl-[acyl-carrier protein] + NADP+ <=> 3-Oxoacyl-[acyl-carrier protein] + NADPH + H+
+                1.1.1.-
+                 R02767  (3R)-3-Hydroxyacyl-[acyl-carrier protein] + NADP+ <=> 3-Oxoacyl-[acyl-carrier protein] + NADPH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.100
+               R02767  (3R)-3-Hydroxyacyl-[acyl-carrier protein] <=> 3-Oxoacyl-[acyl-carrier protein]
+ORTHOLOGY   K00059  3-oxoacyl-[acyl-carrier protein] reductase [EC:1.1.1.100]
+            K11539  carbonyl reductase 4 / 3-oxoacyl-[acyl-carrier protein] reductase beta subunit [EC:1.1.1.-]
+DBLINKS     RHEA: 17400
+///
+
+ENTRY       R02768                      Reaction
+NAME        acyl-[acyl-carrier-protein]:malonyl-[acyl-carrier-protein] C-acyltransferase (decarboxylating)
+DEFINITION  Acyl-[acyl-carrier protein] + Malonyl-[acyl-carrier protein] <=> 3-Oxoacyl-[acyl-carrier protein] + CO2 + Acyl-carrier protein
+EQUATION    C00173 + C01209 <=> C00685 + C00011 + C00229
+COMMENT     general reaction (see R04355, R04726, R04952, R04957, R04960, R04963, R04968 and R07762)
+RCLASS      RC00039  C00173_C00229
+ENZYME      2.3.1.41        2.3.1.179
+PATHWAY     rn00061  Fatty acid biosynthesis
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.41
+                 R02768  Acyl-[acyl-carrier protein] + Malonyl-[acyl-carrier protein] <=> 3-Oxoacyl-[acyl-carrier protein] + CO2 + Acyl-carrier protein
+                2.3.1.179
+                 R02768  Acyl-[acyl-carrier protein] + Malonyl-[acyl-carrier protein] <=> 3-Oxoacyl-[acyl-carrier protein] + CO2 + Acyl-carrier protein
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.3.1.41
+               R02768  Acyl-[acyl-carrier protein] <=> 3-Oxoacyl-[acyl-carrier protein]
+ORTHOLOGY   K00647  3-oxoacyl-[acyl-carrier-protein] synthase I [EC:2.3.1.41]
+            K09458  3-oxoacyl-[acyl-carrier-protein] synthase II [EC:2.3.1.179]
+DBLINKS     RHEA: 22839
+///

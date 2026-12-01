@@ -1,0 +1,246 @@
+ENTRY       R02532                      Reaction
+NAME        4-[(1R)-2-amino-1-hydroxyethyl]-1,2-benzenediol:oxygen oxidoreductase(deaminating)(flavin-containing)
+DEFINITION  L-Noradrenaline + H2O + Oxygen <=> 3,4-Dihydroxymandelaldehyde + Ammonia + Hydrogen peroxide
+EQUATION    C00547 + C00001 + C00007 <=> C05577 + C00014 + C00027
+RCLASS      RC00160  C00547_C05577
+            RC02755  C00007_C00027
+ENZYME      1.4.3.4
+PATHWAY     rn00350  Tyrosine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.3  With oxygen as acceptor
+                1.4.3.4
+                 R02532  L-Noradrenaline + H2O + Oxygen <=> 3,4-Dihydroxymandelaldehyde + Ammonia + Hydrogen peroxide
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.4.3.4
+               R11354  RCH2NHR' <=> Aldehyde
+                R02532  L-Noradrenaline <=> 3,4-Dihydroxymandelaldehyde
+ORTHOLOGY   K00274  monoamine oxidase [EC:1.4.3.4]
+DBLINKS     RHEA: 69079
+///
+
+ENTRY       R02534                      Reaction
+NAME        S-adenosyl-L-methionine:catechol O-methyltransferase
+DEFINITION  S-Adenosyl-L-methionine + L-Noradrenaline <=> S-Adenosyl-L-homocysteine + L-Normetanephrine
+EQUATION    C00019 + C00547 <=> C00021 + C05589
+RCLASS      RC00003  C00019_C00021
+            RC00392  C00547_C05589
+ENZYME      2.1.1.6
+PATHWAY     rn00350  Tyrosine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.6
+                 R02534  S-Adenosyl-L-methionine + L-Noradrenaline <=> S-Adenosyl-L-homocysteine + L-Normetanephrine
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.1.1.6
+               R07330  Catechol <=> Guaiacol
+                R02534  L-Noradrenaline <=> L-Normetanephrine
+ORTHOLOGY   K00545  catechol O-methyltransferase [EC:2.1.1.6]
+DBLINKS     RHEA: 72250
+///
+
+ENTRY       R02536                      Reaction
+NAME        phenylacetaldehyde:NAD+ oxidoreductase
+DEFINITION  Phenylacetaldehyde + NAD+ + H2O <=> Phenylacetic acid + NADH + H+
+EQUATION    C00601 + C00003 + C00001 <=> C07086 + C00004 + C00080
+COMMENT     NADP+ (see R02537)
+RCLASS      RC00001  C00003_C00004
+            RC00080  C00601_C07086
+ENZYME      1.2.1.5         1.2.1.39
+PATHWAY     rn00360  Phenylalanine metabolism
+            rn00643  Styrene degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.5
+                 R02536  Phenylacetaldehyde + NAD+ + H2O <=> Phenylacetic acid + NADH + H+
+                1.2.1.39
+                 R02536  Phenylacetaldehyde + NAD+ + H2O <=> Phenylacetic acid + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.2.1.5
+               R00538  Aldehyde <=> Carboxylate
+                R02536  Phenylacetaldehyde <=> Phenylacetic acid
+ORTHOLOGY   K00129  aldehyde dehydrogenase (NAD(P)+) [EC:1.2.1.5]
+            K00146  phenylacetaldehyde dehydrogenase [EC:1.2.1.39]
+DBLINKS     RHEA: 21395
+///
+
+ENTRY       R02537                      Reaction
+NAME        aldehyde:NADP+ oxidoreductase
+DEFINITION  Phenylacetaldehyde + NADP+ + H2O <=> Phenylacetic acid + NADPH + H+
+EQUATION    C00601 + C00006 + C00001 <=> C07086 + C00005 + C00080
+COMMENT     NAD+ (see R02536)
+RCLASS      RC00001  C00005_C00006
+            RC00080  C00601_C07086
+ENZYME      1.2.1.5
+PATHWAY     rn00360  Phenylalanine metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.5
+                 R02537  Phenylacetaldehyde + NADP+ + H2O <=> Phenylacetic acid + NADPH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.2.1.5
+               R00634  Aldehyde <=> Carboxylate
+                R02537  Phenylacetaldehyde <=> Phenylacetic acid
+ORTHOLOGY   K00129  aldehyde dehydrogenase (NAD(P)+) [EC:1.2.1.5]
+///
+
+ENTRY       R02539                      Reaction
+NAME        phenylacetate:CoA ligase
+DEFINITION  ATP + Phenylacetic acid + CoA <=> AMP + Diphosphate + Phenylacetyl-CoA
+EQUATION    C00002 + C07086 + C00010 <=> C00020 + C00013 + C00582
+RCLASS      RC00004  C00010_C00582
+            RC00014  C00582_C07086
+ENZYME      6.2.1.30
+PATHWAY     rn00360  Phenylalanine metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+MODULE      M00878  Phenylacetate degradation, phenylaxetate => acetyl-CoA/succinyl-CoA
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.2  Forming carbon-sulfur bonds
+               6.2.1  Acid-thiol ligases
+                6.2.1.30
+                 R02539  ATP + Phenylacetic acid + CoA <=> AMP + Diphosphate + Phenylacetyl-CoA
+ORTHOLOGY   K01912  phenylacetate-CoA ligase [EC:6.2.1.30]
+DBLINKS     RHEA: 20959
+///
+
+ENTRY       R02540                      Reaction
+NAME        2-phenylacetamide amidohydrolase
+DEFINITION  2-Phenylacetamide + H2O <=> Phenylacetic acid + Ammonia
+EQUATION    C02505 + C00001 <=> C07086 + C00014
+RCLASS      RC00010  C02505_C07086
+ENZYME      3.5.1.4
+PATHWAY     rn00360  Phenylalanine metabolism
+            rn00643  Styrene degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.1  In linear amides
+                3.5.1.4
+                 R02540  2-Phenylacetamide + H2O <=> Phenylacetic acid + Ammonia
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.5.1.4
+               R03909  Monocarboxylic acid amide <=> Carboxylate
+                R02540  2-Phenylacetamide <=> Phenylacetic acid
+ORTHOLOGY   K01426  amidase [EC:3.5.1.4]
+DBLINKS     RHEA: 64823
+///
+
+ENTRY       R02541                      Reaction
+NAME        sphingomyelin cholinephosphohydrolase
+DEFINITION  Sphingomyelin + H2O <=> N-Acylsphingosine + Choline phosphate
+EQUATION    C00550 + C00001 <=> C00195 + C00588
+RCLASS      RC00017  C00195_C00550
+            RC00425  C00550_C00588
+ENZYME      3.1.4.12
+PATHWAY     rn00600  Sphingolipid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.4  Phosphoric-diester hydrolases
+                3.1.4.12
+                 R02541  Sphingomyelin + H2O <=> N-Acylsphingosine + Choline phosphate
+ORTHOLOGY   K01117  sphingomyelin phosphodiesterase [EC:3.1.4.12]
+            K12350  sphingomyelin phosphodiesterase [EC:3.1.4.12]
+            K12351  sphingomyelin phosphodiesterase 2 [EC:3.1.4.12]
+            K12352  sphingomyelin phosphodiesterase 3 [EC:3.1.4.12]
+            K12353  sphingomyelin phosphodiesterase 4 [EC:3.1.4.12]
+            K12354  ectonucleotide pyrophosphatase/phosphodiesterase family member 7 [EC:3.1.4.12]
+            K28874  sphingomyelin phosphodiesterase [EC:3.1.4.12]
+DBLINKS     RHEA: 19256
+///
+
+ENTRY       R02545                      Reaction
+NAME        meso-tartaric acid:NAD+ oxidoreductase
+DEFINITION  meso-Tartaric acid + NAD+ <=> 2-Hydroxy-3-oxosuccinate + NADH + H+
+EQUATION    C00552 + C00003 <=> C03459 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00084  C00552_C03459
+ENZYME      1.1.1.93
+PATHWAY     rn00630  Glyoxylate and dicarboxylate metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.93
+                 R02545  meso-Tartaric acid + NAD+ <=> 2-Hydroxy-3-oxosuccinate + NADH + H+
+ORTHOLOGY   K07246  tartrate dehydrogenase/decarboxylase / D-malate dehydrogenase [EC:1.1.1.93 4.1.1.73 1.1.1.83]
+DBLINKS     RHEA: 16460
+///
+
+ENTRY       R02549                      Reaction
+NAME        4-aminobutanal:NAD+ 1-oxidoreductase;
+            4-aminobutyraldehyde:NAD+ oxidoreductase
+DEFINITION  4-Aminobutyraldehyde + NAD+ + H2O <=> 4-Aminobutanoate + NADH + H+
+EQUATION    C00555 + C00003 + C00001 <=> C00334 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00080  C00334_C00555
+ENZYME      1.2.1.3         1.2.1.19        1.2.1.-
+PATHWAY     rn00330  Arginine and proline metabolism
+            rn00410  beta-Alanine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.3
+                 R02549  4-Aminobutyraldehyde + NAD+ + H2O <=> 4-Aminobutanoate + NADH + H+
+                1.2.1.19
+                 R02549  4-Aminobutyraldehyde + NAD+ + H2O <=> 4-Aminobutanoate + NADH + H+
+                1.2.1.-
+                 R02549  4-Aminobutyraldehyde + NAD+ + H2O <=> 4-Aminobutanoate + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.2.1.3
+               R00538  Aldehyde <=> Carboxylate
+                R02549  4-Aminobutyraldehyde <=> 4-Aminobutanoate
+ORTHOLOGY   K00128  aldehyde dehydrogenase (NAD+) [EC:1.2.1.3]
+            K00137  aminobutyraldehyde dehydrogenase [EC:1.2.1.19]
+            K00149  aldehyde dehydrogenase family 9 member A1 [EC:1.2.1.47 1.2.1.3]
+            K12254  4-guanidinobutyraldehyde dehydrogenase / NAD-dependent aldehyde dehydrogenase [EC:1.2.1.54 1.2.1.-]
+            K14085  aldehyde dehydrogenase family 7 member A1 [EC:1.2.1.31 1.2.1.8 1.2.1.3]
+DBLINKS     RHEA: 19108
+///
+
+ENTRY       R02555                      Reaction
+NAME        D-altronate:NAD+ 3-oxidoreductase
+DEFINITION  D-Altronate + NAD+ <=> D-Tagaturonate + NADH + H+
+EQUATION    C00817 + C00003 <=> C00558 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00085  C00558_C00817
+ENZYME      1.1.1.58
+PATHWAY     rn00040  Pentose and glucuronate interconversions
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+MODULE      M00631  Galacturonate degradation, bacteria, galacturonate => pyruvate + glyceraldehyde-3P
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.58
+                 R02555  D-Altronate + NAD+ <=> D-Tagaturonate + NADH + H+
+ORTHOLOGY   K00041  tagaturonate reductase [EC:1.1.1.58]
+DBLINKS     RHEA: 17816
+///

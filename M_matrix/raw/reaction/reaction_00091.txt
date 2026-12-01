@@ -1,0 +1,223 @@
+ENTRY       R01990                      Reaction
+NAME        4-guanidinobutanoate amidinohydrolase
+DEFINITION  4-Guanidinobutanoate + H2O <=> 4-Aminobutanoate + Urea
+EQUATION    C01035 + C00001 <=> C00334 + C00086
+RCLASS      RC00024  C00334_C01035
+            RC00329  C00086_C01035
+ENZYME      3.5.3.7
+PATHWAY     rn00330  Arginine and proline metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.3  In linear amidines
+                3.5.3.7
+                 R01990  4-Guanidinobutanoate + H2O <=> 4-Aminobutanoate + Urea
+ORTHOLOGY   K12255  guanidinobutyrase [EC:3.5.3.7]
+            K27001  taurocyamine/4-guanidinobutanoate/3-guanidinopropanoate hydrolase [EC:3.5.3.- 3.5.3.7 3.5.3.17]
+DBLINKS     RHEA: 19504
+///
+
+ENTRY       R01993                      Reaction
+NAME        (S)-dihydroorotate amidohydrolase
+DEFINITION  (S)-Dihydroorotate + H2O <=> N-Carbamoyl-L-aspartate
+EQUATION    C00337 + C00001 <=> C00438
+RCLASS      RC00632  C00337_C00438
+ENZYME      3.5.2.3
+PATHWAY     rn00240  Pyrimidine metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00051  De novo pyrimidine biosynthesis, glutamine (+ PRPP) => UMP
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.2  In cyclic amides
+                3.5.2.3
+                 R01993  (S)-Dihydroorotate + H2O <=> N-Carbamoyl-L-aspartate
+ORTHOLOGY   K01465  dihydroorotase [EC:3.5.2.3]
+            K11540  carbamoyl-phosphate synthase / aspartate carbamoyltransferase / dihydroorotase [EC:6.3.5.5 2.1.3.2 3.5.2.3]
+DBLINKS     RHEA: 24299
+///
+
+ENTRY       R01994                      Reaction
+NAME        UDPglucose:lipopolysaccharide glucosyltransferase
+DEFINITION  UDP-glucose + Lipopolysaccharide <=> UDP + D-Glucosyllipopolysaccharide
+EQUATION    C00029 + C00338 <=> C00015 + C03859
+RCLASS      RC00005  C00015_C00029
+ENZYME      2.4.1.58        2.4.1.-
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.58
+                 R01994  UDP-glucose + Lipopolysaccharide <=> UDP + D-Glucosyllipopolysaccharide
+                2.4.1.-
+                 R01994  UDP-glucose + Lipopolysaccharide <=> UDP + D-Glucosyllipopolysaccharide
+            Glycosyltransferase reactions [br08203.html]
+             Glucosyltransferase reactions
+              R01994
+ORTHOLOGY   K03276  UDP-glucose/galactose:(glucosyl)LPS alpha-1,2-glucosyl/galactosyltransferase [EC:2.4.1.-]
+            K03279  UDP-glucose:(galactosyl)LPS alpha-1,2-glucosyltransferase [EC:2.4.1.58]
+///
+
+ENTRY       R01996                      Reaction
+NAME        UDP-N-acetyl-D-glucosamine:lipopolysaccharide N-acetylglucosaminyltransferase
+DEFINITION  UDP-N-acetyl-alpha-D-glucosamine + Lipopolysaccharide <=> UDP + N-Acetyl-D-glucosaminyllipopolysaccharide
+EQUATION    C00043 + C00338 <=> C00015 + C04539
+RCLASS      RC00005  C00015_C00043
+ENZYME      2.4.1.56
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.56
+                 R01996  UDP-N-acetyl-alpha-D-glucosamine + Lipopolysaccharide <=> UDP + N-Acetyl-D-glucosaminyllipopolysaccharide
+            Glycosyltransferase reactions [br08203.html]
+             N-Acetylglucosaminyltransferase reactions
+              R01996
+ORTHOLOGY   K03280  UDP-N-acetylglucosamine:(glucosyl)LPS alpha-1,2-N-acetylglucosaminyltransferase [EC:2.4.1.56]
+///
+
+ENTRY       R01997                      Reaction
+NAME        UDP-alpha-D-galactose:lipopolysaccharide 3-alpha-D-galactosyltransferase
+DEFINITION  UDP-alpha-D-galactose + Lipopolysaccharide <=> UDP + 3-alpha-D-Galactosyl-[lipopolysaccharide glucose]
+EQUATION    C00052 + C00338 <=> C00015 + C04473
+RCLASS      RC00005  C00015_C00052
+ENZYME      2.4.1.44
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.44
+                 R01997  UDP-alpha-D-galactose + Lipopolysaccharide <=> UDP + 3-alpha-D-Galactosyl-[lipopolysaccharide glucose]
+            Glycosyltransferase reactions [br08203.html]
+             Galactosyltransferase reactions
+              R01997
+ORTHOLOGY   K03278  UDP-D-galactose:(glucosyl)LPS alpha-1,3-D-galactosyltransferase [EC:2.4.1.44]
+///
+
+ENTRY       R02000                      Reaction
+NAME        rubredoxin:NAD+ oxidoreductase
+DEFINITION  2 Reduced rubredoxin + NAD+ + H+ <=> 2 Oxidized rubredoxin + NADH
+EQUATION    2 C00340 + C00003 + C00080 <=> 2 C00435 + C00004
+RCLASS      RC00001  C00003_C00004
+ENZYME      1.18.1.1        1.18.1.3        1.18.1.4
+PATHWAY     rn00071  Fatty acid degradation
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.18  Acting on iron-sulfur proteins as donors
+               1.18.1  With NAD+ or NADP+ as acceptor
+                1.18.1.1
+                 R02000  2 Reduced rubredoxin + NAD+ + H+ <=> 2 Oxidized rubredoxin + NADH
+                1.18.1.3
+                 R02000  2 Reduced rubredoxin + NAD+ + H+ <=> 2 Oxidized rubredoxin + NADH
+                1.18.1.4
+                 R02000  2 Reduced rubredoxin + NAD+ + H+ <=> 2 Oxidized rubredoxin + NADH
+ORTHOLOGY   K00529  3-phenylpropionate/trans-cinnamate dioxygenase ferredoxin reductase component [EC:1.18.1.3]
+            K00530  rubredoxin---NAD(P)+ reductase [EC:1.18.1.4]
+            K05297  rubredoxin---NAD+ reductase [EC:1.18.1.1]
+            K21738  rubredoxin---NAD+ reductase [EC:1.18.1.1]
+            K22567  rubredoxin---NAD+ reductase [EC:1.18.1.1]
+DBLINKS     RHEA: 18600
+///
+
+ENTRY       R02014                      Reaction
+NAME        2'-deoxyadenosine 5'-triphosphate:oxydized-thioredoxin 2'-oxidoreductase
+DEFINITION  dATP + Thioredoxin disulfide + H2O <=> ATP + Thioredoxin
+EQUATION    C00131 + C00343 + C00001 <=> C00002 + C00342
+RCLASS      RC00013  C00342_C00343
+            RC00613  C00002_C00131
+ENZYME      1.17.4.2
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.17  Acting on CH or CH2 groups
+               1.17.4  With a disulfide as acceptor
+                1.17.4.2
+                 R02014  dATP + Thioredoxin disulfide + H2O <=> ATP + Thioredoxin
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.17.4.2
+               R04315  Ribonucleoside triphosphate
+                R02014  dATP <=> ATP
+ORTHOLOGY   K00524  ribonucleotide reductase, class II [EC:1.17.4.2]
+            K00527  ribonucleoside-triphosphate reductase (thioredoxin) [EC:1.17.4.2]
+///
+
+ENTRY       R02016                      Reaction
+NAME        NADPH:oxidized-thioredoxin oxidoreductase
+DEFINITION  Thioredoxin + NADP+ <=> Thioredoxin disulfide + NADPH + H+
+EQUATION    C00342 + C00006 <=> C00343 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00013  C00342_C00343
+ENZYME      1.8.1.9
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.8  Acting on a sulfur group of donors
+               1.8.1  With NAD+ or NADP+ as acceptor
+                1.8.1.9
+                 R02016  Thioredoxin + NADP+ <=> Thioredoxin disulfide + NADPH + H+
+ORTHOLOGY   K00384  thioredoxin reductase (NADPH) [EC:1.8.1.9]
+DBLINKS     RHEA: 20348
+///
+
+ENTRY       R02017                      Reaction
+NAME        2'-deoxyadenosine 5'-diphosphate:oxidized-thioredoxin 2'-oxidoreductase
+DEFINITION  dADP + Thioredoxin disulfide + H2O <=> Thioredoxin + ADP
+EQUATION    C00206 + C00343 + C00001 <=> C00342 + C00008
+RCLASS      RC00013  C00342_C00343
+            RC00613  C00008_C00206
+ENZYME      1.17.4.1
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+MODULE      M00053  Deoxyribonucleotide biosynthesis, ADP/GDP/CDP/UDP => dATP/dGTP/dCTP/dUTP
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.17  Acting on CH or CH2 groups
+               1.17.4  With a disulfide as acceptor
+                1.17.4.1
+                 R02017  dADP + Thioredoxin disulfide + H2O <=> Thioredoxin + ADP
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.17.4.1
+               R04294  2'-Deoxyribonucleoside diphosphate <=> Ribonucleoside diphosphate
+                R02017  dADP <=> ADP
+ORTHOLOGY   K00525  ribonucleoside-diphosphate reductase alpha chain [EC:1.17.4.1]
+            K00526  ribonucleoside-diphosphate reductase beta chain [EC:1.17.4.1]
+            K10807  ribonucleoside-diphosphate reductase subunit M1 [EC:1.17.4.1]
+            K10808  ribonucleoside-diphosphate reductase subunit M2 [EC:1.17.4.1]
+DBLINKS     RHEA: 28037
+///
+
+ENTRY       R02018                      Reaction
+NAME        2'-deoxyuridine 5'-diphosphate:oxidized-thioredoxin 2'-oxidoreductase
+DEFINITION  dUDP + Thioredoxin disulfide + H2O <=> Thioredoxin + UDP
+EQUATION    C01346 + C00343 + C00001 <=> C00342 + C00015
+RCLASS      RC00013  C00342_C00343
+            RC00613  C00015_C01346
+ENZYME      1.17.4.1
+PATHWAY     rn00240  Pyrimidine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+MODULE      M00053  Deoxyribonucleotide biosynthesis, ADP/GDP/CDP/UDP => dATP/dGTP/dCTP/dUTP
+            M00938  Pyrimidine deoxyribonucleotide biosynthesis, UDP => dTTP
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.17  Acting on CH or CH2 groups
+               1.17.4  With a disulfide as acceptor
+                1.17.4.1
+                 R02018  dUDP + Thioredoxin disulfide + H2O <=> Thioredoxin + UDP
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.17.4.1
+               R04294  2'-Deoxyribonucleoside diphosphate <=> Ribonucleoside diphosphate
+                R02018  dUDP <=> UDP
+ORTHOLOGY   K00525  ribonucleoside-diphosphate reductase alpha chain [EC:1.17.4.1]
+            K00526  ribonucleoside-diphosphate reductase beta chain [EC:1.17.4.1]
+            K10807  ribonucleoside-diphosphate reductase subunit M1 [EC:1.17.4.1]
+            K10808  ribonucleoside-diphosphate reductase subunit M2 [EC:1.17.4.1]
+DBLINKS     RHEA: 28029
+///

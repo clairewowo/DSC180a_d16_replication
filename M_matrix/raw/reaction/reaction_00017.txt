@@ -1,0 +1,272 @@
+ENTRY       R00345                      Reaction
+NAME        phosphate:oxaloacetate carboxy-lyase (adding phosphate;phosphoenolpyruvate-forming)
+DEFINITION  Orthophosphate + Oxaloacetate <=> H2O + Phosphoenolpyruvate + CO2
+EQUATION    C00009 + C00036 <=> C00001 + C00074 + C00011
+RCLASS      RC02741  C00036_C00074
+ENZYME      4.1.1.31
+PATHWAY     rn00620  Pyruvate metabolism
+            rn00680  Methane metabolism
+            rn00710  Carbon fixation by Calvin cycle
+            rn00720  Other carbon fixation pathways
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+MODULE      M00168  CAM (Crassulacean acid metabolism), dark
+            M00170  C4-dicarboxylic acid cycle, phosphoenolpyruvate carboxykinase type
+            M00171  C4-dicarboxylic acid cycle, NAD - malic enzyme type
+            M00172  C4-dicarboxylic acid cycle, NADP - malic enzyme type
+            M00173  Reductive citrate cycle (Arnon-Buchanan cycle)
+            M00346  Formaldehyde assimilation, serine pathway
+            M00374  Dicarboxylate-hydroxybutyrate cycle
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.1  Carboxy-lyases
+                4.1.1.31
+                 R00345  Orthophosphate + Oxaloacetate <=> H2O + Phosphoenolpyruvate + CO2
+            Overall reaction [br08210.html]
+             Carbon fixation
+              R00345
+ORTHOLOGY   K01595  phosphoenolpyruvate carboxylase [EC:4.1.1.31]
+///
+
+ENTRY       R00351                      Reaction
+NAME        acetyl-CoA:oxaloacetate C-acetyltransferase (thioester-hydrolysing)
+DEFINITION  Citrate + CoA <=> Acetyl-CoA + H2O + Oxaloacetate
+EQUATION    C00158 + C00010 <=> C00024 + C00001 + C00036
+COMMENT     (pro-S)-carboxymethyl-forming (ec 2.3.3.1)
+            (pro-R)-carboxymethyl-forming (ec 2.3.3.3)
+            unknown stereospecificity (ec 2.3.3.16)
+RCLASS      RC00004  C00010_C00024
+            RC00067  C00036_C00158
+ENZYME      2.3.3.1         2.3.3.3         2.3.3.5         2.3.3.16
+PATHWAY     rn00020  Citrate cycle (TCA cycle)
+            rn00630  Glyoxylate and dicarboxylate metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+            rn01210  2-Oxocarboxylic acid metabolism
+            rn01230  Biosynthesis of amino acids
+MODULE      M00009  Citrate cycle (TCA cycle, Krebs cycle)
+            M00010  Citrate cycle, first carbon oxidation, oxaloacetate => 2-oxoglutarate
+            M00012  Glyoxylate cycle
+            M00740  Methylaspartate cycle
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.3  Acyl groups converted into alkyl groups on transfer
+                2.3.3.1
+                 R00351  Citrate + CoA <=> Acetyl-CoA + H2O + Oxaloacetate
+                2.3.3.3
+                 R00351  Citrate + CoA <=> Acetyl-CoA + H2O + Oxaloacetate
+                2.3.3.5
+                 R00351  Citrate + CoA <=> Acetyl-CoA + H2O + Oxaloacetate
+                2.3.3.16
+                 R00351  Citrate + CoA <=> Acetyl-CoA + H2O + Oxaloacetate
+ORTHOLOGY   K01647  citrate synthase [EC:2.3.3.1]
+            K01659  2-methylcitrate synthase [EC:2.3.3.5]
+            K05942  citrate (Re)-synthase [EC:2.3.3.3]
+            K27797  2-methylcitrate synthase [EC:2.3.3.5]
+DBLINKS     RHEA: 16848
+///
+
+ENTRY       R00352                      Reaction
+NAME        acetyl-CoA:oxaloacetate C-acetyltransferase [(pro-S)-carboxymethyl-forming, ADP-phosphorylating]
+DEFINITION  ATP + Citrate + CoA <=> ADP + Orthophosphate + Acetyl-CoA + Oxaloacetate
+EQUATION    C00002 + C00158 + C00010 <=> C00008 + C00009 + C00024 + C00036
+COMMENT     multi-step reaction (see R01322+R00354)
+RCLASS      RC00002  C00002_C00008
+            RC00004  C00010_C00024
+            RC00067  C00036_C00158
+ENZYME      2.3.3.8
+PATHWAY     rn00020  Citrate cycle (TCA cycle)
+            rn00720  Other carbon fixation pathways
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+MODULE      M00173  Reductive citrate cycle (Arnon-Buchanan cycle)
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.3  Acyl groups converted into alkyl groups on transfer
+                2.3.3.8
+                 R00352  ATP + Citrate + CoA <=> ADP + Orthophosphate + Acetyl-CoA + Oxaloacetate
+            Overall reaction [br08210.html]
+             Carbon fixation
+              R00352
+ORTHOLOGY   K01648  ATP citrate (pro-S)-lyase [EC:2.3.3.8]
+            K15230  ATP-citrate lyase alpha-subunit [EC:2.3.3.8]
+            K15231  ATP-citrate lyase beta-subunit [EC:2.3.3.8]
+DBLINKS     RHEA: 21163
+///
+
+ENTRY       R00353                      Reaction
+NAME        malonyl-CoA:pyruvate carboxytransferase
+DEFINITION  Malonyl-CoA + Pyruvate <=> Acetyl-CoA + Oxaloacetate
+EQUATION    C00083 + C00022 <=> C00024 + C00036
+RCLASS      RC00040  C00022_C00036  C00024_C00083
+ENZYME      2.1.3.1
+PATHWAY     rn00640  Propanoate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.3  Carboxy- and carbamoyltransferases
+                2.1.3.1
+                 R00353  Malonyl-CoA + Pyruvate <=> Acetyl-CoA + Oxaloacetate
+ORTHOLOGY   K03416  methylmalonyl-CoA carboxyltransferase 5S subunit [EC:2.1.3.1]
+            K17489  methylmalonyl-CoA carboxyltransferase 12S subunit [EC:2.1.3.1]
+            K17490  methylmalonyl-CoA carboxyltransferase 1.3S subunit [EC:2.1.3.1]
+///
+
+ENTRY       R00355                      Reaction
+NAME        L-aspartate:2-oxoglutarate aminotransferase
+DEFINITION  L-Aspartate + 2-Oxoglutarate <=> Oxaloacetate + L-Glutamate
+EQUATION    C00049 + C00026 <=> C00036 + C00025
+RCLASS      RC00006  C00025_C00026  C00036_C00049
+ENZYME      2.6.1.1
+PATHWAY     rn00220  Arginine biosynthesis
+            rn00250  Alanine, aspartate and glutamate metabolism
+            rn00710  Carbon fixation by Calvin cycle
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+            rn01210  2-Oxocarboxylic acid metabolism
+            rn01230  Biosynthesis of amino acids
+MODULE      M00170  C4-dicarboxylic acid cycle, phosphoenolpyruvate carboxykinase type
+            M00171  C4-dicarboxylic acid cycle, NAD - malic enzyme type
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.6  Transferring nitrogenous groups
+               2.6.1  Transaminases
+                2.6.1.1
+                 R00355  L-Aspartate + 2-Oxoglutarate <=> Oxaloacetate + L-Glutamate
+ORTHOLOGY   K00811  aspartate aminotransferase, chloroplastic [EC:2.6.1.1]
+            K00812  aspartate aminotransferase [EC:2.6.1.1]
+            K00813  aspartate aminotransferase [EC:2.6.1.1]
+            K11358  aspartate aminotransferase [EC:2.6.1.1]
+            K14454  aspartate aminotransferase, cytoplasmic [EC:2.6.1.1]
+            K14455  aspartate aminotransferase, mitochondrial [EC:2.6.1.1]
+DBLINKS     RHEA: 21827
+///
+
+ENTRY       R00357                      Reaction
+NAME        L-aspartic acid:oxygen oxidoreductase (deaminating)
+DEFINITION  L-Aspartate + H2O + Oxygen <=> Oxaloacetate + Ammonia + Hydrogen peroxide
+EQUATION    C00049 + C00001 + C00007 <=> C00036 + C00014 + C00027
+COMMENT     see R00359
+RCLASS      RC00006  C00036_C00049
+            RC02755  C00007_C00027
+            RC02799  C00014_C00049
+ENZYME      1.4.3.2         1.4.3.16
+PATHWAY     rn00250  Alanine, aspartate and glutamate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.3  With oxygen as acceptor
+                1.4.3.2
+                 R00357  L-Aspartate + H2O + Oxygen <=> Oxaloacetate + Ammonia + Hydrogen peroxide
+                1.4.3.16
+                 R00357  L-Aspartate + H2O + Oxygen <=> Oxaloacetate + Ammonia + Hydrogen peroxide
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.4.3.2
+               R01259  L-Amino acid <=> 2-Oxo acid
+                R00357  L-Aspartate <=> Oxaloacetate
+ORTHOLOGY   K00278  L-aspartate oxidase [EC:1.4.3.16]
+            K03334  L-amino-acid oxidase [EC:1.4.3.2]
+DBLINKS     RHEA: 19028
+///
+
+ENTRY       R00360                      Reaction
+NAME        (S)-malate:oxygen oxidoreductase
+DEFINITION  (S)-Malate + Oxygen <=> Oxaloacetate + Hydrogen peroxide
+EQUATION    C00149 + C00007 <=> C00036 + C00027
+RCLASS      RC00031  C00036_C00149
+            RC02755  C00007_C00027
+ENZYME      1.1.5.4
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.5  With a quinone or similar compound as acceptor
+                1.1.5.4
+                 R00360  (S)-Malate + Oxygen <=> Oxaloacetate + Hydrogen peroxide
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.5.4
+               R00361  Quinone <=> Hydroquinone
+                R00360  Oxygen <=> Hydrogen peroxide
+ORTHOLOGY   K00116  malate dehydrogenase (quinone) [EC:1.1.5.4]
+///
+
+ENTRY       R00361                      Reaction
+NAME        (S)-malate:quinone oxidoreductase
+DEFINITION  (S)-Malate + Quinone <=> Oxaloacetate + Hydroquinone
+EQUATION    C00149 + C15602 <=> C00036 + C15603
+RCLASS      RC00031  C00036_C00149
+ENZYME      1.1.5.4
+PATHWAY     rn00020  Citrate cycle (TCA cycle)
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+MODULE      M00009  Citrate cycle (TCA cycle, Krebs cycle)
+            M00011  Citrate cycle, second carbon oxidation, 2-oxoglutarate => oxaloacetate
+            M00982  Methylcitrate cycle
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.5  With a quinone or similar compound as acceptor
+                1.1.5.4
+                 R00361  (S)-Malate + Quinone <=> Oxaloacetate + Hydroquinone
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.5.4
+               R00361  Quinone <=> Hydroquinone
+ORTHOLOGY   K00116  malate dehydrogenase (quinone) [EC:1.1.5.4]
+DBLINKS     RHEA: 46015
+///
+
+ENTRY       R00362                      Reaction
+NAME        citrate oxaloacetate-lyase (forming acetate from the pro-S carboxymethyl group of citrate);
+            citrate oxaloacetate-lyase ((pro-3S)-CH2COO- -->acetate)
+DEFINITION  Citrate <=> Acetate + Oxaloacetate
+EQUATION    C00158 <=> C00033 + C00036
+COMMENT     two-step reaction (similar to R01323+R00354, using citrate lyase [acyl-carrier protein] (K01646) instead of CoA)
+RCLASS      RC00067  C00036_C00158
+            RC01118  C00033_C00158
+ENZYME      4.1.3.6
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.3  Oxo-acid-lyases
+                4.1.3.6
+                 R00362  Citrate <=> Acetate + Oxaloacetate
+ORTHOLOGY   K01643  citrate lyase subunit alpha / citrate CoA-transferase [EC:2.8.3.10]
+            K01644  citrate lyase subunit beta / citryl-CoA lyase [EC:4.1.3.34]
+            K01646  citrate lyase subunit gamma (acyl carrier protein)
+DBLINKS     RHEA: 10763
+///
+
+ENTRY       R00365                      Reaction
+NAME        glycine:NAD+ oxidoreductase (deaminating)
+DEFINITION  Glycine + H2O + NAD+ <=> Glyoxylate + Ammonia + NADH + H+
+EQUATION    C00037 + C00001 + C00003 <=> C00048 + C00014 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00018  C00037_C00048
+            RC02834  C00014_C00037
+ENZYME      1.4.1.1         1.4.1.10
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.1  With NAD+ or NADP+ as acceptor
+                1.4.1.1
+                 R00365  Glycine + H2O + NAD+ <=> Glyoxylate + Ammonia + NADH + H+
+                1.4.1.10
+                 R00365  Glycine + H2O + NAD+ <=> Glyoxylate + Ammonia + NADH + H+
+DBLINKS     RHEA: 15724
+///

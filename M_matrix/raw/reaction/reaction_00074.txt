@@ -1,0 +1,211 @@
+ENTRY       R01570                      Reaction
+NAME        thymidine:phosphate deoxy-alpha-D-ribosyltransferase
+DEFINITION  Thymidine + Orthophosphate <=> Thymine + 2-Deoxy-D-ribose 1-phosphate
+EQUATION    C00214 + C00009 <=> C00178 + C00672
+RCLASS      RC00063  C00178_C00214
+ENZYME      2.4.2.2         2.4.2.4
+PATHWAY     rn00240  Pyrimidine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.2  Pentosyltransferases
+                2.4.2.2
+                 R01570  Thymidine + Orthophosphate <=> Thymine + 2-Deoxy-D-ribose 1-phosphate
+                2.4.2.4
+                 R01570  Thymidine + Orthophosphate <=> Thymine + 2-Deoxy-D-ribose 1-phosphate
+ORTHOLOGY   K00756  pyrimidine-nucleoside phosphorylase [EC:2.4.2.2]
+            K00758  thymidine phosphorylase [EC:2.4.2.4]
+            K09913  purine/pyrimidine-nucleoside phosphorylase [EC:2.4.2.1 2.4.2.2]
+DBLINKS     RHEA: 16040
+///
+
+ENTRY       R01579                      Reaction
+NAME        D-glutamine amidohydrolase
+DEFINITION  D-Glutamine + H2O <=> D-Glutamate + Ammonia
+EQUATION    C00819 + C00001 <=> C00217 + C00014
+RCLASS      RC00010  C00217_C00819
+ENZYME      3.5.1.2         3.5.1.35        3.5.1.38
+PATHWAY     rn00470  D-Amino acid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.1  In linear amides
+                3.5.1.2
+                 R01579  D-Glutamine + H2O <=> D-Glutamate + Ammonia
+                3.5.1.35
+                 R01579  D-Glutamine + H2O <=> D-Glutamate + Ammonia
+                3.5.1.38
+                 R01579  D-Glutamine + H2O <=> D-Glutamate + Ammonia
+ORTHOLOGY   K01425  glutaminase [EC:3.5.1.2]
+            K05597  glutamin-(asparagin-)ase [EC:3.5.1.38]
+            K23265  phosphoribosylformylglycinamidine synthase subunit PurQ / glutaminase [EC:6.3.5.3 3.5.1.2]
+DBLINKS     RHEA: 22843
+///
+
+ENTRY       R01581                      Reaction
+NAME        N-acyl-D-glutamate amidohydrolase
+DEFINITION  N-Acyl-D-glutamate + H2O <=> Carboxylate + D-Glutamate
+EQUATION    C06379 + C00001 <=> C00060 + C00217
+RCLASS      RC00064  C00217_C06379
+            RC00328  C00060_C06379
+ENZYME      3.5.1.82
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.1  In linear amides
+                3.5.1.82
+                 R01581  N-Acyl-D-glutamate + H2O <=> Carboxylate + D-Glutamate
+DBLINKS     RHEA: 12836
+///
+
+ENTRY       R01582                      Reaction
+NAME        D-phenylalanine:2-oxoglutarate aminotransferase
+DEFINITION  D-Phenylalanine + 2-Oxoglutarate <=> Phenylpyruvate + D-Glutamate
+EQUATION    C02265 + C00026 <=> C00166 + C00217
+RCLASS      RC00006  C00026_C00217  C00166_C02265
+ENZYME      2.6.1.21
+PATHWAY     rn00360  Phenylalanine metabolism
+            rn00470  D-Amino acid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.6  Transferring nitrogenous groups
+               2.6.1  Transaminases
+                2.6.1.21
+                 R01582  D-Phenylalanine + 2-Oxoglutarate <=> Phenylpyruvate + D-Glutamate
+ORTHOLOGY   K00824  D-alanine transaminase [EC:2.6.1.21]
+///
+
+ENTRY       R01590                      Reaction
+NAME        arachidonate:oxygen oxidoreductase
+DEFINITION  Arachidonate + 2 Oxygen <=> Prostaglandin G2
+EQUATION    C00219 + 2 C00007 <=> C05956
+COMMENT     the former part (dioxygenase x2) of multi-step reaction (see R01599, R01590+R00073)
+            subsequently R00073
+RCLASS      RC00559  C00219_C05956
+ENZYME      1.14.99.1
+PATHWAY     rn00590  Arachidonic acid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.99  Miscellaneous
+                1.14.99.1
+                 R01590  Arachidonate + 2 Oxygen <=> Prostaglandin G2
+ORTHOLOGY   K00509  prostaglandin-endoperoxide synthase 1 [EC:1.14.99.1]
+            K11987  prostaglandin-endoperoxide synthase 2 [EC:1.14.99.1]
+///
+
+ENTRY       R01593                      Reaction
+NAME        arachidonate:oxygen 15-oxidoreductase
+DEFINITION  Arachidonate + Oxygen <=> 15(S)-HPETE
+EQUATION    C00219 + C00007 <=> C05966
+RCLASS      RC00561  C00219_C05966
+ENZYME      1.13.11.33
+PATHWAY     rn00590  Arachidonic acid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.13  Acting on single donors with incorporation of molecular oxygen (oxygenases)
+               1.13.11  With incorporation of two atoms of oxygen
+                1.13.11.33
+                 R01593  Arachidonate + Oxygen <=> 15(S)-HPETE
+ORTHOLOGY   K00460  arachidonate 15-lipoxygenase [EC:1.13.11.33]
+            K08022  arachidonate 15-lipoxygenase (second type) / 8-lipoxygenase (S-type) [EC:1.13.11.33 1.13.11.-]
+            K19246  arachidonate 15-lipoxygenase [EC:1.13.11.33]
+DBLINKS     RHEA: 16872
+///
+
+ENTRY       R01599                      Reaction
+NAME        arachidonate,reduced acceptor:oxygen oxidoreductase
+DEFINITION  Arachidonate + Reduced acceptor + 2 Oxygen <=> Prostaglandin H2 + Acceptor + H2O
+EQUATION    C00219 + C00030 + 2 C00007 <=> C00427 + C00028 + C00001
+COMMENT     multi-step reaction (dioxygenase x2 and peroxidase, see R01590+R00073)
+RCLASS      RC00562  C00219_C00427
+ENZYME      1.14.99.1
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.99  Miscellaneous
+                1.14.99.1
+                 R01599  Arachidonate + Reduced acceptor + 2 Oxygen <=> Prostaglandin H2 + Acceptor + H2O
+DBLINKS     RHEA: 23731
+///
+
+ENTRY       R01600                      Reaction
+NAME        ATP:beta-D-glucose 6-phosphotransferase
+DEFINITION  ATP + beta-D-Glucose <=> ADP + beta-D-Glucose 6-phosphate
+EQUATION    C00002 + C00221 <=> C00008 + C01172
+RCLASS      RC00002  C00002_C00008
+            RC00017  C00221_C01172
+ENZYME      2.7.1.1         2.7.1.2
+PATHWAY     rn00010  Glycolysis / Gluconeogenesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.1
+                 R01600  ATP + beta-D-Glucose <=> ADP + beta-D-Glucose 6-phosphate
+                2.7.1.2
+                 R01600  ATP + beta-D-Glucose <=> ADP + beta-D-Glucose 6-phosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.7.1.1
+               R02848  D-Hexose <=> D-Hexose 6-phosphate
+                R01600  beta-D-Glucose <=> beta-D-Glucose 6-phosphate
+              2.7.1.2
+               R00299  D-Glucose <=> D-Glucose 6-phosphate
+                R01600  beta-D-Glucose <=> beta-D-Glucose 6-phosphate
+ORTHOLOGY   K00844  hexokinase [EC:2.7.1.1]
+            K00845  glucokinase [EC:2.7.1.2]
+            K12407  glucokinase [EC:2.7.1.2]
+            K25026  glucokinase [EC:2.7.1.2]
+///
+
+ENTRY       R01602                      Reaction
+NAME        D-glucose 1-epimerase
+DEFINITION  alpha-D-Glucose <=> beta-D-Glucose
+EQUATION    C00267 <=> C00221
+RCLASS      RC00563  C00221_C00267
+ENZYME      5.1.3.3
+PATHWAY     rn00010  Glycolysis / Gluconeogenesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.1  Racemases and epimerases
+               5.1.3  Acting on carbohydrates and derivatives
+                5.1.3.3
+                 R01602  alpha-D-Glucose <=> beta-D-Glucose
+ORTHOLOGY   K01785  aldose 1-epimerase [EC:5.1.3.3]
+DBLINKS     RHEA: 10267
+///
+
+ENTRY       R01613                      Reaction
+NAME        malonyl-CoA:4-coumaroyl-CoA malonyltransferase(cyclizing)
+DEFINITION  p-Coumaroyl-CoA + 3 Malonyl-CoA <=> Naringenin chalcone + 4 CoA + 3 CO2
+EQUATION    C00223 + 3 C00083 <=> C06561 + 4 C00010 + 3 C00011
+COMMENT     multi-step reaction
+RCLASS      RC00004  C00010_C00083  C00010_C00223
+            RC02726  C00223_C06561
+ENZYME      2.3.1.74
+PATHWAY     rn00941  Flavonoid biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00137  Flavanone biosynthesis, phenylalanine => naringenin
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.74
+                 R01613  p-Coumaroyl-CoA + 3 Malonyl-CoA <=> Naringenin chalcone + 4 CoA + 3 CO2
+ORTHOLOGY   K00660  chalcone synthase [EC:2.3.1.74]
+DBLINKS     RHEA: 11131
+///

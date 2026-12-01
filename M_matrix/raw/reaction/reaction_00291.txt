@@ -1,0 +1,180 @@
+ENTRY       R11620                      Reaction
+NAME        D-sorbitol:oxygen oxidoreductase
+DEFINITION  D-Sorbitol + Oxygen <=> alpha-D-Glucose + Hydrogen peroxide
+EQUATION    C00794 + C00007 <=> C00267 + C00027
+RCLASS      RC00108  C00267_C00794
+ENZYME      1.1.3.41
+PATHWAY     rn00051  Fructose and mannose metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.3  With oxygen as acceptor
+                1.1.3.41
+                 R11620  D-Sorbitol + Oxygen <=> alpha-D-Glucose + Hydrogen peroxide
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.3.41
+               R11618  Alditol <=> Aldose
+                R11620  D-Sorbitol <=> alpha-D-Glucose
+ORTHOLOGY   K00594  alditol oxidase [EC:1.1.3.41]
+///
+
+ENTRY       R11743                      Reaction
+NAME        formylmethanofuran:ferredoxin oxidoreductase
+DEFINITION  Formylmethanofuran + 2 Oxidized ferredoxin + H2O <=> Methanofuran + 2 Reduced ferredoxin + CO2 + 2 H+
+EQUATION    C21629 + 2 C00139 + C00001 <=> C21621 + 2 C00138 + C00011 + 2 C00080
+RCLASS      RC00197  C21621_C21629
+ENZYME      1.2.7.12
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.7  With an iron-sulfur protein as acceptor
+                1.2.7.12
+                 R11743  Formylmethanofuran + 2 Oxidized ferredoxin + H2O <=> Methanofuran + 2 Reduced ferredoxin + CO2 + 2 H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.2.7.12
+               R11743  Formylmethanofuran <=> Methanofuran
+ORTHOLOGY   K00202  formylmethanofuran dehydrogenase subunit C [EC:1.2.7.12]
+            K00203  formylmethanofuran dehydrogenase subunit D [EC:1.2.7.12]
+            K00204  4Fe-4S ferredoxin
+            K00205  4Fe-4S ferredoxin
+            K11260  4Fe-4S ferredoxin
+            K11261  formylmethanofuran dehydrogenase subunit E [EC:1.2.7.12]
+///
+
+ENTRY       R11765                      Reaction
+NAME        tetrahydrobiopterin:NADP+ oxidoreductase (7,8-dihydrobiopterin-forming)
+DEFINITION  Tetrahydrobiopterin + NADP+ <=> 7,8-Dihydrobiopterin + NADPH + H+
+EQUATION    C00272 + C00006 <=> C02953 + C00005 + C00080
+RCLASS      RC03327  C00272_C02953
+ENZYME      1.5.1.3         1.5.1.33
+PATHWAY     rn00790  Folate biosynthesis
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.5  Acting on the CH-NH group of donors
+               1.5.1  With NAD+ or NADP+ as acceptor
+                1.5.1.3
+                 R11765  Tetrahydrobiopterin + NADP+ <=> 7,8-Dihydrobiopterin + NADPH + H+
+                1.5.1.33
+                 R11765  Tetrahydrobiopterin + NADP+ <=> 7,8-Dihydrobiopterin + NADPH + H+
+ORTHOLOGY   K00287  dihydrofolate reductase [EC:1.5.1.3]
+            K03793  pteridine reductase [EC:1.5.1.33]
+///
+
+ENTRY       R11891                      Reaction
+NAME        ATP:5-fluorouridine-monophosphate phosphotransferase
+DEFINITION  ATP + 5-Fluorouridine monophosphate <=> ADP + 5-Fluorouridine diphosphate
+EQUATION    C00002 + C16634 <=> C00008 + C21748
+RCLASS      RC00002  C00002_C00008  C16634_C21748
+ENZYME      2.7.4.14
+PATHWAY     rn00983  Drug metabolism - other enzymes
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.4  Phosphotransferases with a phosphate group as acceptor
+                2.7.4.14
+                 R11891  ATP + 5-Fluorouridine monophosphate <=> ADP + 5-Fluorouridine diphosphate
+ORTHOLOGY   K13800  UMP-CMP kinase [EC:2.7.4.14]
+///
+
+ENTRY       R11892                      Reaction
+NAME        ATP:5-fluorodeoxyuridine-monophosphate phosphotransferase
+DEFINITION  ATP + 5-Fluorodeoxyuridine monophosphate <=> ADP + 5-Fluorodeoxyuridine diphosphate
+EQUATION    C00002 + C04242 <=> C00008 + C21750
+RCLASS      RC00002  C00002_C00008  C04242_C21750
+ENZYME      2.7.4.14
+PATHWAY     rn00983  Drug metabolism - other enzymes
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.4  Phosphotransferases with a phosphate group as acceptor
+                2.7.4.14
+                 R11892  ATP + 5-Fluorodeoxyuridine monophosphate <=> ADP + 5-Fluorodeoxyuridine diphosphate
+ORTHOLOGY   K13800  UMP-CMP kinase [EC:2.7.4.14]
+///
+
+ENTRY       R11893                      Reaction
+NAME        5-fluorodeoxyuridine-diphosphate:thioredoxin-disulfide 2'-oxidoreductase
+DEFINITION  5-Fluorodeoxyuridine diphosphate + Thioredoxin disulfide + H2O <=> 5-Fluorouridine diphosphate + Thioredoxin
+EQUATION    C21750 + C00343 + C00001 <=> C21748 + C00342
+RCLASS      RC00013  C00342_C00343
+            RC00613  C21748_C21750
+ENZYME      1.17.4.1
+PATHWAY     rn00983  Drug metabolism - other enzymes
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.17  Acting on CH or CH2 groups
+               1.17.4  With a disulfide as acceptor
+                1.17.4.1
+                 R11893  5-Fluorodeoxyuridine diphosphate + Thioredoxin disulfide + H2O <=> 5-Fluorouridine diphosphate + Thioredoxin
+ORTHOLOGY   K10807  ribonucleoside-diphosphate reductase subunit M1 [EC:1.17.4.1]
+            K10808  ribonucleoside-diphosphate reductase subunit M2 [EC:1.17.4.1]
+///
+
+ENTRY       R11894                      Reaction
+NAME        ATP:5-fluorouridine-diphosphate phosphotransferase
+DEFINITION  ATP + 5-Fluorouridine diphosphate <=> ADP + 5-Fluorouridine triphosphate
+EQUATION    C00002 + C21748 <=> C00008 + C21749
+RCLASS      RC00002  C00002_C00008  C21748_C21749
+ENZYME      2.7.4.6
+PATHWAY     rn00983  Drug metabolism - other enzymes
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.4  Phosphotransferases with a phosphate group as acceptor
+                2.7.4.6
+                 R11894  ATP + 5-Fluorouridine diphosphate <=> ADP + 5-Fluorouridine triphosphate
+ORTHOLOGY   K00940  nucleoside-diphosphate kinase [EC:2.7.4.6]
+///
+
+ENTRY       R11895                      Reaction
+NAME        ATP:5-fluorodeoxyuridine-diphosphate phosphotransferase
+DEFINITION  ATP + 5-Fluorodeoxyuridine diphosphate <=> ADP + 5-Fluorodeoxyuridine triphosphate
+EQUATION    C00002 + C21750 <=> C00008 + C21751
+RCLASS      RC00002  C00002_C00008  C21750_C21751
+ENZYME      2.7.4.6
+PATHWAY     rn00983  Drug metabolism - other enzymes
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.4  Phosphotransferases with a phosphate group as acceptor
+                2.7.4.6
+                 R11895  ATP + 5-Fluorodeoxyuridine diphosphate <=> ADP + 5-Fluorodeoxyuridine triphosphate
+ORTHOLOGY   K00940  nucleoside-diphosphate kinase [EC:2.7.4.6]
+///
+
+ENTRY       R11896                      Reaction
+NAME        5-fluorodeoxyuridine-triphosphate diphosphohydrolase
+DEFINITION  5-Fluorodeoxyuridine triphosphate + H2O <=> 5-Fluorodeoxyuridine monophosphate + Diphosphate
+EQUATION    C21751 + C00001 <=> C04242 + C00013
+RCLASS      RC00002  C04242_C21751
+ENZYME      3.6.1.23
+PATHWAY     rn00983  Drug metabolism - other enzymes
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.6  Acting on acid anhydrides
+               3.6.1  In phosphorus-containing anhydrides
+                3.6.1.23
+                 R11896  5-Fluorodeoxyuridine triphosphate + H2O <=> 5-Fluorodeoxyuridine monophosphate + Diphosphate
+ORTHOLOGY   K01520  dUTP diphosphatase [EC:3.6.1.23]
+///
+
+ENTRY       R11902                      Reaction
+NAME        acetyl-CoA:hydrazine N-acetyltransferase
+DEFINITION  Acetyl-CoA + Hydrazine <=> CoA + Acetylhydrazine
+EQUATION    C00024 + C05361 <=> C00010 + C07447
+RCLASS      RC00004  C00010_C00024
+            RC03504  C05361_C07447
+ENZYME      2.3.1.5
+PATHWAY     rn00983  Drug metabolism - other enzymes
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.5
+                 R11902  Acetyl-CoA + Hydrazine <=> CoA + Acetylhydrazine
+ORTHOLOGY   K00622  arylamine N-acetyltransferase [EC:2.3.1.5]
+///

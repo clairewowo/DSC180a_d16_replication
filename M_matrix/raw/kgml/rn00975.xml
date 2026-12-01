@@ -1,0 +1,1187 @@
+<?xml version="1.0"?>
+<!DOCTYPE pathway SYSTEM "https://www.kegg.jp/kegg/xml/KGML_v0.7.2_.dtd">
+<!-- Creation date: Sep 17, 2026 11:48:57 +0900 (GMT+9) -->
+<pathway name="path:rn00975" org="rn" number="00975"
+         title="Biosynthesis of various siderophores"
+         image="https://www.kegg.jp/kegg/pathway/rn/rn00975.png"
+         link="https://www.kegg.jp/kegg-bin/show_pathway?rn00975">
+    <entry id="27" name="rn:R12344 rc:RC00017" type="reaction" reaction="rn:R12344"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R12344+RC00017">
+        <graphics name="R12344..." fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="148" y="1130" width="46" height="17"/>
+    </entry>
+    <entry id="28" name="rn:R12309" type="reaction" reaction="rn:R12309"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R12309">
+        <graphics name="R12309" fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="548" y="1130" width="46" height="17"/>
+    </entry>
+    <entry id="30" name="rn:R11705" type="reaction" reaction="rn:R11705"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R11705">
+        <graphics name="R11705" fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="243" y="1130" width="46" height="17"/>
+    </entry>
+    <entry id="32" name="rn:R11655 rc:RC00217" type="reaction" reaction="rn:R11655"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R11655+RC00217">
+        <graphics name="R11655..." fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="338" y="1129" width="46" height="17"/>
+    </entry>
+    <entry id="34" name="rn:R12308 rc:RC00096 rc:RC00090" type="reaction" reaction="rn:R12308"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R12308+RC00096+RC00090">
+        <graphics name="R12308..." fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="448" y="1130" width="46" height="17"/>
+    </entry>
+    <entry id="37" name="rn:R12311" type="reaction" reaction="rn:R12311"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R12311">
+        <graphics name="R12311" fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="653" y="1130" width="46" height="17"/>
+    </entry>
+    <entry id="39" name="rn:R12312" type="reaction" reaction="rn:R12312"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R12312">
+        <graphics name="R12312" fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="813" y="1130" width="46" height="17"/>
+    </entry>
+    <entry id="119" name="rn:R13576" type="reaction" reaction="rn:R13576"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R13576">
+        <graphics name="R13576" fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="448" y="1240" width="46" height="17"/>
+    </entry>
+    <entry id="120" name="rn:R13577" type="reaction" reaction="rn:R13577"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R13577">
+        <graphics name="R13577" fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="548" y="1240" width="46" height="17"/>
+    </entry>
+    <entry id="121" name="rn:R13578" type="reaction" reaction="rn:R13578"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R13578">
+        <graphics name="R13578" fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="658" y="1240" width="46" height="17"/>
+    </entry>
+    <entry id="122" name="rn:R13579" type="reaction" reaction="rn:R13579"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R13579">
+        <graphics name="R13579" fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="758" y="1205" width="46" height="17"/>
+    </entry>
+    <entry id="124" name="rn:R13580" type="reaction" reaction="rn:R13580"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R13580">
+        <graphics name="R13580" fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="868" y="1205" width="46" height="17"/>
+    </entry>
+    <entry id="125" name="rn:R13582" type="reaction" reaction="rn:R13582"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R13582">
+        <graphics name="R13582" fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="868" y="1275" width="46" height="17"/>
+    </entry>
+    <entry id="168" name="rn:R13583" type="reaction" reaction="rn:R13583"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R13583">
+        <graphics name="R13583" fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="606" y="1269" width="46" height="17"/>
+    </entry>
+    <entry id="169" name="rn:R13584" type="reaction" reaction="rn:R13584"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R13584">
+        <graphics name="R13584" fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="658" y="1310" width="46" height="17"/>
+    </entry>
+    <entry id="171" name="path:rn00975" type="map"
+        link="https://www.kegg.jp/dbget-bin/www_bget?rn00975">
+        <graphics name="TITLE:Biosynthesis of various siderophores" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="roundrectangle" x="204" y="58" width="327" height="25"/>
+    </entry>
+    <entry id="12" name="rn:R10090 rc:RC00064 rc:RC00090" type="reaction" reaction="rn:R10090"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R10090+RC00064+RC00090">
+        <graphics name="R10090..." fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="543" y="290" width="46" height="17"/>
+    </entry>
+    <entry id="13" name="rn:R03168 rc:RC00865" type="reaction" reaction="rn:R03168"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R03168+RC00865">
+        <graphics name="R03168..." fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="383" y="290" width="46" height="17"/>
+    </entry>
+    <entry id="17" name="rn:R10091 rc:RC00090" type="reaction" reaction="rn:R10091"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R10091+RC00090">
+        <graphics name="R10091..." fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="688" y="290" width="46" height="17"/>
+    </entry>
+    <entry id="19" name="rn:R00448 rc:RC00298" type="reaction" reaction="rn:R00448"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R00448+RC00298">
+        <graphics name="R00448..." fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="213" y="290" width="46" height="17"/>
+    </entry>
+    <entry id="86" name="rn:R00462 rc:RC00299" type="reaction" reaction="rn:R00462"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R00462+RC00299">
+        <graphics name="R00462..." fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="103" y="346" width="46" height="17"/>
+    </entry>
+    <entry id="97" name="rn:R13318" type="reaction" reaction="rn:R13318"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R13318">
+        <graphics name="R13318" fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="543" y="485" width="46" height="17"/>
+    </entry>
+    <entry id="100" name="rn:R13319" type="reaction" reaction="rn:R13319"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R13319">
+        <graphics name="R13319" fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="688" y="486" width="46" height="17"/>
+    </entry>
+    <entry id="172" name="rn:R13598" type="reaction" reaction="rn:R13598"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R13598">
+        <graphics name="R13598" fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="213" y="424" width="46" height="17"/>
+    </entry>
+    <entry id="173" name="rn:R13599" type="reaction" reaction="rn:R13599"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R13599">
+        <graphics name="R13599" fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="383" y="424" width="46" height="17"/>
+    </entry>
+    <entry id="174" name="rn:R13601" type="reaction" reaction="rn:R13601"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R13601">
+        <graphics name="R13601" fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="543" y="425" width="46" height="17"/>
+    </entry>
+    <entry id="175" name="rn:R13602" type="reaction" reaction="rn:R13602"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R13602">
+        <graphics name="R13602" fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="688" y="424" width="46" height="17"/>
+    </entry>
+    <entry id="176" name="rn:R13603" type="reaction" reaction="rn:R13603"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R13603">
+        <graphics name="R13603" fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="618" y="375" width="46" height="17"/>
+    </entry>
+    <entry id="178" name="rn:R13600" type="reaction" reaction="rn:R13600"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R13600">
+        <graphics name="R13600" fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="383" y="375" width="46" height="17"/>
+    </entry>
+    <entry id="148" name="rn:R06977 rc:RC00062" type="reaction" reaction="rn:R06977"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R06977+RC00062">
+        <graphics name="R06977..." fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="104" y="494" width="46" height="17"/>
+    </entry>
+    <entry id="150" name="rn:R07650 rc:RC00299" type="reaction" reaction="rn:R07650"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R07650+RC00299">
+        <graphics name="R07650..." fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="104" y="569" width="46" height="17"/>
+    </entry>
+    <entry id="154" name="rn:R13593" type="reaction" reaction="rn:R13593"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R13593">
+        <graphics name="R13593" fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="213" y="605" width="46" height="17"/>
+    </entry>
+    <entry id="157" name="rn:R13594" type="reaction" reaction="rn:R13594"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R13594">
+        <graphics name="R13594" fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="383" y="605" width="46" height="17"/>
+    </entry>
+    <entry id="160" name="rn:R13595" type="reaction" reaction="rn:R13595"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R13595">
+        <graphics name="R13595" fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="460" y="562" width="46" height="17"/>
+    </entry>
+    <entry id="161" name="rn:R13596" type="reaction" reaction="rn:R13596"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R13596">
+        <graphics name="R13596" fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="543" y="604" width="46" height="17"/>
+    </entry>
+    <entry id="162" name="rn:R13597" type="reaction" reaction="rn:R13597"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R13597">
+        <graphics name="R13597" fgcolor="#6666CC" bgcolor="#FFFFFF"
+             type="line" coords="663,604,758,604"/>
+    </entry>
+    <entry id="47" name="rn:R00672 rc:RC00302" type="reaction" reaction="rn:R00672"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R00672+RC00302">
+        <graphics name="R00672..." fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="173" y="935" width="46" height="17"/>
+    </entry>
+    <entry id="50" name="rn:R12353 rc:RC00096 rc:RC00090" type="reaction" reaction="rn:R12353"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R12353+RC00096+RC00090">
+        <graphics name="R12353..." fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="338" y="935" width="46" height="17"/>
+    </entry>
+    <entry id="51" name="rn:R12354 rc:RC00064 rc:RC00090" type="reaction" reaction="rn:R12354"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R12354+RC00064+RC00090">
+        <graphics name="R12354..." fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="493" y="935" width="46" height="17"/>
+    </entry>
+    <entry id="65" name="rn:R01627 rc:RC00568" type="reaction" reaction="rn:R01627"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R01627+RC00568">
+        <graphics name="R01627..." fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="173" y="225" width="46" height="17"/>
+    </entry>
+    <entry id="67" name="rn:R12576" type="reaction" reaction="rn:R12576"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R12576">
+        <graphics name="R12576" fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="273" y="224" width="46" height="17"/>
+    </entry>
+    <entry id="68" name="rn:R12577" type="reaction" reaction="rn:R12577"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R12577">
+        <graphics name="R12577" fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="368" y="225" width="46" height="17"/>
+    </entry>
+    <entry id="70" name="rn:R12597" type="reaction" reaction="rn:R12597"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R12597">
+        <graphics name="R12597" fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="467" y="225" width="46" height="17"/>
+    </entry>
+    <entry id="73" name="rn:R12598" type="reaction" reaction="rn:R12598"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R12598">
+        <graphics name="R12598" fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="467" y="150" width="46" height="17"/>
+    </entry>
+    <entry id="74" name="rn:R12599" type="reaction" reaction="rn:R12599"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R12599">
+        <graphics name="R12599" fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="628" y="225" width="46" height="17"/>
+    </entry>
+    <entry id="75" name="rn:R12600" type="reaction" reaction="rn:R12600"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R12600">
+        <graphics name="R12600" fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="628" y="150" width="46" height="17"/>
+    </entry>
+    <entry id="80" name="rn:R12596" type="reaction" reaction="rn:R12596"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R12596">
+        <graphics name="R12596" fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="188" y="150" width="46" height="17"/>
+    </entry>
+    <entry id="130" name="rn:R13286" type="reaction" reaction="rn:R13286"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R13286">
+        <graphics name="R13286" fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="213" y="685" width="46" height="17"/>
+    </entry>
+    <entry id="136" name="rn:R13315" type="reaction" reaction="rn:R13315"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R13315">
+        <graphics name="R13315" fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="543" y="685" width="46" height="17"/>
+    </entry>
+    <entry id="141" name="rn:R13591" type="reaction" reaction="rn:R13591"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R13591">
+        <graphics name="R13591" fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="543" y="755" width="46" height="17"/>
+    </entry>
+    <entry id="142" name="rn:R13589 rn:R13590" type="reaction" reaction="rn:R13589 rn:R13590"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R13589+R13590">
+        <graphics name="R13589..." fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="459" y="719" width="46" height="17"/>
+    </entry>
+    <entry id="143" name="rn:R13588" type="reaction" reaction="rn:R13588"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R13588">
+        <graphics name="R13588" fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="383" y="685" width="46" height="17"/>
+    </entry>
+    <entry id="184" name="rn:R13586" type="reaction" reaction="rn:R13586"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R13586">
+        <graphics name="R13586" fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="405" y="1024" width="46" height="17"/>
+    </entry>
+    <entry id="187" name="rn:R13587" type="reaction" reaction="rn:R13587"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R13587">
+        <graphics name="R13587" fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="493" y="1060" width="46" height="17"/>
+    </entry>
+    <entry id="190" name="rn:R13585" type="reaction" reaction="rn:R13585"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R13585">
+        <graphics name="R13585" fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="338" y="995" width="46" height="17"/>
+    </entry>
+    <entry id="196" name="rn:R13316" type="reaction" reaction="rn:R13316"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R13316">
+        <graphics name="R13316" fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="688" y="685" width="46" height="17"/>
+    </entry>
+    <entry id="199" name="rn:R13592" type="reaction" reaction="rn:R13592"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R13592">
+        <graphics name="R13592" fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="688" y="755" width="46" height="17"/>
+    </entry>
+    <entry id="123" name="rn:R13581" type="reaction" reaction="rn:R13581"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R13581">
+        <graphics name="R13581" fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="758" y="1275" width="46" height="17"/>
+    </entry>
+    <entry id="29" name="cpd:C01005" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C01005">
+        <graphics name="C01005" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="200" y="1129" width="8" height="8"/>
+    </entry>
+    <entry id="31" name="cpd:C21559" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C21559">
+        <graphics name="C21559" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="299" y="1129" width="8" height="8"/>
+    </entry>
+    <entry id="33" name="cpd:C03401" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C03401">
+        <graphics name="C03401" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="399" y="1129" width="8" height="8"/>
+    </entry>
+    <entry id="35" name="cpd:C22072" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C22072">
+        <graphics name="C22072" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="499" y="1129" width="8" height="8"/>
+    </entry>
+    <entry id="36" name="cpd:C22073" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C22073">
+        <graphics name="C22073" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="604" y="1129" width="8" height="8"/>
+    </entry>
+    <entry id="38" name="cpd:C22074" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C22074">
+        <graphics name="C22074" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="709" y="1129" width="8" height="8"/>
+    </entry>
+    <entry id="40" name="cpd:C22075" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C22075">
+        <graphics name="C22075" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="924" y="1129" width="8" height="8"/>
+    </entry>
+    <entry id="41" name="cpd:C00065" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C00065">
+        <graphics name="C00065" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="104" y="1129" width="8" height="8"/>
+    </entry>
+    <entry id="112" name="cpd:C00158" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C00158">
+        <graphics name="C00158" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="404" y="1209" width="8" height="8"/>
+    </entry>
+    <entry id="113" name="cpd:C23083" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C23083">
+        <graphics name="C23083" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="499" y="1239" width="8" height="8"/>
+    </entry>
+    <entry id="114" name="cpd:C23084" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C23084">
+        <graphics name="C23084" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="606" y="1239" width="8" height="8"/>
+    </entry>
+    <entry id="115" name="cpd:C23085" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C23085">
+        <graphics name="C23085" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="709" y="1239" width="8" height="8"/>
+    </entry>
+    <entry id="116" name="cpd:C23087" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C23087">
+        <graphics name="C23087" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="819" y="1274" width="8" height="8"/>
+    </entry>
+    <entry id="117" name="cpd:C23086" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C23086">
+        <graphics name="C23086" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="819" y="1204" width="8" height="8"/>
+    </entry>
+    <entry id="118" name="cpd:C23088" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C23088">
+        <graphics name="C23088" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="919" y="1239" width="8" height="8"/>
+    </entry>
+    <entry id="165" name="cpd:C23100" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C23100">
+        <graphics name="C23100" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="606" y="1309" width="8" height="8"/>
+    </entry>
+    <entry id="167" name="cpd:C23089" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C23089">
+        <graphics name="C23089" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="715" y="1309" width="8" height="8"/>
+    </entry>
+    <entry id="14" name="cpd:C01028" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C01028">
+        <graphics name="C01028" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="309" y="289" width="8" height="8"/>
+    </entry>
+    <entry id="15" name="cpd:C03955" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C03955">
+        <graphics name="C03955" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="459" y="289" width="8" height="8"/>
+    </entry>
+    <entry id="16" name="cpd:C05554" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C05554">
+        <graphics name="C05554" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="764" y="289" width="8" height="8"/>
+    </entry>
+    <entry id="18" name="cpd:C20333" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C20333">
+        <graphics name="C20333" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="614" y="289" width="8" height="8"/>
+    </entry>
+    <entry id="83" name="cpd:C00047" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C00047">
+        <graphics name="C00047" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="104" y="289" width="8" height="8"/>
+    </entry>
+    <entry id="84" name="cpd:C01672" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C01672">
+        <graphics name="C01672" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="104" y="424" width="8" height="8"/>
+    </entry>
+    <entry id="88" name="cpd:C23092" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C23092">
+        <graphics name="C23092" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="309" y="424" width="8" height="8"/>
+    </entry>
+    <entry id="94" name="cpd:C23094" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C23094">
+        <graphics name="C23094" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="764" y="424" width="8" height="8"/>
+    </entry>
+    <entry id="96" name="cpd:C22916" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C22916">
+        <graphics name="C22916" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="614" y="484" width="8" height="8"/>
+    </entry>
+    <entry id="98" name="cpd:C22917" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C22917">
+        <graphics name="C22917" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="764" y="484" width="8" height="8"/>
+    </entry>
+    <entry id="101" name="cpd:C23101" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C23101">
+        <graphics name="C23101" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="459" y="374" width="8" height="8"/>
+    </entry>
+    <entry id="102" name="cpd:C06940" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C06940">
+        <graphics name="C06940" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="764" y="374" width="8" height="8"/>
+    </entry>
+    <entry id="191" name="cpd:C00158" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C00158">
+        <graphics name="C00158" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="484" y="319" width="8" height="8"/>
+    </entry>
+    <entry id="144" name="cpd:C00025" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C00025">
+        <graphics name="C00025" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="104" y="454" width="8" height="8"/>
+    </entry>
+    <entry id="145" name="cpd:C03283" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C03283">
+        <graphics name="C03283" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="104" y="534" width="8" height="8"/>
+    </entry>
+    <entry id="151" name="cpd:C00986" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C00986">
+        <graphics name="C00986" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="104" y="604" width="8" height="8"/>
+    </entry>
+    <entry id="153" name="cpd:C23095" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C23095">
+        <graphics name="C23095" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="309" y="604" width="8" height="8"/>
+    </entry>
+    <entry id="156" name="cpd:C23096" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C23096">
+        <graphics name="C23096" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="459" y="604" width="8" height="8"/>
+    </entry>
+    <entry id="159" name="cpd:C23098" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C23098">
+        <graphics name="C23098" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="659" y="604" width="8" height="8"/>
+    </entry>
+    <entry id="163" name="cpd:C23099" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C23099">
+        <graphics name="C23099" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="764" y="604" width="8" height="8"/>
+    </entry>
+    <entry id="170" name="cpd:C00441" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C00441">
+        <graphics name="C00441" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="154" y="469" width="8" height="8"/>
+    </entry>
+    <entry id="192" name="cpd:C23097" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C23097">
+        <graphics name="C23097" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="459" y="529" width="8" height="8"/>
+    </entry>
+    <entry id="45" name="cpd:C00077" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C00077">
+        <graphics name="C00077" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="104" y="934" width="8" height="8"/>
+    </entry>
+    <entry id="46" name="cpd:C00515" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C00515">
+        <graphics name="C00515" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="254" y="934" width="8" height="8"/>
+    </entry>
+    <entry id="48" name="cpd:C22101" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C22101">
+        <graphics name="C22101" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="404" y="934" width="8" height="8"/>
+    </entry>
+    <entry id="49" name="cpd:C22102" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C22102">
+        <graphics name="C22102" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="584" y="934" width="8" height="8"/>
+    </entry>
+    <entry id="63" name="cpd:C02637" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C02637">
+        <graphics name="C02637" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="124" y="224" width="8" height="8"/>
+    </entry>
+    <entry id="64" name="cpd:C00230" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C00230">
+        <graphics name="C00230" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="229" y="224" width="8" height="8"/>
+    </entry>
+    <entry id="66" name="cpd:C20884" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C20884">
+        <graphics name="C20884" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="324" y="224" width="8" height="8"/>
+    </entry>
+    <entry id="69" name="cpd:C20883" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C20883">
+        <graphics name="C20883" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="414" y="224" width="8" height="8"/>
+    </entry>
+    <entry id="71" name="cpd:C22004" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C22004">
+        <graphics name="C22004" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="554" y="149" width="8" height="8"/>
+    </entry>
+    <entry id="72" name="cpd:C20885" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C20885">
+        <graphics name="C20885" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="269" y="149" width="8" height="8"/>
+    </entry>
+    <entry id="76" name="cpd:C22069" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C22069">
+        <graphics name="C22069" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="689" y="149" width="8" height="8"/>
+    </entry>
+    <entry id="77" name="cpd:C22273" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C22273">
+        <graphics name="C22273" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="829" y="149" width="8" height="8"/>
+    </entry>
+    <entry id="79" name="cpd:C00315" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C00315">
+        <graphics name="C00315" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="104" y="149" width="8" height="8"/>
+    </entry>
+    <entry id="82" name="cpd:C20952" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C20952">
+        <graphics name="C20952" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="554" y="224" width="8" height="8"/>
+    </entry>
+    <entry id="81" name="cpd:C00158" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C00158">
+        <graphics name="C00158" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="144" y="119" width="8" height="8"/>
+    </entry>
+    <entry id="127" name="cpd:C00134" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C00134">
+        <graphics name="C00134" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="104" y="684" width="8" height="8"/>
+    </entry>
+    <entry id="129" name="cpd:C22888" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C22888">
+        <graphics name="C22888" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="309" y="684" width="8" height="8"/>
+    </entry>
+    <entry id="133" name="cpd:C22914" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C22914">
+        <graphics name="C22914" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="459" y="684" width="8" height="8"/>
+    </entry>
+    <entry id="135" name="cpd:C22913" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C22913">
+        <graphics name="C22913" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="764" y="684" width="8" height="8"/>
+    </entry>
+    <entry id="138" name="cpd:C23090" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C23090">
+        <graphics name="C23090" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="459" y="754" width="8" height="8"/>
+    </entry>
+    <entry id="139" name="cpd:C23091" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C23091">
+        <graphics name="C23091" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="764" y="754" width="8" height="8"/>
+    </entry>
+    <entry id="181" name="cpd:C23104" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C23104">
+        <graphics name="C23104" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="404" y="994" width="8" height="8"/>
+    </entry>
+    <entry id="182" name="cpd:C23103" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C23103">
+        <graphics name="C23103" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="404" y="1059" width="8" height="8"/>
+    </entry>
+    <entry id="186" name="cpd:C23102" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C23102">
+        <graphics name="C23102" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="584" y="1059" width="8" height="8"/>
+    </entry>
+    <entry id="188" name="cpd:C00158" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C00158">
+        <graphics name="C00158" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="279" y="964" width="8" height="8"/>
+    </entry>
+    <entry id="193" name="cpd:C00158" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C00158">
+        <graphics name="C00158" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="414" y="1094" width="8" height="8"/>
+    </entry>
+    <entry id="194" name="cpd:C22912" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C22912">
+        <graphics name="C22912" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="614" y="684" width="8" height="8"/>
+    </entry>
+    <entry id="197" name="cpd:C23105" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C23105">
+        <graphics name="C23105" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="614" y="754" width="8" height="8"/>
+    </entry>
+    <entry id="203" name="cpd:C00158" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C00158">
+        <graphics name="C00158" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="414" y="584" width="8" height="8"/>
+    </entry>
+    <entry id="90" name="cpd:C22915" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C22915">
+        <graphics name="C22915" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="474" y="424" width="8" height="8"/>
+    </entry>
+    <entry id="92" name="cpd:C23093" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C23093">
+        <graphics name="C23093" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="614" y="424" width="8" height="8"/>
+    </entry>
+    <entry id="207" name="cpd:C20883" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C20883">
+        <graphics name="C20883" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="589" y="184" width="8" height="8"/>
+    </entry>
+    <entry id="209" name="cpd:C20883" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C20883">
+        <graphics name="C20883" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="744" y="184" width="8" height="8"/>
+    </entry>
+    <entry id="78" name="rn:R12601" type="reaction" reaction="rn:R12601"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R12601">
+        <graphics name="R12601" fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="781" y="150" width="46" height="17"/>
+    </entry>
+    <entry id="219" name="cpd:C20850" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C20850">
+        <graphics name="C20850" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="309" y="869" width="8" height="8"/>
+    </entry>
+    <entry id="220" name="cpd:C23206" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C23206">
+        <graphics name="C23206" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="459" y="869" width="8" height="8"/>
+    </entry>
+    <entry id="221" name="cpd:C23201" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C23201">
+        <graphics name="C23201" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="614" y="869" width="8" height="8"/>
+    </entry>
+    <entry id="222" name="cpd:C00418" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C00418">
+        <graphics name="C00418" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="99" y="819" width="8" height="8"/>
+    </entry>
+    <entry id="223" name="cpd:C23204" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C23204">
+        <graphics name="C23204" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="201" y="819" width="8" height="8"/>
+    </entry>
+    <entry id="224" name="cpd:C23205" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C23205">
+        <graphics name="C23205" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="296" y="819" width="8" height="8"/>
+    </entry>
+    <entry id="225" name="cpd:C23207" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C23207">
+        <graphics name="C23207" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="459" y="819" width="8" height="8"/>
+    </entry>
+    <entry id="226" name="cpd:C23202" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C23202">
+        <graphics name="C23202" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="614" y="819" width="8" height="8"/>
+    </entry>
+    <entry id="227" name="cpd:C23203" type="compound"
+        link="https://www.kegg.jp/dbget-bin/www_bget?C23203">
+        <graphics name="C23203" fgcolor="#000000" bgcolor="#FFFFFF"
+             type="circle" x="764" y="819" width="8" height="8"/>
+    </entry>
+    <entry id="228" name="rn:R10789 rn:R10790 rc:RC00298" type="reaction" reaction="rn:R10789 rn:R10790"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R10789+R10790+RC00298">
+        <graphics name="R10789..." fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="213" y="869" width="46" height="17"/>
+    </entry>
+    <entry id="229" name="rn:R13749 rc:RC00865" type="reaction" reaction="rn:R13749"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R13749+RC00865">
+        <graphics name="R13749..." fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="383" y="869" width="46" height="17"/>
+    </entry>
+    <entry id="230" name="rn:R13750" type="reaction" reaction="rn:R13750"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R13750">
+        <graphics name="R13750" fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="543" y="870" width="46" height="17"/>
+    </entry>
+    <entry id="231" name="rn:R13751 rc:RC00014" type="reaction" reaction="rn:R13751"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R13751+RC00014">
+        <graphics name="R13751..." fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="148" y="820" width="46" height="17"/>
+    </entry>
+    <entry id="232" name="rn:R13752 rc:RC02416" type="reaction" reaction="rn:R13752"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R13752+RC02416">
+        <graphics name="R13752..." fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="248" y="820" width="46" height="17"/>
+    </entry>
+    <entry id="233" name="rn:R13753 rc:RC00865" type="reaction" reaction="rn:R13753"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R13753+RC00865">
+        <graphics name="R13753..." fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="383" y="819" width="46" height="17"/>
+    </entry>
+    <entry id="234" name="rn:R13754" type="reaction" reaction="rn:R13754"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R13754">
+        <graphics name="R13754" fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="543" y="820" width="46" height="17"/>
+    </entry>
+    <entry id="235" name="rn:R13755 rc:RC03619" type="reaction" reaction="rn:R13755"
+        link="https://www.kegg.jp/dbget-bin/www_bget?R13755+RC03619">
+        <graphics name="R13755..." fgcolor="#000000" bgcolor="#BFBFFF"
+             type="rectangle" x="688" y="820" width="46" height="17"/>
+    </entry>
+    <relation entry1="86" entry2="19" type="ECrel">
+        <subtype name="compound" value="83"/>
+    </relation>
+    <relation entry1="19" entry2="13" type="ECrel">
+        <subtype name="compound" value="14"/>
+    </relation>
+    <relation entry1="13" entry2="12" type="ECrel">
+        <subtype name="compound" value="15"/>
+    </relation>
+    <relation entry1="12" entry2="17" type="ECrel">
+        <subtype name="compound" value="18"/>
+    </relation>
+    <relation entry1="86" entry2="172" type="ECrel">
+        <subtype name="compound" value="84"/>
+    </relation>
+    <relation entry1="172" entry2="178" type="ECrel">
+        <subtype name="compound" value="88"/>
+    </relation>
+    <relation entry1="178" entry2="176" type="ECrel">
+        <subtype name="compound" value="101"/>
+    </relation>
+    <relation entry1="173" entry2="174" type="ECrel">
+        <subtype name="compound" value="90"/>
+    </relation>
+    <relation entry1="174" entry2="97" type="ECrel">
+        <subtype name="compound" value="90"/>
+    </relation>
+    <relation entry1="148" entry2="150" type="ECrel">
+        <subtype name="compound" value="145"/>
+    </relation>
+    <relation entry1="150" entry2="154" type="ECrel">
+        <subtype name="compound" value="151"/>
+    </relation>
+    <relation entry1="154" entry2="157" type="ECrel">
+        <subtype name="compound" value="153"/>
+    </relation>
+    <relation entry1="157" entry2="160" type="ECrel">
+        <subtype name="compound" value="156"/>
+    </relation>
+    <relation entry1="160" entry2="161" type="ECrel">
+        <subtype name="compound" value="156"/>
+    </relation>
+    <relation entry1="130" entry2="143" type="ECrel">
+        <subtype name="compound" value="129"/>
+    </relation>
+    <relation entry1="143" entry2="142" type="ECrel">
+        <subtype name="compound" value="133"/>
+    </relation>
+    <relation entry1="143" entry2="136" type="ECrel">
+        <subtype name="compound" value="133"/>
+    </relation>
+    <relation entry1="142" entry2="136" type="ECrel">
+        <subtype name="compound" value="133"/>
+    </relation>
+    <relation entry1="157" entry2="161" type="ECrel">
+        <subtype name="compound" value="156"/>
+    </relation>
+    <relation entry1="142" entry2="141" type="ECrel">
+        <subtype name="compound" value="138"/>
+    </relation>
+    <relation entry1="80" entry2="73" type="ECrel">
+        <subtype name="compound" value="72"/>
+    </relation>
+    <relation entry1="73" entry2="75" type="ECrel">
+        <subtype name="compound" value="71"/>
+    </relation>
+    <relation entry1="65" entry2="67" type="ECrel">
+        <subtype name="compound" value="64"/>
+    </relation>
+    <relation entry1="47" entry2="50" type="ECrel">
+        <subtype name="compound" value="46"/>
+    </relation>
+    <relation entry1="50" entry2="51" type="ECrel">
+        <subtype name="compound" value="48"/>
+    </relation>
+    <relation entry1="190" entry2="50" type="ECrel">
+        <subtype name="compound" value="188"/>
+    </relation>
+    <relation entry1="190" entry2="184" type="ECrel">
+        <subtype name="compound" value="181"/>
+    </relation>
+    <relation entry1="184" entry2="187" type="ECrel">
+        <subtype name="compound" value="182"/>
+    </relation>
+    <relation entry1="27" entry2="30" type="ECrel">
+        <subtype name="compound" value="29"/>
+    </relation>
+    <relation entry1="27" entry2="119" type="ECrel">
+        <subtype name="compound" value="41"/>
+    </relation>
+    <relation entry1="30" entry2="32" type="ECrel">
+        <subtype name="compound" value="31"/>
+    </relation>
+    <relation entry1="32" entry2="34" type="ECrel">
+        <subtype name="compound" value="33"/>
+    </relation>
+    <relation entry1="34" entry2="28" type="ECrel">
+        <subtype name="compound" value="35"/>
+    </relation>
+    <relation entry1="28" entry2="37" type="ECrel">
+        <subtype name="compound" value="36"/>
+    </relation>
+    <relation entry1="37" entry2="39" type="ECrel">
+        <subtype name="compound" value="38"/>
+    </relation>
+    <relation entry1="119" entry2="120" type="ECrel">
+        <subtype name="compound" value="113"/>
+    </relation>
+    <relation entry1="120" entry2="121" type="ECrel">
+        <subtype name="compound" value="114"/>
+    </relation>
+    <relation entry1="121" entry2="122" type="ECrel">
+        <subtype name="compound" value="115"/>
+    </relation>
+    <relation entry1="121" entry2="123" type="ECrel">
+        <subtype name="compound" value="115"/>
+    </relation>
+    <relation entry1="120" entry2="168" type="ECrel">
+        <subtype name="compound" value="114"/>
+    </relation>
+    <relation entry1="121" entry2="168" type="ECrel">
+        <subtype name="compound" value="114"/>
+    </relation>
+    <relation entry1="168" entry2="169" type="ECrel">
+        <subtype name="compound" value="165"/>
+    </relation>
+    <relation entry1="68" entry2="70" type="ECrel">
+        <subtype name="compound" value="69"/>
+    </relation>
+    <relation entry1="70" entry2="74" type="ECrel">
+        <subtype name="compound" value="82"/>
+    </relation>
+    <relation entry1="74" entry2="78" type="ECrel">
+        <subtype name="compound" value="76"/>
+    </relation>
+    <relation entry1="231" entry2="232" type="ECrel">
+        <subtype name="compound" value="223"/>
+    </relation>
+    <relation entry1="232" entry2="233" type="ECrel">
+        <subtype name="compound" value="224"/>
+    </relation>
+    <relation entry1="233" entry2="229" type="ECrel">
+        <subtype name="compound" value="219"/>
+    </relation>
+    <relation entry1="233" entry2="228" type="ECrel">
+        <subtype name="compound" value="219"/>
+    </relation>
+    <relation entry1="229" entry2="228" type="ECrel">
+        <subtype name="compound" value="219"/>
+    </relation>
+    <relation entry1="229" entry2="230" type="ECrel">
+        <subtype name="compound" value="220"/>
+    </relation>
+    <relation entry1="233" entry2="234" type="ECrel">
+        <subtype name="compound" value="225"/>
+    </relation>
+    <relation entry1="234" entry2="235" type="ECrel">
+        <subtype name="compound" value="226"/>
+    </relation>
+    <reaction id="80" name="rn:R12596" type="irreversible">
+        <substrate id="81" name="cpd:C00158"/>
+        <substrate id="79" name="cpd:C00315"/>
+        <product id="72" name="cpd:C20885"/>
+    </reaction>
+    <reaction id="65" name="rn:R01627" type="irreversible">
+        <substrate id="63" name="cpd:C02637"/>
+        <product id="64" name="cpd:C00230"/>
+    </reaction>
+    <reaction id="67" name="rn:R12576" type="irreversible">
+        <substrate id="64" name="cpd:C00230"/>
+        <product id="66" name="cpd:C20884"/>
+    </reaction>
+    <reaction id="68" name="rn:R12577" type="irreversible">
+        <substrate id="66" name="cpd:C20884"/>
+        <product id="69" name="cpd:C20883"/>
+    </reaction>
+    <reaction id="70" name="rn:R12597" type="irreversible">
+        <substrate id="72" name="cpd:C20885"/>
+        <substrate id="69" name="cpd:C20883"/>
+        <product id="82" name="cpd:C20952"/>
+    </reaction>
+    <reaction id="74" name="rn:R12599" type="irreversible">
+        <substrate id="82" name="cpd:C20952"/>
+        <product id="76" name="cpd:C22069"/>
+    </reaction>
+    <reaction id="73" name="rn:R12598" type="irreversible">
+        <substrate id="72" name="cpd:C20885"/>
+        <product id="71" name="cpd:C22004"/>
+    </reaction>
+    <reaction id="75" name="rn:R12600" type="irreversible">
+        <substrate id="207" name="cpd:C20883"/>
+        <substrate id="71" name="cpd:C22004"/>
+        <product id="76" name="cpd:C22069"/>
+    </reaction>
+    <reaction id="78" name="rn:R12601" type="irreversible">
+        <substrate id="209" name="cpd:C20883"/>
+        <substrate id="76" name="cpd:C22069"/>
+        <product id="77" name="cpd:C22273"/>
+    </reaction>
+    <reaction id="19" name="rn:R00448" type="irreversible">
+        <substrate id="83" name="cpd:C00047"/>
+        <product id="14" name="cpd:C01028"/>
+    </reaction>
+    <reaction id="13" name="rn:R03168" type="irreversible">
+        <substrate id="14" name="cpd:C01028"/>
+        <product id="15" name="cpd:C03955"/>
+    </reaction>
+    <reaction id="12" name="rn:R10090" type="irreversible">
+        <substrate id="191" name="cpd:C00158"/>
+        <substrate id="15" name="cpd:C03955"/>
+        <product id="18" name="cpd:C20333"/>
+    </reaction>
+    <reaction id="17" name="rn:R10091" type="irreversible">
+        <substrate id="18" name="cpd:C20333"/>
+        <product id="16" name="cpd:C05554"/>
+    </reaction>
+    <reaction id="86" name="rn:R00462" type="irreversible">
+        <substrate id="83" name="cpd:C00047"/>
+        <product id="84" name="cpd:C01672"/>
+    </reaction>
+    <reaction id="172" name="rn:R13598" type="irreversible">
+        <substrate id="84" name="cpd:C01672"/>
+        <product id="88" name="cpd:C23092"/>
+    </reaction>
+    <reaction id="173" name="rn:R13599" type="irreversible">
+        <substrate id="88" name="cpd:C23092"/>
+        <product id="90" name="cpd:C22915"/>
+    </reaction>
+    <reaction id="174" name="rn:R13601" type="irreversible">
+        <substrate id="90" name="cpd:C22915"/>
+        <product id="92" name="cpd:C23093"/>
+    </reaction>
+    <reaction id="175" name="rn:R13602" type="irreversible">
+        <substrate id="92" name="cpd:C23093"/>
+        <product id="94" name="cpd:C23094"/>
+    </reaction>
+    <reaction id="178" name="rn:R13600" type="irreversible">
+        <substrate id="88" name="cpd:C23092"/>
+        <product id="101" name="cpd:C23101"/>
+    </reaction>
+    <reaction id="176" name="rn:R13603" type="irreversible">
+        <substrate id="101" name="cpd:C23101"/>
+        <substrate id="90" name="cpd:C22915"/>
+        <product id="102" name="cpd:C06940"/>
+    </reaction>
+    <reaction id="97" name="rn:R13318" type="irreversible">
+        <substrate id="90" name="cpd:C22915"/>
+        <product id="96" name="cpd:C22916"/>
+    </reaction>
+    <reaction id="100" name="rn:R13319" type="irreversible">
+        <substrate id="96" name="cpd:C22916"/>
+        <product id="98" name="cpd:C22917"/>
+    </reaction>
+    <reaction id="148" name="rn:R06977" type="irreversible">
+        <substrate id="170" name="cpd:C00441"/>
+        <substrate id="144" name="cpd:C00025"/>
+        <product id="145" name="cpd:C03283"/>
+    </reaction>
+    <reaction id="150" name="rn:R07650" type="irreversible">
+        <substrate id="145" name="cpd:C03283"/>
+        <product id="151" name="cpd:C00986"/>
+    </reaction>
+    <reaction id="154" name="rn:R13593" type="irreversible">
+        <substrate id="151" name="cpd:C00986"/>
+        <product id="153" name="cpd:C23095"/>
+    </reaction>
+    <reaction id="157" name="rn:R13594" type="irreversible">
+        <substrate id="153" name="cpd:C23095"/>
+        <product id="156" name="cpd:C23096"/>
+    </reaction>
+    <reaction id="160" name="rn:R13595" type="irreversible">
+        <substrate id="203" name="cpd:C00158"/>
+        <substrate id="156" name="cpd:C23096"/>
+        <product id="192" name="cpd:C23097"/>
+    </reaction>
+    <reaction id="161" name="rn:R13596" type="irreversible">
+        <substrate id="192" name="cpd:C23097"/>
+        <substrate id="156" name="cpd:C23096"/>
+        <product id="159" name="cpd:C23098"/>
+    </reaction>
+    <reaction id="162" name="rn:R13597" type="irreversible">
+        <substrate id="159" name="cpd:C23098"/>
+        <product id="163" name="cpd:C23099"/>
+    </reaction>
+    <reaction id="130" name="rn:R13286" type="irreversible">
+        <substrate id="127" name="cpd:C00134"/>
+        <product id="129" name="cpd:C22888"/>
+    </reaction>
+    <reaction id="143" name="rn:R13588" type="irreversible">
+        <substrate id="129" name="cpd:C22888"/>
+        <product id="133" name="cpd:C22914"/>
+    </reaction>
+    <reaction id="136" name="rn:R13315" type="irreversible">
+        <substrate id="133" name="cpd:C22914"/>
+        <product id="194" name="cpd:C22912"/>
+    </reaction>
+    <reaction id="196" name="rn:R13316" type="irreversible">
+        <substrate id="194" name="cpd:C22912"/>
+        <product id="135" name="cpd:C22913"/>
+    </reaction>
+    <reaction id="142" name="rn:R13589 rn:R13590" type="irreversible">
+        <substrate id="133" name="cpd:C22914"/>
+        <product id="138" name="cpd:C23090"/>
+    </reaction>
+    <reaction id="141" name="rn:R13591" type="irreversible">
+        <substrate id="138" name="cpd:C23090"/>
+        <product id="197" name="cpd:C23105"/>
+    </reaction>
+    <reaction id="199" name="rn:R13592" type="irreversible">
+        <substrate id="197" name="cpd:C23105"/>
+        <product id="139" name="cpd:C23091"/>
+    </reaction>
+    <reaction id="228" name="rn:R10789 rn:R10790" type="irreversible">
+        <substrate id="45" name="cpd:C00077"/>
+        <product id="219" name="cpd:C20850"/>
+    </reaction>
+    <reaction id="229" name="rn:R13749" type="irreversible">
+        <substrate id="219" name="cpd:C20850"/>
+        <product id="220" name="cpd:C23206"/>
+    </reaction>
+    <reaction id="230" name="rn:R13750" type="irreversible">
+        <substrate id="220" name="cpd:C23206"/>
+        <product id="221" name="cpd:C23201"/>
+    </reaction>
+    <reaction id="231" name="rn:R13751" type="irreversible">
+        <substrate id="222" name="cpd:C00418"/>
+        <product id="223" name="cpd:C23204"/>
+    </reaction>
+    <reaction id="232" name="rn:R13752" type="irreversible">
+        <substrate id="223" name="cpd:C23204"/>
+        <product id="224" name="cpd:C23205"/>
+    </reaction>
+    <reaction id="233" name="rn:R13753" type="irreversible">
+        <substrate id="224" name="cpd:C23205"/>
+        <substrate id="219" name="cpd:C20850"/>
+        <product id="225" name="cpd:C23207"/>
+    </reaction>
+    <reaction id="234" name="rn:R13754" type="irreversible">
+        <substrate id="225" name="cpd:C23207"/>
+        <product id="226" name="cpd:C23202"/>
+    </reaction>
+    <reaction id="235" name="rn:R13755" type="irreversible">
+        <substrate id="226" name="cpd:C23202"/>
+        <product id="227" name="cpd:C23203"/>
+    </reaction>
+    <reaction id="47" name="rn:R00672" type="irreversible">
+        <substrate id="45" name="cpd:C00077"/>
+        <product id="46" name="cpd:C00515"/>
+    </reaction>
+    <reaction id="50" name="rn:R12353" type="irreversible">
+        <substrate id="188" name="cpd:C00158"/>
+        <substrate id="46" name="cpd:C00515"/>
+        <product id="48" name="cpd:C22101"/>
+    </reaction>
+    <reaction id="51" name="rn:R12354" type="reversible">
+        <substrate id="188" name="cpd:C00158"/>
+        <substrate id="48" name="cpd:C22101"/>
+        <product id="49" name="cpd:C22102"/>
+    </reaction>
+    <reaction id="190" name="rn:R13585" type="irreversible">
+        <substrate id="188" name="cpd:C00158"/>
+        <substrate id="45" name="cpd:C00077"/>
+        <product id="181" name="cpd:C23104"/>
+    </reaction>
+    <reaction id="184" name="rn:R13586" type="irreversible">
+        <substrate id="181" name="cpd:C23104"/>
+        <product id="182" name="cpd:C23103"/>
+    </reaction>
+    <reaction id="187" name="rn:R13587" type="irreversible">
+        <substrate id="193" name="cpd:C00158"/>
+        <substrate id="182" name="cpd:C23103"/>
+        <product id="186" name="cpd:C23102"/>
+    </reaction>
+    <reaction id="27" name="rn:R12344" type="irreversible">
+        <substrate id="41" name="cpd:C00065"/>
+        <product id="29" name="cpd:C01005"/>
+    </reaction>
+    <reaction id="30" name="rn:R11705" type="irreversible">
+        <substrate id="29" name="cpd:C01005"/>
+        <product id="31" name="cpd:C21559"/>
+    </reaction>
+    <reaction id="32" name="rn:R11655" type="irreversible">
+        <substrate id="31" name="cpd:C21559"/>
+        <product id="33" name="cpd:C03401"/>
+    </reaction>
+    <reaction id="34" name="rn:R12308" type="irreversible">
+        <substrate id="193" name="cpd:C00158"/>
+        <substrate id="33" name="cpd:C03401"/>
+        <product id="35" name="cpd:C22072"/>
+    </reaction>
+    <reaction id="28" name="rn:R12309" type="irreversible">
+        <substrate id="35" name="cpd:C22072"/>
+        <product id="36" name="cpd:C22073"/>
+    </reaction>
+    <reaction id="37" name="rn:R12311" type="irreversible">
+        <substrate id="36" name="cpd:C22073"/>
+        <product id="38" name="cpd:C22074"/>
+    </reaction>
+    <reaction id="39" name="rn:R12312" type="irreversible">
+        <substrate id="38" name="cpd:C22074"/>
+        <product id="40" name="cpd:C22075"/>
+    </reaction>
+    <reaction id="119" name="rn:R13576" type="irreversible">
+        <substrate id="112" name="cpd:C00158"/>
+        <substrate id="41" name="cpd:C00065"/>
+        <product id="113" name="cpd:C23083"/>
+    </reaction>
+    <reaction id="120" name="rn:R13577" type="irreversible">
+        <substrate id="113" name="cpd:C23083"/>
+        <product id="114" name="cpd:C23084"/>
+    </reaction>
+    <reaction id="121" name="rn:R13578" type="irreversible">
+        <substrate id="114" name="cpd:C23084"/>
+        <product id="115" name="cpd:C23085"/>
+    </reaction>
+    <reaction id="122" name="rn:R13579" type="irreversible">
+        <substrate id="115" name="cpd:C23085"/>
+        <product id="117" name="cpd:C23086"/>
+    </reaction>
+    <reaction id="123" name="rn:R13581" type="irreversible">
+        <substrate id="115" name="cpd:C23085"/>
+        <product id="116" name="cpd:C23087"/>
+    </reaction>
+    <reaction id="124" name="rn:R13580" type="irreversible">
+        <substrate id="117" name="cpd:C23086"/>
+        <product id="118" name="cpd:C23088"/>
+    </reaction>
+    <reaction id="125" name="rn:R13582" type="irreversible">
+        <substrate id="116" name="cpd:C23087"/>
+        <product id="118" name="cpd:C23088"/>
+    </reaction>
+    <reaction id="168" name="rn:R13583" type="irreversible">
+        <substrate id="114" name="cpd:C23084"/>
+        <product id="165" name="cpd:C23100"/>
+    </reaction>
+    <reaction id="169" name="rn:R13584" type="irreversible">
+        <substrate id="165" name="cpd:C23100"/>
+        <product id="167" name="cpd:C23089"/>
+    </reaction>
+</pathway>

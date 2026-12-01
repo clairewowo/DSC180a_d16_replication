@@ -1,0 +1,230 @@
+ENTRY       R02556                      Reaction
+NAME        deoxyadenosine aminohydrolase
+DEFINITION  Deoxyadenosine + H2O <=> Deoxyinosine + Ammonia
+EQUATION    C00559 + C00001 <=> C05512 + C00014
+RCLASS      RC00477  C00559_C05512
+ENZYME      3.5.4.4
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.4  In cyclic amidines
+                3.5.4.4
+                 R02556  Deoxyadenosine + H2O <=> Deoxyinosine + Ammonia
+ORTHOLOGY   K01488  adenosine deaminase [EC:3.5.4.4]
+            K19572  adenosine deaminase CECR1 [EC:3.5.4.4]
+DBLINKS     RHEA: 28193
+///
+
+ENTRY       R02557                      Reaction
+NAME        deoxyadenosine:orthophosphate ribosyltransferase
+DEFINITION  Deoxyadenosine + Orthophosphate <=> Adenine + 2-Deoxy-D-ribose 1-phosphate
+EQUATION    C00559 + C00009 <=> C00147 + C00672
+RCLASS      RC00063  C00147_C00559
+ENZYME      2.4.2.1
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.2  Pentosyltransferases
+                2.4.2.1
+                 R02557  Deoxyadenosine + Orthophosphate <=> Adenine + 2-Deoxy-D-ribose 1-phosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.4.2.1
+               R10244  Purine deoxyribonucleoside <=> Purine
+                R02557  Deoxyadenosine <=> Adenine
+ORTHOLOGY   K03783  purine-nucleoside phosphorylase [EC:2.4.2.1]
+            K03784  purine-nucleoside phosphorylase [EC:2.4.2.1]
+DBLINKS     RHEA: 27745
+///
+
+ENTRY       R02558                      Reaction
+NAME        (R)-prunasin beta-D-glucohydrolase
+DEFINITION  Prunasin + H2O <=> Mandelonitrile + D-Glucose
+EQUATION    C00844 + C00001 <=> C00561 + C00031
+RCLASS      RC00397  C00561_C00844
+            RC00746  C00031_C00844
+ENZYME      3.2.1.21        3.2.1.118
+PATHWAY     rn00460  Cyanoamino acid metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.21
+                 R02558  Prunasin + H2O <=> Mandelonitrile + D-Glucose
+                3.2.1.118
+                 R02558  Prunasin + H2O <=> Mandelonitrile + D-Glucose
+ORTHOLOGY   K01188  beta-glucosidase [EC:3.2.1.21]
+            K05349  beta-glucosidase [EC:3.2.1.21]
+            K05350  beta-glucosidase [EC:3.2.1.21]
+            K13032  prunasin beta-glucosidase [EC:3.2.1.118]
+DBLINKS     RHEA: 16492
+///
+
+ENTRY       R02560                      Reaction
+NAME        trimethylamine:cytochrome c oxidoreductase
+DEFINITION  Trimethylamine + 2 Ferricytochrome c + H2O <=> Trimethylamine N-oxide + 2 Ferrocytochrome c + 2 H+
+EQUATION    C00565 + 2 C00125 + C00001 <=> C01104 + 2 C00126 + 2 C00080
+RCLASS      RC00058  C00565_C01104
+ENZYME      1.7.2.3
+PATHWAY     rn00680  Methane metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.7  Acting on other nitrogenous compounds as donors
+               1.7.2  With a cytochrome as acceptor
+                1.7.2.3
+                 R02560  Trimethylamine + 2 Ferricytochrome c + H2O <=> Trimethylamine N-oxide + 2 Ferrocytochrome c + 2 H+
+ORTHOLOGY   K07811  trimethylamine-N-oxide reductase (cytochrome c) [EC:1.7.2.3]
+            K07812  trimethylamine-N-oxide reductase (cytochrome c) [EC:1.7.2.3]
+///
+
+ENTRY       R02565                      Reaction
+NAME        p-cumic alcohol:NAD+ oxidoreductase
+DEFINITION  Betaine aldehyde + NAD+ + H2O <=> Betaine + NADH + 2 H+
+EQUATION    C00576 + C00003 + C00001 <=> C00719 + C00004 + 2 C00080
+RCLASS      RC00001  C00003_C00004
+            RC00080  C00576_C00719
+ENZYME      1.2.1.8
+PATHWAY     rn00260  Glycine, serine and threonine metabolism
+            rn00670  One carbon pool by folate
+            rn01100  Metabolic pathways
+MODULE      M00555  Betaine biosynthesis, choline => betaine
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.8
+                 R02565  Betaine aldehyde + NAD+ + H2O <=> Betaine + NADH + 2 H+
+ORTHOLOGY   K00130  betaine-aldehyde dehydrogenase [EC:1.2.1.8]
+            K14085  aldehyde dehydrogenase family 7 member A1 [EC:1.2.1.31 1.2.1.8 1.2.1.3]
+DBLINKS     RHEA: 15308
+///
+
+ENTRY       R02566                      Reaction
+NAME        p-cumic alcohol:NADP+ oxidoreductase
+DEFINITION  Betaine aldehyde + NADP+ + H2O <=> Betaine + NADPH + 2 H+
+EQUATION    C00576 + C00006 + C00001 <=> C00719 + C00005 + 2 C00080
+COMMENT     NAD (see R02565)
+RCLASS      RC00001  C00005_C00006
+            RC00080  C00576_C00719
+ENZYME      1.2.1.8
+PATHWAY     rn00260  Glycine, serine and threonine metabolism
+            rn00670  One carbon pool by folate
+            rn01100  Metabolic pathways
+MODULE      M00555  Betaine biosynthesis, choline => betaine
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.8
+                 R02566  Betaine aldehyde + NADP+ + H2O <=> Betaine + NADPH + 2 H+
+ORTHOLOGY   K00130  betaine-aldehyde dehydrogenase [EC:1.2.1.8]
+            K14085  aldehyde dehydrogenase family 7 member A1 [EC:1.2.1.31 1.2.1.8 1.2.1.3]
+DBLINKS     RHEA: 30070
+///
+
+ENTRY       R02568                      Reaction
+NAME        D-fructose 1-phosphate D-glyceraldehyde-3-phosphate-lyase
+DEFINITION  D-Fructose 1-phosphate <=> Glycerone phosphate + D-Glyceraldehyde
+EQUATION    C01094 <=> C00111 + C00577
+RCLASS      RC00438  C00111_C01094
+            RC00439  C00577_C01094
+ENZYME      4.1.2.13
+PATHWAY     rn00051  Fructose and mannose metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.2  Aldehyde-lyases
+                4.1.2.13
+                 R02568  D-Fructose 1-phosphate <=> Glycerone phosphate + D-Glyceraldehyde
+ORTHOLOGY   K01622  fructose 1,6-bisphosphate aldolase/phosphatase [EC:4.1.2.13 3.1.3.11]
+            K01623  fructose-bisphosphate aldolase, class I [EC:4.1.2.13]
+            K01624  fructose-bisphosphate aldolase, class II [EC:4.1.2.13]
+            K11645  fructose-bisphosphate aldolase, class I [EC:4.1.2.13]
+            K16305  fructose-bisphosphate aldolase / 6-deoxy-5-ketofructose 1-phosphate synthase [EC:4.1.2.13 2.2.1.11]
+            K16306  fructose-bisphosphate aldolase / 2-amino-3,7-dideoxy-D-threo-hept-6-ulosonate synthase [EC:4.1.2.13 2.2.1.10]
+DBLINKS     RHEA: 30854
+///
+
+ENTRY       R02569                      Reaction
+NAME        acetyl-CoA:enzyme N6-(dihydrolipoyl)lysine S-acetyltransferase
+DEFINITION  Acetyl-CoA + Enzyme N6-(dihydrolipoyl)lysine <=> CoA + [Dihydrolipoyllysine-residue acetyltransferase] S-acetyldihydrolipoyllysine
+EQUATION    C00024 + C15973 <=> C00010 + C16255
+COMMENT     pyruvate dehydrogenase complex:dihydrolipoyllysine-residue acetyltransferase
+            a part of multi-step reaction (see R00209, R01699+R02569+R07618)
+            following after R01699
+RCLASS      RC00004  C00010_C00024  C15973_C16255
+            RC02857  C00024_C16255
+ENZYME      2.3.1.12
+PATHWAY     rn00010  Glycolysis / Gluconeogenesis
+            rn00020  Citrate cycle (TCA cycle)
+            rn00620  Pyruvate metabolism
+            rn00785  Lipoic acid metabolism
+MODULE      M00307  Pyruvate oxidation, pyruvate => acetyl-CoA
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.12
+                 R02569  Acetyl-CoA + Enzyme N6-(dihydrolipoyl)lysine <=> CoA + [Dihydrolipoyllysine-residue acetyltransferase] S-acetyldihydrolipoyllysine
+ORTHOLOGY   K00627  pyruvate dehydrogenase E2 component (dihydrolipoyllysine-residue acetyltransferase) [EC:2.3.1.12]
+DBLINKS     RHEA: 17020
+///
+
+ENTRY       R02570                      Reaction
+NAME        succinyl-CoA:enzyme N6-(dihydrolipoyl)lysine S-succinyltransferase
+DEFINITION  Succinyl-CoA + Enzyme N6-(dihydrolipoyl)lysine <=> CoA + [Dihydrolipoyllysine-residue succinyltransferase] S-succinyldihydrolipoyllysine
+EQUATION    C00091 + C15973 <=> C00010 + C16254
+COMMENT     2-oxoglutarate dehydrogenase complex:dihydrolipoyllysine-residue succinyltransferase
+            a part of multi-step reaction (see R08549, R01700+R02570+R07618)
+            following after R01700
+RCLASS      RC00004  C00010_C00091  C15973_C16254
+            RC02727  C00091_C16254
+ENZYME      2.3.1.61
+PATHWAY     rn00020  Citrate cycle (TCA cycle)
+            rn00785  Lipoic acid metabolism
+MODULE      M00009  Citrate cycle (TCA cycle, Krebs cycle)
+            M00011  Citrate cycle, second carbon oxidation, 2-oxoglutarate => oxaloacetate
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.61
+                 R02570  Succinyl-CoA + Enzyme N6-(dihydrolipoyl)lysine <=> CoA + [Dihydrolipoyllysine-residue succinyltransferase] S-succinyldihydrolipoyllysine
+ORTHOLOGY   K00658  2-oxoglutarate dehydrogenase E2 component (dihydrolipoamide succinyltransferase) [EC:2.3.1.61]
+            K01616  multifunctional 2-oxoglutarate metabolism enzyme [EC:2.2.1.5 4.1.1.71 1.2.4.2 2.3.1.61]
+DBLINKS     RHEA: 15216
+///
+
+ENTRY       R02571                      Reaction
+NAME        glutaryl-CoA:enzyme-N6-(dihydrolipoyl)lysine S-glutaryltransferase
+DEFINITION  Glutaryl-CoA + Enzyme N6-(dihydrolipoyl)lysine <=> CoA + [Dihydrolipoyllysine-residue succinyltransferase] S-glutaryldihydrolipoyllysine
+EQUATION    C00527 + C15973 <=> C00010 + C06157
+COMMENT     2-oxoadipate dehydrogenase complex:dihydrolipoyllysine-residue succinyltransferase
+            a part of multi-step reaction (see R01933, R01940+R02571+R07618)
+            following after R01940
+RCLASS      RC00004  C00010_C00527  C06157_C15973
+            RC02727  C00527_C06157
+ENZYME      2.3.1.61
+PATHWAY     rn00310  Lysine degradation
+            rn00785  Lipoic acid metabolism
+MODULE      M00032  Lysine degradation, lysine => saccharopine => acetoacetyl-CoA
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.61
+                 R02571  Glutaryl-CoA + Enzyme N6-(dihydrolipoyl)lysine <=> CoA + [Dihydrolipoyllysine-residue succinyltransferase] S-glutaryldihydrolipoyllysine
+ORTHOLOGY   K00658  2-oxoglutarate dehydrogenase E2 component (dihydrolipoamide succinyltransferase) [EC:2.3.1.61]
+///

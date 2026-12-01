@@ -1,0 +1,233 @@
+ENTRY       R02301                      Reaction
+NAME        5-formyltetrahydrofolate cyclo-ligase (ADP-forming)
+DEFINITION  ATP + Folinic acid + H+ <=> ADP + Orthophosphate + 5,10-Methenyltetrahydrofolate
+EQUATION    C00002 + C03479 + C00080 <=> C00008 + C00009 + C00445
+RCLASS      RC00002  C00002_C00008
+            RC00183  C00445_C03479
+ENZYME      6.3.3.2
+PATHWAY     rn00670  One carbon pool by folate
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.3  Forming carbon-nitrogen bonds
+               6.3.3  Cyclo-ligases
+                6.3.3.2
+                 R02301  ATP + Folinic acid + H+ <=> ADP + Orthophosphate + 5,10-Methenyltetrahydrofolate
+ORTHOLOGY   K00603  glutamate formiminotransferase / 5-formyltetrahydrofolate cyclo-ligase [EC:2.1.2.5 6.3.3.2]
+            K01934  5-formyltetrahydrofolate cyclo-ligase [EC:6.3.3.2]
+DBLINKS     RHEA: 10491
+///
+
+ENTRY       R02302                      Reaction
+NAME        5-formiminotetrahydrofolate ammonia-lyase (cyclizing)
+DEFINITION  5-Formiminotetrahydrofolate + H+ <=> 5,10-Methenyltetrahydrofolate + Ammonia
+EQUATION    C00664 + C00080 <=> C00445 + C00014
+RCLASS      RC00688  C00445_C00664
+ENZYME      4.3.1.4
+PATHWAY     rn00670  One carbon pool by folate
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.3  Carbon-nitrogen lyases
+               4.3.1  Ammonia-lyases
+                4.3.1.4
+                 R02302  5-Formiminotetrahydrofolate + H+ <=> 5,10-Methenyltetrahydrofolate + Ammonia
+ORTHOLOGY   K01746  formiminotetrahydrofolate cyclodeaminase [EC:4.3.1.4]
+            K13990  glutamate formiminotransferase / formiminotetrahydrofolate cyclodeaminase [EC:2.1.2.5 4.3.1.4]
+DBLINKS     RHEA: 22739
+///
+
+ENTRY       R02305                      Reaction
+NAME        2-trans,6-trans-farnesyldiphosphate diphosphate-lyase (cyclizing, pentalenene-forming)
+DEFINITION  trans,trans-Farnesyl diphosphate <=> Pentalenene + Diphosphate
+EQUATION    C00448 <=> C01841 + C00013
+RCLASS      RC00689  C00448_C01841
+ENZYME      4.2.3.7
+PATHWAY     rn00909  Sesquiterpenoid and triterpenoid biosynthesis
+            rn00998  Biosynthesis of various antibiotics
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00819  Pentalenolactone biosynthesis, farnesyl-PP => pentalenolactone
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.3  Acting on phosphates
+                4.2.3.7
+                 R02305  trans,trans-Farnesyl diphosphate <=> Pentalenene + Diphosphate
+ORTHOLOGY   K12250  pentalenene synthase [EC:4.2.3.7]
+DBLINKS     RHEA: 18084
+///
+
+ENTRY       R02313                      Reaction
+NAME        N6-(L-1,3-dicarboxypropyl)-L-lysine:NAD+ oxidoreductase;
+            N6-(L-1,3-dicarboxypropyl)-L-lysine:NAD+ oxidoreductase (L-glutamate-forming)
+DEFINITION  N6-(L-1,3-Dicarboxypropyl)-L-lysine + NAD+ + H2O <=> L-Glutamate + L-2-Aminoadipate 6-semialdehyde + NADH + H+
+EQUATION    C00449 + C00003 + C00001 <=> C00025 + C04076 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00215  C00025_C00449
+            RC00225  C00449_C04076
+ENZYME      1.5.1.9
+PATHWAY     rn00310  Lysine degradation
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00032  Lysine degradation, lysine => saccharopine => acetoacetyl-CoA
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.5  Acting on the CH-NH group of donors
+               1.5.1  With NAD+ or NADP+ as acceptor
+                1.5.1.9
+                 R02313  N6-(L-1,3-Dicarboxypropyl)-L-lysine + NAD+ + H2O <=> L-Glutamate + L-2-Aminoadipate 6-semialdehyde + NADH + H+
+ORTHOLOGY   K14157  alpha-aminoadipic semialdehyde synthase [EC:1.5.1.8 1.5.1.9]
+DBLINKS     RHEA: 24523
+///
+
+ENTRY       R02315                      Reaction
+NAME        N6-(L-1,3-dicarboxypropyl)-L-lysine:NADP+ oxidoreductase
+DEFINITION  N6-(L-1,3-Dicarboxypropyl)-L-lysine + NADP+ + H2O <=> L-Glutamate + L-2-Aminoadipate 6-semialdehyde + NADPH + H+
+EQUATION    C00449 + C00006 + C00001 <=> C00025 + C04076 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00215  C00025_C00449
+            RC00225  C00449_C04076
+ENZYME      1.5.1.10
+PATHWAY     rn00300  Lysine biosynthesis
+            rn00310  Lysine degradation
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01230  Biosynthesis of amino acids
+MODULE      M00030  Lysine biosynthesis, AAA pathway, 2-oxoglutarate => 2-aminoadipate => lysine
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.5  Acting on the CH-NH group of donors
+               1.5.1  With NAD+ or NADP+ as acceptor
+                1.5.1.10
+                 R02315  N6-(L-1,3-Dicarboxypropyl)-L-lysine + NADP+ + H2O <=> L-Glutamate + L-2-Aminoadipate 6-semialdehyde + NADPH + H+
+ORTHOLOGY   K00293  saccharopine dehydrogenase (NADP+, L-glutamate forming) [EC:1.5.1.10]
+            K24034  spermidine synthase / saccharopine dehydrogenase (NADP+, L-glutamate-forming) [EC:2.5.1.16 1.5.1.10]
+DBLINKS     RHEA: 10023
+///
+
+ENTRY       R02319                      Reaction
+NAME        NTP phosphohydrolase
+DEFINITION  Nucleoside triphosphate + H2O <=> NDP + Orthophosphate
+EQUATION    C00201 + C00001 <=> C00454 + C00009
+COMMENT     the first step of two-step reaction (see R10443, R02319+R10442)
+RCLASS      RC00002  C00201_C00454
+ENZYME      3.6.1.5         3.6.1.15
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.6  Acting on acid anhydrides
+               3.6.1  In phosphorus-containing anhydrides
+                3.6.1.5
+                 R02319  Nucleoside triphosphate + H2O <=> NDP + Orthophosphate
+                3.6.1.15
+                 R02319  Nucleoside triphosphate + H2O <=> NDP + Orthophosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.6.1.5
+               R02319  Nucleoside triphosphate <=> NDP
+              3.6.1.15
+               R02319  Nucleoside triphosphate <=> NDP
+DBLINKS     RHEA: 23683 64919
+///
+
+ENTRY       R02320                      Reaction
+NAME        NTP:pyruvate O2-phosphotransferase
+DEFINITION  Nucleoside triphosphate + Pyruvate <=> NDP + Phosphoenolpyruvate
+EQUATION    C00201 + C00022 <=> C00454 + C00074
+RCLASS      RC00002  C00201_C00454
+            RC00015  C00022_C00074
+ENZYME      2.7.1.40
+PATHWAY     rn00620  Pyruvate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.40
+                 R02320  Nucleoside triphosphate + Pyruvate <=> NDP + Phosphoenolpyruvate
+ORTHOLOGY   K00873  pyruvate kinase [EC:2.7.1.40]
+            K12406  pyruvate kinase isozymes R/L [EC:2.7.1.40]
+DBLINKS     RHEA: 56963
+///
+
+ENTRY       R02323                      Reaction
+NAME        nicotinamide ribonucleotide phosphohydrolase
+DEFINITION  Nicotinamide D-ribonucleotide + H2O <=> Nicotinamide-beta-riboside + Orthophosphate
+EQUATION    C00455 + C00001 <=> C03150 + C00009
+RCLASS      RC00017  C00455_C03150
+ENZYME      3.1.3.5         3.1.3.-
+PATHWAY     rn00760  Nicotinate and nicotinamide metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.3  Phosphoric-monoester hydrolases
+                3.1.3.5
+                 R02323  Nicotinamide D-ribonucleotide + H2O <=> Nicotinamide-beta-riboside + Orthophosphate
+                3.1.3.-
+                 R02323  Nicotinamide D-ribonucleotide + H2O <=> Nicotinamide-beta-riboside + Orthophosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.1.3.5
+               R07297  5'-Ribonucleotide <=> Ribonucleoside
+                R02323  Nicotinamide D-ribonucleotide <=> Nicotinamide-beta-riboside
+ORTHOLOGY   K01081  5'-nucleotidase [EC:3.1.3.5]
+            K02566  5'-nucleotidase [EC:3.1.3.5]
+            K03787  5'/3'-nucleotidase [EC:3.1.3.5 3.1.3.6]
+            K08693  2',3'-cyclic-nucleotide 2'-phosphodiesterase / 3'-nucleotidase / 5'-nucleotidase [EC:3.1.4.16 3.1.3.6 3.1.3.5]
+            K11751  5'-nucleotidase / UDP-sugar diphosphatase [EC:3.1.3.5 3.6.1.45]
+            K18550  IMP and pyridine-specific 5'-nucleotidase [EC:3.1.3.99 3.1.3.-]
+            K18551  pyrimidine and pyridine-specific 5'-nucleotidase [EC:3.1.3.-]
+            K19970  5'-nucleotidase [EC:3.1.3.5]
+REFERENCE   1  [PMID:19846558]
+  AUTHORS   Bogan KL, Evans C, Belenky P, Song P, Burant CF, Kennedy R, Brenner C
+  TITLE     Identification of Isn1 and Sdt1 as glucose- and vitamin-regulated nicotinamide mononucleotide and nicotinic acid mononucleotide [corrected] 5'-nucleotidases responsible for production of nicotinamide riboside and nicotinic acid riboside.
+  JOURNAL   J Biol Chem 284:34861-9 (2009)
+            DOI:10.1074/jbc.M109.056689
+DBLINKS     RHEA: 30818
+///
+
+ENTRY       R02325                      Reaction
+NAME        dCTP aminohydrolase
+DEFINITION  dCTP + H2O <=> dUTP + Ammonia
+EQUATION    C00458 + C00001 <=> C00460 + C00014
+RCLASS      RC00074  C00458_C00460
+ENZYME      3.5.4.13
+PATHWAY     rn00240  Pyrimidine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.4  In cyclic amidines
+                3.5.4.13
+                 R02325  dCTP + H2O <=> dUTP + Ammonia
+ORTHOLOGY   K01494  dCTP deaminase [EC:3.5.4.13]
+DBLINKS     RHEA: 22683
+///
+
+ENTRY       R02326                      Reaction
+NAME        ATP:dCDP phosphotransferase
+DEFINITION  ATP + dCDP <=> ADP + dCTP
+EQUATION    C00002 + C00705 <=> C00008 + C00458
+RCLASS      RC00002  C00002_C00008  C00458_C00705
+ENZYME      2.7.4.6
+PATHWAY     rn00240  Pyrimidine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+MODULE      M00053  Deoxyribonucleotide biosynthesis, ADP/GDP/CDP/UDP => dATP/dGTP/dCTP/dUTP
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.4  Phosphotransferases with a phosphate group as acceptor
+                2.7.4.6
+                 R02326  ATP + dCDP <=> ADP + dCTP
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.7.4.6
+               R00331  NDP <=> Nucleoside triphosphate
+                R02326  dCDP <=> dCTP
+ORTHOLOGY   K00940  nucleoside-diphosphate kinase [EC:2.7.4.6]
+            K18533  adenylate/nucleoside-diphosphate kinase [EC:2.7.4.3 2.7.4.6]
+DBLINKS     RHEA: 27681
+///

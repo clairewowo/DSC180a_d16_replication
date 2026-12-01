@@ -1,0 +1,195 @@
+ENTRY       R07823                      Reaction
+NAME        N-acetyl-D-galactosamine-4-sulfate 4-sulfohydrolase
+DEFINITION  G12336 + H2O <=> G13043 + Sulfate
+EQUATION    G12336 + C00001 <=> G13043 + C00059
+ENZYME      3.1.6.12
+PATHWAY     rn00531  Glycosaminoglycan degradation
+            rn01100  Metabolic pathways
+MODULE      M00076  Dermatan sulfate degradation
+            M00077  Chondroitin sulfate degradation
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.6  Sulfuric-ester hydrolases
+                3.1.6.12
+                 R07823  G12336 + H2O <=> G13043 + Sulfate
+ORTHOLOGY   K01135  arylsulfatase B [EC:3.1.6.12]
+///
+
+ENTRY       R07824                      Reaction
+DEFINITION  G13043 + H2O <=> DWA-2 + N-Acetylgalactosamine
+EQUATION    G13043 + C00001 <=> G00872 + C01074
+ENZYME      3.2.1.35
+PATHWAY     rn00531  Glycosaminoglycan degradation
+            rn01100  Metabolic pathways
+MODULE      M00076  Dermatan sulfate degradation
+            M00077  Chondroitin sulfate degradation
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.35
+                 R07824  G13043 + H2O <=> DWA-2 + N-Acetylgalactosamine
+ORTHOLOGY   K01197  hyaluronoglucosaminidase [EC:3.2.1.35]
+///
+
+ENTRY       R07825                      Reaction
+DEFINITION  G12336 + H2O <=> DWA-2 + N-Acetylgalactosamine 4-sulfate
+EQUATION    G12336 + C00001 <=> G00872 + C16265
+ENZYME      3.2.1.35
+PATHWAY     rn00531  Glycosaminoglycan degradation
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.35
+                 R07825  G12336 + H2O <=> DWA-2 + N-Acetylgalactosamine 4-sulfate
+ORTHOLOGY   K01197  hyaluronoglucosaminidase [EC:3.2.1.35]
+///
+
+ENTRY       R07827                      Reaction
+NAME        3-chlorocatechol:oxygen 1,2-oxidoreductase (decyclizing)
+DEFINITION  3-Chlorocatechol + Oxygen <=> 3-Chloro-2-hydroxymuconic semialdehyde
+EQUATION    C05618 + C00007 <=> C16266
+RCLASS      RC00387  C05618_C16266
+ENZYME      1.13.11.39
+PATHWAY     rn00361  Chlorocyclohexane and chlorobenzene degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.13  Acting on single donors with incorporation of molecular oxygen (oxygenases)
+               1.13.11  With incorporation of two atoms of oxygen
+                1.13.11.39
+                 R07827  3-Chlorocatechol + Oxygen <=> 3-Chloro-2-hydroxymuconic semialdehyde
+ORTHOLOGY   K00462  biphenyl-2,3-diol 1,2-dioxygenase [EC:1.13.11.39]
+///
+
+ENTRY       R07830                      Reaction
+NAME        (2E,6E)-farnesyl-diphosphate diphosphate-lyase [(+)-epi-isozizaene-forming]
+DEFINITION  trans,trans-Farnesyl diphosphate <=> (+)-epi-Isozizaene + Diphosphate
+EQUATION    C00448 <=> C16269 + C00013
+RCLASS      RC01833  C00448_C16269
+ENZYME      4.2.3.37
+PATHWAY     rn00909  Sesquiterpenoid and triterpenoid biosynthesis
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.3  Acting on phosphates
+                4.2.3.37
+                 R07830  trans,trans-Farnesyl diphosphate <=> (+)-epi-Isozizaene + Diphosphate
+ORTHOLOGY   K10156  epi-isozizaene synthase [EC:4.2.3.37]
+DBLINKS     RHEA: 25995
+///
+
+ENTRY       R07832                      Reaction
+NAME        3-hydroxy-5-oxohexanoyl-CoA:acetate CoA-transferase
+DEFINITION  3-Hydroxy-5-oxohexanoate + Acetyl-CoA <=> 3-Hydroxy-5-oxohexanoyl-CoA + Acetate
+EQUATION    C16272 + C00024 <=> C16273 + C00033
+RCLASS      RC00012  C00024_C00033
+            RC00014  C16272_C16273
+ENZYME      2.8.3.8
+PATHWAY     rn00627  Aminobenzoate degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.8  Transferring sulfur-containing groups
+               2.8.3  CoA-transferases
+                2.8.3.8
+                 R07832  3-Hydroxy-5-oxohexanoate + Acetyl-CoA <=> 3-Hydroxy-5-oxohexanoyl-CoA + Acetate
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.8.3.8
+               R00393  Acyl-CoA <=> Fatty acid anion
+                R07832  3-Hydroxy-5-oxohexanoyl-CoA <=> 3-Hydroxy-5-oxohexanoate
+ORTHOLOGY   K01034  acetate CoA/acetoacetate CoA-transferase alpha subunit [EC:2.8.3.8 2.8.3.9]
+            K01035  acetate CoA/acetoacetate CoA-transferase beta subunit [EC:2.8.3.8 2.8.3.9]
+            K19709  acetate CoA-transferase [EC:2.8.3.8]
+///
+
+ENTRY       R07854                      Reaction
+NAME        2-phenylacetamide hydro-lyase (nitrile-forming)
+DEFINITION  Phenylacetonitrile + H2O <=> 2-Phenylacetamide
+EQUATION    C16074 + C00001 <=> C02505
+RCLASS      RC00483  C02505_C16074
+ENZYME      4.2.1.84
+PATHWAY     rn00643  Styrene degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.84
+                 R07854  Phenylacetonitrile + H2O <=> 2-Phenylacetamide
+            IUBMB reaction hierarchy [BR:br08202]
+             4. Lyase reactions
+              4.2.1.84
+               R02826  Aliphatic amide <=> Nitrile
+                R07854  2-Phenylacetamide <=> Phenylacetonitrile
+ORTHOLOGY   K01721  nitrile hydratase subunit alpha [EC:4.2.1.84]
+            K20807  nitrile hydratase subunit beta [EC:4.2.1.84]
+///
+
+ENTRY       R07855                      Reaction
+NAME        phenylacetonitrile aminohydrolase
+DEFINITION  Phenylacetonitrile + 2 H2O <=> Phenylacetic acid + Ammonia
+EQUATION    C16074 + 2 C00001 <=> C07086 + C00014
+RCLASS      RC00315  C07086_C16074
+ENZYME      3.5.5.1
+PATHWAY     rn00643  Styrene degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.5  In nitriles
+                3.5.5.1
+                 R07855  Phenylacetonitrile + 2 H2O <=> Phenylacetic acid + Ammonia
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.5.5.1
+               R00540  Nitrile <=> Carboxylate
+                R07855  Phenylacetonitrile <=> Phenylacetic acid
+ORTHOLOGY   K01501  nitrilase [EC:3.5.5.1]
+///
+
+ENTRY       R07860                      Reaction
+DEFINITION  Phosphatidylcholine + H2O <=> 2-Acyl-sn-glycero-3-phosphocholine + (9Z,12Z,15Z)-Octadecatrienoic acid
+EQUATION    C00157 + C00001 <=> C04233 + C06427
+RCLASS      RC00020  C00157_C06427
+            RC00041  C00157_C04233
+ENZYME      3.1.1.32
+PATHWAY     rn00592  alpha-Linolenic acid metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.1  Carboxylic-ester hydrolases
+                3.1.1.32
+                 R07860  Phosphatidylcholine + H2O <=> 2-Acyl-sn-glycero-3-phosphocholine + (9Z,12Z,15Z)-Octadecatrienoic acid
+ORTHOLOGY   K01058  phospholipase A1/A2 [EC:3.1.1.32 3.1.1.4]
+            K06900  cGAMP-activated phospholipase [EC:3.1.1.32 3.1.1.-]
+            K16817  HRAS-like suppressor 3 [EC:3.1.1.32 3.1.1.4]
+            K16818  phospholipase A1 [EC:3.1.1.32]
+            K22389  phospholipase A1 [EC:3.1.1.32]
+///
+
+ENTRY       R07888                      Reaction
+DEFINITION  OPC8-CoA + FAD <=> trans-2-Enoyl-OPC8-CoA + FADH2
+EQUATION    C16327 + C00016 <=> C16328 + C01352
+RCLASS      RC00052  C16327_C16328
+            RC00126  C00016_C01352
+ENZYME      1.3.3.6
+PATHWAY     rn00592  alpha-Linolenic acid metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00113  Jasmonic acid biosynthesis
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.3  With oxygen as acceptor
+                1.3.3.6
+                 R07888  OPC8-CoA + FAD <=> trans-2-Enoyl-OPC8-CoA + FADH2
+ORTHOLOGY   K00232  acyl-CoA oxidase [EC:1.3.3.6]
+///

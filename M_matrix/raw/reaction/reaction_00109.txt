@@ -1,0 +1,196 @@
+ENTRY       R02433                      Reaction
+NAME        L-cysteate:2-oxoglutarate aminotransferase
+DEFINITION  L-Cysteate + 2-Oxoglutarate <=> 3-Sulfopyruvate + L-Glutamate
+EQUATION    C00506 + C00026 <=> C05528 + C00025
+RCLASS      RC00006  C00025_C00026  C00506_C05528
+ENZYME      2.6.1.1
+PATHWAY     rn00270  Cysteine and methionine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.6  Transferring nitrogenous groups
+               2.6.1  Transaminases
+                2.6.1.1
+                 R02433  L-Cysteate + 2-Oxoglutarate <=> 3-Sulfopyruvate + L-Glutamate
+ORTHOLOGY   K00811  aspartate aminotransferase, chloroplastic [EC:2.6.1.1]
+            K00812  aspartate aminotransferase [EC:2.6.1.1]
+            K00813  aspartate aminotransferase [EC:2.6.1.1]
+            K11358  aspartate aminotransferase [EC:2.6.1.1]
+            K14454  aspartate aminotransferase, cytoplasmic [EC:2.6.1.1]
+            K14455  aspartate aminotransferase, mitochondrial [EC:2.6.1.1]
+///
+
+ENTRY       R02436                      Reaction
+NAME        quercitrin 3-L-rhamnohydrolase
+DEFINITION  Quercitrin + H2O <=> L-Rhamnose + Quercetin
+EQUATION    C01750 + C00001 <=> C00507 + C00389
+RCLASS      RC00171  C00389_C01750
+            RC00714  C00507_C01750
+ENZYME      3.2.1.40
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.1  Glycosidases, i.e. enzymes that hydrolyse O- and S-glycosyl compounds
+                3.2.1.40
+                 R02436  Quercitrin + H2O <=> L-Rhamnose + Quercetin
+DBLINKS     RHEA: 17468
+///
+
+ENTRY       R02437                      Reaction
+NAME        L-rhamnose ketol-isomerase
+DEFINITION  L-Rhamnose <=> L-Rhamnulose
+EQUATION    C00507 <=> C00861
+RCLASS      RC00434  C00507_C00861
+ENZYME      5.3.1.14
+PATHWAY     rn00051  Fructose and mannose metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.3  Intramolecular oxidoreductases
+               5.3.1  Interconverting aldoses and ketoses, and related compounds
+                5.3.1.14
+                 R02437  L-Rhamnose <=> L-Rhamnulose
+ORTHOLOGY   K01813  L-rhamnose isomerase [EC:5.3.1.14]
+            K01820  L-rhamnose isomerase / sugar isomerase [EC:5.3.1.14 5.3.1.-]
+DBLINKS     RHEA: 23163
+///
+
+ENTRY       R02439                      Reaction
+NAME        ATP:L-ribulose 5-phosphotransferase
+DEFINITION  ATP + L-Ribulose <=> ADP + L-Ribulose 5-phosphate
+EQUATION    C00002 + C00508 <=> C00008 + C01101
+RCLASS      RC00002  C00002_C00008
+            RC00538  C00508_C01101
+ENZYME      2.7.1.16
+PATHWAY     rn00040  Pentose and glucuronate interconversions
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.16
+                 R02439  ATP + L-Ribulose <=> ADP + L-Ribulose 5-phosphate
+ORTHOLOGY   K00853  L-ribulokinase [EC:2.7.1.16]
+            K24707  ribulokinase [EC:2.7.1.16]
+DBLINKS     RHEA: 22075
+///
+
+ENTRY       R02454                      Reaction
+NAME        D-mannonate:NAD+ 5-oxidoreductase
+DEFINITION  D-Mannonate + NAD+ <=> D-Fructuronate + NADH + H+
+EQUATION    C00514 + C00003 <=> C00905 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00085  C00514_C00905
+ENZYME      1.1.1.57
+PATHWAY     rn00040  Pentose and glucuronate interconversions
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+MODULE      M00061  Glucuronate degradation, glucuronate => pyruvate + glyceraldehyde-3P
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.57
+                 R02454  D-Mannonate + NAD+ <=> D-Fructuronate + NADH + H+
+ORTHOLOGY   K00040  fructuronate reductase [EC:1.1.1.57]
+DBLINKS     RHEA: 15732
+///
+
+ENTRY       R02457                      Reaction
+NAME        D-ornithine:oxygen oxidoreductase (deaminating)
+DEFINITION  D-Ornithine + H2O + Oxygen <=> 5-Amino-2-oxopentanoic acid + Ammonia + Hydrogen peroxide
+EQUATION    C00515 + C00001 + C00007 <=> C01110 + C00014 + C00027
+RCLASS      RC00006  C00515_C01110
+            RC02755  C00007_C00027
+ENZYME      1.4.3.3
+PATHWAY     rn00470  D-Amino acid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.3  With oxygen as acceptor
+                1.4.3.3
+                 R02457  D-Ornithine + H2O + Oxygen <=> 5-Amino-2-oxopentanoic acid + Ammonia + Hydrogen peroxide
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.4.3.3
+               R01340  D-Amino acid <=> 2-Oxo acid
+                R02457  D-Ornithine <=> 5-Amino-2-oxopentanoic acid
+ORTHOLOGY   K00273  D-amino-acid oxidase [EC:1.4.3.3]
+DBLINKS     RHEA: 78258
+///
+
+ENTRY       R02459                      Reaction
+NAME        D-ornithine:2-oxoglutarate aminotransferase
+DEFINITION  D-Ornithine + 2-Oxo acid <=> 5-Amino-2-oxopentanoic acid + D-Amino acid
+EQUATION    C00515 + C00161 <=> C01110 + C00405
+RCLASS      RC00006  C00515_C01110
+            RC00025  C00161_C00405
+ENZYME      2.6.1.21
+PATHWAY     rn00470  D-Amino acid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.6  Transferring nitrogenous groups
+               2.6.1  Transaminases
+                2.6.1.21
+                 R02459  D-Ornithine + 2-Oxo acid <=> 5-Amino-2-oxopentanoic acid + D-Amino acid
+ORTHOLOGY   K00824  D-alanine transaminase [EC:2.6.1.21]
+///
+
+ENTRY       R02464                      Reaction
+NAME        sphinganine-1-phosphate pamlmitaldehyde-lyase
+DEFINITION  Sphinganine 1-phosphate <=> Ethanolamine phosphate + Hexadecanal
+EQUATION    C01120 <=> C00346 + C00517
+RCLASS      RC00264  C00346_C01120
+            RC00721  C00517_C01120
+ENZYME      4.1.2.27
+PATHWAY     rn00600  Sphingolipid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.2  Aldehyde-lyases
+                4.1.2.27
+                 R02464  Sphinganine 1-phosphate <=> Ethanolamine phosphate + Hexadecanal
+ORTHOLOGY   K01634  sphinganine-1-phosphate aldolase [EC:4.1.2.27]
+DBLINKS     RHEA: 18596
+///
+
+ENTRY       R02465                      Reaction
+NAME        hyaluronate lyase
+DEFINITION  Hyaluronate <=> n 3-(4-Deoxy-beta-D-gluc-4-enuronosyl)-N-acetyl-D-glucosamine
+EQUATION    C00518 <=> n C04794
+REMARK      Same as: R06242
+RCLASS      RC00722  C00518_C04794
+ENZYME      4.2.2.1
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.2  Acting on polysaccharides
+                4.2.2.1
+                 R02465  Hyaluronate <=> n 3-(4-Deoxy-beta-D-gluc-4-enuronosyl)-N-acetyl-D-glucosamine
+DBLINKS     RHEA: 50243
+///
+
+ENTRY       R02466                      Reaction
+NAME        3-sulfino-L-alanine carboxy-lyase
+DEFINITION  3-Sulfino-L-alanine <=> Hypotaurine + CO2
+EQUATION    C00606 <=> C00519 + C00011
+RCLASS      RC00299  C00519_C00606
+ENZYME      4.1.1.15        4.1.1.29
+PATHWAY     rn00430  Taurine and hypotaurine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.1  Carboxy-lyases
+                4.1.1.15
+                 R02466  3-Sulfino-L-alanine <=> Hypotaurine + CO2
+                4.1.1.29
+                 R02466  3-Sulfino-L-alanine <=> Hypotaurine + CO2
+ORTHOLOGY   K01580  glutamate decarboxylase [EC:4.1.1.15]
+            K18966  sulfinoalanine decarboxylase / aspartate 1-decarboxylase [EC:4.1.1.29 4.1.1.11]
+DBLINKS     RHEA: 16880
+///

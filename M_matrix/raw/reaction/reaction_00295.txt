@@ -1,0 +1,191 @@
+ENTRY       R12423                      Reaction
+NAME        [lipoyl-carrier protein E2]-N6-(octanoyl)-L-lysine:[Fe-S] cluster scaffold protein carrying a [4Fe-4S]2+ cluster sulfurtransferase
+DEFINITION  [Lipoyl-carrier protein E2]-N6-octanoyl-L-lysine + [Fe-S] cluster scaffold protein carrying a [4Fe-4S]2+ cluster + 2 S-Adenosyl-L-methionine + 2 Reduced [2Fe-2S] ferredoxin + 8 H+ <=> Enzyme N6-(dihydrolipoyl)lysine + [Fe-S] cluster scaffold protein + 2 Hydrogen sulfide + 4 Fe2+ + 2 L-Methionine + 2 5'-Deoxyadenosine + 2 Oxidized [2Fe-2S] ferredoxin
+EQUATION    C22160 + C22154 + 2 C00019 + 2 C22150 + 8 C00080 <=> C15973 + C22155 + 2 C00283 + 4 C14818 + 2 C00073 + 2 C05198 + 2 C22151
+ENZYME      2.8.1.8
+PATHWAY     rn00785  Lipoic acid metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00881  Lipoic acid biosynthesis, plants and bacteria, octanoyl-ACP => dihydrolipoyl-E2/H
+            M00884  Lipoic acid biosynthesis, octanoyl-CoA => dihydrolipoyl-E2
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.8  Transferring sulfur-containing groups
+               2.8.1  Sulfurtransferases
+                2.8.1.8
+                 R12423  [Lipoyl-carrier protein E2]-N6-octanoyl-L-lysine + [Fe-S] cluster scaffold protein carrying a [4Fe-4S]2+ cluster + 2 S-Adenosyl-L-methionine + 2 Reduced [2Fe-2S] ferredoxin + 8 H+ <=> Enzyme N6-(dihydrolipoyl)lysine + [Fe-S] cluster scaffold protein + 2 Hydrogen sulfide + 4 Fe2+ + 2 L-Methionine + 2 5'-Deoxyadenosine + 2 Oxidized [2Fe-2S] ferredoxin
+ORTHOLOGY   K03644  lipoyl synthase [EC:2.8.1.8]
+///
+
+ENTRY       R12424                      Reaction
+NAME        [glycine cleavage system H]-N6-octanoyl-L-lysine:[Fe-S] cluster scaffold protein carrying a [4Fe-4S]2+ cluster sulfurtransferase
+DEFINITION  [Glycine cleavage system H]-N6-octanoyl-L-lysine + [Fe-S] cluster scaffold protein carrying a [4Fe-4S]2+ cluster + 2 S-Adenosyl-L-methionine + 2 Reduced [2Fe-2S] ferredoxin + 8 H+ <=> Dihydrolipoylprotein + [Fe-S] cluster scaffold protein + 2 Hydrogen sulfide + 4 Fe2+ + 2 L-Methionine + 2 5'-Deoxyadenosine + 2 Oxidized [2Fe-2S] ferredoxin
+EQUATION    C22159 + C22154 + 2 C00019 + 2 C22150 + 8 C00080 <=> C02972 + C22155 + 2 C00283 + 4 C14818 + 2 C00073 + 2 C05198 + 2 C22151
+ENZYME      2.8.1.8
+PATHWAY     rn00785  Lipoic acid metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00881  Lipoic acid biosynthesis, plants and bacteria, octanoyl-ACP => dihydrolipoyl-E2/H
+            M00882  Lipoic acid biosynthesis, eukaryotes, octanoyl-ACP => dihydrolipoyl-H
+            M00883  Lipoic acid biosynthesis, animals and bacteria, octanoyl-ACP => dihydrolipoyl-H => dihydrolipoyl-E2
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.8  Transferring sulfur-containing groups
+               2.8.1  Sulfurtransferases
+                2.8.1.8
+                 R12424  [Glycine cleavage system H]-N6-octanoyl-L-lysine + [Fe-S] cluster scaffold protein carrying a [4Fe-4S]2+ cluster + 2 S-Adenosyl-L-methionine + 2 Reduced [2Fe-2S] ferredoxin + 8 H+ <=> Dihydrolipoylprotein + [Fe-S] cluster scaffold protein + 2 Hydrogen sulfide + 4 Fe2+ + 2 L-Methionine + 2 5'-Deoxyadenosine + 2 Oxidized [2Fe-2S] ferredoxin
+ORTHOLOGY   K03644  lipoyl synthase [EC:2.8.1.8]
+///
+
+ENTRY       R12427                      Reaction
+NAME        octanoyl-[acp]:lipoyl-carrier-protein-E2 N-octanoyltransferase
+DEFINITION  Octanoyl-[acp] + Lipoyl-carrier protein E2 <=> [Lipoyl-carrier protein E2]-N6-octanoyl-L-lysine + Acyl-carrier protein
+EQUATION    C05752 + C22158 <=> C22160 + C00229
+RCLASS      RC00039  C00229_C05752
+ENZYME      2.3.1.181
+PATHWAY     rn00785  Lipoic acid metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00881  Lipoic acid biosynthesis, plants and bacteria, octanoyl-ACP => dihydrolipoyl-E2/H
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.181
+                 R12427  Octanoyl-[acp] + Lipoyl-carrier protein E2 <=> [Lipoyl-carrier protein E2]-N6-octanoyl-L-lysine + Acyl-carrier protein
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.3.1.181
+               R07766  [Lipoyl-carrier protein]-L-lysine <=> [Protein]-N6-(octanoyl)-L-lysine
+                R12427  Lipoyl-carrier protein E2 <=> [Lipoyl-carrier protein E2]-N6-octanoyl-L-lysine
+ORTHOLOGY   K03801  lipoyl(octanoyl) transferase [EC:2.3.1.181]
+            K10105  lipoyltransferase 1
+            K23763  lipoyl-AMP:Nepsilon-lysine lipoyltransferase / lipoyl(octanoyl) transferase [EC:2.3.1.181]
+///
+
+ENTRY       R12428                      Reaction
+NAME        octanoyl-[acp]:glycine-cleavage-system-H N-octanoyltransferase
+DEFINITION  Octanoyl-[acp] + Glycine cleavage system H <=> [Glycine cleavage system H]-N6-octanoyl-L-lysine + Acyl-carrier protein
+EQUATION    C05752 + C22157 <=> C22159 + C00229
+RCLASS      RC00039  C00229_C05752
+ENZYME      2.3.1.181
+PATHWAY     rn00785  Lipoic acid metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00881  Lipoic acid biosynthesis, plants and bacteria, octanoyl-ACP => dihydrolipoyl-E2/H
+            M00882  Lipoic acid biosynthesis, eukaryotes, octanoyl-ACP => dihydrolipoyl-H
+            M00883  Lipoic acid biosynthesis, animals and bacteria, octanoyl-ACP => dihydrolipoyl-H => dihydrolipoyl-E2
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.181
+                 R12428  Octanoyl-[acp] + Glycine cleavage system H <=> [Glycine cleavage system H]-N6-octanoyl-L-lysine + Acyl-carrier protein
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.3.1.181
+               R07766  [Lipoyl-carrier protein]-L-lysine <=> [Protein]-N6-(octanoyl)-L-lysine
+                R12428  Glycine cleavage system H <=> [Glycine cleavage system H]-N6-octanoyl-L-lysine
+ORTHOLOGY   K03801  lipoyl(octanoyl) transferase [EC:2.3.1.181]
+            K23734  lipoyl(octanoyl) transferase [EC:2.3.1.181]
+            K23735  lipoyl(octanoyl) transferase 2 [EC:2.3.1.181]
+///
+
+ENTRY       R12429                      Reaction
+NAME        [lipoyl-carrier protein E2]-L-lysine:octanoate ligase (AMP-forming)
+DEFINITION  ATP + Octanoic acid + Lipoyl-carrier protein E2 <=> [Lipoyl-carrier protein E2]-N6-octanoyl-L-lysine + AMP + Diphosphate
+EQUATION    C00002 + C06423 + C22158 <=> C22160 + C00020 + C00013
+ENZYME      6.3.1.20
+PATHWAY     rn00785  Lipoic acid metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.3  Forming carbon-nitrogen bonds
+               6.3.1  Acid-D-ammonia (or amine) ligases (amide synthases)
+                6.3.1.20
+                 R12429  ATP + Octanoic acid + Lipoyl-carrier protein E2 <=> [Lipoyl-carrier protein E2]-N6-octanoyl-L-lysine + AMP + Diphosphate
+ORTHOLOGY   K03800  lipoate---protein ligase [EC:6.3.1.20]
+///
+
+ENTRY       R12433                      Reaction
+NAME        [glycine cleavage system H]-L-lysine:(R)-lipoate ligase (AMP-forming)
+DEFINITION  ATP + (R)-Lipoate + Glycine cleavage system H <=> Lipoylprotein + AMP + Diphosphate
+EQUATION    C00002 + C16241 + C22157 <=> C02051 + C00020 + C00013
+ENZYME      6.3.1.20
+PATHWAY     rn00785  Lipoic acid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.3  Forming carbon-nitrogen bonds
+               6.3.1  Acid-D-ammonia (or amine) ligases (amide synthases)
+                6.3.1.20
+                 R12433  ATP + (R)-Lipoate + Glycine cleavage system H <=> Lipoylprotein + AMP + Diphosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             6. Ligase reactions
+              6.3.1.20
+               R11143  [Lipoyl-carrier protein]-L-lysine <=> Protein N6-(lipoyl)lysine
+                R12433  Glycine cleavage system H <=> Lipoylprotein
+ORTHOLOGY   K03800  lipoate---protein ligase [EC:6.3.1.20]
+///
+
+ENTRY       R12449                      Reaction
+NAME        [lipoyl-carrier protein E2]-L-lysine:(R)-lipoate ligase (AMP-forming)
+DEFINITION  ATP + (R)-Lipoate + Lipoyl-carrier protein E2 <=> Enzyme N6-(lipoyl)lysine + AMP + Diphosphate
+EQUATION    C00002 + C16241 + C22158 <=> C15972 + C00020 + C00013
+ENZYME      6.3.1.20
+PATHWAY     rn00785  Lipoic acid metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             6. Ligase reactions
+              6.3  Forming carbon-nitrogen bonds
+               6.3.1  Acid-D-ammonia (or amine) ligases (amide synthases)
+                6.3.1.20
+                 R12449  ATP + (R)-Lipoate + Lipoyl-carrier protein E2 <=> Enzyme N6-(lipoyl)lysine + AMP + Diphosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             6. Ligase reactions
+              6.3.1.20
+               R11143  [Lipoyl-carrier protein]-L-lysine <=> Protein N6-(lipoyl)lysine
+                R12449  Lipoyl-carrier protein E2 <=> Enzyme N6-(lipoyl)lysine
+ORTHOLOGY   K03800  lipoate---protein ligase [EC:6.3.1.20]
+///
+
+ENTRY       R12540                      Reaction
+NAME        L-phenylalanine,tetrahydropteridine:oxygen oxidoreductase (4-hydroxylating)
+DEFINITION  L-Phenylalanine + Tetrahydropteridine + Oxygen <=> L-Tyrosine + 4a-Hydroxy-5,6,7,8-tetrahydropteridine
+EQUATION    C00079 + C05650 + C00007 <=> C00082 + C22239
+RCLASS      RC00490  C00079_C00082
+ENZYME      1.14.16.1
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.16  With reduced pteridine as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.16.1
+                 R12540  L-Phenylalanine + Tetrahydropteridine + Oxygen <=> L-Tyrosine + 4a-Hydroxy-5,6,7,8-tetrahydropteridine
+///
+
+ENTRY       R12570                      Reaction
+NAME        thioredoxin:hydroperoxide oxidoreductase
+DEFINITION  Thioredoxin + ROOH <=> Thioredoxin disulfide + H2O + ROH
+EQUATION    C00342 + C15498 <=> C00343 + C00001 + C01335
+RCLASS      RC00013  C00342_C00343
+ENZYME      1.11.1.24
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.11  Acting on a peroxide as acceptor
+               1.11.1  Peroxidases
+                1.11.1.24
+                 R12570  Thioredoxin + ROOH <=> Thioredoxin disulfide + H2O + ROH
+///
+
+ENTRY       R12571                      Reaction
+NAME        glutaredoxin:hydroperoxide oxidoreductase
+DEFINITION  Glutaredoxin + ROOH <=> Glutaredoxin disulfide + H2O + ROH
+EQUATION    C07292 + C15498 <=> C07293 + C00001 + C01335
+ENZYME      1.11.1.25
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.11  Acting on a peroxide as acceptor
+               1.11.1  Peroxidases
+                1.11.1.25
+                 R12571  Glutaredoxin + ROOH <=> Glutaredoxin disulfide + H2O + ROH
+///

@@ -1,0 +1,183 @@
+ENTRY       R04483                      Reaction
+NAME        3beta-hydroxy-4beta-methyl-5alpha-cholest-7-ene-4alpha-carboxylate:NAD+ 3-oxidoreductase (decarboxylating)
+DEFINITION  3beta-Hydroxy-4beta-methyl-5alpha-cholest-7-ene-4alpha-carboxylate + NAD+ <=> 4alpha-Methyl-5alpha-cholest-7-en-3-one + CO2 + NADH + H+
+EQUATION    C04840 + C00003 <=> C04453 + C00011 + C00004 + C00080
+COMMENT     NADP+ (see R07149)
+RCLASS      RC00001  C00003_C00004
+            RC01163  C04453_C04840
+ENZYME      1.1.1.170
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.170
+                 R04483  3beta-Hydroxy-4beta-methyl-5alpha-cholest-7-ene-4alpha-carboxylate + NAD+ <=> 4alpha-Methyl-5alpha-cholest-7-en-3-one + CO2 + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.170
+               R12366  3beta-Hydroxysteroid-4alpha-carboxylate <=> 3-Oxosteroid
+                R04483  3beta-Hydroxy-4beta-methyl-5alpha-cholest-7-ene-4alpha-carboxylate <=> 4alpha-Methyl-5alpha-cholest-7-en-3-one
+DBLINKS     RHEA: 20672 34778
+///
+
+ENTRY       R04486                      Reaction
+NAME        glycodeoxycholate amidohydrolase
+DEFINITION  Glycodeoxycholate + H2O <=> Deoxycholic acid + Glycine
+EQUATION    C05464 + C00001 <=> C04483 + C00037
+RCLASS      RC00090  C04483_C05464
+            RC00096  C00037_C05464
+ENZYME      3.5.1.24
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.1  In linear amides
+                3.5.1.24
+                 R04486  Glycodeoxycholate + H2O <=> Deoxycholic acid + Glycine
+ORTHOLOGY   K01442  choloylglycine hydrolase [EC:3.5.1.24]
+///
+
+ENTRY       R04487                      Reaction
+NAME        taurodeoxycholate amidohydrolase
+DEFINITION  Taurodeoxycholate + H2O <=> Deoxycholic acid + Taurine
+EQUATION    C05463 + C00001 <=> C04483 + C00245
+RCLASS      RC00090  C04483_C05463
+            RC00096  C00245_C05463
+ENZYME      3.5.1.24
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.1  In linear amides
+                3.5.1.24
+                 R04487  Taurodeoxycholate + H2O <=> Deoxycholic acid + Taurine
+ORTHOLOGY   K01442  choloylglycine hydrolase [EC:3.5.1.24]
+///
+
+ENTRY       R04496                      Reaction
+NAME        S-adenosyl-L-methionine:protein-C-terminal-S-farnesyl-L-cysteine O-methyltransferase
+DEFINITION  S-Adenosyl-L-methionine + Protein C-terminal S-farnesyl-L-cysteine <=> S-Adenosyl-L-homocysteine + Protein C-terminal S-farnesyl-L-cysteine methyl ester
+EQUATION    C00019 + C04506 <=> C00021 + C04748
+RCLASS      RC00003  C00019_C00021
+            RC00460  C04506_C04748
+ENZYME      2.1.1.100
+PATHWAY     rn00900  Terpenoid backbone biosynthesis
+            rn01110  Biosynthesis of secondary metabolites
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.100
+                 R04496  S-Adenosyl-L-methionine + Protein C-terminal S-farnesyl-L-cysteine <=> S-Adenosyl-L-homocysteine + Protein C-terminal S-farnesyl-L-cysteine methyl ester
+ORTHOLOGY   K00587  protein-S-isoprenylcysteine O-methyltransferase [EC:2.1.1.100]
+DBLINKS     RHEA: 21675
+///
+
+ENTRY       R04506                      Reaction
+NAME        3alpha,7alpha-dihydroxy-5beta-cholestan-26-al:NAD+ oxidoreductase
+DEFINITION  3alpha,7alpha-Dihydroxy-5beta-cholestan-26-al + NAD+ + H2O <=> 3alpha,7alpha-Dihydroxy-5beta-cholestanate + NADH + H+
+EQUATION    C05445 + C00003 + C00001 <=> C04554 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00242  C04554_C05445
+ENZYME      1.2.1.3
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.3
+                 R04506  3alpha,7alpha-Dihydroxy-5beta-cholestan-26-al + NAD+ + H2O <=> 3alpha,7alpha-Dihydroxy-5beta-cholestanate + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.2.1.3
+               R00538  Aldehyde <=> Carboxylate
+                R04506  3alpha,7alpha-Dihydroxy-5beta-cholestan-26-al <=> 3alpha,7alpha-Dihydroxy-5beta-cholestanate
+ORTHOLOGY   K00128  aldehyde dehydrogenase (NAD+) [EC:1.2.1.3]
+            K00149  aldehyde dehydrogenase family 9 member A1 [EC:1.2.1.47 1.2.1.3]
+            K14085  aldehyde dehydrogenase family 7 member A1 [EC:1.2.1.31 1.2.1.8 1.2.1.3]
+///
+
+ENTRY       R04511                      Reaction
+NAME        phosphatidylglycerol:membrane-derived-oligosaccharide-D-glucose glycerophosphotransferase
+DEFINITION  Phosphatidylglycerol + Membrane-derived-oligosaccharide D-glucose <=> 1,2-Diacyl-sn-glycerol + Membrane-derived-oligosaccharide 6-(glycerophospho)-D-glucose
+EQUATION    C00344 + C04566 <=> C00641 + C04809
+COMMENT     general reaction (see R05081)
+RCLASS      RC00017  C00344_C00641
+ENZYME      2.7.8.20
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.8  Transferases for other substituted phosphate groups
+                2.7.8.20
+                 R04511  Phosphatidylglycerol + Membrane-derived-oligosaccharide D-glucose <=> 1,2-Diacyl-sn-glycerol + Membrane-derived-oligosaccharide 6-(glycerophospho)-D-glucose
+///
+
+ENTRY       R04519                      Reaction
+NAME        [poly-N-acetyl-D-glucosaminyl-(1->4)-(N-acetyl-D-muramoylpentapeptide)]-diphosphoundecaprenol:[N-acetyl-D-glucosaminyl-(1->4)-N-acetyl-D-muramoylpentapeptide]-diphosphoundecaprenol polysaccharidetransferase;
+            bactoprenyldiphospho-N-acetylmuramoyl-(N-acetyl-D-glucosaminyl)-pentapeptide:peptidoglycan N-acetylmuranoyl-N-acetyl-D-glucosaminyltransferase
+DEFINITION  Undecaprenyl-diphospho-N-acetylmuramoyl-(N-acetylglucosamine)-L-alanyl-D-glutamyl-meso-2,6-diaminopimeloyl-D-alanyl-D-alanine + [GlcNAc-(1->4)-Mur2Ac(oyl-L-Ala-g-D-Glu-A2pm-D-Ala-D-Ala)]n-diphosphoundecaprenol <=> di-trans,poly-cis-Undecaprenyl diphosphate + [GlcNAc-(1->4)-Mur2Ac(oyl-L-Ala-g-D-Glu-A2pm-D-Ala-D-Ala)]n-diphosphoundecaprenol
+EQUATION    C05898 + C11827 <=> C04574 + C11827
+REMARK      Same as: R06177
+RCLASS      RC00005  C04574_C11827
+            RC00049  C05898_C11827
+ENZYME      2.4.99.28
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.99  Transferring other glycosyl groups
+                2.4.99.28
+                 R04519  Undecaprenyl-diphospho-N-acetylmuramoyl-(N-acetylglucosamine)-L-alanyl-D-glutamyl-meso-2,6-diaminopimeloyl-D-alanyl-D-alanine + [GlcNAc-(1->4)-Mur2Ac(oyl-L-Ala-g-D-Glu-A2pm-D-Ala-D-Ala)]n-diphosphoundecaprenol <=> di-trans,poly-cis-Undecaprenyl diphosphate + [GlcNAc-(1->4)-Mur2Ac(oyl-L-Ala-g-D-Glu-A2pm-D-Ala-D-Ala)]n-diphosphoundecaprenol
+ORTHOLOGY   K05364  penicillin-binding protein A
+            K05365  penicillin-binding protein 1B [EC:2.4.99.28 3.4.16.4]
+///
+
+ENTRY       R04523                      Reaction
+NAME        1-methyl-4-phenyl-1,2,3,6-tetrahydropyridine,NADPH:oxygen oxidoreductase (N-oxide-forming)
+DEFINITION  1-Methyl-4-phenyl-1,2,3,6-tetrahydropyridine + NADPH + H+ + Oxygen <=> 1-Methyl-4-phenyl-1,2,3,6-tetrahydropyridine N-oxide + NADP+ + H2O
+EQUATION    C04599 + C00005 + C00080 + C00007 <=> C04731 + C00006 + C00001
+COMMENT     FMO
+RCLASS      RC00001  C00005_C00006
+            RC01174  C04599_C04731
+ENZYME      1.14.13.8
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.13  With NADH or NADPH as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.13.8
+                 R04523  1-Methyl-4-phenyl-1,2,3,6-tetrahydropyridine + NADPH + H+ + Oxygen <=> 1-Methyl-4-phenyl-1,2,3,6-tetrahydropyridine N-oxide + NADP+ + H2O
+///
+
+ENTRY       R04531                      Reaction
+NAME        UDP-alpha-D-galactose:N-acetyllactosamine 3-alpha-D-galactosyltransferase
+DEFINITION  UDP-alpha-D-galactose + N-Acetyllactosamine <=> UDP + alpha-D-Galactosyl-1,3-beta-D-galactosyl-1,4-N-acetyl-D-glucosamine
+EQUATION    C00052 + C00611 <=> C00015 + C04847
+REMARK      Same as: R06145
+RCLASS      RC00005  C00015_C00052
+            RC00049  C00611_C04847
+ENZYME      2.4.1.87
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.87
+                 R04531  UDP-alpha-D-galactose + N-Acetyllactosamine <=> UDP + alpha-D-Galactosyl-1,3-beta-D-galactosyl-1,4-N-acetyl-D-glucosamine
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.4.1.87
+               R02791  beta-D-Galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-R <=> alpha-D-Galactosyl-1,3-beta-D-galactosyl-1,4-N-acetyl-D-glucosaminyl-R
+                R04531  N-Acetyllactosamine <=> alpha-D-Galactosyl-1,3-beta-D-galactosyl-1,4-N-acetyl-D-glucosamine
+///
+
+ENTRY       R04532                      Reaction
+NAME        CMP-N-acetylneuraminate:beta-D-galactosyl-1,4-N-acetyl-beta-D--glucosamine alpha-2,6-N-acetylneuraminyltransferase
+DEFINITION  CMP-N-acetylneuraminate + N-Acetyllactosamine <=> CMP + alpha-N-Acetylneuraminyl-2,6-beta-D-galactosyl-1,4-N-acetyl-beta-D-glucosamine
+EQUATION    C00128 + C00611 <=> C00055 + C04886
+REMARK      Same as: R06188
+RCLASS      RC00009  C00055_C00128
+            RC00247  C00611_C04886
+ENZYME      2.4.3.1
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.3  Sialyltransferases
+                2.4.3.1
+                 R04532  CMP-N-acetylneuraminate + N-Acetyllactosamine <=> CMP + alpha-N-Acetylneuraminyl-2,6-beta-D-galactosyl-1,4-N-acetyl-beta-D-glucosamine
+DBLINKS     RHEA: 11839
+///

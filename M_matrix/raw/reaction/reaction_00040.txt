@@ -1,0 +1,258 @@
+ENTRY       R00818                      Reaction
+NAME        salicylate,NADH:oxygen oxidoreductase (1-hydroxylating, decarboxylating)
+DEFINITION  Salicylate + Oxygen + NADH + H+ <=> Catechol + CO2 + NAD+ + H2O
+EQUATION    C00805 + C00007 + C00004 + C00080 <=> C00090 + C00011 + C00003 + C00001
+RCLASS      RC00001  C00003_C00004
+            RC00389  C00090_C00805
+ENZYME      1.14.13.1
+PATHWAY     rn00621  Dioxin degradation
+            rn00624  Polycyclic aromatic hydrocarbon degradation
+            rn00626  Naphthalene degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01220  Degradation of aromatic compounds
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.13  With NADH or NADPH as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.13.1
+                 R00818  Salicylate + Oxygen + NADH + H+ <=> Catechol + CO2 + NAD+ + H2O
+ORTHOLOGY   K00480  salicylate hydroxylase [EC:1.14.13.1]
+DBLINKS     RHEA: 11007
+///
+
+ENTRY       R00823                      Reaction
+NAME        anthranilate,NADH:oxygen oxidoreductase (1,2-hydroxylating, deaminating, decarboxylating)
+DEFINITION  Anthranilate + Oxygen + NADH + H+ <=> Catechol + Ammonia + CO2 + NAD+
+EQUATION    C00108 + C00007 + C00004 + C00080 <=> C00090 + C00014 + C00011 + C00003
+COMMENT     NADPH (see R00825)
+RCLASS      RC00001  C00003_C00004
+            RC00192  C00090_C00108
+ENZYME      1.14.12.1
+PATHWAY     rn00627  Aminobenzoate degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+MODULE      M00637  Anthranilate degradation, anthranilate => catechol
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.12  With NADH or NADPH as one donor, and incorporation of two atoms of oxygen into the other donor
+                1.14.12.1
+                 R00823  Anthranilate + Oxygen + NADH + H+ <=> Catechol + Ammonia + CO2 + NAD+
+ORTHOLOGY   K05599  anthranilate 1,2-dioxygenase (deaminating, decarboxylating) large subunit [EC:1.14.12.1]
+            K05600  anthranilate 1,2-dioxygenase (deaminating, decarboxylating) small subunit [EC:1.14.12.1]
+            K11311  anthranilate 1,2-dioxygenase reductase component [EC:1.18.1.-]
+            K16319  anthranilate 1,2-dioxygenase large subunit [EC:1.14.12.1]
+            K16320  anthranilate 1,2-dioxygenase small subunit [EC:1.14.12.1]
+            K18248  anthranilate 1,2-dioxygenase ferredoxin component
+            K18249  anthranilate 1,2-dioxygenase ferredoxin reductase component [EC:1.18.1.-]
+REFERENCE   1  [PMID:11114907]
+  AUTHORS   Eby DM, Beharry ZM, Coulter ED, Kurtz DM Jr, Neidle EL
+  TITLE     Characterization and evolution of anthranilate 1,2-dioxygenase from Acinetobacter sp. strain ADP1.
+  JOURNAL   J Bacteriol 183:109-18 (2001)
+            DOI:10.1128/JB.183-1.109-118.2001
+DBLINKS     RHEA: 11079
+///
+
+ENTRY       R00825                      Reaction
+NAME        anthranilate,NADPH:oxygen oxidoreductase (1,2-hydroxylating, deaminating, decarboxylating)
+DEFINITION  Anthranilate + Oxygen + NADPH + H+ <=> Catechol + Ammonia + CO2 + NADP+
+EQUATION    C00108 + C00007 + C00005 + C00080 <=> C00090 + C00014 + C00011 + C00006
+COMMENT     NADH (see R00823)
+RCLASS      RC00001  C00005_C00006
+            RC00192  C00090_C00108
+ENZYME      1.14.12.1
+PATHWAY     rn00627  Aminobenzoate degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+MODULE      M00637  Anthranilate degradation, anthranilate => catechol
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.12  With NADH or NADPH as one donor, and incorporation of two atoms of oxygen into the other donor
+                1.14.12.1
+                 R00825  Anthranilate + Oxygen + NADPH + H+ <=> Catechol + Ammonia + CO2 + NADP+
+ORTHOLOGY   K05599  anthranilate 1,2-dioxygenase (deaminating, decarboxylating) large subunit [EC:1.14.12.1]
+            K05600  anthranilate 1,2-dioxygenase (deaminating, decarboxylating) small subunit [EC:1.14.12.1]
+            K11311  anthranilate 1,2-dioxygenase reductase component [EC:1.18.1.-]
+            K16319  anthranilate 1,2-dioxygenase large subunit [EC:1.14.12.1]
+            K16320  anthranilate 1,2-dioxygenase small subunit [EC:1.14.12.1]
+            K18248  anthranilate 1,2-dioxygenase ferredoxin component
+            K18249  anthranilate 1,2-dioxygenase ferredoxin reductase component [EC:1.18.1.-]
+DBLINKS     RHEA: 11075
+///
+
+ENTRY       R00827                      Reaction
+NAME        S-adenosyl-L-methionine:catechol O-methyltransferase
+DEFINITION  S-Adenosyl-L-methionine + Catechol <=> S-Adenosyl-L-homocysteine + o-Methoxyphenol
+EQUATION    C00019 + C00090 <=> C00021 + C01502
+RCLASS      RC00003  C00019_C00021
+            RC00392  C00090_C01502
+ENZYME      2.1.1.6
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.6
+                 R00827  S-Adenosyl-L-methionine + Catechol <=> S-Adenosyl-L-homocysteine + o-Methoxyphenol
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.1.1.6
+               R07330  Catechol <=> Guaiacol
+                R00827  Catechol <=> o-Methoxyphenol
+DBLINKS     RHEA: 72246
+///
+
+ENTRY       R00829                      Reaction
+NAME        succinyl-CoA:acetyl-CoA C-acyltransferase;
+            beta-ketoadipyl-CoA thiolase
+DEFINITION  Succinyl-CoA + Acetyl-CoA <=> CoA + 3-Oxoadipyl-CoA
+EQUATION    C00091 + C00024 <=> C00010 + C02232
+RCLASS      RC00004  C00010_C00091
+            RC00326  C00024_C02232
+ENZYME      2.3.1.16        2.3.1.174
+PATHWAY     rn00360  Phenylalanine metabolism
+            rn00362  Benzoate degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+MODULE      M00878  Phenylacetate degradation, phenylaxetate => acetyl-CoA/succinyl-CoA
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.16
+                 R00829  Succinyl-CoA + Acetyl-CoA <=> CoA + 3-Oxoadipyl-CoA
+                2.3.1.174
+                 R00829  Succinyl-CoA + Acetyl-CoA <=> CoA + 3-Oxoadipyl-CoA
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.3.1.16
+               R00391  Acyl-CoA <=> 3-Oxoacyl-CoA
+                R00829  Succinyl-CoA <=> 3-Oxoadipyl-CoA
+ORTHOLOGY   K00632  acetyl-CoA acyltransferase [EC:2.3.1.16]
+            K02615  3-oxo-5,6-didehydrosuberyl-CoA/3-oxoadipyl-CoA thiolase [EC:2.3.1.223 2.3.1.174]
+            K07823  3-oxoadipyl-CoA thiolase [EC:2.3.1.174]
+DBLINKS     RHEA: 19484
+///
+
+ENTRY       R00830                      Reaction
+NAME        succinyl-CoA:glycine C-succinyltransferase (decarboxylating)
+DEFINITION  Succinyl-CoA + Glycine <=> 5-Aminolevulinate + CoA + CO2
+EQUATION    C00091 + C00037 <=> C00430 + C00010 + C00011
+RCLASS      RC00004  C00010_C00091
+            RC02815  C00037_C00430
+ENZYME      2.3.1.37
+PATHWAY     rn00260  Glycine, serine and threonine metabolism
+            rn00860  Porphyrin metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01240  Biosynthesis of cofactors
+MODULE      M00868  Heme biosynthesis, animals and fungi, glycine => heme
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.37
+                 R00830  Succinyl-CoA + Glycine <=> 5-Aminolevulinate + CoA + CO2
+ORTHOLOGY   K00643  5-aminolevulinate synthase [EC:2.3.1.37]
+DBLINKS     RHEA: 12924
+///
+
+ENTRY       R00832                      Reaction
+NAME        succinyl-CoA:L-arginine N2-succinyltransferase
+DEFINITION  Succinyl-CoA + L-Arginine <=> CoA + N2-Succinyl-L-arginine
+EQUATION    C00091 + C00062 <=> C00010 + C03296
+RCLASS      RC00004  C00010_C00091
+            RC00064  C00062_C03296
+ENZYME      2.3.1.109
+PATHWAY     rn00330  Arginine and proline metabolism
+            rn01100  Metabolic pathways
+MODULE      M00879  Arginine succinyltransferase pathway, arginine => glutamate
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.109
+                 R00832  Succinyl-CoA + L-Arginine <=> CoA + N2-Succinyl-L-arginine
+ORTHOLOGY   K00673  arginine N-succinyltransferase [EC:2.3.1.109]
+DBLINKS     RHEA: 15188
+///
+
+ENTRY       R00833                      Reaction
+NAME        (R)-methylmalonyl-CoA CoA-carbonylmutase
+DEFINITION  (R)-Methylmalonyl-CoA <=> Succinyl-CoA
+EQUATION    C01213 <=> C00091
+RCLASS      RC00395  C00091_C01213
+ENZYME      5.4.99.2
+PATHWAY     rn00280  Valine, leucine and isoleucine degradation
+            rn00630  Glyoxylate and dicarboxylate metabolism
+            rn00640  Propanoate metabolism
+            rn00720  Other carbon fixation pathways
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+MODULE      M00373  Ethylmalonyl pathway
+            M00375  Hydroxypropionate-hydroxybutylate cycle
+            M00376  3-Hydroxypropionate bi-cycle
+            M00741  Propanoyl-CoA metabolism, propanoyl-CoA => succinyl-CoA
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.4  Intramolecular transferases
+               5.4.99  Transferring other groups
+                5.4.99.2
+                 R00833  (R)-Methylmalonyl-CoA <=> Succinyl-CoA
+            Overall reaction [br08210.html]
+             Carbon fixation
+              R00833
+ORTHOLOGY   K01847  methylmalonyl-CoA mutase [EC:5.4.99.2]
+            K01848  methylmalonyl-CoA mutase, N-terminal domain [EC:5.4.99.2]
+            K01849  methylmalonyl-CoA mutase, C-terminal domain [EC:5.4.99.2]
+DBLINKS     RHEA: 22891
+///
+
+ENTRY       R00835                      Reaction
+NAME        D-glucose-6-phosphate:NADP+ 1-oxidoreductase
+DEFINITION  D-Glucose 6-phosphate + NADP+ <=> D-Glucono-1,5-lactone 6-phosphate + NADPH + H+
+EQUATION    C00092 + C00006 <=> C01236 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00066  C00092_C01236
+ENZYME      1.1.1.49        1.1.1.363
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.49
+                 R00835  D-Glucose 6-phosphate + NADP+ <=> D-Glucono-1,5-lactone 6-phosphate + NADPH + H+
+                1.1.1.363
+                 R00835  D-Glucose 6-phosphate + NADP+ <=> D-Glucono-1,5-lactone 6-phosphate + NADPH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.49
+               R00835  D-Glucose 6-phosphate
+              1.1.1.363
+               R00835  D-Glucose 6-phosphate
+ORTHOLOGY   K00036  glucose-6-phosphate 1-dehydrogenase [EC:1.1.1.49 1.1.1.363]
+DBLINKS     RHEA: 15844
+///
+
+ENTRY       R00836                      Reaction
+NAME        UDP-glucose:D-glucose-6-phosphate 1-alpha-D-glucosyltransferase
+DEFINITION  UDP-glucose + D-Glucose 6-phosphate <=> UDP + alpha,alpha'-Trehalose 6-phosphate
+EQUATION    C00029 + C00092 <=> C00015 + C00689
+REMARK      Same as: R06043
+RCLASS      RC00005  C00015_C00029
+            RC00049  C00092_C00689
+            RC02748  C00029_C00689
+ENZYME      2.4.1.15
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.15
+                 R00836  UDP-glucose + D-Glucose 6-phosphate <=> UDP + alpha,alpha'-Trehalose 6-phosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.4.1.15
+               R00836  D-Glucose 6-phosphate
+DBLINKS     RHEA: 18892
+///

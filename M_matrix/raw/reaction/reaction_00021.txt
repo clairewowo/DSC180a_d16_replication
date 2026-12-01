@@ -1,0 +1,261 @@
+ENTRY       R00420                      Reaction
+NAME        UDP-N-acetyl-D-glucosamine 2-epimerase
+DEFINITION  UDP-N-acetyl-alpha-D-glucosamine <=> UDP-N-acetyl-D-mannosamine
+EQUATION    C00043 <=> C01170
+COMMENT     possibly intermediate (2-acetamido-D-glucal)
+RCLASS      RC00290  C00043_C01170
+ENZYME      5.1.3.14
+PATHWAY     rn00520  Amino sugar and nucleotide sugar metabolism
+            rn00541  Biosynthesis of various nucleotide sugars
+            rn01100  Metabolic pathways
+            rn01250  Biosynthesis of nucleotide sugars
+MODULE      M01014  UDP-ManNAcA biosynthesis, UDP-GlcNAc => UDP-ManNAcA
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.1  Racemases and epimerases
+               5.1.3  Acting on carbohydrates and derivatives
+                5.1.3.14
+                 R00420  UDP-N-acetyl-alpha-D-glucosamine <=> UDP-N-acetyl-D-mannosamine
+ORTHOLOGY   K01791  UDP-N-acetylglucosamine 2-epimerase (non-hydrolysing) [EC:5.1.3.14]
+DBLINKS     RHEA: 17216
+///
+
+ENTRY       R00424                      Reaction
+NAME        GTP 7,8-8,9-dihydrolase
+DEFINITION  GTP + H2O <=> 7,8-Dihydroneopterin 3'-triphosphate + Formate
+EQUATION    C00044 + C00001 <=> C04895 + C00058
+COMMENT     four-step reaction (see R00428+R05046+R05048+R04639)
+RCLASS      RC00292  C00044_C04895
+            RC02504  C00044_C00058
+ENZYME      3.5.4.16
+PATHWAY     rn01240  Biosynthesis of cofactors
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.4  In cyclic amidines
+                3.5.4.16
+                 R00424  GTP + H2O <=> 7,8-Dihydroneopterin 3'-triphosphate + Formate
+ORTHOLOGY   K01495  GTP cyclohydrolase IA [EC:3.5.4.16]
+            K09007  GTP cyclohydrolase IB [EC:3.5.4.16]
+            K22391  GTP cyclohydrolase I [EC:3.5.4.16]
+DBLINKS     RHEA: 17476
+///
+
+ENTRY       R00425                      Reaction
+NAME        GTP 7,8-8,9-dihydrolase (diphosphate-forming)
+DEFINITION  GTP + 4 H2O <=> Formate + 2,5-Diamino-6-(5-phospho-D-ribosylamino)pyrimidin-4(3H)-one + 2 Orthophosphate
+EQUATION    C00044 + 4 C00001 <=> C00058 + C01304 + 2 C00009
+COMMENT     multi-step reaction
+RCLASS      RC00293  C00044_C01304
+            RC02504  C00044_C00058
+ENZYME      3.5.4.25
+PATHWAY     rn00740  Riboflavin metabolism
+            rn00790  Folate biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01240  Biosynthesis of cofactors
+MODULE      M00125  Riboflavin biosynthesis, plants and bacteria, GTP => riboflavin/FMN/FAD
+            M00840  Tetrahydrofolate biosynthesis, mediated by ribA and trpF, GTP => THF
+            M00911  Riboflavin biosynthesis, fungi, GTP => riboflavin/FMN/FAD
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.4  In cyclic amidines
+                3.5.4.25
+                 R00425  GTP + 4 H2O <=> Formate + 2,5-Diamino-6-(5-phospho-D-ribosylamino)pyrimidin-4(3H)-one + 2 Orthophosphate
+ORTHOLOGY   K01497  GTP cyclohydrolase II [EC:3.5.4.25]
+            K14652  3,4-dihydroxy 2-butanone 4-phosphate synthase / GTP cyclohydrolase II [EC:4.1.99.12 3.5.4.25]
+DBLINKS     RHEA: 23707
+///
+
+ENTRY       R00426                      Reaction
+NAME        GTP diphosphohydrolase (diphosphate-forming);
+            guanosine 5'-triphosphate pyrophosphohydrolase
+DEFINITION  GTP + H2O <=> GMP + Diphosphate
+EQUATION    C00044 + C00001 <=> C00144 + C00013
+RCLASS      RC00002  C00044_C00144
+ENZYME      3.6.1.9
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.6  Acting on acid anhydrides
+               3.6.1  In phosphorus-containing anhydrides
+                3.6.1.9
+                 R00426  GTP + H2O <=> GMP + Diphosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.6.1.9
+               R01532  Nucleoside triphosphate <=> Nucleotide
+                R00426  GTP <=> GMP
+ORTHOLOGY   K01513  ectonucleotide pyrophosphatase/phosphodiesterase family member 1/3 [EC:3.1.4.1 3.6.1.9]
+            K04765  nucleoside triphosphate diphosphatase [EC:3.6.1.9]
+DBLINKS     RHEA: 29394
+///
+
+ENTRY       R00428                      Reaction
+NAME        GTP 8,9-hydrolase
+DEFINITION  GTP + H2O <=> Formamidopyrimidine nucleoside triphosphate
+EQUATION    C00044 + C00001 <=> C05922
+COMMENT     the first step of four-step reaction (see R00424, R00428+R05046+R05048+R04639)
+            subsequently R05046
+RCLASS      RC00294  C00044_C05922
+ENZYME      3.5.4.16
+PATHWAY     rn00790  Folate biosynthesis
+            rn01100  Metabolic pathways
+MODULE      M00126  Tetrahydrofolate biosynthesis, GTP => THF
+            M00841  Tetrahydrofolate biosynthesis, mediated by PTPS, GTP => THF
+            M00842  Tetrahydrobiopterin biosynthesis, GTP => BH4
+            M00843  L-threo-Tetrahydrobiopterin biosynthesis, GTP => L-threo-BH4
+            M00988  PreQ1 biosynthesis, GTP => 7-Aminomethyl-7-deazaguanine
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.4  In cyclic amidines
+                3.5.4.16
+                 R00428  GTP + H2O <=> Formamidopyrimidine nucleoside triphosphate
+ORTHOLOGY   K01495  GTP cyclohydrolase IA [EC:3.5.4.16]
+            K09007  GTP cyclohydrolase IB [EC:3.5.4.16]
+            K22391  GTP cyclohydrolase I [EC:3.5.4.16]
+///
+
+ENTRY       R00429                      Reaction
+NAME        ATP:GTP 3'-diphosphotransferase
+DEFINITION  ATP + GTP <=> AMP + Guanosine 3'-diphosphate 5'-triphosphate
+EQUATION    C00002 + C00044 <=> C00020 + C04494
+RCLASS      RC00002  C00002_C00020
+            RC00078  C00044_C04494
+ENZYME      2.7.6.5
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.6  Diphosphotransferases
+                2.7.6.5
+                 R00429  ATP + GTP <=> AMP + Guanosine 3'-diphosphate 5'-triphosphate
+ORTHOLOGY   K00951  GTP pyrophosphokinase [EC:2.7.6.5]
+            K01139  GTP diphosphokinase / guanosine-3',5'-bis(diphosphate) 3'-diphosphatase [EC:2.7.6.5 3.1.7.2]
+            K07816  GTP pyrophosphokinase [EC:2.7.6.5]
+DBLINKS     RHEA: 22091
+///
+
+ENTRY       R00430                      Reaction
+NAME        GTP:pyruvate 2-O-phosphotransferase
+DEFINITION  GTP + Pyruvate <=> GDP + Phosphoenolpyruvate
+EQUATION    C00044 + C00022 <=> C00035 + C00074
+RCLASS      RC00002  C00035_C00044
+            RC00015  C00022_C00074
+ENZYME      2.7.1.40
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.40
+                 R00430  GTP + Pyruvate <=> GDP + Phosphoenolpyruvate
+ORTHOLOGY   K00873  pyruvate kinase [EC:2.7.1.40]
+            K12406  pyruvate kinase isozymes R/L [EC:2.7.1.40]
+DBLINKS     RHEA: 30298
+///
+
+ENTRY       R00431                      Reaction
+NAME        GTP:oxaloacetate carboxy-lyase (adding GTP;phosphoenolpyruvate-forming);
+            GTP:oxaloacetate carboxy-lyase (transphosphorylating)
+DEFINITION  GTP + Oxaloacetate <=> GDP + Phosphoenolpyruvate + CO2
+EQUATION    C00044 + C00036 <=> C00035 + C00074 + C00011
+RCLASS      RC00002  C00035_C00044
+            RC02741  C00036_C00074
+ENZYME      4.1.1.32
+PATHWAY     rn00010  Glycolysis / Gluconeogenesis
+            rn00020  Citrate cycle (TCA cycle)
+            rn00620  Pyruvate metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01120  Microbial metabolism in diverse environments
+MODULE      M00003  Gluconeogenesis, oxaloacetate => fructose-6P
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.1  Carboxy-lyases
+                4.1.1.32
+                 R00431  GTP + Oxaloacetate <=> GDP + Phosphoenolpyruvate + CO2
+ORTHOLOGY   K01596  phosphoenolpyruvate carboxykinase (GTP) [EC:4.1.1.32]
+DBLINKS     RHEA: 10391
+///
+
+ENTRY       R00434                      Reaction
+NAME        GTP diphosphate-lyase (cyclizing; 3',5'-cyclic-GMP-forming)
+DEFINITION  GTP <=> 3',5'-Cyclic GMP + Diphosphate
+EQUATION    C00044 <=> C00942 + C00013
+RCLASS      RC00295  C00044_C00942
+ENZYME      4.6.1.1         4.6.1.2
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.6  Phosphorus-oxygen lyases
+               4.6.1  Phosphorus-oxygen lyases (only sub-subclass identified to date)
+                4.6.1.1
+                 R00434  GTP <=> 3',5'-Cyclic GMP + Diphosphate
+                4.6.1.2
+                 R00434  GTP <=> 3',5'-Cyclic GMP + Diphosphate
+ORTHOLOGY   K01768  adenylate cyclase [EC:4.6.1.1]
+            K01769  guanylate cyclase, other [EC:4.6.1.2]
+            K05851  adenylate cyclase, class 1 [EC:4.6.1.1]
+            K05873  adenylate cyclase, class 2 [EC:4.6.1.1]
+            K08041  adenylate cyclase 1 [EC:4.6.1.1]
+            K08042  adenylate cyclase 2 [EC:4.6.1.1]
+            K08043  adenylate cyclase 3 [EC:4.6.1.1]
+            K08044  adenylate cyclase 4 [EC:4.6.1.1]
+            K08045  adenylate cyclase 5 [EC:4.6.1.1]
+            K08046  adenylate cyclase 6 [EC:4.6.1.1]
+            K08047  adenylate cyclase 7 [EC:4.6.1.1]
+            K08048  adenylate cyclase 8 [EC:4.6.1.1]
+            K08049  adenylate cyclase 9 [EC:4.6.1.1]
+            K11029  anthrax edema toxin adenylate cyclase [EC:4.6.1.1]
+            K11265  adenylate cyclase 10 [EC:4.6.1.1]
+            K12318  guanylate cyclase soluble subunit alpha [EC:4.6.1.2]
+            K12319  guanylate cyclase soluble subunit beta [EC:4.6.1.2]
+            K12320  heat-stable enterotoxin receptor [EC:4.6.1.2]
+            K12321  guanylate cyclase 2D/E [EC:4.6.1.2]
+            K12322  guanylate cyclase 2F [EC:4.6.1.2]
+            K12323  atrial natriuretic peptide receptor 1 [EC:4.6.1.2]
+            K12324  atrial natriuretic peptide receptor 2 [EC:4.6.1.2]
+            K22600  guanylate cyclase 2G [EC:4.6.1.2]
+            K27625  phytosulfokine receptor 1 [EC:2.7.11.1 4.6.1.2]
+            K28089  leucine-rich repeat receptor-like protein kinase PEPR [EC:2.7.11.1 4.6.1.2]
+            K29022  guanylate cyclase [EC:4.6.1.2]
+DBLINKS     RHEA: 13668
+///
+
+ENTRY       R00435                      Reaction
+NAME        ATP:polynucleotide adenylyltransferase;
+            ATP:RNA adenylyltransferase
+DEFINITION  ATP + RNA <=> Diphosphate + RNA
+EQUATION    C00002 + C00046 <=> C00013 + C00046
+COMMENT     DNA-directed (ec 2.7.7.6)
+            RNA-directed (ec 2.7.7.48)
+            non-template (ec 2.7.7.19)
+RCLASS      RC02795  C00002_C00046
+ENZYME      2.7.7.6         2.7.7.19        2.7.7.48
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.7  Nucleotidyltransferases
+                2.7.7.6
+                 R00435  ATP + RNA <=> Diphosphate + RNA
+                2.7.7.19
+                 R00435  ATP + RNA <=> Diphosphate + RNA
+                2.7.7.48
+                 R00435  ATP + RNA <=> Diphosphate + RNA
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.7.7.6
+               R00444  Nucleoside triphosphate
+                R00435  ATP
+              2.7.7.48
+               R00444  Nucleoside triphosphate
+                R00435  ATP
+DBLINKS     RHEA: 11335
+///

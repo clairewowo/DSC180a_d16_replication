@@ -1,0 +1,236 @@
+ENTRY       R02685                      Reaction
+NAME        (3S)-3-hydroxyacyl-CoA hydro-lyase
+DEFINITION  (3S)-3-Hydroxyacyl-CoA <=> trans-2,3-Dehydroacyl-CoA + H2O
+EQUATION    C00640 <=> C00658 + C00001
+RCLASS      RC00770  C00640_C00658
+ENZYME      4.2.1.17        4.2.1.74
+PATHWAY     rn00062  Fatty acid elongation
+MODULE      M00085  Fatty acid elongation in mitochondria
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.17
+                 R02685  (3S)-3-Hydroxyacyl-CoA <=> trans-2,3-Dehydroacyl-CoA + H2O
+                4.2.1.74
+                 R02685  (3S)-3-Hydroxyacyl-CoA <=> trans-2,3-Dehydroacyl-CoA + H2O
+            IUBMB reaction hierarchy [BR:br08202]
+             4. Lyase reactions
+              4.2.1.17
+               R02685  (3S)-3-Hydroxyacyl-CoA <=> trans-2,3-Dehydroacyl-CoA
+              4.2.1.74
+               R02685  (3S)-3-Hydroxyacyl-CoA <=> trans-2,3-Dehydroacyl-CoA
+ORTHOLOGY   K07511  enoyl-CoA hydratase [EC:4.2.1.17]
+            K07515  enoyl-CoA hydratase / long-chain 3-hydroxyacyl-CoA dehydrogenase [EC:4.2.1.17 1.1.1.211]
+DBLINKS     RHEA: 16108
+///
+
+ENTRY       R02687                      Reaction
+NAME        1,2-diacyl-sn-glycerol acylhydrolase
+DEFINITION  1,2-Diacyl-sn-glycerol + H2O <=> 1-Acylglycerol + Fatty acid
+EQUATION    C00641 + C00001 <=> C01885 + C00162
+COMMENT     see R02688 (2-acyl type reaction)
+RCLASS      RC00037  C00641_C01885
+            RC00094  C00162_C00641
+ENZYME      3.1.1.3
+PATHWAY     rn00561  Glycerolipid metabolism
+            rn01100  Metabolic pathways
+MODULE      M00098  Acylglycerol degradation
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.1  Carboxylic-ester hydrolases
+                3.1.1.3
+                 R02687  1,2-Diacyl-sn-glycerol + H2O <=> 1-Acylglycerol + Fatty acid
+ORTHOLOGY   K01046  triacylglycerol lipase [EC:3.1.1.3]
+            K12298  bile salt-stimulated lipase [EC:3.1.1.3 3.1.1.13]
+            K13534  patatin-like phospholipase domain-containing protein 3 [EC:3.1.1.3 2.3.1.-]
+            K14073  pancreatic triacylglycerol lipase [EC:3.1.1.3]
+            K14074  pancreatic lipase-related protein 1 [EC:3.1.1.3]
+            K14075  pancreatic lipase-related protein 2 [EC:3.1.1.3]
+            K14076  pancreatic lipase-related protein 3 [EC:3.1.1.3]
+            K14452  gastric triacylglycerol lipase [EC:3.1.1.3]
+            K14674  TAG lipase / steryl ester hydrolase / phospholipase A2 / LPA acyltransferase [EC:3.1.1.3 3.1.1.13 3.1.1.4 2.3.1.51]
+            K14675  TAG lipase / lysophosphatidylethanolamine acyltransferase [EC:3.1.1.3 2.3.1.-]
+            K16816  patatin-like phospholipase domain-containing protein 2 [EC:3.1.1.3]
+            K17900  lipase ATG15 [EC:3.1.1.3]
+            K22283  hepatic triacylglycerol lipase [EC:3.1.1.3]
+            K22284  endothelial lipase [EC:3.1.1.3]
+///
+
+ENTRY       R02688                      Reaction
+NAME        1,2-diacyl-sn-glycerol acylhydrolase
+DEFINITION  1,2-Diacyl-sn-glycerol + H2O <=> 2-Acylglycerol + Fatty acid
+EQUATION    C00641 + C00001 <=> C02112 + C00162
+COMMENT     see R02687 (1-acyl type reaction)
+RCLASS      RC00020  C00162_C00641
+            RC00041  C00641_C02112
+ENZYME      3.1.1.3
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.1  Carboxylic-ester hydrolases
+                3.1.1.3
+                 R02688  1,2-Diacyl-sn-glycerol + H2O <=> 2-Acylglycerol + Fatty acid
+///
+
+ENTRY       R02689                      Reaction
+NAME        UDP-alpha-D-glucose:1,2-diacyl-sn-glycerol 3-beta-D-glucosyltransferase
+DEFINITION  UDP-glucose + 1,2-Diacyl-sn-glycerol <=> UDP + 3-D-Glucosyl-1,2-diacylglycerol
+EQUATION    C00029 + C00641 <=> C00015 + C04046
+REMARK      Same as: R12898
+RCLASS      RC00005  C00015_C00029
+            RC00059  C00641_C04046
+ENZYME      2.4.1.315       2.4.1.336
+PATHWAY     rn00561  Glycerolipid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.315
+                 R02689  UDP-glucose + 1,2-Diacyl-sn-glycerol <=> UDP + 3-D-Glucosyl-1,2-diacylglycerol
+                2.4.1.336
+                 R02689  UDP-glucose + 1,2-Diacyl-sn-glycerol <=> UDP + 3-D-Glucosyl-1,2-diacylglycerol
+ORTHOLOGY   K03429  processive 1,2-diacylglycerol beta-glucosyltransferase [EC:2.4.1.315]
+            K19003  1,2-diacylglycerol 3-beta-glucosyltransferase [EC:2.4.1.336]
+            K19004  processive 1,2-diacylglycerol beta-glycosyltransferase [EC:2.4.1.315 2.4.1.-]
+            K29114  1,2-diacylglycerol 3-galactosyl/glucosyltransferase [EC:2.4.1.-]
+DBLINKS     RHEA: 17288
+///
+
+ENTRY       R02694                      Reaction
+NAME        2,3-dehydroacyl-CoA:1,2-diacylglycerol O-acyltransferase
+DEFINITION  2,3-Dehydroacyl-CoA + 1,2-Diacyl-sn-glycerol <=> CoA + Triacylglycerol
+EQUATION    C00605 + C00641 <=> C00010 + C00422
+RCLASS      RC00004  C00010_C00605
+            RC00041  C00422_C00641
+ENZYME      2.3.1.20
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.20
+                 R02694  2,3-Dehydroacyl-CoA + 1,2-Diacyl-sn-glycerol <=> CoA + Triacylglycerol
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.3.1.20
+               R02251  Acyl-CoA
+                R02694  2,3-Dehydroacyl-CoA
+///
+
+ENTRY       R02695                      Reaction
+NAME        4-hydroxyphenylacetaldehyde:NAD+ oxidoreductase
+DEFINITION  4-Hydroxyphenylacetaldehyde + NAD+ + H2O <=> 4-Hydroxyphenylacetate + NADH + H+
+EQUATION    C03765 + C00003 + C00001 <=> C00642 + C00004 + C00080
+COMMENT     see R02697 (NADPH)
+RCLASS      RC00001  C00003_C00004
+            RC00080  C00642_C03765
+ENZYME      1.2.1.5         1.2.1.29        1.2.1.39        1.2.1.53
+PATHWAY     rn00350  Tyrosine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.5
+                 R02695  4-Hydroxyphenylacetaldehyde + NAD+ + H2O <=> 4-Hydroxyphenylacetate + NADH + H+
+                1.2.1.29
+                 R02695  4-Hydroxyphenylacetaldehyde + NAD+ + H2O <=> 4-Hydroxyphenylacetate + NADH + H+
+                1.2.1.39
+                 R02695  4-Hydroxyphenylacetaldehyde + NAD+ + H2O <=> 4-Hydroxyphenylacetate + NADH + H+
+                1.2.1.53
+                 R02695  4-Hydroxyphenylacetaldehyde + NAD+ + H2O <=> 4-Hydroxyphenylacetate + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.2.1.5
+               R00538  Aldehyde <=> Carboxylate
+                R02695  4-Hydroxyphenylacetaldehyde <=> 4-Hydroxyphenylacetate
+              1.2.1.29
+               R01486  Aromatic aldehyde <=> Aromatic acid
+                R02695  4-Hydroxyphenylacetaldehyde <=> 4-Hydroxyphenylacetate
+ORTHOLOGY   K00129  aldehyde dehydrogenase (NAD(P)+) [EC:1.2.1.5]
+            K00146  phenylacetaldehyde dehydrogenase [EC:1.2.1.39]
+DBLINKS     RHEA: 17276
+///
+
+ENTRY       R02697                      Reaction
+NAME        4-hydroxyphenylacetaldehyde:NADP+ oxidoreductase
+DEFINITION  4-Hydroxyphenylacetaldehyde + NADP+ + H2O <=> 4-Hydroxyphenylacetate + NADPH + H+
+EQUATION    C03765 + C00006 + C00001 <=> C00642 + C00005 + C00080
+COMMENT     see R02695 (NADH)
+RCLASS      RC00001  C00005_C00006
+            RC00080  C00642_C03765
+ENZYME      1.2.1.5
+PATHWAY     rn00350  Tyrosine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.5
+                 R02697  4-Hydroxyphenylacetaldehyde + NADP+ + H2O <=> 4-Hydroxyphenylacetate + NADPH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.2.1.5
+               R00634  Aldehyde <=> Carboxylate
+                R02697  4-Hydroxyphenylacetaldehyde <=> 4-Hydroxyphenylacetate
+ORTHOLOGY   K00129  aldehyde dehydrogenase (NAD(P)+) [EC:1.2.1.5]
+///
+
+ENTRY       R02701                      Reaction
+NAME        5-hydroxy-L-tryptophan decarboxy-lyase
+DEFINITION  5-Hydroxy-L-tryptophan <=> Serotonin + CO2
+EQUATION    C00643 <=> C00780 + C00011
+RCLASS      RC00299  C00643_C00780
+ENZYME      4.1.1.28
+PATHWAY     rn00380  Tryptophan metabolism
+            rn01100  Metabolic pathways
+MODULE      M00037  Melatonin biosynthesis, animals, tryptophan => serotonin => melatonin
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.1  Carboxy-lyases
+                4.1.1.28
+                 R02701  5-Hydroxy-L-tryptophan <=> Serotonin + CO2
+ORTHOLOGY   K01593  aromatic-L-amino-acid/L-tryptophan decarboxylase [EC:4.1.1.28 4.1.1.105]
+DBLINKS     RHEA: 18536
+///
+
+ENTRY       R02702                      Reaction
+NAME        5-hydroxy-L-tryptophan:oxygen 2,3-dioxygenase (indole-decyclizing)
+DEFINITION  5-Hydroxy-L-tryptophan + Oxygen <=> 5-Hydroxy-N-formylkynurenine
+EQUATION    C00643 + C00007 <=> C05648
+RCLASS      RC00356  C00643_C05648
+ENZYME      1.13.11.52
+PATHWAY     rn00380  Tryptophan metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.13  Acting on single donors with incorporation of molecular oxygen (oxygenases)
+               1.13.11  With incorporation of two atoms of oxygen
+                1.13.11.52
+                 R02702  5-Hydroxy-L-tryptophan + Oxygen <=> 5-Hydroxy-N-formylkynurenine
+ORTHOLOGY   K00463  indoleamine 2,3-dioxygenase [EC:1.13.11.52]
+///
+
+ENTRY       R02703                      Reaction
+NAME        D-mannitol-1-phosphate:NAD+ 5-oxidoreductase
+DEFINITION  D-Mannitol 1-phosphate + NAD+ <=> beta-D-Fructose 6-phosphate + NADH + H+
+EQUATION    C00644 + C00003 <=> C05345 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00085  C00644_C05345
+ENZYME      1.1.1.17
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.17
+                 R02703  D-Mannitol 1-phosphate + NAD+ <=> beta-D-Fructose 6-phosphate + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.17
+               R00758  D-Fructose 6-phosphate
+                R02703  beta-D-Fructose 6-phosphate
+ORTHOLOGY   K00009  mannitol-1-phosphate 5-dehydrogenase [EC:1.1.1.17]
+///

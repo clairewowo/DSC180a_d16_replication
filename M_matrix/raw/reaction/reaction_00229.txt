@@ -1,0 +1,220 @@
+ENTRY       R06987                      Reaction
+NAME        propanoyl-CoA:formate C-propanoyltransferase
+DEFINITION  2-Oxobutanoate + CoA <=> Propanoyl-CoA + Formate
+EQUATION    C00109 + C00010 <=> C00100 + C00058
+RCLASS      RC00004  C00010_C00100
+            RC01181  C00058_C00109
+            RC02833  C00100_C00109
+ENZYME      2.3.1.54
+PATHWAY     rn00640  Propanoate metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.54
+                 R06987  2-Oxobutanoate + CoA <=> Propanoyl-CoA + Formate
+ORTHOLOGY   K00656  formate C-acetyltransferase [EC:2.3.1.54]
+REFERENCE   1  [PMID:9484901]
+  AUTHORS   Hesslinger C, Fairhurst SA, Sawers G
+  TITLE     Novel keto acid formate-lyase and propionate kinase enzymes are components of an anaerobic pathway in Escherichia coli that degrades L-threonine to propionate.
+  JOURNAL   Mol Microbiol 27:477-92 (1998)
+            DOI:10.1046/j.1365-2958.1998.00696.x
+DBLINKS     RHEA: 28057
+///
+
+ENTRY       R06989                      Reaction
+NAME        2,5-dihydro-5-oxofuran-2-acetate lyase (decyclizing)
+DEFINITION  cis,cis-Muconate <=> (S)-5-Oxo-2,5-dihydrofuran-2-acetate
+EQUATION    C02480 <=> C14610
+RCLASS      RC01038  C02480_C14610
+ENZYME      5.5.1.1
+PATHWAY     rn00362  Benzoate degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01220  Degradation of aromatic compounds
+MODULE      M00568  Catechol ortho-cleavage, catechol => 3-oxoadipate
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.5  Intramolecular lyases
+               5.5.1  Intramolecular lyases (only sub-subclass identified to date)
+                5.5.1.1
+                 R06989  cis,cis-Muconate <=> (S)-5-Oxo-2,5-dihydrofuran-2-acetate
+            IUBMB reaction hierarchy [BR:br08202]
+             5. Isomerase reactions
+              5.5.1.1
+               R03959  2,5-Dihydro-5-oxofuran-2-acetate
+                R06989  (S)-5-Oxo-2,5-dihydrofuran-2-acetate
+ORTHOLOGY   K01856  muconate cycloisomerase [EC:5.5.1.1]
+DBLINKS     RHEA: 30034
+///
+
+ENTRY       R06990                      Reaction
+NAME        (S)-5-oxo-2,5-dihydrofuran-2-acetate delta3-delat2-isomerase
+DEFINITION  (S)-5-Oxo-2,5-dihydrofuran-2-acetate <=> 2-Oxo-2,3-dihydrofuran-5-acetate
+EQUATION    C14610 <=> C03586
+RCLASS      RC01109  C03586_C14610
+ENZYME      5.3.3.4
+PATHWAY     rn00362  Benzoate degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01220  Degradation of aromatic compounds
+MODULE      M00568  Catechol ortho-cleavage, catechol => 3-oxoadipate
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.3  Intramolecular oxidoreductases
+               5.3.3  Transposing C=C bonds
+                5.3.3.4
+                 R06990  (S)-5-Oxo-2,5-dihydrofuran-2-acetate <=> 2-Oxo-2,3-dihydrofuran-5-acetate
+ORTHOLOGY   K03464  muconolactone D-isomerase [EC:5.3.3.4]
+DBLINKS     RHEA: 12351
+///
+
+ENTRY       R07000                      Reaction
+NAME        naphthalene,NADPH:oxygen oxidoreductase (RH-hydroxylating or -epoxidizing)
+DEFINITION  Naphthalene + NADPH + Oxygen + H+ <=> (1R,2S)-Naphthalene 1,2-oxide + NADP+ + H2O
+EQUATION    C00829 + C00005 + C00007 + C00080 <=> C14786 + C00006 + C00001
+COMMENT     CYP1A1/2, CYP2B, CYP2E1, CYP2F, CYP2S1, CYP3A4, CYP2A6
+RCLASS      RC00001  C00005_C00006
+            RC01445  C00829_C14786
+ENZYME      1.14.14.1       1.14.14.-
+PATHWAY     rn00980  Metabolism of xenobiotics by cytochrome P450
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.1
+                 R07000  Naphthalene + NADPH + Oxygen + H+ <=> (1R,2S)-Naphthalene 1,2-oxide + NADP+ + H2O
+                1.14.14.-
+                 R07000  Naphthalene + NADPH + Oxygen + H+ <=> (1R,2S)-Naphthalene 1,2-oxide + NADP+ + H2O
+ORTHOLOGY   K07408  cytochrome P450 family 1 subfamily A1 [EC:1.14.14.1]
+            K07409  cytochrome P450 family 1 subfamily A2 [EC:1.14.14.1]
+            K07415  cytochrome P450 family 2 subfamily E1 [EC:1.14.14.-]
+            K07416  cytochrome P450 family 2 subfamily F [EC:1.14.14.1]
+            K07420  cytochrome P450 family 2 subfamily S1 [EC:1.14.14.1]
+            K17683  cytochrome P450 family 2 subfamily A6 [EC:1.14.14.-]
+            K17689  cytochrome P450 family 3 subfamily A4 [EC:1.14.13.32 1.14.14.55 1.14.14.56 1.14.14.57 1.14.14.73 1.14.14.-]
+            K17709  cytochrome P450 family 2 subfamily B6 [EC:1.14.14.-]
+///
+
+ENTRY       R07001                      Reaction
+NAME        naphthalene,NADPH:oxygen oxidoreductase (RH-hydroxylating or -epoxidizing)
+DEFINITION  Naphthalene + NADPH + Oxygen + H+ <=> (1S,2R)-Naphthalene 1,2-oxide + NADP+ + H2O
+EQUATION    C00829 + C00005 + C00007 + C00080 <=> C14787 + C00006 + C00001
+COMMENT     CYP1A1/2, CYP2B, CYP2E1, CYP2F, CYP2S1, CYP3A4, CYP2A6
+RCLASS      RC00001  C00005_C00006
+            RC01445  C00829_C14787
+ENZYME      1.14.14.1       1.14.14.-
+PATHWAY     rn00980  Metabolism of xenobiotics by cytochrome P450
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.1
+                 R07001  Naphthalene + NADPH + Oxygen + H+ <=> (1S,2R)-Naphthalene 1,2-oxide + NADP+ + H2O
+                1.14.14.-
+                 R07001  Naphthalene + NADPH + Oxygen + H+ <=> (1S,2R)-Naphthalene 1,2-oxide + NADP+ + H2O
+ORTHOLOGY   K07408  cytochrome P450 family 1 subfamily A1 [EC:1.14.14.1]
+            K07409  cytochrome P450 family 1 subfamily A2 [EC:1.14.14.1]
+            K07412  cytochrome P450 family 2 subfamily B [EC:1.14.14.1]
+            K07415  cytochrome P450 family 2 subfamily E1 [EC:1.14.14.-]
+            K07416  cytochrome P450 family 2 subfamily F [EC:1.14.14.1]
+            K07420  cytochrome P450 family 2 subfamily S1 [EC:1.14.14.1]
+            K17683  cytochrome P450 family 2 subfamily A6 [EC:1.14.14.-]
+            K17689  cytochrome P450 family 3 subfamily A4 [EC:1.14.13.32 1.14.14.55 1.14.14.56 1.14.14.57 1.14.14.73 1.14.14.-]
+///
+
+ENTRY       R07002                      Reaction
+NAME        (1R)-hydroxy-(2R)-glutathionyl-1,2-dihydronaphthalene glutathione-lyase (epoxide-forming)
+DEFINITION  (1R,2S)-Naphthalene 1,2-oxide + Glutathione <=> (1R)-Hydroxy-(2R)-glutathionyl-1,2-dihydronaphthalene
+EQUATION    C14786 + C00051 <=> C14791
+COMMENT     glutathione S-transferase
+RCLASS      RC01704  C00051_C14791
+            RC01758  C14786_C14791
+ENZYME      2.5.1.18
+PATHWAY     rn00980  Metabolism of xenobiotics by cytochrome P450
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.18
+                 R07002  (1R,2S)-Naphthalene 1,2-oxide + Glutathione <=> (1R)-Hydroxy-(2R)-glutathionyl-1,2-dihydronaphthalene
+ORTHOLOGY   K00799  glutathione S-transferase [EC:2.5.1.18]
+            K04097  prostaglandin-H2 D-isomerase / glutathione transferase [EC:5.3.99.2 2.5.1.18]
+            K13299  glutathione S-transferase kappa 1 [EC:2.5.1.18]
+            K23790  glutathione S-transferase P [EC:2.5.1.18]
+///
+
+ENTRY       R07003                      Reaction
+NAME        (1R)-glutathionyl-(2R)-hydroxy-1,2-dihydronaphthalene glutathione-lyase (epoxide-forming)
+DEFINITION  (1S,2R)-Naphthalene 1,2-oxide + Glutathione <=> (1R)-Glutathionyl-(2R)-hydroxy-1,2-dihydronaphthalene
+EQUATION    C14787 + C00051 <=> C14793
+COMMENT     glutathione S-transferase
+RCLASS      RC01704  C00051_C14793
+            RC01759  C14787_C14793
+ENZYME      2.5.1.18
+PATHWAY     rn00980  Metabolism of xenobiotics by cytochrome P450
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.18
+                 R07003  (1S,2R)-Naphthalene 1,2-oxide + Glutathione <=> (1R)-Glutathionyl-(2R)-hydroxy-1,2-dihydronaphthalene
+ORTHOLOGY   K00799  glutathione S-transferase [EC:2.5.1.18]
+            K04097  prostaglandin-H2 D-isomerase / glutathione transferase [EC:5.3.99.2 2.5.1.18]
+            K13299  glutathione S-transferase kappa 1 [EC:2.5.1.18]
+            K23790  glutathione S-transferase P [EC:2.5.1.18]
+///
+
+ENTRY       R07004                      Reaction
+NAME        (1S)-hydroxy-(2S)-glutathionyl-1,2-dihydronaphthalene glutathione-lyase (epoxide-forming)
+DEFINITION  (1S,2R)-Naphthalene 1,2-oxide + Glutathione <=> (1S)-Hydroxy-(2S)-glutathionyl-1,2-dihydronaphthalene
+EQUATION    C14787 + C00051 <=> C14792
+COMMENT     glutathione S-transferase
+RCLASS      RC01704  C00051_C14792
+            RC01758  C14787_C14792
+ENZYME      2.5.1.18
+PATHWAY     rn00980  Metabolism of xenobiotics by cytochrome P450
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.18
+                 R07004  (1S,2R)-Naphthalene 1,2-oxide + Glutathione <=> (1S)-Hydroxy-(2S)-glutathionyl-1,2-dihydronaphthalene
+ORTHOLOGY   K00799  glutathione S-transferase [EC:2.5.1.18]
+            K04097  prostaglandin-H2 D-isomerase / glutathione transferase [EC:5.3.99.2 2.5.1.18]
+            K13299  glutathione S-transferase kappa 1 [EC:2.5.1.18]
+            K23790  glutathione S-transferase P [EC:2.5.1.18]
+///
+
+ENTRY       R07013                      Reaction
+NAME        (1R,2S)-naphthalene 1,2-oxide hydrolase
+DEFINITION  (1R,2S)-Naphthalene 1,2-oxide + H2O <=> 1,2-Dihydronaphthalene-1,2-diol
+EQUATION    C14786 + C00001 <=> C06205
+RCLASS      RC01728  C06205_C14786
+ENZYME      3.3.2.9
+PATHWAY     rn00980  Metabolism of xenobiotics by cytochrome P450
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.3  Acting on ether bonds
+               3.3.2  Ether hydrolases
+                3.3.2.9
+                 R07013  (1R,2S)-Naphthalene 1,2-oxide + H2O <=> 1,2-Dihydronaphthalene-1,2-diol
+ORTHOLOGY   K01253  microsomal epoxide hydrolase [EC:3.3.2.9]
+///
+
+ENTRY       R07014                      Reaction
+NAME        (1S,2R)-naphthalene 1,2-oxide hydrolase
+DEFINITION  (1S,2R)-Naphthalene 1,2-oxide + H2O <=> 1,2-Dihydronaphthalene-1,2-diol
+EQUATION    C14787 + C00001 <=> C06205
+RCLASS      RC01728  C06205_C14787
+ENZYME      3.3.2.9
+PATHWAY     rn00980  Metabolism of xenobiotics by cytochrome P450
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.3  Acting on ether bonds
+               3.3.2  Ether hydrolases
+                3.3.2.9
+                 R07014  (1S,2R)-Naphthalene 1,2-oxide + H2O <=> 1,2-Dihydronaphthalene-1,2-diol
+ORTHOLOGY   K01253  microsomal epoxide hydrolase [EC:3.3.2.9]
+///

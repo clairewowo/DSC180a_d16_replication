@@ -1,0 +1,379 @@
+ENTRY       R04737                      Reaction
+NAME        (S)-3-hydroxyhexadecanoyl-CoA:NAD+ oxidoreductase
+DEFINITION  (S)-3-Hydroxyhexadecanoyl-CoA + NAD+ <=> 3-Oxopalmitoyl-CoA + NADH + H+
+EQUATION    C05258 + C00003 <=> C05259 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00029  C05258_C05259
+ENZYME      1.1.1.35        1.1.1.211
+PATHWAY     rn00062  Fatty acid elongation
+            rn00071  Fatty acid degradation
+            rn01100  Metabolic pathways
+            rn01212  Fatty acid metabolism
+MODULE      M00085  Fatty acid elongation in mitochondria
+            M00087  beta-Oxidation
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.35
+                 R04737  (S)-3-Hydroxyhexadecanoyl-CoA + NAD+ <=> 3-Oxopalmitoyl-CoA + NADH + H+
+                1.1.1.211
+                 R04737  (S)-3-Hydroxyhexadecanoyl-CoA + NAD+ <=> 3-Oxopalmitoyl-CoA + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.35
+               R01778  (3S)-3-Hydroxyacyl-CoA <=> 3-Oxoacyl-CoA
+                R04737  (S)-3-Hydroxyhexadecanoyl-CoA <=> 3-Oxopalmitoyl-CoA
+              1.1.1.211
+               R01778  (3S)-3-Hydroxyacyl-CoA <=> 3-Oxoacyl-CoA
+                R04737  (S)-3-Hydroxyhexadecanoyl-CoA <=> 3-Oxopalmitoyl-CoA
+ORTHOLOGY   K00022  3-hydroxyacyl-CoA dehydrogenase [EC:1.1.1.35]
+            K01782  3-hydroxyacyl-CoA dehydrogenase / enoyl-CoA hydratase / 3-hydroxybutyryl-CoA epimerase [EC:1.1.1.35 4.2.1.17 5.1.2.3]
+            K01825  3-hydroxyacyl-CoA dehydrogenase / enoyl-CoA hydratase / 3-hydroxybutyryl-CoA epimerase / enoyl-CoA isomerase [EC:1.1.1.35 4.2.1.17 5.1.2.3 5.3.3.8]
+            K07514  enoyl-CoA hydratase / 3-hydroxyacyl-CoA dehydrogenase / 3,2-trans-enoyl-CoA isomerase [EC:4.2.1.17 1.1.1.35 5.3.3.8]
+            K07515  enoyl-CoA hydratase / long-chain 3-hydroxyacyl-CoA dehydrogenase [EC:4.2.1.17 1.1.1.211]
+            K07516  3-hydroxyacyl-CoA dehydrogenase [EC:1.1.1.35]
+            K10527  enoyl-CoA hydratase/3-hydroxyacyl-CoA dehydrogenase [EC:4.2.1.17 1.1.1.35 1.1.1.211]
+DBLINKS     RHEA: 31162
+///
+
+ENTRY       R04738                      Reaction
+NAME        (S)-3-hydroxyhexadecanoyl-CoA hydro-lyase
+DEFINITION  (S)-3-Hydroxyhexadecanoyl-CoA <=> trans-Hexadec-2-enoyl-CoA + H2O
+EQUATION    C05258 <=> C05272 + C00001
+RCLASS      RC01095  C05258_C05272
+ENZYME      4.2.1.17        4.2.1.74
+PATHWAY     rn00062  Fatty acid elongation
+            rn00071  Fatty acid degradation
+            rn01100  Metabolic pathways
+            rn01212  Fatty acid metabolism
+MODULE      M00085  Fatty acid elongation in mitochondria
+            M00087  beta-Oxidation
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.17
+                 R04738  (S)-3-Hydroxyhexadecanoyl-CoA <=> trans-Hexadec-2-enoyl-CoA + H2O
+                4.2.1.74
+                 R04738  (S)-3-Hydroxyhexadecanoyl-CoA <=> trans-Hexadec-2-enoyl-CoA + H2O
+            IUBMB reaction hierarchy [BR:br08202]
+             4. Lyase reactions
+              4.2.1.17
+               R02685  (3S)-3-Hydroxyacyl-CoA <=> trans-2,3-Dehydroacyl-CoA
+                R04738  (S)-3-Hydroxyhexadecanoyl-CoA <=> trans-Hexadec-2-enoyl-CoA
+              4.2.1.74
+               R02685  (3S)-3-Hydroxyacyl-CoA <=> trans-2,3-Dehydroacyl-CoA
+                R04738  (S)-3-Hydroxyhexadecanoyl-CoA <=> trans-Hexadec-2-enoyl-CoA
+ORTHOLOGY   K01692  enoyl-CoA hydratase [EC:4.2.1.17]
+            K01782  3-hydroxyacyl-CoA dehydrogenase / enoyl-CoA hydratase / 3-hydroxybutyryl-CoA epimerase [EC:1.1.1.35 4.2.1.17 5.1.2.3]
+            K01825  3-hydroxyacyl-CoA dehydrogenase / enoyl-CoA hydratase / 3-hydroxybutyryl-CoA epimerase / enoyl-CoA isomerase [EC:1.1.1.35 4.2.1.17 5.1.2.3 5.3.3.8]
+            K07511  enoyl-CoA hydratase [EC:4.2.1.17]
+            K07514  enoyl-CoA hydratase / 3-hydroxyacyl-CoA dehydrogenase / 3,2-trans-enoyl-CoA isomerase [EC:4.2.1.17 1.1.1.35 5.3.3.8]
+            K07515  enoyl-CoA hydratase / long-chain 3-hydroxyacyl-CoA dehydrogenase [EC:4.2.1.17 1.1.1.211]
+            K10527  enoyl-CoA hydratase/3-hydroxyacyl-CoA dehydrogenase [EC:4.2.1.17 1.1.1.35 1.1.1.211]
+            K13767  enoyl-CoA hydratase [EC:4.2.1.17]
+DBLINKS     RHEA: 31166
+///
+
+ENTRY       R04739                      Reaction
+NAME        (S)-3-hydroxytetradecanoyl-CoA:NAD+ oxidoreductase
+DEFINITION  (S)-3-Hydroxytetradecanoyl-CoA + NAD+ <=> 3-Oxotetradecanoyl-CoA + NADH
+EQUATION    C05260 + C00003 <=> C05261 + C00004
+RCLASS      RC00001  C00003_C00004
+            RC00029  C05260_C05261
+ENZYME      1.1.1.35        1.1.1.211
+PATHWAY     rn00062  Fatty acid elongation
+            rn00071  Fatty acid degradation
+            rn01100  Metabolic pathways
+            rn01212  Fatty acid metabolism
+MODULE      M00085  Fatty acid elongation in mitochondria
+            M00087  beta-Oxidation
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.35
+                 R04739  (S)-3-Hydroxytetradecanoyl-CoA + NAD+ <=> 3-Oxotetradecanoyl-CoA + NADH
+                1.1.1.211
+                 R04739  (S)-3-Hydroxytetradecanoyl-CoA + NAD+ <=> 3-Oxotetradecanoyl-CoA + NADH
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.35
+               R01778  (3S)-3-Hydroxyacyl-CoA <=> 3-Oxoacyl-CoA
+                R04739  (S)-3-Hydroxytetradecanoyl-CoA <=> 3-Oxotetradecanoyl-CoA
+              1.1.1.211
+               R01778  (3S)-3-Hydroxyacyl-CoA <=> 3-Oxoacyl-CoA
+                R04739  (S)-3-Hydroxytetradecanoyl-CoA <=> 3-Oxotetradecanoyl-CoA
+ORTHOLOGY   K00022  3-hydroxyacyl-CoA dehydrogenase [EC:1.1.1.35]
+            K01782  3-hydroxyacyl-CoA dehydrogenase / enoyl-CoA hydratase / 3-hydroxybutyryl-CoA epimerase [EC:1.1.1.35 4.2.1.17 5.1.2.3]
+            K01825  3-hydroxyacyl-CoA dehydrogenase / enoyl-CoA hydratase / 3-hydroxybutyryl-CoA epimerase / enoyl-CoA isomerase [EC:1.1.1.35 4.2.1.17 5.1.2.3 5.3.3.8]
+            K07514  enoyl-CoA hydratase / 3-hydroxyacyl-CoA dehydrogenase / 3,2-trans-enoyl-CoA isomerase [EC:4.2.1.17 1.1.1.35 5.3.3.8]
+            K07515  enoyl-CoA hydratase / long-chain 3-hydroxyacyl-CoA dehydrogenase [EC:4.2.1.17 1.1.1.211]
+            K07516  3-hydroxyacyl-CoA dehydrogenase [EC:1.1.1.35]
+            K10527  enoyl-CoA hydratase/3-hydroxyacyl-CoA dehydrogenase [EC:4.2.1.17 1.1.1.35 1.1.1.211]
+DBLINKS     RHEA: 31170
+///
+
+ENTRY       R04740                      Reaction
+NAME        (S)-3-hydroxytetradecanoyl-CoA hydro-lyase
+DEFINITION  (S)-3-Hydroxytetradecanoyl-CoA <=> trans-Tetradec-2-enoyl-CoA + H2O
+EQUATION    C05260 <=> C05273 + C00001
+RCLASS      RC01095  C05260_C05273
+ENZYME      4.2.1.17        4.2.1.74
+PATHWAY     rn00062  Fatty acid elongation
+            rn00071  Fatty acid degradation
+            rn01100  Metabolic pathways
+            rn01212  Fatty acid metabolism
+MODULE      M00085  Fatty acid elongation in mitochondria
+            M00087  beta-Oxidation
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.17
+                 R04740  (S)-3-Hydroxytetradecanoyl-CoA <=> trans-Tetradec-2-enoyl-CoA + H2O
+                4.2.1.74
+                 R04740  (S)-3-Hydroxytetradecanoyl-CoA <=> trans-Tetradec-2-enoyl-CoA + H2O
+            IUBMB reaction hierarchy [BR:br08202]
+             4. Lyase reactions
+              4.2.1.17
+               R02685  (3S)-3-Hydroxyacyl-CoA <=> trans-2,3-Dehydroacyl-CoA
+                R04740  (S)-3-Hydroxytetradecanoyl-CoA <=> trans-Tetradec-2-enoyl-CoA
+              4.2.1.74
+               R02685  (3S)-3-Hydroxyacyl-CoA <=> trans-2,3-Dehydroacyl-CoA
+                R04740  (S)-3-Hydroxytetradecanoyl-CoA <=> trans-Tetradec-2-enoyl-CoA
+ORTHOLOGY   K01692  enoyl-CoA hydratase [EC:4.2.1.17]
+            K01782  3-hydroxyacyl-CoA dehydrogenase / enoyl-CoA hydratase / 3-hydroxybutyryl-CoA epimerase [EC:1.1.1.35 4.2.1.17 5.1.2.3]
+            K01825  3-hydroxyacyl-CoA dehydrogenase / enoyl-CoA hydratase / 3-hydroxybutyryl-CoA epimerase / enoyl-CoA isomerase [EC:1.1.1.35 4.2.1.17 5.1.2.3 5.3.3.8]
+            K07511  enoyl-CoA hydratase [EC:4.2.1.17]
+            K07514  enoyl-CoA hydratase / 3-hydroxyacyl-CoA dehydrogenase / 3,2-trans-enoyl-CoA isomerase [EC:4.2.1.17 1.1.1.35 5.3.3.8]
+            K07515  enoyl-CoA hydratase / long-chain 3-hydroxyacyl-CoA dehydrogenase [EC:4.2.1.17 1.1.1.211]
+            K10527  enoyl-CoA hydratase/3-hydroxyacyl-CoA dehydrogenase [EC:4.2.1.17 1.1.1.35 1.1.1.211]
+            K13767  enoyl-CoA hydratase [EC:4.2.1.17]
+DBLINKS     RHEA: 31174
+///
+
+ENTRY       R04741                      Reaction
+NAME        (S)-3-hydroxydodecanoyl-CoA:NAD+ oxidoreductase
+DEFINITION  (S)-3-Hydroxydodecanoyl-CoA + NAD+ <=> 3-Oxododecanoyl-CoA + NADH + H+
+EQUATION    C05262 + C00003 <=> C05263 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00029  C05262_C05263
+ENZYME      1.1.1.35        1.1.1.211
+PATHWAY     rn00062  Fatty acid elongation
+            rn00071  Fatty acid degradation
+            rn01100  Metabolic pathways
+            rn01212  Fatty acid metabolism
+MODULE      M00085  Fatty acid elongation in mitochondria
+            M00087  beta-Oxidation
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.35
+                 R04741  (S)-3-Hydroxydodecanoyl-CoA + NAD+ <=> 3-Oxododecanoyl-CoA + NADH + H+
+                1.1.1.211
+                 R04741  (S)-3-Hydroxydodecanoyl-CoA + NAD+ <=> 3-Oxododecanoyl-CoA + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.35
+               R01778  (3S)-3-Hydroxyacyl-CoA <=> 3-Oxoacyl-CoA
+                R04741  (S)-3-Hydroxydodecanoyl-CoA <=> 3-Oxododecanoyl-CoA
+              1.1.1.211
+               R01778  (3S)-3-Hydroxyacyl-CoA <=> 3-Oxoacyl-CoA
+                R04741  (S)-3-Hydroxydodecanoyl-CoA <=> 3-Oxododecanoyl-CoA
+ORTHOLOGY   K00022  3-hydroxyacyl-CoA dehydrogenase [EC:1.1.1.35]
+            K01782  3-hydroxyacyl-CoA dehydrogenase / enoyl-CoA hydratase / 3-hydroxybutyryl-CoA epimerase [EC:1.1.1.35 4.2.1.17 5.1.2.3]
+            K01825  3-hydroxyacyl-CoA dehydrogenase / enoyl-CoA hydratase / 3-hydroxybutyryl-CoA epimerase / enoyl-CoA isomerase [EC:1.1.1.35 4.2.1.17 5.1.2.3 5.3.3.8]
+            K07514  enoyl-CoA hydratase / 3-hydroxyacyl-CoA dehydrogenase / 3,2-trans-enoyl-CoA isomerase [EC:4.2.1.17 1.1.1.35 5.3.3.8]
+            K07515  enoyl-CoA hydratase / long-chain 3-hydroxyacyl-CoA dehydrogenase [EC:4.2.1.17 1.1.1.211]
+            K07516  3-hydroxyacyl-CoA dehydrogenase [EC:1.1.1.35]
+            K10527  enoyl-CoA hydratase/3-hydroxyacyl-CoA dehydrogenase [EC:4.2.1.17 1.1.1.35 1.1.1.211]
+DBLINKS     RHEA: 31182
+///
+
+ENTRY       R04742                      Reaction
+NAME        decanoyl-CoA:acetyl-CoA C-acyltransferase
+DEFINITION  Decanoyl-CoA + Acetyl-CoA <=> CoA + 3-Oxododecanoyl-CoA
+EQUATION    C05274 + C00024 <=> C00010 + C05263
+RCLASS      RC00004  C00010_C05274
+            RC00326  C00024_C05263
+ENZYME      2.3.1.16
+PATHWAY     rn00062  Fatty acid elongation
+            rn00071  Fatty acid degradation
+            rn01100  Metabolic pathways
+            rn01212  Fatty acid metabolism
+MODULE      M00085  Fatty acid elongation in mitochondria
+            M00087  beta-Oxidation
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.16
+                 R04742  Decanoyl-CoA + Acetyl-CoA <=> CoA + 3-Oxododecanoyl-CoA
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.3.1.16
+               R00391  Acyl-CoA <=> 3-Oxoacyl-CoA
+                R04742  Decanoyl-CoA <=> 3-Oxododecanoyl-CoA
+ORTHOLOGY   K00632  acetyl-CoA acyltransferase [EC:2.3.1.16]
+            K07508  acetyl-CoA acyltransferase 2 [EC:2.3.1.16]
+            K07509  acetyl-CoA acyltransferase [EC:2.3.1.16]
+            K07513  acetyl-CoA acyltransferase 1 [EC:2.3.1.16]
+DBLINKS     RHEA: 31186
+///
+
+ENTRY       R04743                      Reaction
+NAME        (S)-hydroxydecanoyl-CoA:NAD+ oxidoreductase
+DEFINITION  (S)-Hydroxydecanoyl-CoA + NAD+ <=> 3-Oxodecanoyl-CoA + NADH + H+
+EQUATION    C05264 + C00003 <=> C05265 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00029  C05264_C05265
+ENZYME      1.1.1.35        1.1.1.211
+PATHWAY     rn00062  Fatty acid elongation
+            rn00071  Fatty acid degradation
+            rn01100  Metabolic pathways
+            rn01212  Fatty acid metabolism
+MODULE      M00085  Fatty acid elongation in mitochondria
+            M00087  beta-Oxidation
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.35
+                 R04743  (S)-Hydroxydecanoyl-CoA + NAD+ <=> 3-Oxodecanoyl-CoA + NADH + H+
+                1.1.1.211
+                 R04743  (S)-Hydroxydecanoyl-CoA + NAD+ <=> 3-Oxodecanoyl-CoA + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.35
+               R01778  (3S)-3-Hydroxyacyl-CoA <=> 3-Oxoacyl-CoA
+                R04743  (S)-Hydroxydecanoyl-CoA <=> 3-Oxodecanoyl-CoA
+              1.1.1.211
+               R01778  (3S)-3-Hydroxyacyl-CoA <=> 3-Oxoacyl-CoA
+                R04743  (S)-Hydroxydecanoyl-CoA <=> 3-Oxodecanoyl-CoA
+ORTHOLOGY   K00022  3-hydroxyacyl-CoA dehydrogenase [EC:1.1.1.35]
+            K07514  enoyl-CoA hydratase / 3-hydroxyacyl-CoA dehydrogenase / 3,2-trans-enoyl-CoA isomerase [EC:4.2.1.17 1.1.1.35 5.3.3.8]
+            K07515  enoyl-CoA hydratase / long-chain 3-hydroxyacyl-CoA dehydrogenase [EC:4.2.1.17 1.1.1.211]
+            K07516  3-hydroxyacyl-CoA dehydrogenase [EC:1.1.1.35]
+            K10527  enoyl-CoA hydratase/3-hydroxyacyl-CoA dehydrogenase [EC:4.2.1.17 1.1.1.35 1.1.1.211]
+DBLINKS     RHEA: 31190
+///
+
+ENTRY       R04744                      Reaction
+NAME        (S)-hydroxydecanoyl-CoA hydro-lyase
+DEFINITION  (S)-Hydroxydecanoyl-CoA <=> trans-Dec-2-enoyl-CoA + H2O
+EQUATION    C05264 <=> C05275 + C00001
+RCLASS      RC01095  C05264_C05275
+ENZYME      4.2.1.17        4.2.1.74
+PATHWAY     rn00062  Fatty acid elongation
+            rn00071  Fatty acid degradation
+            rn01100  Metabolic pathways
+            rn01212  Fatty acid metabolism
+MODULE      M00085  Fatty acid elongation in mitochondria
+            M00087  beta-Oxidation
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.17
+                 R04744  (S)-Hydroxydecanoyl-CoA <=> trans-Dec-2-enoyl-CoA + H2O
+                4.2.1.74
+                 R04744  (S)-Hydroxydecanoyl-CoA <=> trans-Dec-2-enoyl-CoA + H2O
+            IUBMB reaction hierarchy [BR:br08202]
+             4. Lyase reactions
+              4.2.1.17
+               R02685  (3S)-3-Hydroxyacyl-CoA <=> trans-2,3-Dehydroacyl-CoA
+                R04744  (S)-Hydroxydecanoyl-CoA <=> trans-Dec-2-enoyl-CoA
+              4.2.1.74
+               R02685  (3S)-3-Hydroxyacyl-CoA <=> trans-2,3-Dehydroacyl-CoA
+                R04744  (S)-Hydroxydecanoyl-CoA <=> trans-Dec-2-enoyl-CoA
+ORTHOLOGY   K01692  enoyl-CoA hydratase [EC:4.2.1.17]
+            K01782  3-hydroxyacyl-CoA dehydrogenase / enoyl-CoA hydratase / 3-hydroxybutyryl-CoA epimerase [EC:1.1.1.35 4.2.1.17 5.1.2.3]
+            K01825  3-hydroxyacyl-CoA dehydrogenase / enoyl-CoA hydratase / 3-hydroxybutyryl-CoA epimerase / enoyl-CoA isomerase [EC:1.1.1.35 4.2.1.17 5.1.2.3 5.3.3.8]
+            K07511  enoyl-CoA hydratase [EC:4.2.1.17]
+            K07514  enoyl-CoA hydratase / 3-hydroxyacyl-CoA dehydrogenase / 3,2-trans-enoyl-CoA isomerase [EC:4.2.1.17 1.1.1.35 5.3.3.8]
+            K07515  enoyl-CoA hydratase / long-chain 3-hydroxyacyl-CoA dehydrogenase [EC:4.2.1.17 1.1.1.211]
+            K10527  enoyl-CoA hydratase/3-hydroxyacyl-CoA dehydrogenase [EC:4.2.1.17 1.1.1.35 1.1.1.211]
+            K13767  enoyl-CoA hydratase [EC:4.2.1.17]
+DBLINKS     RHEA: 31194
+///
+
+ENTRY       R04745                      Reaction
+NAME        (S)-hydroxyoctanoyl-CoA:NAD+ oxidoreductase
+DEFINITION  (S)-3-Hydroxyoctanoyl-CoA + NAD+ <=> 3-Oxooctanoyl-CoA + NADH + H+
+EQUATION    C05266 + C00003 <=> C05267 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00029  C05266_C05267
+ENZYME      1.1.1.35        1.1.1.211
+PATHWAY     rn00062  Fatty acid elongation
+            rn00071  Fatty acid degradation
+            rn01100  Metabolic pathways
+            rn01212  Fatty acid metabolism
+MODULE      M00085  Fatty acid elongation in mitochondria
+            M00087  beta-Oxidation
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.35
+                 R04745  (S)-3-Hydroxyoctanoyl-CoA + NAD+ <=> 3-Oxooctanoyl-CoA + NADH + H+
+                1.1.1.211
+                 R04745  (S)-3-Hydroxyoctanoyl-CoA + NAD+ <=> 3-Oxooctanoyl-CoA + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.35
+               R01778  (3S)-3-Hydroxyacyl-CoA <=> 3-Oxoacyl-CoA
+                R04745  (S)-3-Hydroxyoctanoyl-CoA <=> 3-Oxooctanoyl-CoA
+              1.1.1.211
+               R01778  (3S)-3-Hydroxyacyl-CoA <=> 3-Oxoacyl-CoA
+                R04745  (S)-3-Hydroxyoctanoyl-CoA <=> 3-Oxooctanoyl-CoA
+ORTHOLOGY   K00022  3-hydroxyacyl-CoA dehydrogenase [EC:1.1.1.35]
+            K01782  3-hydroxyacyl-CoA dehydrogenase / enoyl-CoA hydratase / 3-hydroxybutyryl-CoA epimerase [EC:1.1.1.35 4.2.1.17 5.1.2.3]
+            K01825  3-hydroxyacyl-CoA dehydrogenase / enoyl-CoA hydratase / 3-hydroxybutyryl-CoA epimerase / enoyl-CoA isomerase [EC:1.1.1.35 4.2.1.17 5.1.2.3 5.3.3.8]
+            K07514  enoyl-CoA hydratase / 3-hydroxyacyl-CoA dehydrogenase / 3,2-trans-enoyl-CoA isomerase [EC:4.2.1.17 1.1.1.35 5.3.3.8]
+            K07515  enoyl-CoA hydratase / long-chain 3-hydroxyacyl-CoA dehydrogenase [EC:4.2.1.17 1.1.1.211]
+            K07516  3-hydroxyacyl-CoA dehydrogenase [EC:1.1.1.35]
+            K10527  enoyl-CoA hydratase/3-hydroxyacyl-CoA dehydrogenase [EC:4.2.1.17 1.1.1.35 1.1.1.211]
+DBLINKS     RHEA: 31198
+///
+
+ENTRY       R04746                      Reaction
+NAME        (S)-hydroxyoctanoyl-CoA hydro-lyase
+DEFINITION  (S)-3-Hydroxyoctanoyl-CoA <=> trans-Oct-2-enoyl-CoA + H2O
+EQUATION    C05266 <=> C05276 + C00001
+RCLASS      RC01095  C05266_C05276
+ENZYME      4.2.1.17        4.2.1.74
+PATHWAY     rn00062  Fatty acid elongation
+            rn00071  Fatty acid degradation
+            rn01100  Metabolic pathways
+            rn01212  Fatty acid metabolism
+MODULE      M00085  Fatty acid elongation in mitochondria
+            M00087  beta-Oxidation
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.17
+                 R04746  (S)-3-Hydroxyoctanoyl-CoA <=> trans-Oct-2-enoyl-CoA + H2O
+                4.2.1.74
+                 R04746  (S)-3-Hydroxyoctanoyl-CoA <=> trans-Oct-2-enoyl-CoA + H2O
+            IUBMB reaction hierarchy [BR:br08202]
+             4. Lyase reactions
+              4.2.1.17
+               R02685  (3S)-3-Hydroxyacyl-CoA <=> trans-2,3-Dehydroacyl-CoA
+                R04746  (S)-3-Hydroxyoctanoyl-CoA <=> trans-Oct-2-enoyl-CoA
+              4.2.1.74
+               R02685  (3S)-3-Hydroxyacyl-CoA <=> trans-2,3-Dehydroacyl-CoA
+                R04746  (S)-3-Hydroxyoctanoyl-CoA <=> trans-Oct-2-enoyl-CoA
+ORTHOLOGY   K01692  enoyl-CoA hydratase [EC:4.2.1.17]
+            K01782  3-hydroxyacyl-CoA dehydrogenase / enoyl-CoA hydratase / 3-hydroxybutyryl-CoA epimerase [EC:1.1.1.35 4.2.1.17 5.1.2.3]
+            K01825  3-hydroxyacyl-CoA dehydrogenase / enoyl-CoA hydratase / 3-hydroxybutyryl-CoA epimerase / enoyl-CoA isomerase [EC:1.1.1.35 4.2.1.17 5.1.2.3 5.3.3.8]
+            K07511  enoyl-CoA hydratase [EC:4.2.1.17]
+            K07514  enoyl-CoA hydratase / 3-hydroxyacyl-CoA dehydrogenase / 3,2-trans-enoyl-CoA isomerase [EC:4.2.1.17 1.1.1.35 5.3.3.8]
+            K07515  enoyl-CoA hydratase / long-chain 3-hydroxyacyl-CoA dehydrogenase [EC:4.2.1.17 1.1.1.211]
+            K10527  enoyl-CoA hydratase/3-hydroxyacyl-CoA dehydrogenase [EC:4.2.1.17 1.1.1.35 1.1.1.211]
+            K13767  enoyl-CoA hydratase [EC:4.2.1.17]
+DBLINKS     RHEA: 31202
+///

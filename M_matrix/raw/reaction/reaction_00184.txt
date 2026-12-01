@@ -1,0 +1,230 @@
+ENTRY       R04881                      Reaction
+NAME        S-adenosyl-L-methionine:catechol O-methyltransferase
+DEFINITION  S-Adenosyl-L-methionine + 3,4-Dihydroxyphenylethyleneglycol <=> S-Adenosyl-L-homocysteine + 3-Methoxy-4-hydroxyphenylethyleneglycol
+EQUATION    C00019 + C05576 <=> C00021 + C05594
+RCLASS      RC00003  C00019_C00021
+            RC00392  C05576_C05594
+ENZYME      2.1.1.6
+PATHWAY     rn00350  Tyrosine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.6
+                 R04881  S-Adenosyl-L-methionine + 3,4-Dihydroxyphenylethyleneglycol <=> S-Adenosyl-L-homocysteine + 3-Methoxy-4-hydroxyphenylethyleneglycol
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.1.1.6
+               R07330  Catechol <=> Guaiacol
+                R04881  3,4-Dihydroxyphenylethyleneglycol <=> 3-Methoxy-4-hydroxyphenylethyleneglycol
+ORTHOLOGY   K00545  catechol O-methyltransferase [EC:2.1.1.6]
+///
+
+ENTRY       R04882                      Reaction
+NAME        3,4-dihydroxymandelaldehyde:NAD+ oxidoreductase
+DEFINITION  3,4-Dihydroxymandelaldehyde + NAD+ + H2O <=> 3,4-Dihydroxymandelate + NADH + H+
+EQUATION    C05577 + C00003 + C00001 <=> C05580 + C00004 + C00080
+COMMENT     see R04883 (NADPH)
+RCLASS      RC00001  C00003_C00004
+            RC00242  C05577_C05580
+ENZYME      1.2.1.5
+PATHWAY     rn00350  Tyrosine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.5
+                 R04882  3,4-Dihydroxymandelaldehyde + NAD+ + H2O <=> 3,4-Dihydroxymandelate + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.2.1.5
+               R00538  Aldehyde <=> Carboxylate
+                R04882  3,4-Dihydroxymandelaldehyde <=> 3,4-Dihydroxymandelate
+ORTHOLOGY   K00129  aldehyde dehydrogenase (NAD(P)+) [EC:1.2.1.5]
+///
+
+ENTRY       R04883                      Reaction
+NAME        3,4-dihydroxymandelaldehyde:NADP+ oxidoreductase
+DEFINITION  3,4-Dihydroxymandelaldehyde + NADP+ + H2O <=> 3,4-Dihydroxymandelate + NADPH + H+
+EQUATION    C05577 + C00006 + C00001 <=> C05580 + C00005 + C00080
+COMMENT     see R04882 (NADH)
+RCLASS      RC00001  C00005_C00006
+            RC00242  C05577_C05580
+ENZYME      1.2.1.5
+PATHWAY     rn00350  Tyrosine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.5
+                 R04883  3,4-Dihydroxymandelaldehyde + NADP+ + H2O <=> 3,4-Dihydroxymandelate + NADPH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.2.1.5
+               R00634  Aldehyde <=> Carboxylate
+                R04883  3,4-Dihydroxymandelaldehyde <=> 3,4-Dihydroxymandelate
+ORTHOLOGY   K00129  aldehyde dehydrogenase (NAD(P)+) [EC:1.2.1.5]
+///
+
+ENTRY       R04884                      Reaction
+NAME        5,6-dihydroxyindole:oxygen oxidoreductase
+DEFINITION  2 5,6-Dihydroxyindole + Oxygen <=> 2 Indole-5,6-quinone + 2 H2O
+EQUATION    2 C05578 + C00007 <=> 2 C05579 + 2 C00001
+RCLASS      RC00180  C05578_C05579
+ENZYME      1.14.18.1
+PATHWAY     rn00350  Tyrosine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.18  With another compound as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.18.1
+                 R04884  2 5,6-Dihydroxyindole + Oxygen <=> 2 Indole-5,6-quinone + 2 H2O
+ORTHOLOGY   K00505  tyrosinase [EC:1.14.18.1]
+DBLINKS     RHEA: 33518
+///
+
+ENTRY       R04887                      Reaction
+NAME        S-adenosyl-L-methionine:catechol O-methyltransferase
+DEFINITION  S-Adenosyl-L-methionine + 3,4-Dihydroxymandelate <=> S-Adenosyl-L-homocysteine + 3-Methoxy-4-hydroxymandelate
+EQUATION    C00019 + C05580 <=> C00021 + C05584
+RCLASS      RC00003  C00019_C00021
+            RC00392  C05580_C05584
+ENZYME      2.1.1.6
+PATHWAY     rn00350  Tyrosine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.6
+                 R04887  S-Adenosyl-L-methionine + 3,4-Dihydroxymandelate <=> S-Adenosyl-L-homocysteine + 3-Methoxy-4-hydroxymandelate
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.1.1.6
+               R07330  Catechol <=> Guaiacol
+                R04887  3,4-Dihydroxymandelate <=> 3-Methoxy-4-hydroxymandelate
+ORTHOLOGY   K00545  catechol O-methyltransferase [EC:2.1.1.6]
+///
+
+ENTRY       R04888                      Reaction
+NAME        3-methoxy-4-hydroxyphenylacetaldehyde:NAD+ oxidoreductase
+DEFINITION  3-Methoxy-4-hydroxyphenylacetaldehyde + NAD+ + H2O <=> Homovanillate + NADH + H+
+EQUATION    C05581 + C00003 + C00001 <=> C05582 + C00004 + C00080
+COMMENT     see R04889 (NADPH)
+RCLASS      RC00001  C00003_C00004
+            RC00080  C05581_C05582
+ENZYME      1.2.1.5
+PATHWAY     rn00350  Tyrosine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.5
+                 R04888  3-Methoxy-4-hydroxyphenylacetaldehyde + NAD+ + H2O <=> Homovanillate + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.2.1.5
+               R00538  Aldehyde <=> Carboxylate
+                R04888  3,4-Dihydroxymandelaldehyde <=> Homovanillate
+ORTHOLOGY   K00129  aldehyde dehydrogenase (NAD(P)+) [EC:1.2.1.5]
+///
+
+ENTRY       R04889                      Reaction
+NAME        3-methoxy-4-hydroxyphenylacetaldehyde:NADP+ oxidoreductase
+DEFINITION  3-Methoxy-4-hydroxyphenylacetaldehyde + NADP+ + H2O <=> Homovanillate + NADPH + H+
+EQUATION    C05581 + C00006 + C00001 <=> C05582 + C00005 + C00080
+COMMENT     see R04888 (NADPH)
+RCLASS      RC00001  C00005_C00006
+            RC00080  C05581_C05582
+ENZYME      1.2.1.5
+PATHWAY     rn00350  Tyrosine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.5
+                 R04889  3-Methoxy-4-hydroxyphenylacetaldehyde + NADP+ + H2O <=> Homovanillate + NADPH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.2.1.5
+               R00634  Aldehyde <=> Carboxylate
+                R04889  3-Methoxy-4-hydroxyphenylacetaldehyde <=> Homovanillate
+ORTHOLOGY   K00129  aldehyde dehydrogenase (NAD(P)+) [EC:1.2.1.5]
+///
+
+ENTRY       R04890                      Reaction
+NAME        3-methoxytyramine:oxygen oxidoreductase (deaminating) (copper-containing)
+DEFINITION  3-Methoxytyramine + H2O + Oxygen <=> 3-Methoxy-4-hydroxyphenylacetaldehyde + Hydrogen peroxide + Ammonia
+EQUATION    C05587 + C00001 + C00007 <=> C05581 + C00027 + C00014
+RCLASS      RC00062  C05581_C05587
+            RC02755  C00007_C00027
+ENZYME      1.4.3.4
+PATHWAY     rn00350  Tyrosine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.3  With oxygen as acceptor
+                1.4.3.4
+                 R04890  3-Methoxytyramine + H2O + Oxygen <=> 3-Methoxy-4-hydroxyphenylacetaldehyde + Hydrogen peroxide + Ammonia
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.4.3.4
+               R11354  RCH2NHR' <=> Aldehyde
+                R04890  3-Methoxytyramine <=> 3-Methoxy-4-hydroxyphenylacetaldehyde
+ORTHOLOGY   K00274  monoamine oxidase [EC:1.4.3.4]
+///
+
+ENTRY       R04891                      Reaction
+NAME        3-methoxy-4-hydroxyphenylglycolaldehyde:NAD+ oxidoreductase
+DEFINITION  3-Methoxy-4-hydroxyphenylglycolaldehyde + NAD+ + H2O <=> 3-Methoxy-4-hydroxymandelate + NADH + H+
+EQUATION    C05583 + C00003 + C00001 <=> C05584 + C00004 + C00080
+COMMENT     see R04892 (NADPH)
+RCLASS      RC00001  C00003_C00004
+            RC00242  C05583_C05584
+ENZYME      1.2.1.5
+PATHWAY     rn00350  Tyrosine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.5
+                 R04891  3-Methoxy-4-hydroxyphenylglycolaldehyde + NAD+ + H2O <=> 3-Methoxy-4-hydroxymandelate + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.2.1.5
+               R00538  Aldehyde <=> Carboxylate
+                R04891  3-Methoxy-4-hydroxyphenylglycolaldehyde <=> 3-Methoxy-4-hydroxymandelate
+ORTHOLOGY   K00129  aldehyde dehydrogenase (NAD(P)+) [EC:1.2.1.5]
+///
+
+ENTRY       R04892                      Reaction
+NAME        3-methoxy-4-hydroxyphenylglycolaldehyde:NADP+ oxidoreductase
+DEFINITION  3-Methoxy-4-hydroxyphenylglycolaldehyde + NADP+ + H2O <=> 3-Methoxy-4-hydroxymandelate + NADPH + H+
+EQUATION    C05583 + C00006 + C00001 <=> C05584 + C00005 + C00080
+COMMENT     see R04891 (NADH)
+RCLASS      RC00001  C00005_C00006
+            RC00242  C05583_C05584
+ENZYME      1.2.1.5
+PATHWAY     rn00350  Tyrosine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.5
+                 R04892  3-Methoxy-4-hydroxyphenylglycolaldehyde + NADP+ + H2O <=> 3-Methoxy-4-hydroxymandelate + NADPH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.2.1.5
+               R00634  Aldehyde <=> Carboxylate
+                R04892  3-Methoxy-4-hydroxyphenylglycolaldehyde <=> 3-Methoxy-4-hydroxymandelate
+ORTHOLOGY   K00129  aldehyde dehydrogenase (NAD(P)+) [EC:1.2.1.5]
+///

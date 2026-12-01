@@ -1,0 +1,178 @@
+ENTRY       R09128                      Reaction
+NAME        2-chloroethanol:cytochrome c oxidoreductase
+DEFINITION  2-Chloroethanol + 2 Ferricytochrome cL <=> Chloroacetaldehyde + 2 Ferrocytochrome cL + 2 H+
+EQUATION    C06753 + 2 C18233 <=> C06754 + 2 C18234 + 2 C00080
+RCLASS      RC00087  C06753_C06754
+ENZYME      1.1.2.7
+PATHWAY     rn00625  Chloroalkane and chloroalkene degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.2  With a cytochrome as acceptor
+                1.1.2.7
+                 R09128  2-Chloroethanol + 2 Ferricytochrome cL <=> Chloroacetaldehyde + 2 Ferrocytochrome cL + 2 H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.2.7
+               R10713  Primary alcohol <=> Aldehyde
+                R09128  2-Chloroethanol <=> Chloroacetaldehyde
+ORTHOLOGY   K14028  methanol dehydrogenase (cytochrome c) subunit 1 [EC:1.1.2.7]
+            K14029  methanol dehydrogenase (cytochrome c) subunit 2 [EC:1.1.2.7]
+///
+
+ENTRY       R09129                      Reaction
+NAME        S-(hydroxymethyl)mycothiol:NAD+ oxidoreductase
+DEFINITION  S-(Hydroxymethyl)mycothiol + NAD+ <=> S-Formylmycothiol + NADH + H+
+EQUATION    C18235 + C00003 <=> C06718 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC01715  C06718_C18235
+ENZYME      1.1.1.306
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.306
+                 R09129  S-(Hydroxymethyl)mycothiol + NAD+ <=> S-Formylmycothiol + NADH + H+
+ORTHOLOGY   K00153  S-(hydroxymethyl)mycothiol dehydrogenase [EC:1.1.1.306]
+DBLINKS     RHEA: 28505
+///
+
+ENTRY       R09134                      Reaction
+NAME        tetrachlorocatechol:oxygen 1,2-oxidoreductase
+DEFINITION  Tetrachlorocatechol + Oxygen <=> Tetrachloro-cis,cis-muconate
+EQUATION    C18240 + C00007 <=> C18241
+RCLASS      RC01366  C18240_C18241
+ENZYME      1.13.11.1
+PATHWAY     rn00361  Chlorocyclohexane and chlorobenzene degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.13  Acting on single donors with incorporation of molecular oxygen (oxygenases)
+               1.13.11  With incorporation of two atoms of oxygen
+                1.13.11.1
+                 R09134  Tetrachlorocatechol + Oxygen <=> Tetrachloro-cis,cis-muconate
+ORTHOLOGY   K03381  catechol 1,2-dioxygenase [EC:1.13.11.1]
+///
+
+ENTRY       R09135                      Reaction
+NAME        2,3,5-trichlorodienelactone lyase (decyclizing)
+DEFINITION  Tetrachloro-cis,cis-muconate <=> 2,3,5-Trichlorodienelactone + Hydrochloric acid
+EQUATION    C18241 <=> C18242 + C01327
+RCLASS      RC02448  C18241_C18242
+ENZYME      5.5.1.7
+PATHWAY     rn00361  Chlorocyclohexane and chlorobenzene degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.5  Intramolecular lyases
+               5.5.1  Intramolecular lyases (only sub-subclass identified to date)
+                5.5.1.7
+                 R09135  Tetrachloro-cis,cis-muconate <=> 2,3,5-Trichlorodienelactone + Hydrochloric acid
+ORTHOLOGY   K01860  chloromuconate cycloisomerase [EC:5.5.1.7]
+///
+
+ENTRY       R09136                      Reaction
+NAME        2,3,5-trichlorodienelactone lactonohydrolase
+DEFINITION  2,3,5-Trichlorodienelactone + H2O <=> 2,3,5-Trichloromaleylacetate
+EQUATION    C18242 + C00001 <=> C18243
+RCLASS      RC02441  C18242_C18243
+ENZYME      3.1.1.45
+PATHWAY     rn00361  Chlorocyclohexane and chlorobenzene degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.1  Carboxylic-ester hydrolases
+                3.1.1.45
+                 R09136  2,3,5-Trichlorodienelactone + H2O <=> 2,3,5-Trichloromaleylacetate
+ORTHOLOGY   K01061  carboxymethylenebutenolidase [EC:3.1.1.45]
+///
+
+ENTRY       R09137                      Reaction
+NAME        2,4-dichloro-3-oxoadipate:NAD+ oxidoreductase
+DEFINITION  2,3,5-Trichloromaleylacetate + 2 NADH + 2 H+ <=> 2,4-Dichloro-3-oxoadipate + 2 NAD+ + Hydrochloric acid
+EQUATION    C18243 + 2 C00004 + 2 C00080 <=> C18244 + 2 C00003 + C01327
+RCLASS      RC00001  C00003_C00004
+            RC02442  C18243_C18244
+ENZYME      1.3.1.32
+PATHWAY     rn00361  Chlorocyclohexane and chlorobenzene degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.1  With NAD+ or NADP+ as acceptor
+                1.3.1.32
+                 R09137  2,3,5-Trichloromaleylacetate + 2 NADH + 2 H+ <=> 2,4-Dichloro-3-oxoadipate + 2 NAD+ + Hydrochloric acid
+ORTHOLOGY   K00217  maleylacetate reductase [EC:1.3.1.32]
+///
+
+ENTRY       R09138                      Reaction
+NAME        2,4-dichloro-3-oxoadipate:NADP+ oxidoreductase
+DEFINITION  2,3,5-Trichloromaleylacetate + 2 NADPH + 2 H+ <=> 2,4-Dichloro-3-oxoadipate + 2 NADP+ + Hydrochloric acid
+EQUATION    C18243 + 2 C00005 + 2 C00080 <=> C18244 + 2 C00006 + C01327
+RCLASS      RC00001  C00005_C00006
+            RC02442  C18243_C18244
+ENZYME      1.3.1.32
+PATHWAY     rn00361  Chlorocyclohexane and chlorobenzene degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.1  With NAD+ or NADP+ as acceptor
+                1.3.1.32
+                 R09138  2,3,5-Trichloromaleylacetate + 2 NADPH + 2 H+ <=> 2,4-Dichloro-3-oxoadipate + 2 NADP+ + Hydrochloric acid
+ORTHOLOGY   K00217  maleylacetate reductase [EC:1.3.1.32]
+///
+
+ENTRY       R09215                      Reaction
+NAME        chloromuconate chloromuconate
+DEFINITION  3,5-Dichloro-2-methylmuconate <=> 3,5-Dichloro-2-methylmuconolactone
+EQUATION    C18303 <=> C18308
+RCLASS      RC02464  C18303_C18308
+ENZYME      5.5.1.7
+PATHWAY     rn00623  Toluene degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.5  Intramolecular lyases
+               5.5.1  Intramolecular lyases (only sub-subclass identified to date)
+                5.5.1.7
+                 R09215  3,5-Dichloro-2-methylmuconate <=> 3,5-Dichloro-2-methylmuconolactone
+ORTHOLOGY   K01860  chloromuconate cycloisomerase [EC:5.5.1.7]
+///
+
+ENTRY       R09217                      Reaction
+NAME        chloromuconate cycloisomerase
+DEFINITION  3,5-Dichloro-2-methylmuconolactone <=> 3-Chloro-2-methyldienelactone + Hydrochloric acid
+EQUATION    C18308 <=> C18309 + C01327
+RCLASS      RC02465  C18308_C18309
+ENZYME      5.5.1.7
+PATHWAY     rn00623  Toluene degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             5. Isomerase reactions
+              5.5  Intramolecular lyases
+               5.5.1  Intramolecular lyases (only sub-subclass identified to date)
+                5.5.1.7
+                 R09217  3,5-Dichloro-2-methylmuconolactone <=> 3-Chloro-2-methyldienelactone + Hydrochloric acid
+ORTHOLOGY   K01860  chloromuconate cycloisomerase [EC:5.5.1.7]
+///
+
+ENTRY       R09220                      Reaction
+NAME        dienelactone hydrolase
+DEFINITION  3-Chloro-2-methyldienelactone + H2O <=> 3-Chloro-2-methylmaleylacetate
+EQUATION    C18309 + C00001 <=> C18310
+RCLASS      RC02467  C18309_C18310
+ENZYME      3.1.1.45
+PATHWAY     rn00623  Toluene degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.1  Carboxylic-ester hydrolases
+                3.1.1.45
+                 R09220  3-Chloro-2-methyldienelactone + H2O <=> 3-Chloro-2-methylmaleylacetate
+ORTHOLOGY   K01061  carboxymethylenebutenolidase [EC:3.1.1.45]
+///

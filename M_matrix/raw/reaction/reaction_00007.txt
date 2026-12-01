@@ -1,0 +1,260 @@
+ENTRY       R00161                      Reaction
+NAME        ATP:FMN adenylyltransferase
+DEFINITION  ATP + FMN <=> Diphosphate + FAD
+EQUATION    C00002 + C00061 <=> C00013 + C00016
+RCLASS      RC00002  C00016_C00061
+ENZYME      2.7.7.2
+PATHWAY     rn00740  Riboflavin metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01240  Biosynthesis of cofactors
+MODULE      M00125  Riboflavin biosynthesis, plants and bacteria, GTP => riboflavin/FMN/FAD
+            M00911  Riboflavin biosynthesis, fungi, GTP => riboflavin/FMN/FAD
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.7  Nucleotidyltransferases
+                2.7.7.2
+                 R00161  ATP + FMN <=> Diphosphate + FAD
+ORTHOLOGY   K00953  FAD synthetase [EC:2.7.7.2]
+            K11753  riboflavin kinase / FMN adenylyltransferase [EC:2.7.1.26 2.7.7.2]
+            K14656  FAD synthetase [EC:2.7.7.2]
+            K22949  FAD synthetase [EC:2.7.7.2]
+DBLINKS     RHEA: 17240
+///
+
+ENTRY       R00162                      Reaction
+NAME        ATP:protein phosphotransferase;
+            ATP:protein phosphotransferase (Ca2+/calmodulin-dependent)
+DEFINITION  ATP + Protein <=> ADP + Phosphoprotein
+EQUATION    C00002 + C00017 <=> C00008 + C00562
+COMMENT     general reaction
+RCLASS      RC00002  C00002_C00008
+ENZYME      2.7.11.1        2.7.11.8        2.7.11.9        2.7.11.10       
+            2.7.11.11       2.7.11.12       2.7.11.13       2.7.11.17       
+            2.7.11.21       2.7.11.22       2.7.11.24       2.7.11.25       
+            2.7.11.30       2.7.12.1        2.7.12.2
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.11  Protein-serine/threonine kinases
+                2.7.11.1
+                 R00162  ATP + Protein <=> ADP + Phosphoprotein
+                2.7.11.8
+                 R00162  ATP + Protein <=> ADP + Phosphoprotein
+                2.7.11.9
+                 R00162  ATP + Protein <=> ADP + Phosphoprotein
+                2.7.11.10
+                 R00162  ATP + Protein <=> ADP + Phosphoprotein
+                2.7.11.11
+                 R00162  ATP + Protein <=> ADP + Phosphoprotein
+                2.7.11.12
+                 R00162  ATP + Protein <=> ADP + Phosphoprotein
+                2.7.11.13
+                 R00162  ATP + Protein <=> ADP + Phosphoprotein
+                2.7.11.17
+                 R00162  ATP + Protein <=> ADP + Phosphoprotein
+                2.7.11.21
+                 R00162  ATP + Protein <=> ADP + Phosphoprotein
+                2.7.11.22
+                 R00162  ATP + Protein <=> ADP + Phosphoprotein
+                2.7.11.24
+                 R00162  ATP + Protein <=> ADP + Phosphoprotein
+                2.7.11.25
+                 R00162  ATP + Protein <=> ADP + Phosphoprotein
+                2.7.11.30
+                 R00162  ATP + Protein <=> ADP + Phosphoprotein
+               2.7.12  Dual-specificity kinases (those acting on Ser/Thr and Tyr residues)
+                2.7.12.1
+                 R00162  ATP + Protein <=> ADP + Phosphoprotein
+                2.7.12.2
+                 R00162  ATP + Protein <=> ADP + Phosphoprotein
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.7.11.17
+               R00162  Protein <=> Phosphoprotein
+              2.7.12.1
+               R00162  Protein <=> Phosphoprotein
+              2.7.12.2
+               R00162  Protein <=> Phosphoprotein
+DBLINKS     RHEA: 17992 46611
+///
+
+ENTRY       R00164                      Reaction
+NAME        phosphoprotein phosphohydrolase
+DEFINITION  Phosphoprotein + H2O <=> Protein + Orthophosphate
+EQUATION    C00562 + C00001 <=> C00017 + C00009
+ENZYME      3.1.3.16
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.3  Phosphoric-monoester hydrolases
+                3.1.3.16
+                 R00164  Phosphoprotein + H2O <=> Protein + Orthophosphate
+DBLINKS     RHEA: 20632 47007
+///
+
+ENTRY       R00173                      Reaction
+NAME        pyridoxal-5'-phosphate phosphohydrolase
+DEFINITION  Pyridoxal phosphate + H2O <=> Pyridoxal + Orthophosphate
+EQUATION    C00018 + C00001 <=> C00250 + C00009
+RCLASS      RC00017  C00018_C00250
+ENZYME      3.1.3.74
+PATHWAY     rn00750  Vitamin B6 metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.3  Phosphoric-monoester hydrolases
+                3.1.3.74
+                 R00173  Pyridoxal phosphate + H2O <=> Pyridoxal + Orthophosphate
+ORTHOLOGY   K07758  pyridoxal phosphatase [EC:3.1.3.74]
+            K13248  pyridoxal phosphate phosphatase PHOSPHO2 [EC:3.1.3.74]
+            K28853  pyridoxal phosphatase [EC:3.1.3.74]
+            K28854  sugar-phosphatase / pyridoxal phosphatase [EC:3.1.3.23 3.1.3.74]
+DBLINKS     RHEA: 20536
+///
+
+ENTRY       R00174                      Reaction
+NAME        ATP:pyridoxal 5'-phosphotransferase
+DEFINITION  ATP + Pyridoxal <=> ADP + Pyridoxal phosphate
+EQUATION    C00002 + C00250 <=> C00008 + C00018
+RCLASS      RC00002  C00002_C00008
+            RC00017  C00018_C00250
+ENZYME      2.7.1.35
+PATHWAY     rn00750  Vitamin B6 metabolism
+            rn01240  Biosynthesis of cofactors
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.35
+                 R00174  ATP + Pyridoxal <=> ADP + Pyridoxal phosphate
+ORTHOLOGY   K00868  pyridoxine kinase [EC:2.7.1.35]
+DBLINKS     RHEA: 10227
+///
+
+ENTRY       R00177                      Reaction
+NAME        ATP:L-methionine S-adenosyltransferase
+DEFINITION  Orthophosphate + Diphosphate + S-Adenosyl-L-methionine <=> ATP + L-Methionine + H2O
+EQUATION    C00009 + C00013 + C00019 <=> C00002 + C00073 + C00001
+COMMENT     possibly intermediate (triphosphate, see [CPD:C00536])
+RCLASS      RC00021  C00019_C00073
+ENZYME      2.5.1.6
+PATHWAY     rn00270  Cysteine and methionine metabolism
+            rn00670  One carbon pool by folate
+            rn00999  Biosynthesis of various plant secondary metabolites
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01230  Biosynthesis of amino acids
+            rn01240  Biosynthesis of cofactors
+MODULE      M00034  Methionine salvage pathway
+            M00035  Methionine degradation
+            M00368  Ethylene biosynthesis, methionine => ethylene
+            M00609  Cysteine biosynthesis, methionine => cysteine
+            M00953  Mugineic acid biosynthesis, methionine => 3-epihydroxymugineic acid
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.6
+                 R00177  Orthophosphate + Diphosphate + S-Adenosyl-L-methionine <=> ATP + L-Methionine + H2O
+ORTHOLOGY   K00789  S-adenosylmethionine synthetase [EC:2.5.1.6]
+DBLINKS     RHEA: 21083
+///
+
+ENTRY       R00178                      Reaction
+NAME        S-adenosyl-L-methionine carboxy-lyase [S-adenosyl 3-(methylsulfanyl)propylamine-forming]
+DEFINITION  S-Adenosyl-L-methionine + H+ <=> S-Adenosylmethioninamine + CO2
+EQUATION    C00019 + C00080 <=> C01137 + C00011
+RCLASS      RC00299  C00019_C01137
+ENZYME      4.1.1.50
+PATHWAY     rn00270  Cysteine and methionine metabolism
+            rn00330  Arginine and proline metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00034  Methionine salvage pathway
+            M00133  Polyamine biosynthesis, arginine => agmatine => putrescine => spermidine
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.1  Carboxy-lyases
+                4.1.1.50
+                 R00178  S-Adenosyl-L-methionine + H+ <=> S-Adenosylmethioninamine + CO2
+ORTHOLOGY   K01611  S-adenosylmethionine decarboxylase [EC:4.1.1.50]
+DBLINKS     RHEA: 15984
+///
+
+ENTRY       R00182                      Reaction
+NAME        AMP phosphoribohydrolase
+DEFINITION  AMP + H2O <=> Adenine + D-Ribose 5-phosphate
+EQUATION    C00020 + C00001 <=> C00147 + C00117
+RCLASS      RC00063  C00020_C00147
+            RC00318  C00020_C00117
+ENZYME      3.2.2.4
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.2  Glycosylases
+               3.2.2  Hydrolysing N-glycosyl compounds
+                3.2.2.4
+                 R00182  AMP + H2O <=> Adenine + D-Ribose 5-phosphate
+ORTHOLOGY   K01241  AMP nucleosidase [EC:3.2.2.4]
+            K06966  pyrimidine/purine-5'-nucleotide nucleosidase [EC:3.2.2.10 3.2.2.-]
+DBLINKS     RHEA: 20132
+///
+
+ENTRY       R00183                      Reaction
+NAME        adenosine 5'-monophosphate phosphohydrolase
+DEFINITION  AMP + H2O <=> Adenosine + Orthophosphate
+EQUATION    C00020 + C00001 <=> C00212 + C00009
+RCLASS      RC00017  C00020_C00212
+ENZYME      3.1.3.5
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+            rn01232  Nucleotide metabolism
+MODULE      M00958  Adenine ribonucleotide degradation, AMP => Urate
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.3  Phosphoric-monoester hydrolases
+                3.1.3.5
+                 R00183  AMP + H2O <=> Adenosine + Orthophosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.1.3.5
+               R07297  5'-Ribonucleotide <=> Ribonucleoside
+                R00183  AMP <=> Adenosine
+ORTHOLOGY   K01081  5'-nucleotidase [EC:3.1.3.5]
+            K02566  5'-nucleotidase [EC:3.1.3.5]
+            K03787  5'/3'-nucleotidase [EC:3.1.3.5 3.1.3.6]
+            K08693  2',3'-cyclic-nucleotide 2'-phosphodiesterase / 3'-nucleotidase / 5'-nucleotidase [EC:3.1.4.16 3.1.3.6 3.1.3.5]
+            K11751  5'-nucleotidase / UDP-sugar diphosphatase [EC:3.1.3.5 3.6.1.45]
+            K19970  5'-nucleotidase [EC:3.1.3.5]
+DBLINKS     RHEA: 29378
+///
+
+ENTRY       R00184                      Reaction
+NAME        P1,P4-bis(5'-adenosyl)-tetraphosphate adenylohydrolase
+DEFINITION  P1,P4-Bis(5'-adenosyl)tetraphosphate + H2O <=> ATP + AMP
+EQUATION    C01260 + C00001 <=> C00002 + C00020
+RCLASS      RC00002  C00002_C01260  C00020_C01260
+ENZYME      3.6.1.17        3.6.1.61
+PATHWAY     rn00230  Purine metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.6  Acting on acid anhydrides
+               3.6.1  In phosphorus-containing anhydrides
+                3.6.1.17
+                 R00184  P1,P4-Bis(5'-adenosyl)tetraphosphate + H2O <=> ATP + AMP
+                3.6.1.61
+                 R00184  P1,P4-Bis(5'-adenosyl)tetraphosphate + H2O <=> ATP + AMP
+ORTHOLOGY   K01518  bis(5'-nucleosidyl)-tetraphosphatase [EC:3.6.1.17]
+            K18445  diadenosine hexaphosphate hydrolase (ATP-forming) [EC:3.6.1.61]
+            K26955  bis(5'-nucleosidyl)-tetraphosphatase [EC:3.6.1.17]
+DBLINKS     RHEA: 32042
+///

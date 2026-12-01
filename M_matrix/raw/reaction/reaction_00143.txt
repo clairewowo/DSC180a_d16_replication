@@ -1,0 +1,205 @@
+ENTRY       R03421                      Reaction
+NAME        N4-(beta-N-acetyl-D-glucosaminyl)-L-asparagine amidohydrolase
+DEFINITION  N4-(Acetyl-beta-D-glucosaminyl)asparagine + H2O <=> N-Acetyl-beta-D-glucosaminylamine + L-Aspartate
+EQUATION    C04540 + C00001 <=> C01239 + C00049
+RCLASS      RC00090  C00049_C04540
+            RC00166  C01239_C04540
+ENZYME      3.5.1.26
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.1  In linear amides
+                3.5.1.26
+                 R03421  N4-(Acetyl-beta-D-glucosaminyl)asparagine + H2O <=> N-Acetyl-beta-D-glucosaminylamine + L-Aspartate
+DBLINKS     RHEA: 11547
+///
+
+ENTRY       R03423                      Reaction
+NAME        nucleoside-2',3'-cyclic-phosphate 3'-nucleotidohydrolase
+DEFINITION  2',3'-Cyclic nucleotide + H2O <=> Nucleoside 3'-phosphate
+EQUATION    C01240 + C00001 <=> C03419
+RCLASS      RC00296  C01240_C03419
+ENZYME      3.1.4.16
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.1  Acting on ester bonds
+               3.1.4  Phosphoric-diester hydrolases
+                3.1.4.16
+                 R03423  2',3'-Cyclic nucleotide + H2O <=> Nucleoside 3'-phosphate
+            IUBMB reaction hierarchy [BR:br08202]
+             3. Hydrolase reactions
+              3.1.4.16
+               R03423  2',3'-Cyclic nucleotide <=> Nucleoside 3'-phosphate
+DBLINKS     RHEA: 19624
+///
+
+ENTRY       R03424                      Reaction
+NAME        S-adenosyl-L-methionine:phosphatidyl-N-methylethanolamine N-methyltransferase
+DEFINITION  S-Adenosyl-L-methionine + Phosphatidyl-N-methylethanolamine <=> S-Adenosyl-L-homocysteine + Phosphatidyl-N-dimethylethanolamine
+EQUATION    C00019 + C01241 <=> C00021 + C04308
+COMMENT     subsequently R01320
+RCLASS      RC00003  C00019_C00021
+            RC00181  C01241_C04308
+ENZYME      2.1.1.16        2.1.1.71
+PATHWAY     rn00564  Glycerophospholipid metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00091  Phosphatidylcholine (PC) biosynthesis, PE => PC
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.16
+                 R03424  S-Adenosyl-L-methionine + Phosphatidyl-N-methylethanolamine <=> S-Adenosyl-L-homocysteine + Phosphatidyl-N-dimethylethanolamine
+                2.1.1.71
+                 R03424  S-Adenosyl-L-methionine + Phosphatidyl-N-methylethanolamine <=> S-Adenosyl-L-homocysteine + Phosphatidyl-N-dimethylethanolamine
+ORTHOLOGY   K00550  phosphatidyl-N-methylethanolamine N-methyltransferase [EC:2.1.1.71]
+            K00551  phosphatidylethanolamine/phosphatidyl-N-methylethanolamine N-methyltransferase [EC:2.1.1.17 2.1.1.71]
+            K00570  phosphatidylethanolamine/phosphatidyl-N-methylethanolamine N-methyltransferase [EC:2.1.1.17 2.1.1.71]
+DBLINKS     RHEA: 32738
+///
+
+ENTRY       R03425                      Reaction
+NAME        glycine:lipoylprotein oxidoreductase (decarboxylating and acceptor-aminomethylating)
+DEFINITION  Glycine + Lipoylprotein <=> [Protein]-S8-aminomethyldihydrolipoyllysine + CO2
+EQUATION    C00037 + C02051 <=> C01242 + C00011
+COMMENT     a part step of glycine cleavage system (see R01221, R03425+R04125+R03815)
+RCLASS      RC00929  C01242_C02051
+            RC02880  C00037_C01242
+ENZYME      1.4.4.2
+PATHWAY     rn00260  Glycine, serine and threonine metabolism
+            rn00785  Lipoic acid metabolism
+            rn01100  Metabolic pathways
+            rn01200  Carbon metabolism
+MODULE      M00621  Glycine cleavage system
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.4  Acting on the CH-NH2 group of donors
+               1.4.4  With a disulfide as acceptor
+                1.4.4.2
+                 R03425  Glycine + Lipoylprotein <=> [Protein]-S8-aminomethyldihydrolipoyllysine + CO2
+ORTHOLOGY   K00281  glycine cleavage system P protein (glycine dehydrogenase) [EC:1.4.4.2]
+            K00282  glycine cleavage system P protein (glycine dehydrogenase) subunit 1 [EC:1.4.4.2]
+            K00283  glycine cleavage system P protein (glycine dehydrogenase) subunit 2 [EC:1.4.4.2]
+DBLINKS     RHEA: 24307
+///
+
+ENTRY       R03431                      Reaction
+NAME        3-(3,5-diiodo-4-hydroxyphenyl)lactate:NAD+ oxidoreductase
+DEFINITION  3-(3,5-Diiodo-4-hydroxyphenyl)lactate + NAD+ <=> 3,5-Diiodo-4-hydroxyphenylpyruvate + NADH + H+
+EQUATION    C04367 + C00003 <=> C01244 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00031  C01244_C04367
+ENZYME      1.1.1.37
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.37
+                 R03431  3-(3,5-Diiodo-4-hydroxyphenyl)lactate + NAD+ <=> 3,5-Diiodo-4-hydroxyphenylpyruvate + NADH + H+
+DBLINKS     RHEA: 20296
+///
+
+ENTRY       R03443                      Reaction
+NAME        N-acetyl-L-glutamate-5-semialdehyde:NADP+ 5-oxidoreductase (phosphrylating)
+DEFINITION  N-Acetyl-L-glutamate 5-semialdehyde + Orthophosphate + NADP+ <=> N-Acetyl-L-glutamate 5-phosphate + NADPH + H+
+EQUATION    C01250 + C00009 + C00006 <=> C04133 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00684  C01250_C04133
+ENZYME      1.2.1.38
+PATHWAY     rn00220  Arginine biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01210  2-Oxocarboxylic acid metabolism
+            rn01230  Biosynthesis of amino acids
+MODULE      M00028  Ornithine biosynthesis, glutamate => ornithine
+            M00845  Arginine biosynthesis, glutamate => acetylcitrulline => arginine
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.38
+                 R03443  N-Acetyl-L-glutamate 5-semialdehyde + Orthophosphate + NADP+ <=> N-Acetyl-L-glutamate 5-phosphate + NADPH + H+
+ORTHOLOGY   K00145  N-acetyl-gamma-glutamyl-phosphate reductase [EC:1.2.1.38]
+            K12659  N-acetyl-gamma-glutamyl-phosphate reductase / acetylglutamate kinase [EC:1.2.1.38 2.7.2.8]
+DBLINKS     RHEA: 21591
+///
+
+ENTRY       R03447                      Reaction
+NAME        NAD+:[dinitrogen reductase](ADP-D-ribosyl)transferase
+DEFINITION  NAD+ + [Dinitrogen reductase] <=> Nicotinamide + ADP-D-ribosyl-[dinitrogen reductase]
+EQUATION    C00003 + C03315 <=> C00153 + C01253
+RCLASS      RC00033  C00003_C00153
+            RC00178  C01253_C03315
+ENZYME      2.4.2.37
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.2  Pentosyltransferases
+                2.4.2.37
+                 R03447  NAD+ + [Dinitrogen reductase] <=> Nicotinamide + ADP-D-ribosyl-[dinitrogen reductase]
+DBLINKS     RHEA: 18080
+///
+
+ENTRY       R03448                      Reaction
+NAME        1,8-diazacyclotetradecane-2,9-dione lactamhydrolase
+DEFINITION  1,8-Diazacyclotetradecane-2,9-dione + H2O <=> N-(6-Aminohexanoyl)-6-aminohexanoate
+EQUATION    C04277 + C00001 <=> C01255
+RCLASS      RC00931  C01255_C04277
+ENZYME      3.5.2.12
+PATHWAY     rn00930  Caprolactam degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.2  In cyclic amides
+                3.5.2.12
+                 R03448  1,8-Diazacyclotetradecane-2,9-dione + H2O <=> N-(6-Aminohexanoyl)-6-aminohexanoate
+ORTHOLOGY   K01471  6-aminohexanoate-cyclic-dimer hydrolase [EC:3.5.2.12]
+DBLINKS     RHEA: 16228
+///
+
+ENTRY       R03457                      Reaction
+NAME        D-erythro-1-(imidazol-4-yl)glycerol 3-phosphate hydro-lyase
+DEFINITION  D-erythro-1-(Imidazol-4-yl)glycerol 3-phosphate <=> 3-(Imidazol-4-yl)-2-oxopropyl phosphate + H2O
+EQUATION    C04666 <=> C01267 + C00001
+RCLASS      RC00932  C01267_C04666
+ENZYME      4.2.1.19
+PATHWAY     rn00340  Histidine metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01230  Biosynthesis of amino acids
+MODULE      M00026  Histidine biosynthesis, PRPP => histidine
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.2  Carbon-oxygen lyases
+               4.2.1  Hydro-lyases
+                4.2.1.19
+                 R03457  D-erythro-1-(Imidazol-4-yl)glycerol 3-phosphate <=> 3-(Imidazol-4-yl)-2-oxopropyl phosphate + H2O
+ORTHOLOGY   K01089  imidazoleglycerol-phosphate dehydratase / histidinol-phosphatase [EC:4.2.1.19 3.1.3.15]
+            K01693  imidazoleglycerol-phosphate dehydratase [EC:4.2.1.19]
+DBLINKS     RHEA: 11043
+///
+
+ENTRY       R03458                      Reaction
+NAME        5-amino-6-(5-phosphoribitylamino)uracil:NADP+ 1'-oxidoreductase
+DEFINITION  5-Amino-6-(5'-phospho-D-ribitylamino)uracil + NADP+ <=> 5-Amino-6-(5'-phosphoribosylamino)uracil + NADPH + H+
+EQUATION    C04454 + C00006 <=> C01268 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00933  C01268_C04454
+ENZYME      1.1.1.193
+PATHWAY     rn00740  Riboflavin metabolism
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01240  Biosynthesis of cofactors
+MODULE      M00125  Riboflavin biosynthesis, plants and bacteria, GTP => riboflavin/FMN/FAD
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.193
+                 R03458  5-Amino-6-(5'-phospho-D-ribitylamino)uracil + NADP+ <=> 5-Amino-6-(5'-phosphoribosylamino)uracil + NADPH + H+
+ORTHOLOGY   K00082  5-amino-6-(5-phosphoribosylamino)uracil reductase [EC:1.1.1.193]
+            K11752  diaminohydroxyphosphoribosylaminopyrimidine deaminase / 5-amino-6-(5-phosphoribosylamino)uracil reductase [EC:3.5.4.26 1.1.1.193]
+DBLINKS     RHEA: 17848
+///

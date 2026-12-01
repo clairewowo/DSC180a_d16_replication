@@ -1,0 +1,230 @@
+ENTRY       R02656                      Reaction
+NAME        gentisate:oxygen 1,2-oxidoreductase (decyclizing)
+DEFINITION  2,5-Dihydroxybenzoate + Oxygen <=> Maleylpyruvate
+EQUATION    C00628 + C00007 <=> C02167
+RCLASS      RC00764  C00628_C02167
+ENZYME      1.13.11.4
+PATHWAY     rn00350  Tyrosine metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.13  Acting on single donors with incorporation of molecular oxygen (oxygenases)
+               1.13.11  With incorporation of two atoms of oxygen
+                1.13.11.4
+                 R02656  2,5-Dihydroxybenzoate + Oxygen <=> Maleylpyruvate
+ORTHOLOGY   K00450  gentisate 1,2-dioxygenase [EC:1.13.11.4]
+DBLINKS     RHEA: 18240
+///
+
+ENTRY       R02658                      Reaction
+NAME        ATP:2-dehydro-D-gluconate 6-phosphate
+DEFINITION  ATP + 2-Keto-D-gluconic acid <=> ADP + 6-Phospho-2-dehydro-D-gluconate
+EQUATION    C00002 + C06473 <=> C00008 + C01218
+RCLASS      RC00002  C00002_C00008
+            RC00017  C01218_C06473
+ENZYME      2.7.1.13
+PATHWAY     rn00030  Pentose phosphate pathway
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.7  Transferring phosphorus-containing groups
+               2.7.1  Phosphotransferases with an alcohol group as acceptor
+                2.7.1.13
+                 R02658  ATP + 2-Keto-D-gluconic acid <=> ADP + 6-Phospho-2-dehydro-D-gluconate
+ORTHOLOGY   K11441  dehydrogluconokinase [EC:2.7.1.13]
+DBLINKS     RHEA: 10791
+///
+
+ENTRY       R02661                      Reaction
+NAME        2-methylpropanoyl-CoA:(acceptor) 2,3-oxidoreductase
+DEFINITION  2-Methylpropanoyl-CoA + Acceptor <=> 2-Methylprop-2-enoyl-CoA + Reduced acceptor
+EQUATION    C00630 + C00028 <=> C03460 + C00030
+RCLASS      RC00148  C00630_C03460
+ENZYME      1.3.8.1         1.3.8.5         1.3.8.7         1.3.99.-
+PATHWAY     rn00280  Valine, leucine and isoleucine degradation
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.3  Acting on the CH-CH group of donors
+               1.3.8  With a flavin as acceptor
+                1.3.8.1
+                 R02661  2-Methylpropanoyl-CoA + Acceptor <=> 2-Methylprop-2-enoyl-CoA + Reduced acceptor
+                1.3.8.5
+                 R02661  2-Methylpropanoyl-CoA + Acceptor <=> 2-Methylprop-2-enoyl-CoA + Reduced acceptor
+                1.3.8.7
+                 R02661  2-Methylpropanoyl-CoA + Acceptor <=> 2-Methylprop-2-enoyl-CoA + Reduced acceptor
+               1.3.99  With unknown physiological acceptors
+                1.3.99.-
+                 R02661  2-Methylpropanoyl-CoA + Acceptor <=> 2-Methylprop-2-enoyl-CoA + Reduced acceptor
+ORTHOLOGY   K00248  butyryl-CoA dehydrogenase [EC:1.3.8.1]
+            K00249  acyl-CoA dehydrogenase [EC:1.3.8.7]
+            K09478  short-chain 2-methylacyl-CoA dehydrogenase [EC:1.3.8.5]
+            K11410  short-chain 2-methylacyl-CoA dehydrogenase [EC:1.3.8.5]
+            K11538  isobutyryl-CoA dehydrogenase [EC:1.3.99.-]
+REFERENCE   1  [PMID:12359132]
+  AUTHORS   Nguyen TV, Andresen BS, Corydon TJ, Ghisla S, Abd-El Razik N, Mohsen AW, Cederbaum SD, Roe DS, Roe CR, Lench NJ, Vockley J
+  TITLE     Identification of isobutyryl-CoA dehydrogenase and its deficiency in humans.
+  JOURNAL   Mol Genet Metab 77:68-79 (2002)
+            DOI:10.1016/S1096-7192(02)00152-X
+REFERENCE   2  [PMID:11013134]
+  AUTHORS   Andresen BS, Christensen E, Corydon TJ, Bross P, Pilgaard B, Wanders RJ, Ruiter JP, Simonsen H, Winter V, Knudsen I, Schroeder LD, Gregersen N, Skovby F
+  TITLE     Isolated 2-methylbutyrylglycinuria caused by short/branched-chain acyl-CoA dehydrogenase deficiency: identification of a new enzyme defect, resolution of its molecular basis, and evidence for distinct acyl-CoA dehydrogenases in isoleucine and valine metabolism.
+  JOURNAL   Am J Hum Genet 67:1095-103 (2000)
+            DOI:10.1086/303105
+///
+
+ENTRY       R02662                      Reaction
+NAME        2-methylpropanoyl-CoA:enzyme N6-(dihydrolipoyl)lysine S-(2-methylpropanoyl)transferase
+DEFINITION  2-Methylpropanoyl-CoA + Enzyme N6-(dihydrolipoyl)lysine <=> CoA + [Dihydrolipoyllysine-residue (2-methylpropanoyl)transferase] S-(2-methylpropanoyl)dihydrolipoyllysine
+EQUATION    C00630 + C15973 <=> C00010 + C15977
+COMMENT     3-methyl-2-oxobutanoate dehydrogenase complexes:dihydrolipoyllysine-residue (2-methylpropanoyl)transferase
+            a part of multi-step reaction (see R01701+R02662+R07618, possibly identical to R01210)
+            following after R01701
+RCLASS      RC00004  C00010_C00630  C15973_C15977
+            RC02870  C00630_C15977
+ENZYME      2.3.1.168
+PATHWAY     rn00280  Valine, leucine and isoleucine degradation
+            rn00785  Lipoic acid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.168
+                 R02662  2-Methylpropanoyl-CoA + Enzyme N6-(dihydrolipoyl)lysine <=> CoA + [Dihydrolipoyllysine-residue (2-methylpropanoyl)transferase] S-(2-methylpropanoyl)dihydrolipoyllysine
+ORTHOLOGY   K09699  2-oxoisovalerate dehydrogenase E2 component (dihydrolipoyl transacylase) [EC:2.3.1.168]
+DBLINKS     RHEA: 18868
+///
+
+ENTRY       R02665                      Reaction
+NAME        3-hydroxyanthranilate:oxygen 3,4-oxidoreductase (decyclizing)
+DEFINITION  3-Hydroxyanthranilate + Oxygen <=> 2-Amino-3-carboxymuconate semialdehyde
+EQUATION    C00632 + C00007 <=> C04409
+RCLASS      RC00387  C00632_C04409
+ENZYME      1.13.11.6
+PATHWAY     rn00380  Tryptophan metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00038  Tryptophan metabolism, tryptophan => kynurenine => 2-aminomuconate
+            M00912  NAD biosynthesis, tryptophan => quinolinate => NAD
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.13  Acting on single donors with incorporation of molecular oxygen (oxygenases)
+               1.13.11  With incorporation of two atoms of oxygen
+                1.13.11.6
+                 R02665  3-Hydroxyanthranilate + Oxygen <=> 2-Amino-3-carboxymuconate semialdehyde
+ORTHOLOGY   K00452  3-hydroxyanthranilate 3,4-dioxygenase [EC:1.13.11.6]
+DBLINKS     RHEA: 17956
+///
+
+ENTRY       R02668                      Reaction
+NAME        3-hydroxy-L-kynurenine hydrolase
+DEFINITION  3-Hydroxy-L-kynurenine + H2O <=> 3-Hydroxyanthranilate + L-Alanine
+EQUATION    C03227 + C00001 <=> C00632 + C00041
+RCLASS      RC00284  C00041_C03227
+            RC00415  C00632_C03227
+ENZYME      3.7.1.3
+PATHWAY     rn00380  Tryptophan metabolism
+            rn01100  Metabolic pathways
+            rn01240  Biosynthesis of cofactors
+MODULE      M00038  Tryptophan metabolism, tryptophan => kynurenine => 2-aminomuconate
+            M00912  NAD biosynthesis, tryptophan => quinolinate => NAD
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.7  Acting on carbon-carbon bonds
+               3.7.1  In ketonic substances
+                3.7.1.3
+                 R02668  3-Hydroxy-L-kynurenine + H2O <=> 3-Hydroxyanthranilate + L-Alanine
+ORTHOLOGY   K01556  kynureninase [EC:3.7.1.3]
+DBLINKS     RHEA: 25146
+///
+
+ENTRY       R02670                      Reaction
+DEFINITION  2 3-Hydroxyanthranilate + 4 Oxygen <=> Cinnavalininate + 2 Superoxide + 2 Hydrogen peroxide + 2 H+
+EQUATION    2 C00632 + 4 C00007 <=> C05640 + 2 C00704 + 2 C00027 + 2 C00080
+COMMENT     non-enzymatic
+            multi-step reaction
+            this reaction is hastened by superoxide dismutase (ec 1.15.1.1) and catalase (ec 1.11.1.6)
+RCLASS      RC00767  C00632_C05640
+            RC02141  C00632_C05640
+            RC02755  C00007_C00027
+ENZYME      1.11.1.6        1.11.1.21
+PATHWAY     rn00380  Tryptophan metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.11  Acting on a peroxide as acceptor
+               1.11.1  Peroxidases
+                1.11.1.6
+                 R02670  2 3-Hydroxyanthranilate + 4 Oxygen <=> Cinnavalininate + 2 Superoxide + 2 Hydrogen peroxide + 2 H+
+                1.11.1.21
+                 R02670  2 3-Hydroxyanthranilate + 4 Oxygen <=> Cinnavalininate + 2 Superoxide + 2 Hydrogen peroxide + 2 H+
+ORTHOLOGY   K03781  catalase [EC:1.11.1.6]
+            K03782  catalase-peroxidase [EC:1.11.1.21]
+///
+
+ENTRY       R02672                      Reaction
+NAME        4-hydroxybenzoylformate carboxy-lyase
+DEFINITION  4-Hydroxyphenylglyoxylate <=> 4-Hydroxybenzaldehyde + CO2
+EQUATION    C03590 <=> C00633 + C00011
+RCLASS      RC00595  C00633_C03590
+ENZYME      4.1.1.7
+PATHWAY     rn00627  Aminobenzoate degradation
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.1  Carboxy-lyases
+                4.1.1.7
+                 R02672  4-Hydroxyphenylglyoxylate <=> 4-Hydroxybenzaldehyde + CO2
+ORTHOLOGY   K01576  benzoylformate decarboxylase [EC:4.1.1.7]
+///
+
+ENTRY       R02675                      Reaction
+NAME        4-methylphenol:oxidized azurin oxidoreductase (methyl-hydroxylating)
+DEFINITION  4-Cresol + 4 Oxidized azurin + H2O <=> 4-Hydroxybenzaldehyde + 4 Reduced azurin + 4 H+
+EQUATION    C01468 + 4 C05357 + C00001 <=> C00633 + 4 C05358 + 4 C00080
+COMMENT     two-step reaction (see R12133+R12134)
+            possibly intermediates (quinone methide and 4-hydroxybenzyl alcohol)
+RCLASS      RC00769  C00633_C01468
+ENZYME      1.17.9.1
+PATHWAY     rn00623  Toluene degradation
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.17  Acting on CH or CH2 groups
+               1.17.9  With a copper protein as acceptor
+                1.17.9.1
+                 R02675  4-Cresol + 4 Oxidized azurin + H2O <=> 4-Hydroxybenzaldehyde + 4 Reduced azurin + 4 H+
+ORTHOLOGY   K05797  4-cresol dehydrogenase (hydroxylating) flavoprotein subunit [EC:1.17.9.1]
+            K20200  4-cresol dehydrogenase (hydroxylating) cytochrome subunit
+///
+
+ENTRY       R02678                      Reaction
+NAME        indole-3-acetaldehyde:NAD+ oxidoreductase
+DEFINITION  Indole-3-acetaldehyde + NAD+ + H2O <=> Indole-3-acetate + NADH + H+
+EQUATION    C00637 + C00003 + C00001 <=> C00954 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00080  C00637_C00954
+ENZYME      1.2.1.3
+PATHWAY     rn00380  Tryptophan metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.3
+                 R02678  Indole-3-acetaldehyde + NAD+ + H2O <=> Indole-3-acetate + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.2.1.3
+               R00538  Aldehyde <=> Carboxylate
+                R02678  Indole-3-acetaldehyde <=> Indole-3-acetate
+ORTHOLOGY   K00128  aldehyde dehydrogenase (NAD+) [EC:1.2.1.3]
+            K00149  aldehyde dehydrogenase family 9 member A1 [EC:1.2.1.47 1.2.1.3]
+            K14085  aldehyde dehydrogenase family 7 member A1 [EC:1.2.1.31 1.2.1.8 1.2.1.3]
+DBLINKS     RHEA: 30870
+///

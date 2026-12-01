@@ -1,0 +1,262 @@
+ENTRY       R04323                      Reaction
+NAME        2-amino-3-carboxymuconate semialdehyde carboxy-lyase
+DEFINITION  2-Amino-3-carboxymuconate semialdehyde <=> 2-Aminomuconate semialdehyde + CO2
+EQUATION    C04409 <=> C03824 + C00011
+RCLASS      RC00779  C03824_C04409
+ENZYME      4.1.1.45
+PATHWAY     rn00380  Tryptophan metabolism
+            rn01100  Metabolic pathways
+MODULE      M00038  Tryptophan metabolism, tryptophan => kynurenine => 2-aminomuconate
+BRITE       Enzymatic reactions [BR:br08201]
+             4. Lyase reactions
+              4.1  Carbon-carbon lyases
+               4.1.1  Carboxy-lyases
+                4.1.1.45
+                 R04323  2-Amino-3-carboxymuconate semialdehyde <=> 2-Aminomuconate semialdehyde + CO2
+ORTHOLOGY   K03392  aminocarboxymuconate-semialdehyde decarboxylase [EC:4.1.1.45]
+DBLINKS     RHEA: 16560
+///
+
+ENTRY       R04325                      Reaction
+NAME        10-formyltetrahydrofolate:5'-phosphoribosylglycinamide formyltransferase
+DEFINITION  10-Formyltetrahydrofolate + 5'-Phosphoribosylglycinamide <=> Tetrahydrofolate + 5'-Phosphoribosyl-N-formylglycinamide
+EQUATION    C00234 + C03838 <=> C00101 + C04376
+RCLASS      RC00026  C00101_C00234
+            RC00197  C03838_C04376
+ENZYME      2.1.2.2
+PATHWAY     rn00230  Purine metabolism
+            rn00670  One carbon pool by folate
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+MODULE      M00048  De novo purine biosynthesis, PRPP + glutamine => IMP
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.2  Hydroxymethyl-, formyl- and related transferases
+                2.1.2.2
+                 R04325  10-Formyltetrahydrofolate + 5'-Phosphoribosylglycinamide <=> Tetrahydrofolate + 5'-Phosphoribosyl-N-formylglycinamide
+ORTHOLOGY   K00601  phosphoribosylglycinamide formyltransferase [EC:2.1.2.2]
+            K01492  phosphoribosylglycinamide/phosphoribosylaminoimidazolecarboxamide formyltransferase [EC:2.1.2.2 2.1.2.3]
+            K11175  phosphoribosylglycinamide formyltransferase 1 [EC:2.1.2.2]
+            K11787  phosphoribosylamine--glycine ligase / phosphoribosylglycinamide formyltransferase / phosphoribosylformylglycinamidine cyclo-ligase [EC:6.3.4.13 2.1.2.2 6.3.3.1]
+DBLINKS     RHEA: 15056
+///
+
+ENTRY       R04326                      Reaction
+DEFINITION  5'-Phosphoribosylglycinamide + 5,10-Methenyltetrahydrofolate + H2O <=> 5'-Phosphoribosyl-N-formylglycinamide + Tetrahydrofolate
+EQUATION    C03838 + C00445 + C00001 <=> C04376 + C00101
+RCLASS      RC00197  C03838_C04376
+            RC01128  C00101_C00445
+ENZYME      2.1.2.2
+PATHWAY     rn00670  One carbon pool by folate
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.1  Transferring one-carbon groups
+               2.1.2  Hydroxymethyl-, formyl- and related transferases
+                2.1.2.2
+                 R04326  5'-Phosphoribosylglycinamide + 5,10-Methenyltetrahydrofolate + H2O <=> 5'-Phosphoribosyl-N-formylglycinamide + Tetrahydrofolate
+ORTHOLOGY   K00601  phosphoribosylglycinamide formyltransferase [EC:2.1.2.2]
+            K01492  phosphoribosylglycinamide/phosphoribosylaminoimidazolecarboxamide formyltransferase [EC:2.1.2.2 2.1.2.3]
+            K11175  phosphoribosylglycinamide formyltransferase 1 [EC:2.1.2.2]
+            K11787  phosphoribosylamine--glycine ligase / phosphoribosylglycinamide formyltransferase / phosphoribosylformylglycinamidine cyclo-ligase [EC:6.3.4.13 2.1.2.2 6.3.3.1]
+DBLINKS     RHEA: 31134
+///
+
+ENTRY       R04328                      Reaction
+DEFINITION  Lathosterol + CO2 + 4 H2O + 3 NADP+ <=> Methostenol + 3 Oxygen + 3 NADPH + 3 H+
+EQUATION    C01189 + C00011 + 4 C00001 + 3 C00006 <=> C05111 + 3 C00007 + 3 C00005 + 3 C00080
+COMMENT     methylsterol demethylase 1.14.18.9 + 1.1.1.170 + 1.1.1.270
+            multi-step reaction
+RCLASS      RC00001  C00005_C00006
+            RC01867  C01189_C05111
+ENZYME      1.1.1.170       1.1.1.270       1.14.18.9
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.170
+                 R04328  Lathosterol + CO2 + 4 H2O + 3 NADP+ <=> Methostenol + 3 Oxygen + 3 NADPH + 3 H+
+                1.1.1.270
+                 R04328  Lathosterol + CO2 + 4 H2O + 3 NADP+ <=> Methostenol + 3 Oxygen + 3 NADPH + 3 H+
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.18  With another compound as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.18.9
+                 R04328  Lathosterol + CO2 + 4 H2O + 3 NADP+ <=> Methostenol + 3 Oxygen + 3 NADPH + 3 H+
+///
+
+ENTRY       R04330                      Reaction
+NAME        androstan-3alpha,17beta-diol:NAD+ oxidoreductase
+DEFINITION  Androstan-3alpha,17beta-diol + NAD+ <=> Dihydrotestosterone + NADH + H+
+EQUATION    C03852 + C00003 <=> C03917 + C00004 + C00080
+RCLASS      RC00001  C00003_C00004
+            RC00144  C03852_C03917
+ENZYME      1.1.1.53        1.1.1.239       1.1.1.357       1.1.1.-
+PATHWAY     rn00140  Steroid hormone biosynthesis
+            rn01100  Metabolic pathways
+MODULE      M00977  C19-Steroid hormone biosynthesis (androgen backdoor pathway), pregnenolone => androsterone => dihydrotestosterone
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.53
+                 R04330  Androstan-3alpha,17beta-diol + NAD+ <=> Dihydrotestosterone + NADH + H+
+                1.1.1.239
+                 R04330  Androstan-3alpha,17beta-diol + NAD+ <=> Dihydrotestosterone + NADH + H+
+                1.1.1.357
+                 R04330  Androstan-3alpha,17beta-diol + NAD+ <=> Dihydrotestosterone + NADH + H+
+                1.1.1.-
+                 R04330  Androstan-3alpha,17beta-diol + NAD+ <=> Dihydrotestosterone + NADH + H+
+            IUBMB reaction hierarchy [BR:br08202]
+             1. Oxidoreductase reactions
+              1.1.1.357
+               R10422  3alpha-Hydroxysteroid <=> 3-Oxosteroid
+                R04330  Androstan-3alpha,17beta-diol <=> Dihydrotestosterone
+ORTHOLOGY   K00061  11-cis-retinol dehydrogenase / 3alpha-hydroxysteroid dehydrogenase [EC:1.1.1.315 1.1.1.-]
+            K00089  3alpha-hydroxysteroid 3-dehydrogenase [EC:1.1.1.213 1.1.1.357]
+            K11149  retinol dehydrogenase / 3alpha-hydroxysteroid dehydrogenase [EC:1.1.1.-]
+            K13369  17beta-estradiol 17-dehydrogenase / all-trans-retinol dehydrogenase (NAD+) / 3alpha(17beta)-hydroxysteroid dehydrogenase (NAD+) [EC:1.1.1.62 1.1.1.105 1.1.1.239]
+DBLINKS     RHEA: 42007
+///
+
+ENTRY       R04344                      Reaction
+NAME        3beta-hydroxysteroid:NADP+ oxidoreductase
+DEFINITION  5alpha-Androstan-3beta,17beta-diol + NADP+ <=> Dihydrotestosterone + NADPH + H+
+EQUATION    C12525 + C00006 <=> C03917 + C00005 + C00080
+RCLASS      RC00001  C00005_C00006
+            RC00144  C03917_C12525
+ENZYME      1.1.1.210
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.210
+                 R04344  5alpha-Androstan-3beta,17beta-diol + NADP+ <=> Dihydrotestosterone + NADPH + H+
+DBLINKS     RHEA: 16300
+///
+
+ENTRY       R04347                      Reaction
+NAME        5-methyl-5,6,7,8-tetrahydromethanopterin:2-mercaptoethanesulfonate 2-methyltransferas
+DEFINITION  5-Methyl-5,6,7,8-tetrahydromethanopterin + Coenzyme M + 2 Sodium cation(side 1) <=> 5,6,7,8-Tetrahydromethanopterin + 2-(Methylthio)ethanesulfonate + 2 Sodium cation(side 2)
+EQUATION    C04488 + C03576 + 2 C01330(side 1) <=> C01217 + C03920 + 2 C01330(side 2)
+RCLASS      RC00035  C03576_C03920
+            RC00113  C01217_C04488
+            RC02892  C03920_C04488
+ENZYME      7.2.1.4
+PATHWAY     rn00680  Methane metabolism
+            rn01100  Metabolic pathways
+            rn01120  Microbial metabolism in diverse environments
+            rn01200  Carbon metabolism
+MODULE      M00357  Methanogenesis, acetate => methane
+            M00567  Methanogenesis, CO2 => methane
+BRITE       Enzymatic reactions [BR:br08201]
+             7. Translocase reactions
+              7.2  Catalysing the translocation of inorganic cations
+               7.2.1  Linked to oxidoreductase reactions
+                7.2.1.4
+                 R04347  5-Methyl-5,6,7,8-tetrahydromethanopterin + Coenzyme M + 2 Sodium cation(side 1) <=> 5,6,7,8-Tetrahydromethanopterin + 2-(Methylthio)ethanesulfonate + 2 Sodium cation(side 2)
+ORTHOLOGY   K00577  tetrahydromethanopterin S-methyltransferase subunit A [EC:7.2.1.4]
+            K00578  tetrahydromethanopterin S-methyltransferase subunit B [EC:7.2.1.4]
+            K00579  tetrahydromethanopterin S-methyltransferase subunit C [EC:7.2.1.4]
+            K00580  tetrahydromethanopterin S-methyltransferase subunit D [EC:7.2.1.4]
+            K00581  tetrahydromethanopterin S-methyltransferase subunit E [EC:7.2.1.4]
+            K00582  tetrahydromethanopterin S-methyltransferase subunit F [EC:7.2.1.4]
+            K00583  tetrahydromethanopterin S-methyltransferase subunit G [EC:7.2.1.4]
+            K00584  tetrahydromethanopterin S-methyltransferase subunit H [EC:7.2.1.4]
+///
+
+ENTRY       R04348                      Reaction
+NAME        acetyl-CoA:2-deoxystreptamine-antibiotic N3'-acetyltransferase
+DEFINITION  Acetyl-CoA + 2-Deoxystreptamine antibiotic <=> CoA + N3-Acetyl-2-deoxystreptamine antibiotic
+EQUATION    C00024 + C03922 <=> C00010 + C04504
+RCLASS      RC00004  C00010_C00024
+            RC00166  C03922_C04504
+ENZYME      2.3.1.81
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.81
+                 R04348  Acetyl-CoA + 2-Deoxystreptamine antibiotic <=> CoA + N3-Acetyl-2-deoxystreptamine antibiotic
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.3.1.81
+               R04348  2-Deoxystreptamine antibiotic <=> N3-Acetyl-2-deoxystreptamine antibiotic
+DBLINKS     RHEA: 12668
+///
+
+ENTRY       R04355                      Reaction
+NAME        acyl-[acyl-carrier-protein]:malonyl-[acyl-carrier-protein] C-acyltransferase (decarboxylating)
+DEFINITION  Acetyl-[acyl-carrier protein] + Malonyl-[acyl-carrier protein] <=> Acetoacetyl-[acp] + CO2 + Acyl-carrier protein
+EQUATION    C03939 + C01209 <=> C05744 + C00011 + C00229
+RCLASS      RC00039  C00229_C03939
+            RC02729  C03939_C05744
+            RC02888  C01209_C05744
+ENZYME      2.3.1.41        2.3.1.85        2.3.1.86        2.3.1.179       
+            2.3.1.-
+PATHWAY     rn00061  Fatty acid biosynthesis
+            rn01100  Metabolic pathways
+            rn01212  Fatty acid metabolism
+MODULE      M00082  Fatty acid biosynthesis, initiation
+            M00083  Fatty acid biosynthesis, elongation
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.41
+                 R04355  Acetyl-[acyl-carrier protein] + Malonyl-[acyl-carrier protein] <=> Acetoacetyl-[acp] + CO2 + Acyl-carrier protein
+                2.3.1.85
+                 R04355  Acetyl-[acyl-carrier protein] + Malonyl-[acyl-carrier protein] <=> Acetoacetyl-[acp] + CO2 + Acyl-carrier protein
+                2.3.1.86
+                 R04355  Acetyl-[acyl-carrier protein] + Malonyl-[acyl-carrier protein] <=> Acetoacetyl-[acp] + CO2 + Acyl-carrier protein
+                2.3.1.179
+                 R04355  Acetyl-[acyl-carrier protein] + Malonyl-[acyl-carrier protein] <=> Acetoacetyl-[acp] + CO2 + Acyl-carrier protein
+                2.3.1.-
+                 R04355  Acetyl-[acyl-carrier protein] + Malonyl-[acyl-carrier protein] <=> Acetoacetyl-[acp] + CO2 + Acyl-carrier protein
+            IUBMB reaction hierarchy [BR:br08202]
+             2. Transferase reactions
+              2.3.1.41
+               R02768  Acyl-[acyl-carrier protein] <=> 3-Oxoacyl-[acyl-carrier protein]
+                R04355  Acetyl-[acyl-carrier protein] <=> Acetoacetyl-[acp]
+ORTHOLOGY   K00647  3-oxoacyl-[acyl-carrier-protein] synthase I [EC:2.3.1.41]
+            K00665  fatty acid synthase, animal type [EC:2.3.1.85]
+            K00667  fatty acid synthase subunit alpha, fungi type [EC:2.3.1.86]
+            K09458  3-oxoacyl-[acyl-carrier-protein] synthase II [EC:2.3.1.179]
+            K11533  fatty acid synthase, bacteria type [EC:2.3.1.-]
+///
+
+ENTRY       R04364                      Reaction
+NAME        acetyl-CoA:L-2,3,4,5-tetrahydrodipicolinate N2-acetyltransferase
+DEFINITION  2,3,4,5-Tetrahydrodipicolinate + Acetyl-CoA + H2O <=> N-Acetyl-L-2-amino-6-oxopimelate + CoA
+EQUATION    C03972 + C00024 + C00001 <=> C05539 + C00010
+RCLASS      RC00004  C00010_C00024
+            RC01136  C03972_C05539
+ENZYME      2.3.1.89        2.3.1.-
+PATHWAY     rn00261  Monobactam biosynthesis
+            rn00300  Lysine biosynthesis
+            rn01100  Metabolic pathways
+            rn01110  Biosynthesis of secondary metabolites
+            rn01230  Biosynthesis of amino acids
+MODULE      M00525  Lysine biosynthesis, acetyl-DAP pathway, aspartate => lysine
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.89
+                 R04364  2,3,4,5-Tetrahydrodipicolinate + Acetyl-CoA + H2O <=> N-Acetyl-L-2-amino-6-oxopimelate + CoA
+                2.3.1.-
+                 R04364  2,3,4,5-Tetrahydrodipicolinate + Acetyl-CoA + H2O <=> N-Acetyl-L-2-amino-6-oxopimelate + CoA
+ORTHOLOGY   K05822  tetrahydrodipicolinate N-acetyltransferase [EC:2.3.1.89]
+            K19107  putative acetyltransferase [EC:2.3.1.-]
+REFERENCE   1  [PMID:9294453]
+  AUTHORS   Liu L, Shaw PD
+  TITLE     A possible role for acetylated intermediates in diaminopimelate and tabtoxinine-beta-lactam biosynthesis in Pseudomonas syringae pv. tabaci BR2.024.
+  JOURNAL   J Bacteriol 179:5922-7 (1997)
+            DOI:10.1128/JB.179.18.5922-5927.1997
+REFERENCE   2  [PMID:23135477]
+  AUTHORS   Hamed RB, Gomez-Castellanos JR, Henry L, Ducho C, McDonough MA, Schofield CJ
+  TITLE     The enzymes of beta-lactam biosynthesis.
+  JOURNAL   Nat Prod Rep 30:21-107 (2013)
+            DOI:10.1039/c2np20065a
+DBLINKS     RHEA: 13088
+///

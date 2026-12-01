@@ -1,0 +1,198 @@
+ENTRY       R07021                      Reaction
+NAME        1-nitronaphthalene,NADPH:oxygen oxidoreductase (RH-hydroxylating or -epoxidizing)
+DEFINITION  1-Nitronaphthalene + NADPH + Oxygen + H+ <=> 1-Nitronaphthalene-7,8-oxide + NADP+ + H2O
+EQUATION    C14040 + C00005 + C00007 + C00080 <=> C14802 + C00006 + C00001
+COMMENT     CYP1A1/2, CYP2E1
+RCLASS      RC00001  C00005_C00006
+            RC01445  C14040_C14802
+ENZYME      1.14.14.1       1.14.14.-
+PATHWAY     rn00980  Metabolism of xenobiotics by cytochrome P450
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.1
+                 R07021  1-Nitronaphthalene + NADPH + Oxygen + H+ <=> 1-Nitronaphthalene-7,8-oxide + NADP+ + H2O
+                1.14.14.-
+                 R07021  1-Nitronaphthalene + NADPH + Oxygen + H+ <=> 1-Nitronaphthalene-7,8-oxide + NADP+ + H2O
+ORTHOLOGY   K07408  cytochrome P450 family 1 subfamily A1 [EC:1.14.14.1]
+            K07409  cytochrome P450 family 1 subfamily A2 [EC:1.14.14.1]
+            K07415  cytochrome P450 family 2 subfamily E1 [EC:1.14.14.-]
+///
+
+ENTRY       R07022                      Reaction
+NAME        1-nitronaphthalene,NADPH:oxygen oxidoreductase (RH-hydroxylating or -epoxidizing)
+DEFINITION  1-Nitronaphthalene + NADPH + Oxygen + H+ <=> 1-Nitronaphthalene-5,6-oxide + NADP+ + H2O
+EQUATION    C14040 + C00005 + C00007 + C00080 <=> C14800 + C00006 + C00001
+COMMENT     CYP1A1/2, CYP2E1
+RCLASS      RC00001  C00005_C00006
+            RC01445  C14040_C14800
+ENZYME      1.14.14.1       1.14.14.-
+PATHWAY     rn00980  Metabolism of xenobiotics by cytochrome P450
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.1
+                 R07022  1-Nitronaphthalene + NADPH + Oxygen + H+ <=> 1-Nitronaphthalene-5,6-oxide + NADP+ + H2O
+                1.14.14.-
+                 R07022  1-Nitronaphthalene + NADPH + Oxygen + H+ <=> 1-Nitronaphthalene-5,6-oxide + NADP+ + H2O
+ORTHOLOGY   K07408  cytochrome P450 family 1 subfamily A1 [EC:1.14.14.1]
+            K07409  cytochrome P450 family 1 subfamily A2 [EC:1.14.14.1]
+            K07415  cytochrome P450 family 2 subfamily E1 [EC:1.14.14.-]
+///
+
+ENTRY       R07023                      Reaction
+NAME        1-nitro-7-hydroxy-8-glutathionyl-7,8-dihydronaphthalene glutathione-lyase (epoxide-forming)
+DEFINITION  1-Nitronaphthalene-7,8-oxide + Glutathione <=> 1-Nitro-7-hydroxy-8-glutathionyl-7,8-dihydronaphthalene
+EQUATION    C14802 + C00051 <=> C14803
+COMMENT     glutathione S-transferase
+RCLASS      RC01704  C00051_C14803
+            RC01759  C14802_C14803
+ENZYME      2.5.1.18
+PATHWAY     rn00980  Metabolism of xenobiotics by cytochrome P450
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.18
+                 R07023  1-Nitronaphthalene-7,8-oxide + Glutathione <=> 1-Nitro-7-hydroxy-8-glutathionyl-7,8-dihydronaphthalene
+ORTHOLOGY   K00799  glutathione S-transferase [EC:2.5.1.18]
+            K04097  prostaglandin-H2 D-isomerase / glutathione transferase [EC:5.3.99.2 2.5.1.18]
+            K13299  glutathione S-transferase kappa 1 [EC:2.5.1.18]
+            K23790  glutathione S-transferase P [EC:2.5.1.18]
+///
+
+ENTRY       R07024                      Reaction
+NAME        1-nitro-7-glutathionyl-8-hydroxy-7,8-dihydronaphthalene glutathione-lyase (epoxide-forming)
+DEFINITION  1-Nitronaphthalene-7,8-oxide + Glutathione <=> 1-Nitro-7-glutathionyl-8-hydroxy-7,8-dihydronaphthalene
+EQUATION    C14802 + C00051 <=> C14804
+COMMENT     glutathione S-transferase
+RCLASS      RC01704  C00051_C14804
+            RC01758  C14802_C14804
+ENZYME      2.5.1.18
+PATHWAY     rn00980  Metabolism of xenobiotics by cytochrome P450
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.18
+                 R07024  1-Nitronaphthalene-7,8-oxide + Glutathione <=> 1-Nitro-7-glutathionyl-8-hydroxy-7,8-dihydronaphthalene
+ORTHOLOGY   K00799  glutathione S-transferase [EC:2.5.1.18]
+            K04097  prostaglandin-H2 D-isomerase / glutathione transferase [EC:5.3.99.2 2.5.1.18]
+            K13299  glutathione S-transferase kappa 1 [EC:2.5.1.18]
+            K23790  glutathione S-transferase P [EC:2.5.1.18]
+///
+
+ENTRY       R07025                      Reaction
+NAME        1-nitro-5-hydroxy-6-glutathionyl-5,6-dihydronaphthalene glutathione-lyase (epoxide-forming)
+DEFINITION  1-Nitronaphthalene-5,6-oxide + Glutathione <=> 1-Nitro-5-hydroxy-6-glutathionyl-5,6-dihydronaphthalene
+EQUATION    C14800 + C00051 <=> C14805
+COMMENT     glutathione S-transferase
+RCLASS      RC01704  C00051_C14805
+            RC01758  C14800_C14805
+ENZYME      2.5.1.18
+PATHWAY     rn00980  Metabolism of xenobiotics by cytochrome P450
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.18
+                 R07025  1-Nitronaphthalene-5,6-oxide + Glutathione <=> 1-Nitro-5-hydroxy-6-glutathionyl-5,6-dihydronaphthalene
+ORTHOLOGY   K00799  glutathione S-transferase [EC:2.5.1.18]
+            K04097  prostaglandin-H2 D-isomerase / glutathione transferase [EC:5.3.99.2 2.5.1.18]
+            K13299  glutathione S-transferase kappa 1 [EC:2.5.1.18]
+            K23790  glutathione S-transferase P [EC:2.5.1.18]
+///
+
+ENTRY       R07026                      Reaction
+NAME        1-nitro-5-glutathionyl-6-hydroxy-5,6-dihydronaphthalene glutathione-lyase (epoxide-forming)
+DEFINITION  1-Nitronaphthalene-5,6-oxide + Glutathione <=> 1-Nitro-5-glutathionyl-6-hydroxy-5,6-dihydronaphthalene
+EQUATION    C14800 + C00051 <=> C14806
+COMMENT     glutathione S-transferase
+RCLASS      RC01704  C00051_C14806
+            RC01759  C14800_C14806
+ENZYME      2.5.1.18
+PATHWAY     rn00980  Metabolism of xenobiotics by cytochrome P450
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.18
+                 R07026  1-Nitronaphthalene-5,6-oxide + Glutathione <=> 1-Nitro-5-glutathionyl-6-hydroxy-5,6-dihydronaphthalene
+ORTHOLOGY   K00799  glutathione S-transferase [EC:2.5.1.18]
+            K04097  prostaglandin-H2 D-isomerase / glutathione transferase [EC:5.3.99.2 2.5.1.18]
+            K13299  glutathione S-transferase kappa 1 [EC:2.5.1.18]
+            K23790  glutathione S-transferase P [EC:2.5.1.18]
+///
+
+ENTRY       R07027                      Reaction
+NAME        1-nitronaphthalene-5,6-oxide hydrolase
+DEFINITION  1-Nitronaphthalene-5,6-oxide + H2O <=> 1-Nitro-5,6-dihydroxy-dihydronaphthalene
+EQUATION    C14800 + C00001 <=> C14801
+RCLASS      RC01447  C14800_C14801
+ENZYME      3.3.2.9
+PATHWAY     rn00980  Metabolism of xenobiotics by cytochrome P450
+BRITE       Enzymatic reactions [BR:br08201]
+             3. Hydrolase reactions
+              3.3  Acting on ether bonds
+               3.3.2  Ether hydrolases
+                3.3.2.9
+                 R07027  1-Nitronaphthalene-5,6-oxide + H2O <=> 1-Nitro-5,6-dihydroxy-dihydronaphthalene
+ORTHOLOGY   K01253  microsomal epoxide hydrolase [EC:3.3.2.9]
+///
+
+ENTRY       R07042                      Reaction
+DEFINITION  15(S)-HPETE <=> 15H-11,12-EETA
+EQUATION    C05966 <=> C14781
+COMMENT     CYP2J2/5/9, CYP2C8/11
+RCLASS      RC01725  C05966_C14781
+ENZYME      1.14.14.1
+PATHWAY     rn00590  Arachidonic acid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.1
+                 R07042  15(S)-HPETE <=> 15H-11,12-EETA
+ORTHOLOGY   K07413  cytochrome P450 family 2 subfamily C [EC:1.14.14.1]
+            K07418  cytochrome P450 family 2 subfamily J [EC:1.14.14.1 1.14.14.73 1.14.14.74 1.14.14.75]
+            K17718  cytochrome P450 family 2 subfamily C8 [EC:1.14.14.1]
+///
+
+ENTRY       R07043                      Reaction
+DEFINITION  15(S)-HPETE <=> 11H-14,15-EETA
+EQUATION    C05966 <=> C14813
+COMMENT     CYP2J2/5/9, CYP2C8/11
+RCLASS      RC01723  C05966_C14813
+ENZYME      1.14.14.1
+PATHWAY     rn00590  Arachidonic acid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.1
+                 R07043  15(S)-HPETE <=> 11H-14,15-EETA
+ORTHOLOGY   K07413  cytochrome P450 family 2 subfamily C [EC:1.14.14.1]
+            K07418  cytochrome P450 family 2 subfamily J [EC:1.14.14.1 1.14.14.73 1.14.14.74 1.14.14.75]
+            K17718  cytochrome P450 family 2 subfamily C8 [EC:1.14.14.1]
+///
+
+ENTRY       R07044                      Reaction
+DEFINITION  15H-11,12-EETA + H2O <=> 11,12,15-THETA
+EQUATION    C14781 + C00001 <=> C14782
+COMMENT     CYP2J2/5/9
+RCLASS      RC01184  C14781_C14782
+ENZYME      1.14.14.1
+PATHWAY     rn00590  Arachidonic acid metabolism
+            rn01100  Metabolic pathways
+BRITE       Enzymatic reactions [BR:br08201]
+             1. Oxidoreductase reactions
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.1
+                 R07044  15H-11,12-EETA + H2O <=> 11,12,15-THETA
+ORTHOLOGY   K07418  cytochrome P450 family 2 subfamily J [EC:1.14.14.1 1.14.14.73 1.14.14.74 1.14.14.75]
+///

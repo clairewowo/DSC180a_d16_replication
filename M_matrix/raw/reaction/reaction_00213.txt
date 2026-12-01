@@ -1,0 +1,155 @@
+ENTRY       R06040                      Reaction
+NAME        maltose:phosphate 1-beta-D-glucosyltransferase
+DEFINITION  Maltose + Orthophosphate <=> D-Glucose + beta-D-Glucose 1-phosphate
+EQUATION    G00275 + C00009 <=> C00031 + C00663
+REMARK      Same as: R01555
+ENZYME      2.4.1.8
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.8
+                 R06040  Maltose + Orthophosphate <=> D-Glucose + beta-D-Glucose 1-phosphate
+///
+
+ENTRY       R06043                      Reaction
+NAME        UDP-glucose:D-glucose-6-phosphate 1-alpha-D-glucosyltransferase
+DEFINITION  UDP-D-glucose + D-Glucose 6-phosphate <=> UDP + Trehalose 6-phosphate
+EQUATION    G10608 + C00092 <=> G10619 + G09795
+REMARK      Same as: R00836
+ENZYME      2.4.1.15
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.15
+                 R06043  UDP-D-glucose + D-Glucose 6-phosphate <=> UDP + Trehalose 6-phosphate
+            Glycosyltransferase reactions [br08203.html]
+             Glucosyltransferase reactions
+              R06043
+///
+
+ENTRY       R06044                      Reaction
+NAME        trehalose 6-phosphate:phosphate beta-D-glucosyltransferase
+DEFINITION  Trehalose 6-phosphate + Orthophosphate <=> D-Glucose 6-phosphate + beta-D-Glucose 1-phosphate
+EQUATION    G09795 + C00009 <=> C00092 + C00663
+REMARK      Same as: R05767
+ENZYME      2.4.1.216
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.216
+                 R06044  Trehalose 6-phosphate + Orthophosphate <=> D-Glucose 6-phosphate + beta-D-Glucose 1-phosphate
+///
+
+ENTRY       R06049                      Reaction
+NAME        ADP-glucose:1,4-alpha-D-glucan 4-alpha-D-glucosyltransferase
+DEFINITION  1,4-alpha-D-Glucan(n) + ADP-glucose <=> 1,4-alpha-D-Glucan(n+1) + ADP
+EQUATION    G10495(n) + G11109 <=> G10495(n+1) + G11113
+REMARK      Same as: R02421
+ENZYME      2.4.1.21
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.21
+                 R06049  1,4-alpha-D-Glucan(n) + ADP-glucose <=> 1,4-alpha-D-Glucan(n+1) + ADP
+            Glycosyltransferase reactions [br08203.html]
+             Glucosyltransferase reactions
+              R06049
+///
+
+ENTRY       R06050                      Reaction
+NAME        1,4-alpha-D-glucan:phosphate alpha-D-glucosyltransferase
+DEFINITION  1,4-alpha-D-Glucan(n) + Orthophosphate <=> 1,4-alpha-D-Glucan(n-1) + D-Glucose 1-phosphate
+EQUATION    G10495(n) + C00009 <=> G10495(n-1) + C00103
+REMARK      Same as: R01821
+ENZYME      2.4.1.1
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.1
+                 R06050  1,4-alpha-D-Glucan(n) + Orthophosphate <=> 1,4-alpha-D-Glucan(n-1) + D-Glucose 1-phosphate
+DBLINKS     RHEA: 41735
+///
+
+ENTRY       R06051                      Reaction
+NAME        UDP-glucose:glycogen 4-alpha-D-glucosyltransferase
+DEFINITION  1,4-alpha-D-Glucan(n) + UDP-D-glucose <=> 1,4-alpha-D-Glucan(n+1) + UDP
+EQUATION    G10495(n) + G10608 <=> G10495(n+1) + G10619
+REMARK      Same as: R00292
+ENZYME      2.4.1.11
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.11
+                 R06051  1,4-alpha-D-Glucan(n) + UDP-D-glucose <=> 1,4-alpha-D-Glucan(n+1) + UDP
+            Glycosyltransferase reactions [br08203.html]
+             Glucosyltransferase reactions
+              R06051
+DBLINKS     RHEA: 18552
+///
+
+ENTRY       R06052                      Reaction
+NAME        sucrose:1,4-alpha-D-glucan 4-alpha-D-glucosyltransferase
+DEFINITION  1,4-alpha-D-Glucan(n) + Sucrose <=> 1,4-alpha-D-Glucan(n+1) + D-Fructose
+EQUATION    G10495(n) + G00370 <=> G10495(n+1) + C00095
+REMARK      Same as: R01823
+ENZYME      2.4.1.4
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.4
+                 R06052  1,4-alpha-D-Glucan(n) + Sucrose <=> 1,4-alpha-D-Glucan(n+1) + D-Fructose
+///
+
+ENTRY       R06053                      Reaction
+NAME        a,a-trehalose:phosphate beta-D-glucosyltransferase
+DEFINITION  Trehalose + Orthophosphate <=> D-Glucose + beta-D-Glucose 1-phosphate
+EQUATION    G00293 + C00009 <=> C00031 + C00663
+REMARK      Same as: R02727
+ENZYME      2.4.1.64
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.64
+                 R06053  Trehalose + Orthophosphate <=> D-Glucose + beta-D-Glucose 1-phosphate
+///
+
+ENTRY       R06066                      Reaction
+NAME        sucrose:1,6-alpha-D-glucan 6-alpha-D-glucosyltransferase
+DEFINITION  1,6-alpha-D-Glucan(n) + Sucrose <=> 1,6-alpha-D-Glucan(n+1) + D-Fructose
+EQUATION    G10502(n) + G00370 <=> G10502(n+1) + C00095
+REMARK      Same as: R02120
+ENZYME      2.4.1.5         2.4.1.125
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.5
+                 R06066  1,6-alpha-D-Glucan(n) + Sucrose <=> 1,6-alpha-D-Glucan(n+1) + D-Fructose
+                2.4.1.125
+                 R06066  1,6-alpha-D-Glucan(n) + Sucrose <=> 1,6-alpha-D-Glucan(n+1) + D-Fructose
+ORTHOLOGY   K00689  dextransucrase [EC:2.4.1.5]
+///
+
+ENTRY       R06068                      Reaction
+DEFINITION  n UDP-N-acetyl-D-glucosamine + n UDP-D-glucuronate <=> Hyaluronic acid + 2n UDP
+EQUATION    n G10610 + n G10612 <=> G10505 + 2n G10619
+REMARK      Same as: R05327
+ENZYME      2.4.1.212
+BRITE       Enzymatic reactions [BR:br08201]
+             2. Transferase reactions
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.212
+                 R06068  n UDP-N-acetyl-D-glucosamine + n UDP-D-glucuronate <=> Hyaluronic acid + 2n UDP
+            Glycosyltransferase reactions [br08203.html]
+             N-Acetylglucosaminyltransferase reactions
+              R06068
+///

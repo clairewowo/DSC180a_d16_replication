@@ -1,0 +1,16 @@
+enzyme	Enzyme nomenclature
+ec	6,972 entries
+	Last update 2026/11/30
+	Kanehisa Laboratories
+
+linked db	pathway
+	module
+	ko
+	<org>
+	ag
+	vg
+	vp
+	compound
+	glycan
+	reaction
+	rclass
