@@ -1,0 +1,2544 @@
+compound	name
+C00001	H2O
+C00002	ATP
+C00003	NAD+
+C00004	NADH
+C00005	NADPH
+C00006	NADP+
+C00007	Oxygen
+C00008	ADP
+C00009	Orthophosphate
+C00010	CoA
+C00011	CO2
+C00012	Peptide
+C00013	Diphosphate
+C00014	Ammonia
+C00015	UDP
+C00016	FAD
+C00017	Protein
+C00018	Pyridoxal phosphate
+C00019	S-Adenosyl-L-methionine
+C00020	AMP
+C00021	S-Adenosyl-L-homocysteine
+C00022	Pyruvate
+C00024	Acetyl-CoA
+C00025	L-Glutamate
+C00026	2-Oxoglutarate
+C00027	Hydrogen peroxide
+C00029	UDP-glucose
+C00030	Reduced acceptor
+C00031	D-Glucose
+C00033	Acetate
+C00035	GDP
+C00036	Oxaloacetate
+C00037	Glycine
+C00039	DNA
+C00040	Acyl-CoA
+C00041	L-Alanine
+C00042	Succinate
+C00043	UDP-N-acetyl-alpha-D-glucosamine
+C00044	GTP
+C00045	Amino acid
+C00047	L-Lysine
+C00048	Glyoxylate
+C00049	L-Aspartate
+C00051	Glutathione
+C00052	UDP-alpha-D-galactose
+C00053	3'-Phosphoadenylyl sulfate
+C00054	Adenosine 3',5'-bisphosphate
+C00055	CMP
+C00058	Formate
+C00059	Sulfate
+C00060	Carboxylate
+C00061	FMN
+C00062	L-Arginine
+C00063	CTP
+C00064	L-Glutamine
+C00065	L-Serine
+C00066	tRNA
+C00067	Formaldehyde
+C00068	Thiamin diphosphate
+C00069	Alcohol
+C00071	Aldehyde
+C00072	Ascorbate
+C00073	L-Methionine
+C00074	Phosphoenolpyruvate
+C00075	UTP
+C00077	L-Ornithine
+C00078	L-Tryptophan
+C00079	L-Phenylalanine
+C00080	H+
+C00081	ITP
+C00082	L-Tyrosine
+C00083	Malonyl-CoA
+C00084	Acetaldehyde
+C00085	D-Fructose 6-phosphate
+C00086	Urea
+C00087	Sulfur
+C00088	Nitrite
+C00089	Sucrose
+C00091	Succinyl-CoA
+C00092	D-Glucose 6-phosphate
+C00093	sn-Glycerol 3-phosphate
+C00094	Sulfite
+C00096	GDP-mannose
+C00097	L-Cysteine
+C00099	beta-Alanine
+C00100	Propanoyl-CoA
+C00101	Tetrahydrofolate
+C00103	D-Glucose 1-phosphate
+C00104	IDP
+C00105	UMP
+C00106	Uracil
+C00108	Anthranilate
+C00109	2-Oxobutanoate
+C00110	Dolichyl phosphate
+C00111	Glycerone phosphate
+C00112	CDP
+C00113	PQQ
+C00114	Choline
+C00116	Glycerol
+C00117	D-Ribose 5-phosphate
+C00118	D-Glyceraldehyde 3-phosphate
+C00119	5-Phospho-alpha-D-ribose 1-diphosphate
+C00120	Biotin
+C00122	Fumarate
+C00123	L-Leucine
+C00124	D-Galactose
+C00125	Ferricytochrome c
+C00126	Ferrocytochrome c
+C00127	Glutathione disulfide
+C00128	CMP-N-acetylneuraminate
+C00129	Isopentenyl diphosphate
+C00130	IMP
+C00131	dATP
+C00132	Methanol
+C00133	D-Alanine
+C00134	Putrescine
+C00135	L-Histidine
+C00136	Butanoyl-CoA
+C00137	myo-Inositol
+C00138	Reduced ferredoxin
+C00139	Oxidized ferredoxin
+C00140	N-Acetyl-D-glucosamine
+C00141	3-Methyl-2-oxobutanoic acid
+C00143	5,10-Methylenetetrahydrofolate
+C00144	GMP
+C00147	Adenine
+C00148	L-Proline
+C00149	(S)-Malate
+C00151	L-Amino acid
+C00152	L-Asparagine
+C00153	Nicotinamide
+C00154	Palmitoyl-CoA
+C00155	L-Homocysteine
+C00156	4-Hydroxybenzoate
+C00157	Phosphatidylcholine
+C00158	Citrate
+C00159	D-Mannose
+C00160	Glycolate
+C00161	2-Oxo acid
+C00162	Fatty acid
+C00163	Propanoate
+C00164	Acetoacetate
+C00166	Phenylpyruvate
+C00167	UDP-glucuronate
+C00168	Hydroxypyruvate
+C00169	Carbamoyl phosphate
+C00170	5'-Methylthioadenosine
+C00173	Acyl-[acyl-carrier protein]
+C00175	Cobalt ion
+C00177	Cyanide ion
+C00178	Thymine
+C00179	Agmatine
+C00180	Benzoate
+C00181	D-Xylose
+C00183	L-Valine
+C00184	Glycerone
+C00185	Cellobiose
+C00186	(S)-Lactate
+C00187	Cholesterol
+C00188	L-Threonine
+C00189	Ethanolamine
+C00191	D-Glucuronate
+C00192	Hydroxylamine
+C00193	Aromatic aldehyde
+C00194	Cobamide coenzyme
+C00195	N-Acylsphingosine
+C00196	2,3-Dihydroxybenzoate
+C00197	3-Phospho-D-glycerate
+C00198	D-Glucono-1,5-lactone
+C00199	D-Ribulose 5-phosphate
+C00201	Nucleoside triphosphate
+C00203	UDP-N-acetyl-D-galactosamine
+C00204	2-Dehydro-3-deoxy-D-gluconate
+C00205	hn
+C00206	dADP
+C00207	Acetone
+C00208	Maltose
+C00209	Oxalate
+C00212	Adenosine
+C00213	Sarcosine
+C00214	Thymidine
+C00217	D-Glutamate
+C00218	Methylamine
+C00219	Arachidonate
+C00221	beta-D-Glucose
+C00222	3-Oxopropanoate
+C00223	p-Coumaroyl-CoA
+C00224	Adenylyl sulfate
+C00226	Primary alcohol
+C00227	Acetyl phosphate
+C00229	Acyl-carrier protein
+C00230	3,4-Dihydroxybenzoate
+C00231	D-Xylulose 5-phosphate
+C00232	Succinate semialdehyde
+C00233	4-Methyl-2-oxopentanoate
+C00234	10-Formyltetrahydrofolate
+C00235	Dimethylallyl diphosphate
+C00236	3-Phospho-D-glyceroyl phosphate
+C00237	CO
+C00239	dCMP
+C00240	rRNA
+C00241	Amide
+C00242	Guanine
+C00243	Lactose
+C00244	Nitrate
+C00245	Taurine
+C00246	Butanoic acid
+C00247	L-Sorbose
+C00248	Lipoamide
+C00249	Hexadecanoic acid
+C00250	Pyridoxal
+C00251	Chorismate
+C00252	Isomaltose
+C00253	Nicotinate
+C00254	Prephenate
+C00255	Riboflavin
+C00256	(R)-Lactate
+C00257	D-Gluconic acid
+C00258	D-Glycerate
+C00261	Benzaldehyde
+C00262	Hypoxanthine
+C00263	L-Homoserine
+C00264	3-Oxoacyl-CoA
+C00266	Glycolaldehyde
+C00267	alpha-D-Glucose
+C00268	Dihydrobiopterin
+C00269	CDP-diacylglycerol
+C00270	N-Acetylneuraminate
+C00272	Tetrahydrobiopterin
+C00275	D-Mannose 6-phosphate
+C00279	D-Erythrose 4-phosphate
+C00280	Androstenedione
+C00282	Hydrogen
+C00283	Hydrogen sulfide
+C00286	dGTP
+C00288	HCO3-
+C00292	Aniline
+C00294	Inosine
+C00295	Orotate
+C00296	Quinate
+C00299	Uridine
+C00300	Creatine
+C00301	ADP-ribose
+C00302	Glutamate
+C00305	Magnesium cation
+C00307	CDP-choline
+C00309	D-Ribulose
+C00310	D-Xylulose
+C00311	Isocitrate
+C00312	L-Xylulose
+C00313	Oxalyl-CoA
+C00314	Pyridoxine
+C00315	Spermidine
+C00318	L-Carnitine
+C00319	Sphingosine
+C00320	Thiosulfate
+C00322	2-Oxoadipate
+C00323	Caffeoyl-CoA
+C00327	L-Citrulline
+C00328	L-Kynurenine
+C00329	D-Glucosamine
+C00330	Deoxyguanosine
+C00331	Indolepyruvate
+C00332	Acetoacetyl-CoA
+C00333	D-Galacturonate
+C00334	4-Aminobutanoate
+C00337	(S)-Dihydroorotate
+C00338	Lipopolysaccharide
+C00339	Long-chain alcohol
+C00340	Reduced rubredoxin
+C00341	Geranyl diphosphate
+C00342	Thioredoxin
+C00343	Thioredoxin disulfide
+C00344	Phosphatidylglycerol
+C00345	6-Phospho-D-gluconate
+C00346	Ethanolamine phosphate
+C00349	2-Methyl-3-oxopropanoate
+C00350	Phosphatidylethanolamine
+C00352	D-Glucosamine 6-phosphate
+C00353	Geranylgeranyl diphosphate
+C00354	D-Fructose 1,6-bisphosphate
+C00355	3,4-Dihydroxy-L-phenylalanine
+C00356	(S)-3-Hydroxy-3-methylglutaryl-CoA
+C00357	N-Acetyl-D-glucosamine 6-phosphate
+C00360	dAMP
+C00361	dGDP
+C00362	dGMP
+C00363	dTDP
+C00364	dTMP
+C00365	dUMP
+C00366	Urate
+C00369	Starch
+C00370	Sterol
+C00375	RCH2NH2
+C00376	Retinal
+C00378	Thiamine
+C00379	Xylitol
+C00380	Cytosine
+C00383	Malonate
+C00385	Xanthine
+C00387	Guanosine
+C00388	Histamine
+C00389	Quercetin
+C00390	Ubiquinol
+C00392	Mannitol
+C00395	Penicillin
+C00396	Pyrimidine
+C00398	Tryptamine
+C00399	Ubiquinone
+C00402	D-Aspartate
+C00405	D-Amino acid
+C00406	Feruloyl-CoA
+C00407	L-Isoleucine
+C00409	Methanethiol
+C00410	Progesterone
+C00411	Sinapoyl-CoA
+C00412	Stearoyl-CoA
+C00413	Streptomycin
+C00414	Cyclohexanone
+C00415	Dihydrofolate
+C00416	Phosphatidate
+C00417	cis-Aconitate
+C00418	(R)-Mevalonate
+C00420	Polysaccharide
+C00422	Triacylglycerol
+C00423	trans-Cinnamate
+C00424	(S)-Lactaldehyde
+C00429	5,6-Dihydrouracil
+C00430	5-Aminolevulinate
+C00431	5-Aminopentanoate
+C00433	2,5-Dioxopentanoate
+C00435	Oxidized rubredoxin
+C00436	N-Carbamoylputrescine
+C00437	N-Acetylornithine
+C00438	N-Carbamoyl-L-aspartate
+C00439	N-Formimino-L-glutamate
+C00440	5-Methyltetrahydrofolate
+C00441	L-Aspartate 4-semialdehyde
+C00445	5,10-Methenyltetrahydrofolate
+C00446	alpha-D-Galactose 1-phosphate
+C00447	Sedoheptulose 1,7-bisphosphate
+C00448	trans,trans-Farnesyl diphosphate
+C00449	N6-(L-1,3-Dicarboxypropyl)-L-lysine
+C00454	NDP
+C00455	Nicotinamide D-ribonucleotide
+C00458	dCTP
+C00459	dTTP
+C00460	dUTP
+C00461	Chitin
+C00462	Halide
+C00463	Indole
+C00468	Estrone
+C00469	Ethanol
+C00470	Pectate
+C00472	p-Benzoquinone
+C00473	Retinol
+C00474	Ribitol
+C00475	Cytidine
+C00479	Propanal
+C00482	Sinapate
+C00483	Tyramine
+C00486	Bilirubin
+C00487	Carnitine
+C00488	Formamide
+C00490	Itaconate
+C00491	L-Cystine
+C00492	Raffinose
+C00493	Shikimate
+C00498	ADP-glucose
+C00499	Allantoate
+C00500	Biliverdin
+C00501	CDP-glucose
+C00503	Erythritol
+C00504	Folate
+C00506	L-Cysteate
+C00507	L-Rhamnose
+C00508	L-Ribulose
+C00509	Naringenin
+C00510	Oleoyl-CoA
+C00511	Acrylic acid
+C00512	Benzoyl-CoA
+C00513	CDP-glycerol
+C00514	D-Mannonate
+C00515	D-Ornithine
+C00517	Hexadecanal
+C00518	Hyaluronate
+C00519	Hypotaurine
+C00522	(R)-Pantoate
+C00523	Androsterone
+C00525	D-Tryptophan
+C00526	Deoxyuridine
+C00527	Glutaryl-CoA
+C00531	Itaconyl-CoA
+C00533	Nitric oxide
+C00534	Pyridoxamine
+C00535	Testosterone
+C00536	Triphosphate
+C00540	Cinnamoyl-CoA
+C00541	Cob(II)alamin
+C00542	Cystathionine
+C00543	Dimethylamine
+C00544	Homogentisate
+C00545	L-Arabinonate
+C00546	Methylglyoxal
+C00547	L-Noradrenaline
+C00550	Sphingomyelin
+C00552	meso-Tartaric acid
+C00555	4-Aminobutyraldehyde
+C00556	Benzyl alcohol
+C00558	D-Tagaturonate
+C00559	Deoxyadenosine
+C00561	Mandelonitrile
+C00562	Phosphoprotein
+C00565	Trimethylamine
+C00568	4-Aminobenzoate
+C00575	3',5'-Cyclic AMP
+C00576	Betaine aldehyde
+C00577	D-Glyceraldehyde
+C00579	Dihydrolipoamide
+C00581	Guanidinoacetate
+C00582	Phenylacetyl-CoA
+C00583	Propane-1,2-diol
+C00584	Prostaglandin E2
+C00585	Protein tyrosine
+C00587	3-Hydroxybenzoate
+C00588	Choline phosphate
+C00590	Coniferyl alcohol
+C00591	N-Acylneuraminate
+C00593	Sulfoacetaldehyde
+C00596	2-Hydroxy-2,4-pentadienoate
+C00599	Cholest-4-en-3-one
+C00601	Phenylacetaldehyde
+C00602	beta-D-Galactoside
+C00603	(S)-Ureidoglycolate
+C00605	2,3-Dehydroacyl-CoA
+C00606	3-Sulfino-L-alanine
+C00609	Long-chain aldehyde
+C00611	N-Acetyllactosamine
+C00613	Protein-L-arginine
+C00614	Protein glutamate
+C00615	Protein histidine
+C00618	3-Dehydro-L-gulonate
+C00619	3-Oxo-Delta4-steroid
+C00620	alpha-D-Ribose 1-phosphate
+C00623	sn-Glycerol 1-phosphate
+C00624	N-Acetyl-L-glutamate
+C00625	N-Acyl-D-mannosamine
+C00627	Pyridoxine phosphate
+C00628	2,5-Dihydroxybenzoate
+C00630	2-Methylpropanoyl-CoA
+C00631	2-Phospho-D-glycerate
+C00632	3-Hydroxyanthranilate
+C00633	4-Hydroxybenzaldehyde
+C00634	Chondroitin 4-sulfate
+C00635	Chondroitin 6-sulfate
+C00636	D-Mannose 1-phosphate
+C00637	Indole-3-acetaldehyde
+C00638	Long-chain fatty acid
+C00639	Prostaglandin F2alpha
+C00640	(3S)-3-Hydroxyacyl-CoA
+C00641	1,2-Diacyl-sn-glycerol
+C00642	4-Hydroxyphenylacetate
+C00643	5-Hydroxy-L-tryptophan
+C00644	D-Mannitol 1-phosphate
+C00645	N-Acetyl-D-mannosamine
+C00647	Pyridoxamine phosphate
+C00653	Poly(ribitol phosphate)
+C00655	Xanthosine 5'-phosphate
+C00658	trans-2,3-Dehydroacyl-CoA
+C00662	Reduced adrenal ferredoxin
+C00663	beta-D-Glucose 1-phosphate
+C00664	5-Formiminotetrahydrofolate
+C00665	beta-D-Fructose 2,6-bisphosphate
+C00666	LL-2,6-Diaminoheptanedioate
+C00667	Oxidized adrenal ferredoxin
+C00668	alpha-D-Glucose 6-phosphate
+C00669	gamma-L-Glutamyl-L-cysteine
+C00670	sn-Glycero-3-phosphocholine
+C00671	(S)-3-Methyl-2-oxopentanoic acid
+C00672	2-Deoxy-D-ribose 1-phosphate
+C00673	2-Deoxy-D-ribose 5-phosphate
+C00674	5alpha-Androstane-3,17-dione
+C00676	Deoxynucleoside 5'-phosphate
+C00677	Deoxynucleoside triphosphate
+C00679	5-Dehydro-4-deoxy-D-glucarate
+C00680	meso-2,6-Diaminoheptanedioate
+C00681	1-Acyl-sn-glycerol 3-phosphate
+C00682	2-Hydroxymuconate semialdehyde
+C00683	(S)-Methylmalonyl-CoA
+C00684	2-Dehydro-3-deoxy-L-arabinonate
+C00685	3-Oxoacyl-[acyl-carrier protein]
+C00686	N-Acyl-D-mannosamine 6-phosphate
+C00688	dTDP-4-dehydro-beta-L-rhamnose
+C00689	alpha,alpha'-Trehalose 6-phosphate
+C00691	2,4,6/3,5-Pentahydroxycyclohexanone
+C00692	UDP-N-acetylmuramoyl-L-alanyl-D-glutamate
+C00693	trans-2,3-Dehydroacyl-[acyl-carrier protein]
+C00694	beta-D-Galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-R
+C00695	Cholic acid
+C00697	Nitrogen
+C00698	Cl-
+C00700	XTP
+C00701	Base
+C00703	Mercury(2+)
+C00704	Superoxide
+C00705	dCDP
+C00712	(9Z)-Octadecenoic acid
+C00714	Pectin
+C00716	Serine
+C00717	Alditol
+C00718	Amylose
+C00719	Betaine
+C00721	Dextrin
+C00726	Nitrile
+C00729	Tropine
+C00734	Chitosan
+C00735	Cortisol
+C00739	D-Lysine
+C00740	D-Serine
+C00747	Pyridine
+C00748	Siroheme
+C00750	Spermine
+C00751	Squalene
+C00756	1-Octanol
+C00759	Caldesmon
+C00763	D-Proline
+C00770	L-Idonate
+C00772	Mevaldate
+C00774	Phloretin
+C00777	Retinoate
+C00780	Serotonin
+C00783	Tropinone
+C00785	Urocanate
+C00786	(-)-Vestitone
+C00787	tRNA(Tyr)
+C00788	L-Adrenaline
+C00791	Creatinine
+C00792	D-Arginine
+C00793	D-Cysteine
+C00794	D-Sorbitol
+C00795	D-Tagatose
+C00797	Ethylamine
+C00798	Formyl-CoA
+C00800	L-Gulonate
+C00802	Oxalureate
+C00804	Propynoate
+C00805	Salicylate
+C00810	(R)-Acetoin
+C00811	4-Coumarate
+C00817	D-Altronate
+C00818	D-Glucarate
+C00819	D-Glutamine
+C00821	DNA adenine
+C00822	Dopaquinone
+C00825	Kanamycin B
+C00826	L-Arogenate
+C00827	Lactoyl-CoA
+C00828	Menaquinone
+C00829	Naphthalene
+C00831	Pantetheine
+C00835	Sepiapterin
+C00836	Sphinganine
+C00842	dTDP-glucose
+C00844	Prunasin
+C00846	3-Oxoadipate
+C00850	Aryl sulfate
+C00853	Cob(I)alamin
+C00854	Cyclohexanol
+C00856	DNA cytosine
+C00857	Deamino-NAD+
+C00860	L-Histidinol
+C00861	L-Rhamnulose
+C00864	Pantothenate
+C00868	tRNA uridine
+C00870	4-Nitrophenol
+C00876	Coenzyme F420
+C00877	Crotonoyl-CoA
+C00879	D-Galactarate
+C00880	D-Galactonate
+C00881	Deoxycytidine
+C00882	Dephospho-CoA
+C00885	Isochorismate
+C00886	L-Alanyl-tRNA
+C00894	Propenoyl-CoA
+C00898	(R,R)-Tartaric acid
+C00900	2-Acetolactate
+C00903	Cinnamaldehyde
+C00905	D-Fructuronate
+C00911	Ribonucleoside
+C00916	Cephalosporin C
+C00918	Chloramphenicol
+C00919	Choline sulfate
+C00921	Dihydropteroate
+C00923	Ferricytochrome
+C00924	Ferrocytochrome
+C00931	Porphobilinogen
+C00934	Sugar phosphate
+C00935	UDP-L-arabinose
+C00937	(R)-Lactaldehyde
+C00940	2-Oxoglutaramate
+C00942	3',5'-Cyclic GMP
+C00944	3-Dehydroquinate
+C00951	Estradiol-17beta
+C00954	Indole-3-acetate
+C00956	L-2-Aminoadipate
+C00957	Mercaptopyruvate
+C00962	beta-D-Galactose
+C00963	beta-D-Glucoside
+C00966	2-Dehydropantoate
+C00969	3-Hydroxypropanal
+C00972	Aromatic oxo acid
+C00973	Cyclomaltodextrin
+C00974	Dihydrokaempferol
+C00976	GDP-D-mannuronate
+C00978	N-Acetylserotonin
+C00979	O-Acetyl-L-serine
+C00980	Polyvinyl alcohol
+C00984	alpha-D-Galactose
+C00986	1,3-Diaminopropane
+C00988	2-Phosphoglycolate
+C00989	4-Hydroxybutanoic acid
+C00991	alpha-D-Aldose 1-phosphate
+C00993	D-Alanyl-D-alanine
+C00996	Ferricytochrome b5
+C00997	Ferricytochrome c2
+C00999	Ferrocytochrome b5
+C01000	Ferrocytochrome c2
+C01005	O-Phospho-L-serine
+C01010	Urea-1-carboxylate
+C01013	3-Hydroxypropanoate
+C01019	L-Fucose
+C01021	Aromatic amino acid
+C01022	Caldesmon phosphate
+C01024	Hydroxymethylbilane
+C01026	N,N-Dimethylglycine
+C01028	N6-Hydroxy-L-lysine
+C01029	N8-Acetylspermidine
+C01031	S-Formylglutathione
+C01034	3-Oxo-Delta5-steroid
+C01035	4-Guanidinobutanoate
+C01036	4-Maleylacetoacetate
+C01037	7,8-Diaminononanoate
+C01040	L-Gulono-1,4-lactone
+C01041	Monodehydroascorbate
+C01042	N-Acetyl-L-aspartate
+C01043	N-Carbamoylsarcosine
+C01044	N-Formyl-L-aspartate
+C01045	N-Formyl-L-glutamate
+C01050	UDP-N-acetylmuramate
+C01051	Uroporphyrinogen III
+C01061	4-Fumarylacetoacetate
+C01062	5-Dehydro-D-gluconate
+C01063	Pimeloyl-CoA
+C01064	CMP-N-acylneuraminate
+C01074	N-Acetylgalactosamine
+C01077	O-Acetyl-L-homoserine
+C01078	Procollagen L-proline
+C01079	Protoporphyrinogen IX
+C01080	Reduced coenzyme F420
+C01081	Thiamin monophosphate
+C01083	alpha,alpha-Trehalose
+C01086	(3R)-3-Hydroxyacyl-CoA
+C01087	(R)-2-Hydroxyglutarate
+C01089	(R)-3-Hydroxybutanoate
+C01092	8-Amino-7-oxononanoate
+C01094	D-Fructose 1-phosphate
+C01096	Sorbitol 6-phosphate
+C01097	D-Tagatose 6-phosphate
+C01099	L-Fuculose 1-phosphate
+C01100	L-Histidinol phosphate
+C01101	L-Ribulose 5-phosphate
+C01102	O-Phospho-L-homoserine
+C01103	Orotidine 5'-phosphate
+C01104	Trimethylamine N-oxide
+C01107	(R)-5-Phosphomevalonate
+C01110	5-Amino-2-oxopentanoic acid
+C01112	D-Arabinose 5-phosphate
+C01113	D-Galactose 6-phosphate
+C01114	L-Arabinono-1,4-lactone
+C01115	L-Galactono-1,4-lactone
+C01117	Nucleoside 5'-phosphate
+C01118	O-Succinyl-L-homoserine
+C01120	Sphinganine 1-phosphate
+C01121	Streptidine 6-phosphate
+C01122	cis-2,3-Dehydroacyl-CoA
+C01131	L-Rhamnulose 1-phosphate
+C01132	N-Acetyl-D-galactosamine
+C01134	Pantetheine 4'-phosphate
+C01137	S-Adenosylmethioninamine
+C01138	Streptomycin 6-phosphate
+C01142	(3S)-3,6-Diaminohexanoate
+C01143	(R)-5-Diphosphomevalonate
+C01144	(S)-3-Hydroxybutanoyl-CoA
+C01146	2-Hydroxy-3-oxopropanoate
+C01147	2-Hydroxycyclohexan-1-one
+C01149	4-Trimethylammoniobutanal
+C01151	D-Ribose 1,5-bisphosphate
+C01153	Orthophosphoric monoester
+C01157	Hydroxyproline
+C01159	2,3-Bisphospho-D-glycerate
+C01161	3,4-Dihydroxyphenylacetate
+C01163	3-Carboxy-cis,cis-muconate
+C01164	7-Dehydrocholesterol
+C01165	L-Glutamate 5-semialdehyde
+C01166	Oxidized polyvinyl alcohol
+C01167	Protein tyrosine phosphate
+C01168	Pseudouridine 5'-phosphate
+C01170	UDP-N-acetyl-D-mannosamine
+C01171	alpha-D-Hexose 1-phosphate
+C01172	beta-D-Glucose 6-phosphate
+C01176	17alpha-Hydroxyprogesterone
+C01177	Inositol 1-phosphate
+C01179	3-(4-Hydroxyphenyl)pyruvate
+C01180	4-Methylthio-2-oxobutanoic acid
+C01181	4-Trimethylammoniobutanoate
+C01182	D-Ribulose 1,5-bisphosphate
+C01183	N,N-Dimethylaniline N-oxide
+C01185	Nicotinate D-ribonucleotide
+C01186	(3S,5S)-3,5-Diaminohexanoate
+C01187	3-Deoxy-D-manno-octulosonate
+C01188	3-Hydroxy-2-methylpropanoate
+C01189	Lathosterol
+C01190	Glucosylceramide
+C01194	1-Phosphatidyl-D-myo-inositol
+C01203	Oleoyl-[acyl-carrier protein]
+C01204	Phytic acid
+C01205	(R)-3-Amino-2-methylpropanoate
+C01209	Malonyl-[acyl-carrier protein]
+C01212	UDP-N-acetylmuramoyl-L-alanine
+C01213	(R)-Methylmalonyl-CoA
+C01214	1-Amino-1-deoxy-scyllo-inositol
+C01216	2-Dehydro-3-deoxy-D-galactonate
+C01217	5,6,7,8-Tetrahydromethanopterin
+C01218	6-Phospho-2-dehydro-D-gluconate
+C01219	CDP-4-dehydro-6-deoxy-D-glucose
+C01222	GDP-4-dehydro-6-deoxy-D-mannose
+C01227	Dehydroepiandrosterone
+C01228	Guanosine 3',5'-bis(diphosphate)
+C01229	Phospholipid olefinic fatty acid
+C01231	alpha-D-Glucose 1,6-bisphosphate
+C01233	sn-Glycero-3-phosphoethanolamine
+C01234	1-Aminocyclopropane-1-carboxylate
+C01235	alpha-D-Galactosyl-(1->3)-1D-myo-inositol
+C01236	D-Glucono-1,5-lactone 6-phosphate
+C01239	N-Acetyl-beta-D-glucosaminylamine
+C01240	2',3'-Cyclic nucleotide
+C01241	Phosphatidyl-N-methylethanolamine
+C01242	[Protein]-S8-aminomethyldihydrolipoyllysine
+C01244	3,5-Diiodo-4-hydroxyphenylpyruvate
+C01250	N-Acetyl-L-glutamate 5-semialdehyde
+C01251	(R)-2-Hydroxybutane-1,2,4-tricarboxylate
+C01253	ADP-D-ribosyl-[dinitrogen reductase]
+C01255	N-(6-Aminohexanoyl)-6-aminohexanoate
+C01260	P1,P4-Bis(5'-adenosyl)tetraphosphate
+C01261	P1,P4-Bis(5'-guanosyl) tetraphosphate
+C01267	3-(Imidazol-4-yl)-2-oxopropyl phosphate
+C01268	5-Amino-6-(5'-phosphoribosylamino)uracil
+C01269	5-O-(1-Carboxyvinyl)-3-phosphoshikimate
+C01271	(3R)-3-Hydroxyacyl-[acyl-carrier protein]
+C01273	2-Hydroxy-6-oxo-6-phenylhexa-2,4-dienoate
+C01274	5-Formyl-5,6,7,8-tetrahydromethanopterin
+C01275	(3E)-4-(2-Carboxyphenyl)-2-oxobut-3-enoate
+C01278	2-Carboxy-2,5-dihydro-5-oxofuran-2-acetate
+C01279	4-Amino-5-hydroxymethyl-2-methylpyrimidine
+C01281	[L-Glutamate:ammonia ligase (ADP-forming)]
+C01283	1-Amino-1-deoxy-scyllo-inositol 4-phosphate
+C01286	2-Dehydro-3-deoxy-6-phospho-D-galactonate
+C01288	N-Acetyl-D-glucosaminylphosphatidylinositol
+C01289	N-Acetyl-D-glucosaminyldiphosphoundecaprenol
+C01290	Lactosylceramide
+C01291	3-(4-Methylpent-3-en-1-yl)pent-2-enedioyl-CoA
+C01294	1-Guanidino-1-deoxy-scyllo-inositol 4-phosphate
+C01299	Adenylyl-[L-glutamate:ammonia ligase (ADP-forming)]
+C01300	6-(Hydroxymethyl)-7,8-dihydropterin
+C01302	1-(2-Carboxyphenylamino)-1-deoxy-D-ribulose 5-phosphate
+C01304	2,5-Diamino-6-(5-phospho-D-ribosylamino)pyrimidin-4(3H)-one
+C01319	Hg
+C01322	RX
+C01324	Bromide
+C01326	Hydrogen cyanide
+C01327	Hydrochloric acid
+C01334	RCl
+C01335	ROH
+C01343	Alkylmercury
+C01344	dIDP
+C01345	dITP
+C01346	dUDP
+C01352	FADH2
+C01353	Carbonic acid
+C01367	3'-AMP
+C01368	3'-UMP
+C01370	Aldose
+C01371	Alkane
+C01378	Fustin
+C01380	Ethylene glycol
+C01384	Maleic acid
+C01387	Octane
+C01401	Alanine
+C01407	Benzene
+C01412	Butanal
+C01416	Cocaine
+C01417	Cyanate
+C01419	Cys-Gly
+C01424	Gallate
+C01438	Methane
+C01450	Ketone
+C01454	Toluate
+C01467	3-Cresol
+C01468	4-Cresol
+C01487	D-Allose
+C01494	Ferulate
+C01502	o-Methoxyphenol
+C01507	L-Iditol
+C01516	Morphine
+C01528	Hydrogen selenide
+C01530	Octadecanoic acid
+C01545	Octanal
+C01548	Acetylene
+C01563	Carbamate
+C01566	Cyanamide
+C01573	Peptide diphthine
+C01586	Hippurate
+C01594	Linamarin
+C01595	Linoleate
+C01596	Maleamate
+C01598	Melatonin
+C01606	Phthalate
+C01609	Protamine
+C01612	Secondary alcohol
+C01613	Stachyose
+C01617	Taxifolin
+C01628	Vitamin K
+C01629	Wax ester
+C01635	tRNA(Ala)
+C01636	tRNA(Arg)
+C01637	tRNA(Asn)
+C01638	tRNA(Asp)
+C01639	tRNA(Cys)
+C01640	tRNA(Gln)
+C01641	tRNA(Glu)
+C01642	tRNA(Gly)
+C01643	tRNA(His)
+C01644	tRNA(Ile)
+C01645	tRNA(Leu)
+C01646	tRNA(Lys)
+C01647	tRNA(Met)
+C01648	tRNA(Phe)
+C01649	tRNA(Pro)
+C01650	tRNA(Ser)
+C01651	tRNA(Thr)
+C01652	tRNA(Trp)
+C01653	tRNA(Val)
+C01656	3-Oxo acid
+C01659	Acrylamide
+C01664	Alkylamine
+C01672	Cadaverine
+C01674	Chitobiose
+C01694	Ergosterol
+C01721	L-Fuculose
+C01725	Levanbiose
+C01732	Mesaconate
+C01750	Quercitrin
+C01756	Thiopurine
+C01762	Xanthosine
+C01764	tRNA containing uridine at position 54
+C01768	(Alginate)n
+C01771	2-Butenoate
+C01785	Benzenediol
+C01801	Deoxyribose
+C01812	Haloacetate
+C01822	Kanamycin A
+C01825	L-Galactose
+C01826	L-Norvaline
+C01832	Lauroyl-CoA
+C01841	Pentalenene
+C01847	Reduced FMN
+C01866	beta-Lactam
+C01872	1-Haloalkane
+C01876	3-Oxosteroid
+C01879	5-Oxoproline
+C01880	epsilon-Caprolactone
+C01883	Acetic ester
+C01885	1-Acylglycerol
+C01888	Aminoacetone
+C01898	Cellodextrin
+C01902	Cycloartenol
+C01904	D-Arabitol
+C01909	Dethiobiotin
+C01918	Gentamicin C
+C01920	Geranoyl-CoA
+C01921	Glycocholate
+C01931	L-Lysyl-tRNA
+C01934	L-Rhamnonate
+C01935	Maltodextrin
+C01944	Octanoyl-CoA
+C01953	Pregnenolone
+C01958	Steryl ester
+C01959	Taurocyamine
+C01962	Thiocysteine
+C01977	tRNA guanine
+C01983	(R)-Mandelate
+C01984	(S)-Mandelate
+C01996	Acetylcholine
+C01997	Histone N6-acetyl-L-lysine
+C01998	Acrylonitrile
+C02010	Blasticidin S
+C02015	CoA-disulfide
+C02041	Eicosanoyl-CoA
+C02047	L-Leucyl-tRNA
+C02050	Linoleoyl-CoA
+C02051	Lipoylprotein
+C02059	Phylloquinone
+C02060	Phytanoyl-CoA
+C02076	Sedoheptulose
+C02090	Trypanothione
+C02091	(S)-Ureidoglycine
+C02097	dTDP-galactose
+C02103	(S)-2-Haloacid
+C02112	2-Acylglycerol
+C02119	3-Acylpyruvate
+C02124	4-Chlorophenol
+C02130	Acetyl-maltose
+C02133	Acyl phosphate
+C02137	alpha-Oxo-benzeneacetic acid
+C02139	Chlorophyllide
+C02143	D-threo-Aldose
+C02146	Dialkyl ketone
+C02163	L-Arginyl-tRNA(Arg)
+C02166	Leukotriene C4
+C02167	Maleylpyruvate
+C02170	Methylmalonate
+C02191	Protoporphyrin
+C02205	alpha-D-Xylose
+C02214	(E)-Glutaconate
+C02220	2-Aminomuconate
+C02222	2-Maleylacetate
+C02225	2-Methylcitrate
+C02232	3-Oxoadipyl-CoA
+C02244	Aliphatic amide
+C02247	Anthraniloyl-CoA
+C02249	Arachidonyl-CoA
+C02265	D-Phenylalanine
+C02269	Deoxynucleoside
+C02273	Digalacturonate
+C02282	Glutaminyl-tRNA
+C02291	L-Cystathionine
+C02297	N-Acetyldiamine
+C02303	[Peptide]-glycine
+C02315	Protein dithiol
+C02320	R-S-Glutathione
+C02323	Salicyl alcohol
+C02325	Sinapyl alcohol
+C02336	beta-D-Fructose
+C02338	beta-L-Rhamnose
+C02341	trans-Aconitate
+C02350	(S)-Allantoin
+C02351	o-Benzoquinone
+C02353	2',3'-Cyclic AMP
+C02354	2',3'-Cyclic CMP
+C02355	2',3'-Cyclic UMP
+C02356	(S)-2-Aminobutanoate
+C02357	2-Chlorobenzoate
+C02359	2-Fluorobenzoate
+C02364	3-Fluorobenzoate
+C02370	4-Chlorobenzoate
+C02371	4-Fluorobenzoate
+C02375	4-Chlorocatechol
+C02376	5-Methylcytosine
+C02378	6-Aminohexanoate
+C02380	6-Mercaptopurine
+C02391	Ester
+C02394	Cinnamyl alcohol
+C02403	Fatty acid anion
+C02411	Glutaconyl-1-CoA
+C02412	Glycyl-tRNA(Gly)
+C02415	Histone-L-lysine
+C02429	L-Leucyl-protein
+C02430	L-Methionyl-tRNA
+C02457	Propane-1,3-diol
+C02463	Precorrin 2
+C02469	Uroporphyrin III
+C02475	alpha-L-Fucoside
+C02477	alpha-Tocopherol
+C02478	beta-D-Mannoside
+C02479	beta-L-Arabinopyranose
+C02480	cis,cis-Muconate
+C02483	gamma-Tocopherol
+C02489	(R)-2-Hydroxyacid
+C02492	1,4-beta-D-Mannan
+C02499	2-Hydroxybiphenyl
+C02501	2-Hydroxymuconate
+C02504	alpha-Isopropylmalate
+C02505	2-Phenylacetamide
+C02508	3'-Ribonucleotide
+C02512	3-Cyano-L-alanine
+C02514	3-Fumarylpyruvate
+C02520	5'-Ribonucleotide
+C02526	Biphenyl-2,3-diol
+C02527	Butanoylphosphate
+C02528	Chenodeoxycholate
+C02532	O-Phospho-D-serine
+C02538	Estrone 3-sulfate
+C02553	L-Seryl-tRNA(Ser)
+C02554	L-Valyl-tRNA(Val)
+C02557	Methylmalonyl-CoA
+C02565	N-Methylhydantoin
+C02571	O-Acetylcarnitine
+C02575	Pentachlorophenol
+C02576	Perillyl aldehyde
+C02582	Protein disulfide
+C02583	Protein glutamine
+C02591	Sucrose 6'-phosphate
+C02593	Tetradecanoyl-CoA
+C02623	2,2-Dialkylglycine
+C02625	2,4-Dichlorophenol
+C02630	2-Hydroxyglutarate
+C02631	2-Isopropylmaleate
+C02637	3-Dehydroshikimate
+C02642	3-Ureidopropionate
+C02646	4-Coumaryl alcohol
+C02647	4-Guanidinobutanal
+C02656	Pimelate
+C02659	Acetone cyanohydrin
+C02661	Bromochloromethane
+C02666	Coniferyl aldehyde
+C02669	D-Galactono-1,5-lactone
+C02670	D-Glucuronolactone
+C02679	Dodecanoic acid
+C02682	Ferricytochrome c3
+C02684	Ferrocytochrome c3
+C02686	Galactosylceramide
+C02691	Heteropyrithiamine
+C02693	(Indol-3-yl)acetamide
+C02700	L-Formylkynurenine
+C02702	L-Prolyl-tRNA(Pro)
+C02709	N-(Acetyloxy)benzenamine
+C02713	N-Acetylmuramate
+C02714	N-Acetylputrescine
+C02715	N-Acyl-L-aspartate
+C02720	Hydroxylaminobenzene
+C02723	N-Methylputrescine
+C02729	O-Phosphoprotamine
+C02730	2-Succinylbenzoate
+C02737	Phosphatidylserine
+C02739	1-(5-Phospho-D-ribosyl)-ATP
+C02740	Photinus luciferin
+C02741	Phosphoribosyl-AMP
+C02743	[Protein]-L-cysteine
+C02764	tRNA pseudouridine
+C02780	2,5-Didehydro-D-gluconate
+C02782	2-Deoxy-D-gluconate
+C02798	3-Phosphonopyruvate
+C02805	5-Oxoprolyl-peptide
+C02814	Benzene-1,2,4-triol
+C02835	Imidazole-4-acetate
+C02839	L-Tyrosyl-tRNA(Tyr)
+C02843	Long-chain acyl-CoA
+C02846	N,N-Dimethylaniline
+C02871	Peptide L-aspartate
+C02872	Peptide diphthamide
+C02876	Propanoyl phosphate
+C02880	Protochlorophyllide
+C02906	Dihydromyricetin
+C02909	(2-Naphthyl)methanol
+C02912	(R)-Propane-1,2-diol
+C02917	(S)-Propane-1,2-diol
+C02920	2'-Hydroxyformononetin
+C02923	2,3-Dihydroxytoluene
+C02929	2-Hydroxy carboxylate
+C02933	3,5-Dichlorocatechol
+C02934	3-Dehydrosphinganine
+C02938	3-Indoleacetonitrile
+C02939	3-Methylbutanoyl-CoA
+C02940	3-Oxo-5alpha-steroid
+C02941	3-Oxo-Delta1-steroid
+C02944	3-cis-Dodecenoyl-CoA
+C02946	4-Acetamidobutanoate
+C02949	4-Hydroxybenzoyl-CoA
+C02953	7,8-Dihydrobiopterin
+C02954	6-Aminopenicillanate
+C02962	D-Allose 6-phosphate
+C02967	5-Methylcytosine in DNA
+C02972	Dihydrolipoylprotein
+C02984	L-Aspartyl-tRNA(Asp)
+C02986	L-Glutaminyl-peptide
+C02987	L-Glutamyl-tRNA(Glu)
+C02988	L-Histidyl-tRNA(His)
+C02990	L-Palmitoylcarnitine
+C02992	L-Threonyl-tRNA(Thr)
+C02995	Maltose 6'-phosphate
+C02999	N-Acetylmuramoyl-Ala
+C03000	N-Acyl-D-glucosamine
+C03005	N-Methylanthranilate
+C03012	Naphthalene-1,2-diol
+C03018	Oligoglycosylglucose
+C03022	Protein L-citrulline
+C03023	Peptide-L-methionine
+C03024	[Reduced NADPH---hemoprotein reductase]
+C03028	Thiamin triphosphate
+C03033	beta-D-Glucuronoside
+C03035	gamma-Linolenoyl-CoA
+C03044	(R,R)-Butane-2,3-diol
+C03057	2-Carboxybenzaldehyde
+C03058	2-Hydroxyglutaryl-CoA
+C03063	2-Oxohept-3-enedioate
+C03067	3-Hydroxybenzaldehyde
+C03069	3-Methylcrotonyl-CoA
+C03072	3alpha-Hydroxysteroid
+C03078	4-Guanidinobutanamide
+C03082	4-Phospho-L-aspartate
+C03089	5-Methylthio-D-ribose
+C03090	5-Phosphoribosylamine
+C03103	Cyclobutadipyrimidine
+C03108	D-Glucosylsphingosine
+C03110	DNA N4-methylcytosine
+C03112	Deacetylcephalosporin C
+C03114	Dimethylbenzimidazole
+C03120	Glycerophosphodiester
+C03121	Glycoprotein inositol
+C03125	L-Cysteinyl-tRNA(Cys)
+C03127	L-Isoleucyl-tRNA(Ile)
+C03129	Long-chain acid anion
+C03136	N-Acetyl-D-hexosamine
+C03145	N-Formylmethionine
+C03150	Nicotinamide-beta-riboside
+C03154	N6'-Acetylkanamycin-B
+C03160	2-Succinylbenzoyl-CoA
+C03161	[Oxidized NADPH---hemoprotein reductase]
+C03167	Phosphonoacetaldehyde
+C03169	Pyrimidine nucleoside
+C03170	Trypanothione disulfide
+C03172	S-Methyl-L-methionine
+C03175	Shikimate 3-phosphate
+C03193	(5-L-Glutamyl)-peptide
+C03194	(R)-1-Aminopropan-2-ol
+C03196	(S)-2-Hydroxyglutarate
+C03197	(S)-3-Hydroxybutanoate
+C03198	(S)-4-Hydroxymandelate
+C03201	1-Alkyl-2-acylglycerol
+C03203	1-Hydroxy-2-naphthoate
+C03205	11-Deoxycorticosterone
+C03221	2-trans-Dodecenoyl-CoA
+C03227	3-Hydroxy-L-kynurenine
+C03231	3-Methylglutaconyl-CoA
+C03232	3-Phosphonooxypyruvate
+C03233	4,5-Dihydroxyphthalate
+C03239	6-Amino-2-oxohexanoate
+C03240	6-Deoxyerythronolide B
+C03242	Dihomo-gamma-linolenate
+C03263	Coproporphyrinogen III
+C03269	D-galacto-Hexodialdose
+C03281	Kanamycin A 3'-phosphate
+C03283	L-2,4-Diaminobutanoate
+C03284	L-3-Aminoisobutanoate
+C03287	L-Glutamyl 5-phosphate
+C03289	L-xylo-Hexulonolactone
+C03291	L-Xylulose 5-phosphate
+C03294	N-Formylmethionyl-tRNA
+C03296	N2-Succinyl-L-arginine
+C03297	N3-Acetylgentamicin C
+C03303	[Peptide]-(2S)-2-hydroxyglycine
+C03306	Protein L-isoaspartate
+C03313	Phylloquinol
+C03315	[Dinitrogen reductase]
+C03319	dTDP-L-rhamnose
+C03344	2-Methylacetoacetyl-CoA
+C03345	2-Methylbut-2-enoyl-CoA
+C03356	3-Phospho-D-erythronate
+C03360	4-Nitrophenyl phosphate
+C03363	5-L-Glutamyl amino acid
+C03371	[Protein]-S-(long-chain-acyl)-L-cysteine
+C03372	Acylglycerone phosphate
+C03373	Aminoimidazole ribotide
+C03383	D-Galactono-1,4-lactone
+C03391	DNA 6-methylaminopurine
+C03393	4-Phospho-D-erythronate
+C03402	L-Asparaginyl-tRNA(Asn)
+C03405	Lactosylceramide sulfate
+C03406	N-(L-Arginino)succinate
+C03410	N-Glycoloyl-neuraminate
+C03415	N2-Succinyl-L-ornithine
+C03419	Nucleoside 3'-phosphate
+C03427	Prephytoene diphosphate
+C03434	Tetrachlorohydroquinone
+C03440	cis-4-Hydroxy-D-proline
+C03442	dTDP-L-dihydrostreptose
+C03446	tRNA containing ribothymidine at position 54
+C03451	(R)-S-Lactoylglutathione
+C03453	gamma-Oxalocrotonate
+C03454	1-Alkenyl-2-acylglycerol
+C03459	2-Hydroxy-3-oxosuccinate
+C03460	2-Methylprop-2-enoyl-CoA
+C03461	2-trans,6-trans-Farnesal
+C03462	3''-Adenylylstreptomycin
+C03479	Folinic acid
+C03485	Aromatic primary alcohol
+C03492	D-4'-Phosphopantothenate
+C03494	D-Erythritol 4-phosphate
+C03506	Indoleglycerol phosphate
+C03508	L-2-Amino-3-oxobutanoic acid
+C03511	L-Phenylalanyl-tRNA(Phe)
+C03512	L-Tryptophanyl-tRNA(Trp)
+C03516	Magnesium protoporphyrin
+C03523	N-Substituted amino acid
+C03539	S-Ribosyl-L-homocysteine
+C03546	myo-Inositol 4-phosphate
+C03547	omega-Hydroxy fatty acid
+C03557	2-Aminoethylphosphonate
+C03561	(R)-3-Hydroxybutanoyl-CoA
+C03564	1-Pyrroline-2-carboxylate
+C03572	2-Chloro-cis,cis-muconate
+C03576	Coenzyme M
+C03585	3-Chloro-cis,cis-muconate
+C03586	2-Oxo-2,3-dihydrofuran-5-acetate
+C03589	4-Hydroxy-2-oxopentanoate
+C03590	4-Hydroxyphenylglyoxylate
+C03595	8,11,14-Eicosatrienoyl-CoA
+C03598	CDP-3,6-dideoxy-D-glucose
+C03599	CDP-3,6-dideoxy-D-mannose
+C03601	Chloramphenicol 3-acetate
+C03617	L-Methionylaminoacyl-tRNA
+C03618	L-threo-3-Methylaspartate
+C03620	Monocarboxylic acid amide
+C03626	NG,NG-Dimethyl-L-arginine
+C03633	Peptidylproline (omega=0)
+C03636	Protein N5-alkylglutamine
+C03638	RNA 3'-terminal-phosphate
+C03641	Sterol 3-beta-D-glucoside
+C03648	cis-3,4-Leucopelargonidin
+C03657	1,4-Dihydroxy-2-naphthoate
+C03671	2-Pyrone-4,6-dicarboxylate
+C03676	3-Hydroxy-cis,cis-muconate
+C03680	4-Imidazolone-5-propanoate
+C03684	6-Pyruvoyltetrahydropterin
+C03687	Alkane-alpha,omega-diamine
+C03688	Apo-[acyl-carrier protein]
+C03691	CMP-N-glycoloylneuraminate
+C03692	1,2-Diacyl-3-beta-D-galactosyl-sn-glycerol
+C03708	N-Acetyl-O-acetylneuraminate
+C03715	O-Alkylglycerone phosphate
+C03722	Quinolinate
+C03723	Ribonucleoside diphosphate
+C03731	Streptomycin 3''-phosphate
+C03733	UDP-alpha-D-galactofuranose
+C03735	alpha-D-Hexose 6-phosphate
+C03740	(5-L-Glutamyl)-L-amino acid
+C03741	(S)-4-Amino-5-oxopentanoate
+C03742	(S)-4-Hydroxymandelonitrile
+C03758	Dopamine
+C03764	para-(Dimethylamino)azobenzene
+C03765	4-Hydroxyphenylacetaldehyde
+C03771	5-Guanidino-2-oxopentanoate
+C03772	5beta-Androstane-3,17-dione
+C03773	6-Acetyl-beta-D-galactoside
+C03785	D-Tagatose 1,6-bisphosphate
+C03794	N6-(1,2-Dicarboxyethyl)-AMP
+C03797	Oxidized Photinus luciferin
+C03798	Peptidylproline (omega=180)
+C03800	Protein S-methyl-L-cysteine
+C03802	Ribonucleoside triphosphate
+C03806	Substituted beta-amino acid
+C03824	2-Aminomuconate semialdehyde
+C03838	5'-Phosphoribosylglycinamide
+C03847	6-Phospho-beta-D-galactoside
+C03852	Androstan-3alpha,17beta-diol
+C03859	D-Glucosyllipopolysaccharide
+C03860	Deaminohydroxyblasticidin S
+C03862	Dolichyl phosphate D-mannose
+C03871	L-2-Amino-6-oxoheptanedioate
+C03880	N-Substituted aminoacyl-tRNA
+C03892	Phosphatidylglycerophosphate
+C03895	Peptide-L-methionine (S)-S-oxide
+C03899	S-(2-Hydroxyacyl)glutathione
+C03912	(S)-1-Pyrroline-5-carboxylate
+C03917	Dihydrotestosterone
+C03920	2-(Methylthio)ethanesulfonate
+C03921	2-Dehydro-3-deoxy-D-glucarate
+C03922	2-Deoxystreptamine antibiotic
+C03926	3-Dehydro-2-deoxy-D-gluconate
+C03939	Acetyl-[acyl-carrier protein]
+C03955	N6-Acetyl-N6-hydroxy-L-lysine
+C03956	Oligoglycosylglucosylceramide
+C03957	Peptide 3-hydroxy-L-aspartate
+C03972	2,3,4,5-Tetrahydrodipicolinate
+C03979	2-Dehydro-3-deoxy-L-rhamnonate
+C04002	(Z)-But-1-ene-1,2,4-tricarboxylate
+C04006	1D-myo-Inositol 3-phosphate
+C04015	N-Acetyl-4-O-acetylneuraminate
+C04017	N-Acetyl-9-O-acetylneuraminate
+C04039	2,3-Dihydroxy-3-methylbutanoate
+C04043	3,4-Dihydroxyphenylacetaldehyde
+C04044	3-(2,3-Dihydroxyphenyl)propanoate
+C04047	3-Hydroxy-2-methylpropanoyl-CoA
+C04051	5-Amino-4-imidazolecarboxyamide
+C04052	5-Carboxy-2-oxohept-3-enedioate
+C04053	5-Dehydro-4-deoxy-D-glucuronate
+C04076	L-2-Aminoadipate 6-semialdehyde
+C04079	N-((R)-Pantothenoyl)-L-cysteine
+C04083	N6-(Delta2-Isopentenyl)-adenine
+C04088	Octadecanoyl-[acyl-carrier protein]
+C04091	cis-1,2-Dihydrobenzene-1,2-diol
+C04105	2,5-Dihydro-5-oxofuran-2-acetate
+C04112	3-Methyl-cis,cis-hexadienedioate
+C04115	4-Carboxy-4-hydroxy-2-oxoadipate
+C04121	CMP-3-deoxy-D-manno-octulosonate
+C04122	D-1-Aminopropan-2-ol O-phosphate
+C04125	[Isocitrate dehydrogenase (NADP+)]
+C04132	N-Acetyl-D-glucosamine 6-sulfate
+C04133	N-Acetyl-L-glutamate 5-phosphate
+C04136	N-Acyl-D-glucosamine 6-phosphate
+C04142	Protein glutamate methyl ester
+C04144	Tetrahydropteroyltri-L-glutamate
+C04153	rRNA containing N2-methylguanine
+C04160	tRNA containing N7-methylguanine
+C04171	(2S,3S)-2,3-Dihydro-2,3-dihydroxybenzoate
+C04178	Bromoxynil
+C04181	3-Hydroxy-3-methyl-2-oxobutanoic acid
+C04186	5-Carboxymethyl-2-hydroxymuconate
+C04188	S-Methyl-5-thio-D-ribose 1-phosphate
+C04195	Glycoprotein phosphatidylinositol
+C04203	N,N-Dimethyl-1,4-phenylenediamine
+C04211	N(6)-[(Indol-3-yl)acetyl]-L-lysine
+C04212	3',5'-Cyclic nucleotide
+C04216	all-trans-Heptaprenyl diphosphate
+C04225	(Z)-But-2-ene-1,2,3-tricarboxylate
+C04230	1-Acyl-sn-glycero-3-phosphocholine
+C04232	2'-Deoxyribonucleoside diphosphate
+C04233	2-Acyl-sn-glycero-3-phosphocholine
+C04236	(2S)-2-Isopropyl-3-oxosuccinate
+C04242	5-Fluorodeoxyuridine monophosphate
+C04244	6-Lactoyl-5,6,7,8-tetrahydropterin
+C04246	But-2-enoyl-[acyl-carrier protein]
+C04248	6-(alpha-D-Glucosaminyl)-1-phosphatidyl-1D-myo-inositol
+C04250	DNA containing 6-O-methylguanine
+C04253	Electron-transferring flavoprotein
+C04257	N-Acetyl-D-mannosamine 6-phosphate
+C04258	N-Formyl-L-methionylaminoacyl-tRNA
+C04260	O-D-Alanyl-poly(ribitol phosphate)
+C04261	Protein N(pi)-phospho-L-histidine
+C04272	(R)-2,3-Dihydroxy-3-methylbutanoate
+C04277	1,8-Diazacyclotetradecane-2,9-dione
+C04281	L-1-Pyrroline-3-hydroxy-5-carboxylate
+C04282	1-Pyrroline-4-hydroxy-2-carboxylate
+C04287	3D-3,5/4-Trihydroxycyclohexane-1,2-dione
+C04294	5-(2-Hydroxyethyl)-4-methylthiazole
+C04295	Androstenediol
+C04297	CDP-4-dehydro-3,6-dideoxy-D-glucose
+C04298	Holo-[citrate (pro-3S)-lyase]
+C04299	D-myo-Inositol 1,2-cyclic phosphate
+C04302	N-(5-Phospho-D-ribosyl)anthranilate
+C04309	Phosphoenol-4-deoxy-3-tetrulosonate
+C04311	Protein L-isoaspartate methyl ester
+C04312	RNA terminal-2',3'-cyclic-phosphate
+C04317	1-Organyl-2-lyso-sn-glycero-3-phosphocholine
+C04322	Delta1-Pyrroline-5-carboxylate
+C04324	(1E,3E)-4-Hydroxybuta-1,3-diene-1,2,4-tricarboxylate
+C04327	4-Methyl-5-(2-phosphooxyethyl)thiazole
+C04330	5,10-Methenyltetrahydromethanopterin
+C04332	6,7-Dimethyl-8-(D-ribityl)lumazine
+C04334	Acetyl-[citrate (pro-3S)-lyase]
+C04339	Peptide N-(ADP-D-ribosyl)diphthamide
+C04340	Phospholipid cyclopropane fatty acid
+C04348	L-Malyl-CoA
+C04349	(4S)-4,6-Dihydroxy-2,5-dioxohexanoate
+C04352	(R)-4'-Phosphopantothenoyl-L-cysteine
+C04367	3-(3,5-Diiodo-4-hydroxyphenyl)lactate
+C04373	Etiocholanolone
+C04376	5'-Phosphoribosyl-N-formylglycinamide
+C04377	5,10-Methylenetetrahydromethanopterin
+C04390	N6-Acetyl-LL-2,6-diaminoheptanedioate
+C04392	P1,P4-Bis(5'-xanthosyl) tetraphosphate
+C04398	Procollagen trans-4-hydroxy-L-proline
+C04405	(2S,3S)-3-Hydroxy-2-methylbutanoyl-CoA
+C04409	2-Amino-3-carboxymuconate semialdehyde
+C04411	(2R,3S)-3-Isopropylmalate
+C04419	Carboxybiotin-carboxyl-carrier protein
+C04421	N-Succinyl-LL-2,6-diaminoheptanedioate
+C04425	S-Adenosyl-4-methylthio-2-oxobutanoate
+C04431	cis-4-Carboxymethylenebut-2-en-4-olide
+C04432	tRNA containing 6-isopentenyladenosine
+C04434	(1E)-4-Oxobut-1-ene-1,2,4-tricarboxylate
+C04438	1-Acyl-sn-glycero-3-phosphoethanolamine
+C04441	Peptide 2-(3-carboxy-3-aminopropyl)-L-histidine
+C04442	2-Dehydro-3-deoxy-6-phospho-D-gluconate
+C04453	4alpha-Methyl-5alpha-cholest-7-en-3-one
+C04454	5-Amino-6-(5'-phospho-D-ribitylamino)uracil
+C04462	N-Succinyl-2-L-amino-6-oxoheptanedioate
+C04473	3-alpha-D-Galactosyl-[lipopolysaccharide glucose]
+C04478	3-Deoxy-D-manno-octulosonate 8-phosphate
+C04479	2-Hydroxy-6-oxonona-2,4-diene-1,9-dioate
+C04483	Deoxycholic acid
+C04484	4-Carboxy-2-hydroxymuconate semialdehyde
+C04489	5-Methyltetrahydropteroyltri-L-glutamate
+C04494	Guanosine 3'-diphosphate 5'-triphosphate
+C04500	N-Acetyl-D-glucosaminyldiphosphodolichol
+C04501	N-Acetyl-alpha-D-glucosamine 1-phosphate
+C04504	N3-Acetyl-2-deoxystreptamine antibiotic
+C04506	Protein C-terminal S-farnesyl-L-cysteine
+C04507	alpha-D-Galactosyl-diphosphoundecaprenol
+C04512	(2E,4E)-2,4-Dienoyl-CoA
+C04522	2-Chloro-2,5-dihydro-5-oxofuran-2-acetate
+C04524	2-Protocatechoylphloroglucinolcarboxylate
+C04525	Fecosterol
+C04534	6-Phospho-beta-D-glucosyl-(1,4)-D-glucose
+C04536	Magnesium protoporphyrin monomethyl ester
+C04539	N-Acetyl-D-glucosaminyllipopolysaccharide
+C04540	N4-(Acetyl-beta-D-glucosaminyl)asparagine
+C04545	tRNA containing 2'-O-methylguanosine
+C04546	(R)-3-((R)-3-Hydroxybutanoyloxy)butanoate
+C04554	3alpha,7alpha-Dihydroxy-5beta-cholestanate
+C04555	Dehydroepiandrosterone sulfate
+C04556	4-Amino-2-methyl-5-(phosphooxymethyl)pyrimidine
+C04558	3-Methylmuconolactone
+C04559	4-Methylmuconolactone
+C04563	D-myo-Inositol 1,2,4,5,6-pentakisphosphate
+C04564	[Isocitrate dehydrogenase (NADP+)] phosphate
+C04566	Membrane-derived-oligosaccharide D-glucose
+C04570	Reduced electron-transferring flavoprotein
+C04574	di-trans,poly-cis-Undecaprenyl diphosphate
+C04575	(4R,5S)-4,5,6-Trihydroxy-2,3-dioxohexanoate
+C04579	Inositol 1,2,3,5,6-pentakisphosphate
+C04582	S-Methyl-5-thio-D-ribulose 1-phosphate
+C04593	(2S,3R)-3-Hydroxybutane-1,2,3-tricarboxylate
+C04598	2-Acetyl-1-alkyl-sn-glycero-3-phosphocholine
+C04599	1-Methyl-4-phenyl-1,2,3,6-tetrahydropyridine
+C04618	(3R)-3-Hydroxybutanoyl-[acyl-carrier protein]
+C04619	(3R)-3-Hydroxydecanoyl-[acyl-carrier protein]
+C04620	(3R)-3-Hydroxyoctanoyl-[acyl-carrier protein]
+C04628	Coenzyme B
+C04631	UDP-N-acetyl-3-(1-carboxyvinyl)-D-glucosamine
+C04633	(3R)-3-Hydroxypalmitoyl-[acyl-carrier protein]
+C04634	1,6-Dihydroxycyclohexa-2,4-diene-1-carboxylate
+C04637	1-Phosphatidyl-D-myo-inositol 4,5-bisphosphate
+C04640	2-(Formamido)-N1-(5'-phosphoribosyl)acetamidine
+C04642	2-Hydroxy-5-carboxymethylmuconate semialdehyde
+C04643	7-Oxodeoxycholate
+C04646	6-Thioinosine-5'-monophosphate
+C04650	L-Phosphinothricin
+C04652	UDP-2,3-bis(3-hydroxytetradecanoyl)glucosamine
+C04666	D-erythro-1-(Imidazol-4-yl)glycerol 3-phosphate
+C04675	3-Hydroxy-3-(4-methylpent-3-en-1-yl)glutaryl-CoA
+C04677	1-(5'-Phosphoribosyl)-5-amino-4-imidazolecarboxamide
+C04681	[Acetyl-CoA:carbon-dioxide ligase (ADP-forming)]
+C04688	(3R)-3-Hydroxytetradecanoyl-[acyl-carrier protein]
+C04691	2-Dehydro-3-deoxy-D-arabino-heptonate 7-phosphate
+C04702	UDPMurNAc(oyl-L-Ala-D-gamma-Glu-L-Lys-D-Ala-D-Ala)
+C04706	cis-2-Chloro-4-carboxymethylenebut-2-en-1,4-olide
+C04712	(7R)-7-(5-Carboxy-5-oxopentanoyl)aminocephalosporinate
+C04717	(9Z,11E)-(13S)-13-Hydroperoxyoctadeca-9,11-dienoic acid
+C04729	trans-2-Chloro-4-carboxymethylenebut-2-en-1,4-olide
+C04730	GM3
+C04731	1-Methyl-4-phenyl-1,2,3,6-tetrahydropyridine N-oxide
+C04732	5-Amino-6-(1-D-ribitylamino)uracil
+C04734	1-(5'-Phosphoribosyl)-5-formamido-4-imidazolecarboxamide
+C04735	Apo-[acetyl-CoA:carbon-dioxide ligase (ADP-forming)]
+C04737	alpha-D-Galactosyl-(1->4)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1)-ceramide
+C04738	UDP-3-O-(3-hydroxytetradecanoyl)-N-acetylglucosamine
+C04748	Protein C-terminal S-farnesyl-L-cysteine methyl ester
+C04751	1-(5-Phospho-D-ribosyl)-5-amino-4-imidazolecarboxylate
+C04752	4-Amino-5-hydroxymethyl-2-methylpyrimidine diphosphate
+C04756	O-1-Alk-1-enyl-2-acyl-sn-glycero-3-phosphoethanolamine
+C04767	O-(1->4)-alpha-L-Dihydrostreptosyl-streptidine 6-phosphate
+C04778	N1-(5-Phospho-alpha-D-ribosyl)-5,6-dimethylbenzimidazole
+C04783	cis-4,5-Dihydroxycyclohexa-1(6),2-diene-1,2-dicarboxylate
+C04794	3-(4-Deoxy-beta-D-gluc-4-enuronosyl)-N-acetyl-D-glucosamine
+C04800	D-Glucuronyl-N-acetyl-1,3-beta-D-galactosaminylproteoglycan
+C04807	6-Hydroxymethyl-7,8-dihydropterin diphosphate
+C04809	Membrane-derived-oligosaccharide 6-(glycerophospho)-D-glucose
+C04810	Oligosaccharide with 4-deoxy-alpha-D-gluc-4-enuronosyl group
+C04823	1-(5'-Phosphoribosyl)-5-amino-4-(N-succinocarboxamide)-imidazole
+C04824	Lipid X
+C04832	Coenzyme M 7-mercaptoheptanoylthreonine-phosphate heterodisulfide
+C04840	3beta-Hydroxy-4beta-methyl-5alpha-cholest-7-ene-4alpha-carboxylate
+C04847	alpha-D-Galactosyl-1,3-beta-D-galactosyl-1,4-N-acetyl-D-glucosamine
+C04851	MurAc(oyl-L-Ala-D-gamma-Glu-L-Lys-D-Ala-D-Ala)-diphospho-undecaprenol
+C04855	alpha-D-Galactosyl-1,3-beta-D-galactosyl-1,4-N-acetyl-D-glucosaminyl-R
+C04864	4-Deoxy-beta-D-gluc-4-enuronosyl-(1,3)-N-acetyl-D-galactosamine 4-sulfate
+C04865	4-Deoxy-beta-D-gluc-4-enuronosyl-(1,3)-N-acetyl-D-galactosamine 6-sulfate
+C04874	7,8-Dihydroneopterin
+C04877	UDP-N-acetylmuramoyl-L-alanyl-gamma-D-glutamyl-meso-2,6-diaminopimelate
+C04881	N-Acetyl-beta-D-mannosaminyl-1,4-N-acetyl-D-glucosaminyldiphosphoundecaprenol
+C04882	UDP-N-acetylmuramoyl-L-alanyl-D-glutamyl-6-carboxy-L-lysyl-D-alanyl-D-alanine
+C04884	N-Acetyl-D-galactosaminyl-(N-acetylneuraminyl)-D-galactosyl-D-glucosylceramide
+C04895	7,8-Dihydroneopterin 3'-triphosphate
+C04896	5-(5-Phospho-D-ribosylaminoformimino)-1-(5-phosphoribosyl)-imidazole-4-carboxamide
+C04900	Luteolin 7-O-[beta-D-glucuronosyl-(1->2)-beta-D-glucuronide]-4'-O-beta-D-glucuronide
+C04910	1,3-beta-D-Galactosyl-N-acetyl-D-glucosaminyl-1,3-beta-D-galactosyl-1,4-D-glucosylceramide
+C04911	D-Galactosyl-N-acetyl-D-galactosaminyl-(N-acetylneuraminyl)-D-galactosyl-D-glucosylceramide
+C04913	N-Acetyl-beta-D-galactosaminyl-1,4-beta-D-glucuronyl-N-acetyl-1,3-beta-D-galactosaminylproteoglycan
+C04916	N-(5'-Phospho-D-1'-ribulosylformimino)-5-amino-1-(5''-phospho-D-ribosyl)-4-imidazolecarboxamide
+C04919	2,3,2'3'-Tetrakis(3-hydroxytetradecanoyl)-D-glucosaminyl-1,6-beta-D-glucosamine 1,4'-bisphosphate
+C04927	N-Acetylneuraminyl-D-galactosyl-N-acetyl-D-galactosaminyl-(N-acetylneuraminyl)-D-galactosyl-D-glucosylceramide
+C04932	Lipid A disaccharide
+C04942	beta-D-Mannosyl-R
+C05011	Hydroxytamoxifen
+C05067	(3E)-3-Enoyl-CoA
+C05102	alpha-Hydroxy fatty acid
+C05111	Methostenol
+C05116	3-Hydroxybutanoyl-CoA
+C05122	Taurocholate
+C05125	2-(alpha-Hydroxyethyl)thiamine diphosphate
+C05127	N-Methylhistamine
+C05130	Imidazole-4-acetaldehyde
+C05138	17alpha-Hydroxypregnenolone
+C05139	16alpha-Hydroxydehydroepiandrosterone
+C05140	16alpha-Hydroxyandrost-4-ene-3,17-dione
+C05141	Estriol
+C05143	Dhurrin
+C05161	(2R,5S)-2,5-Diaminohexanoate
+C05167	alpha-Amino acid
+C05172	Selenophosphoric acid
+C05176	(S)-N-Methylcoclaurine
+C05196	Dihydroflavodoxin
+C05197	Protein glycine
+C05198	5'-Deoxyadenosine
+C05199	Flavodoxin semiquinone
+C05202	3'-Hydroxy-N-methyl-(S)-coclaurine
+C05223	Dodecanoyl-[acyl-carrier protein]
+C05226	N-Carbamoyl-D-amino acid
+C05227	UDP-sugar
+C05232	(2S)-2-Methylacyl-CoA
+C05235	Hydroxyacetone
+C05250	[Protein-PII]
+C05258	(S)-3-Hydroxyhexadecanoyl-CoA
+C05259	3-Oxopalmitoyl-CoA
+C05260	(S)-3-Hydroxytetradecanoyl-CoA
+C05261	3-Oxotetradecanoyl-CoA
+C05262	(S)-3-Hydroxydodecanoyl-CoA
+C05263	3-Oxododecanoyl-CoA
+C05264	(S)-Hydroxydecanoyl-CoA
+C05265	3-Oxodecanoyl-CoA
+C05266	(S)-3-Hydroxyoctanoyl-CoA
+C05267	3-Oxooctanoyl-CoA
+C05268	(S)-Hydroxyhexanoyl-CoA
+C05269	3-Oxohexanoyl-CoA
+C05270	Hexanoyl-CoA
+C05271	trans-Hex-2-enoyl-CoA
+C05272	trans-Hexadec-2-enoyl-CoA
+C05273	trans-Tetradec-2-enoyl-CoA
+C05274	Decanoyl-CoA
+C05275	trans-Dec-2-enoyl-CoA
+C05276	trans-Oct-2-enoyl-CoA
+C05279	trans,cis-Lauro-2,6-dienoyl-CoA
+C05280	cis,cis-3,6-Dodecadienoyl-CoA
+C05284	11beta-Hydroxyandrost-4-ene-3,17-dione
+C05291	7alpha-Hydroxytestosterone
+C05296	7alpha-Hydroxyandrost-4-ene-3,17-dione
+C05298	2-Hydroxyestrone
+C05299	2-Methoxyestrone
+C05300	16alpha-Hydroxyestrone
+C05301	2-Hydroxyestradiol
+C05302	2-Methoxy-17beta-estradiol
+C05306	Chlorophyll a
+C05307	Chlorophyll b
+C05309	Semiquinone
+C05312	Protein glycin-2-yl radical
+C05326	Uridylyl-[protein-PII]
+C05329	(2R)-2-Methylacyl-CoA
+C05332	Phenethylamine
+C05335	L-Selenomethionine
+C05336	Selenomethionyl-tRNA(Met)
+C05343	(R)-4-Hydroxymandelate
+C05345	beta-D-Fructose 6-phosphate
+C05357	Oxidized azurin
+C05358	Reduced azurin
+C05359	e-
+C05361	Hydrazine
+C05364	4-Carboxy-2-oxo-3-hexenedioate
+C05378	beta-D-Fructose 1,6-bisphosphate
+C05382	Sedoheptulose 7-phosphate
+C05392	Oligouronide with 4-deoxy-alpha-L-erythro-hex-4-enopyranuronosyl group
+C05394	3-Keto-beta-D-galactose
+C05396	Lactose 6'-phosphate
+C05399	Melibiitol
+C05400	Epimelibiose
+C05401	3-beta-D-Galactosyl-sn-glycerol
+C05402	Melibiose
+C05403	3-Ketolactose
+C05404	D-Gal alpha 1->6D-Gal alpha 1->6D-Glucose
+C05413	all-trans-Phytoene
+C05421	15-cis-Phytoene
+C05422	Dehydroascorbate
+C05427	Phytyl diphosphate
+C05437	Zymosterol
+C05440	Ergosta-5,7,22,24(28)-tetraen-3beta-ol
+C05444	3alpha,7alpha,26-Trihydroxy-5beta-cholestane
+C05445	3alpha,7alpha-Dihydroxy-5beta-cholestan-26-al
+C05447	(24E)-3alpha,7alpha-Dihydroxy-5beta-cholest-24-enoyl-CoA
+C05448	(24R,25R)-3alpha,7alpha,24-Trihydroxy-5beta-cholestanoyl-CoA
+C05451	7alpha-Hydroxy-5beta-cholestan-3-one
+C05452	3alpha,7alpha-Dihydroxy-5beta-cholestane
+C05453	7alpha,12alpha-Dihydroxy-5beta-cholestan-3-one
+C05454	3alpha,7alpha,12alpha-Trihydroxy-5beta-cholestane
+C05458	7alpha,12alpha-Dihydroxy-5alpha-cholestan-3-one
+C05460	(24E)-3alpha,7alpha,12alpha-Trihydroxy-5beta-cholest-24-enoyl-CoA
+C05463	Taurodeoxycholate
+C05464	Glycodeoxycholate
+C05465	Taurochenodeoxycholate
+C05466	Glycochenodeoxycholate
+C05469	17alpha,21-Dihydroxy-5beta-pregnane-3,11,20-trione
+C05470	Tetrahydrocortisone
+C05471	Dihydrocortisol
+C05472	Urocortisol
+C05473	11beta,21-Dihydroxy-3,20-oxo-5beta-pregnan-18-al
+C05474	3alpha,11beta,21-Trihydroxy-20-oxo-5beta-pregnan-18-al
+C05475	11beta,21-Dihydroxy-5beta-pregnane-3,20-dione
+C05476	Tetrahydrocorticosterone
+C05477	21-Hydroxy-5beta-pregnane-3,11,20-trione
+C05478	3alpha,21-Dihydroxy-5beta-pregnane-11,20-dione
+C05479	5beta-Pregnane-3,20-dione
+C05480	Pregnanolone
+C05481	Cortolone
+C05482	Cortol
+C05483	3alpha,20alpha,21-Trihydroxy-5beta-pregnan-11-one
+C05484	Pregnanediol
+C05485	21-Hydroxypregnenolone
+C05487	17alpha,21-Dihydroxypregnenolone
+C05488	11-Deoxycortisol
+C05489	11beta,17alpha,21-Trihydroxypregnenolone
+C05512	Deoxyinosine
+C05526	S-Glutathionyl-L-cysteine
+C05527	3-Sulfinylpyruvate
+C05528	3-Sulfopyruvate
+C05539	N-Acetyl-L-2-amino-6-oxopimelate
+C05551	Penicillin G
+C05556	delta-(L-2-Aminoadipyl)-L-cysteinyl-D-valine
+C05557	Isopenicillin N
+C05576	3,4-Dihydroxyphenylethyleneglycol
+C05577	3,4-Dihydroxymandelaldehyde
+C05578	5,6-Dihydroxyindole
+C05579	Indole-5,6-quinone
+C05580	3,4-Dihydroxymandelate
+C05581	3-Methoxy-4-hydroxyphenylacetaldehyde
+C05582	Homovanillate
+C05583	3-Methoxy-4-hydroxyphenylglycolaldehyde
+C05584	3-Methoxy-4-hydroxymandelate
+C05587	3-Methoxytyramine
+C05588	L-Metanephrine
+C05589	L-Normetanephrine
+C05594	3-Methoxy-4-hydroxyphenylethyleneglycol
+C05600	2-Hydroxyhepta-2,4-dienedioate
+C05608	4-Hydroxycinnamyl aldehyde
+C05610	Sinapoyl aldehyde
+C05616	3-O-Methylgallate
+C05618	3-Chlorocatechol
+C05619	5-Hydroxyferulic acid
+C05623	Isoquercitrin
+C05625	Rutin
+C05629	Phenylpropanoate
+C05634	5-Hydroxyindoleacetaldehyde
+C05635	5-Hydroxyindoleacetate
+C05636	3-Hydroxykynurenamine
+C05637	4,8-Dihydroxyquinoline
+C05638	5-Hydroxykynurenamine
+C05639	4,6-Dihydroxyquinoline
+C05640	Cinnavalininate
+C05642	Formyl-N-acetyl-5-methoxykynurenamine
+C05643	6-Hydroxymelatonin
+C05647	Formyl-5-hydroxykynurenamine
+C05648	5-Hydroxy-N-formylkynurenine
+C05650	Tetrahydropteridine
+C05651	5-Hydroxykynurenine
+C05653	Formylanthranilate
+C05660	5-Methoxyindoleacetate
+C05662	Homoisocitrate
+C05665	3-Aminopropanal
+C05668	3-Hydroxypropionyl-CoA
+C05670	3-Aminopropiononitrile
+C05674	CMP-N-trimethyl-2-aminoethylphosphonate
+C05682	Phosphonoacetate
+C05684	Selenite
+C05686	Adenylyl selenate
+C05688	L-Selenocysteine
+C05689	Se-Methyl-L-selenocysteine
+C05691	Se-Adenosylselenomethionine
+C05695	gamma-Glutamyl-Se-methylselenocysteine
+C05696	3'-Phosphoadenylyl selenate
+C05697	Selenate
+C05698	Selenohomocysteine
+C05699	L-Selenocystathionine
+C05702	O-Phosphorylhomoserine
+C05703	Methaneselenol
+C05711	gamma-Glutamyl-beta-cyanoalanine
+C05712	Cyanohydrin
+C05713	Cyanoglycoside
+C05714	alpha-Aminopropiononitrile
+C05715	gamma-Amino-gamma-cyanobutanoate
+C05726	S-Substituted L-cysteine
+C05729	R-S-Cysteinylglycine
+C05730	Glutathionylspermidine
+C05744	Acetoacetyl-[acp]
+C05745	Butyryl-[acp]
+C05746	3-Oxohexanoyl-[acp]
+C05747	(3R)-3-Hydroxyhexanoyl-[acyl-carrier protein]
+C05748	trans-Hex-2-enoyl-[acp]
+C05749	Hexanoyl-[acp]
+C05750	3-Oxooctanoyl-[acp]
+C05751	trans-Oct-2-enoyl-[acp]
+C05752	Octanoyl-[acp]
+C05753	3-Oxodecanoyl-[acp]
+C05754	trans-Dec-2-enoyl-[acp]
+C05755	Decanoyl-[acp]
+C05756	3-Oxododecanoyl-[acp]
+C05757	(3R)-3-Hydroxydodecanoyl-[acyl-carrier protein]
+C05758	trans-Dodec-2-enoyl-[acp]
+C05759	3-Oxotetradecanoyl-[acp]
+C05760	trans-Tetradec-2-enoyl-[acp]
+C05761	Tetradecanoyl-[acp]
+C05762	3-Oxohexadecanoyl-[acp]
+C05763	trans-Hexadec-2-enoyl-[acp]
+C05764	Hexadecanoyl-[acp]
+C05766	Uroporphyrinogen I
+C05768	Coproporphyrinogen I
+C05772	Precorrin 3A
+C05774	Cobinamide
+C05775	alpha-Ribazole
+C05778	Sirohydrochlorin
+C05786	(3Z)-Phycocyanobilin
+C05787	Bilirubin beta-diglucuronide
+C05791	D-Urobilinogen
+C05817	(1R,6R)-6-Hydroxy-2-succinylcyclohexa-2,4-diene-1-carboxylate
+C05819	Menaquinol
+C05822	3'-CMP
+C05823	3-Mercaptolactate
+C05827	Methylimidazole acetaldehyde
+C05828	Methylimidazoleacetic acid
+C05829	N-Carbamyl-L-glutamate
+C05838	cis-2-Hydroxycinnamate
+C05839	cis-beta-D-Glucosyl-2-hydroxycinnamate
+C05840	Iminoaspartate
+C05841	Nicotinate D-ribonucleoside
+C05844	5-L-Glutamyl-taurine
+C05847	all-trans-Polyprenyl diphosphate
+C05850	Reduced Vitamin K
+C05852	2-Hydroxyphenylacetate
+C05853	Phenylethyl alcohol
+C05892	UDP-N-acetylmuramoyl-L-alanyl-gamma-D-glutamyl-L-lysine
+C05893	Undecaprenyl-diphospho-N-acetylmuramoyl-(N-acetylglucosamine)-L-alanyl-gamma-D-glutamyl-L-lysyl-D-alanyl-D-alanine
+C05897	Undecaprenyl-diphospho-N-acetylmuramoyl-L-alanyl-D-glutamyl-meso-2,6-diaminopimeloyl-D-alanyl-D-alanine
+C05898	Undecaprenyl-diphospho-N-acetylmuramoyl-(N-acetylglucosamine)-L-alanyl-D-glutamyl-meso-2,6-diaminopimeloyl-D-alanyl-D-alanine
+C05906	Leucocyanidin
+C05909	Leucodelphinidin
+C05912	(3Z)-Phycoerythrobilin
+C05928	(6R)-10-Formyltetrahydropteroyldiglutamate
+C05929	10-Formyltetrahydrofolylpolyglutamate
+C05931	N-Succinyl-L-glutamate
+C05932	N-Succinyl-L-glutamate 5-semialdehyde
+C05936	N4-Acetylaminobutanal
+C05945	L-Arginine phosphate
+C05946	(4R)-4-Hydroxy-2-oxoglutarate
+C05947	L-erythro-4-Hydroxyglutamate
+C05951	Leukotriene D4
+C05956	Prostaglandin G2
+C05966	15(S)-HPETE
+C05973	2-Acyl-sn-glycero-3-phosphoethanolamine
+C05974	2-Acyl-sn-glycero-3-phosphoserine
+C05977	2-Acyl-1-alkyl-sn-glycero-3-phosphate
+C05979	Propane-1-ol
+C05984	2-Hydroxybutanoic acid
+C05985	2-Propynal
+C05986	2-Propyn-1-ol
+C05998	3-Hydroxyisovaleryl-CoA
+C06000	(S)-3-Hydroxyisobutyryl-CoA
+C06001	(S)-3-Hydroxyisobutyrate
+C06002	(S)-Methylmalonate semialdehyde
+C06006	(S)-2-Aceto-2-hydroxybutanoate
+C06007	(R)-2,3-Dihydroxy-3-methylpentanoate
+C06010	(S)-2-Acetolactate
+C06019	D-arabino-Hex-3-ulose 6-phosphate
+C06020	Methyl-Co(III) corrinoid protein
+C06021	Co(I) corrinoid protein
+C06023	D-Glucosaminide
+C06027	L-erythro-3-Methylmalyl-CoA
+C06032	D-erythro-3-Methylmalate
+C06037	Digalactosyl-diacylglycerol
+C06040	Diglucosyldiacylglycerol
+C06044	4-Hydroxyphenylethanol
+C06054	2-Oxo-3-hydroxy-4-phosphobutanoate
+C06055	O-Phospho-4-hydroxy-L-threonine
+C06056	4-Hydroxy-L-threonine
+C06060	Amidine
+C06102	Adipate semialdehyde
+C06103	6-Hydroxyhexanoic acid
+C06108	Fluoroacetate
+C06109	Cytochrome P-450 oxidized form
+C06110	Cytochrome P-450 reduced form
+C06112	L-Glutamyl-tRNA(Gln)
+C06113	L-Aspartyl-tRNA(Asn)
+C06114	gamma-Glutamyl-beta-aminopropiononitrile
+C06118	4-(4-Deoxy-alpha-D-gluc-4-enuronosyl)-D-galacturonate
+C06123	Hexadecenal
+C06124	Sphingosine 1-phosphate
+C06125	Sulfatide
+C06126	Digalactosylceramide
+C06128	GM4
+C06135	GA2
+C06136	GA1
+C06139	GQ1
+C06140	GT1b
+C06141	GD1b
+C06143	Poly-beta-hydroxybutyrate
+C06148	2,5-Diamino-6-(5'-triphosphoryl-3',4'-trihydroxy-2'-oxopentyl)-amino-4-oxopyrimidine
+C06156	alpha-D-Glucosamine 1-phosphate
+C06157	[Dihydrolipoyllysine-residue succinyltransferase] S-glutaryldihydrolipoyllysine
+C06174	Codeine
+C06178	1-Methylpyrrolinium
+C06187	Arbutin 6-phosphate
+C06188	Salicin 6-phosphate
+C06193	Guanosine 3'-phosphate
+C06194	2',3'-Cyclic GMP
+C06196	2'-Deoxyinosine 5'-phosphate
+C06198	P1,P4-Bis(5'-uridyl) tetraphosphate
+C06202	Salicylaldehyde
+C06205	1,2-Dihydronaphthalene-1,2-diol
+C06206	Benzoyl phosphate
+C06210	2-Hydroxy-6-keto-2,4-heptadienoate
+C06215	Levan
+C06222	Sedoheptulose 1-phosphate
+C06231	Ectoine
+C06241	N-Acetylneuraminate 9-phosphate
+C06244	Acetamide
+C06249	Apo-[carboxylase]
+C06250	Holo-[carboxylase]
+C06310	Diploptene
+C06311	Galactitol 1-phosphate
+C06313	Biopterin
+C06319	Precorrin 6Y
+C06320	Precorrin 6X
+C06321	(1R,6S)-1,6-Dihydroxycyclohexa-2,4-diene-1-carboxylate
+C06323	Isoquinoline
+C06324	Isocarbostyril
+C06326	(2S)-2-{[1-(R)-Carboxyethyl]amino}pentanoate
+C06329	2-Chloromaleylacetate
+C06336	3-Sulfocatechol
+C06365	alpha-Kojibiosyldiacylglycerol
+C06366	sym-Homospermidine
+C06367	1-Carboxyvinyl carboxyphosphonate
+C06368	3-(Hydrohydroxyphosphoryl)pyruvate
+C06370	alpha-D-Glucuronoside
+C06378	N-Acyl-D-amino acid
+C06379	N-Acyl-D-glutamate
+C06393	2,3-Diaminopropanoate
+C06397	ADP-D-glycero-beta-D-manno-heptose
+C06398	ADP-L-glycero-beta-D-manno-heptose
+C06399	Hydrogenobyrinate
+C06400	1-alpha-D-[(1->4)-alpha-D-Glucosyl](n-1)-alpha-D-glucopyranoside
+C06406	Precorrin 3B
+C06407	Precorrin 4
+C06408	Precorrin 8X
+C06416	Precorrin 5
+C06424	Tetradecanoic acid
+C06425	Icosanoic acid
+C06426	(6Z,9Z,12Z)-Octadecatrienoic acid
+C06427	(9Z,12Z,15Z)-Octadecatrienoic acid
+C06428	(5Z,8Z,11Z,14Z,17Z)-Icosapentaenoic acid
+C06429	(4Z,7Z,10Z,13Z,16Z,19Z)-Docosahexaenoic acid
+C06441	L-Xylulose 1-phosphate
+C06442	N(gamma)-Acetyldiaminobutyrate
+C06459	N-Trimethyl-2-aminoethylphosphonate
+C06472	L-Iduronic acid
+C06473	2-Keto-D-gluconic acid
+C06481	L-Seryl-tRNA(Sec)
+C06482	L-Selenocysteinyl-tRNA(Sec)
+C06503	Hydrogenobyrinate a,c diamide
+C06504	Cob(II)yrinate a,c diamide
+C06505	Cob(I)yrinate a,c diamide
+C06506	Adenosyl cobyrinate a,c diamide
+C06507	Adenosyl cobyrinate hexaamide
+C06508	Adenosyl cobinamide
+C06509	Adenosyl cobinamide phosphate
+C06547	Ethylene
+C06551	Atrazine
+C06552	Hydroxyatrazine
+C06554	Cyanuric acid
+C06560	Deisopropyldeethylatrazine
+C06561	Naringenin chalcone
+C06563	Genistein
+C06564	Penicillin N
+C06567	Penicilloic acid
+C06579	cis-2,3-Dihydroxy-2,3-dihydro-p-cumate
+C06580	2,3-Dihydroxy-p-cumate
+C06584	4-Chlorobiphenyl
+C06585	cis-2,3-Dihydro-2,3-dihydroxy-4'-chlorobiphenyl
+C06586	2,3-Dihydroxy-4'-chlorobiphenyl
+C06587	2-Hydroxy-6-oxo-6-(4'-chlorophenyl)-hexa-2,4-dienoate
+C06588	Biphenyl
+C06589	cis-2,3-Dihydro-2,3-dihydroxybiphenyl
+C06597	1,3,4,6-Tetrachloro-1,4-cyclohexadiene
+C06599	2,5-Dichloro-2,5-cyclohexadiene-1,4-diol
+C06604	Parathion
+C06606	Paraoxon
+C06609	trans-1,3-Dichloropropene
+C06610	cis-1,3-Dichloropropene
+C06611	trans-3-Chloro-2-propene-1-ol
+C06612	cis-3-Chloro-2-propene-1-ol
+C06613	trans-3-Chloroallyl aldehyde
+C06614	trans-3-Chloroacrylic acid
+C06615	cis-3-Chloroacrylic acid
+C06655	L-N2-(2-Carboxyethyl)arginine
+C06656	Deoxyguanidinoproclavaminic acid
+C06657	Guanidinoproclavaminic acid
+C06658	Proclavaminic acid
+C06660	Clavaminic acid
+C06672	Vanillate
+C06680	4-Hydroxyphthalate
+C06697	Arsenite
+C06714	3-Hydroxypimeloyl-CoA
+C06715	3-Oxopimeloyl-CoA
+C06717	Mycothiol
+C06718	S-Formylmycothiol
+C06730	4-Methylcatechol
+C06735	Aminoacetaldehyde
+C06741	Feruloyl-polysaccharide
+C06742	2'-Hydroxybiphenyl-2-sulfinate
+C06752	1,2-Dichloroethane
+C06753	2-Chloroethanol
+C06754	Chloroacetaldehyde
+C06755	Chloroacetic acid
+C06757	4-Methylbenzyl alcohol
+C06758	p-Tolualdehyde
+C06760	2-Hydroxy-5-methyl-cis,cis-muconic semialdehyde
+C06761	(4E)-2-Oxohexenoic acid
+C06762	4-Hydroxy-2-oxohexanoic acid
+C06790	Trichloroethene
+C06800	Aflatoxin B1
+C06868	Carbamazepine
+C06892	2-Deoxy-5-keto-D-gluconic acid
+C06893	2-Deoxy-5-keto-D-gluconic acid 6-phosphate
+C06899	Chloral hydrate
+C06988	beta-1,2,3,4,5,6-Hexachlorocyclohexane
+C07047	Ifosfamide
+C07054	Isoniazid
+C07073	Lidocaine
+C07085	3-Vinylcatechol
+C07086	Phenylacetic acid
+C07087	2-Hydroxy-6-oxoocta-2,4,7-trienoate
+C07089	5-Chloro-2-hydroxymuconic semialdehyde
+C07090	Protoanemonin
+C07091	cis-Acetylacrylate
+C07095	2,5-Dichloro-cis,cis-muconate
+C07108	Tamoxifen
+C07118	Benzoylacetyl-CoA
+C07209	3-Methylbenzaldehyde
+C07211	m-Methylbenzoate
+C07213	2-Methylbenzyl alcohol
+C07214	2-Methylbenzaldehyde
+C07215	o-Toluate
+C07216	3-Methylbenzyl alcohol
+C07271	Limonene-1,2-epoxide
+C07276	Limonene-1,2-diol
+C07281	[eIF5A-precursor]-lysine
+C07282	[eIF5A-precursor]-deoxyhypusine
+C07292	Glutaredoxin
+C07293	Glutaredoxin disulfide
+C07299	Cutin
+C07300	Cutin monomer
+C07305	Products of ATP breakdown
+C07330	3-Methyl-2-butenal
+C07343	2-Hydroxyphytanoyl-CoA
+C07345	Betaine aldehyde hydrate
+C07446	Isonicotinic acid
+C07447	Acetylhydrazine
+C07479	2-Oxo-5-methyl-cis-muconate
+C07481	Caffeine
+C07490	Trichloroethanol
+C07496	Carbamazepine-10,11-epoxide
+C07535	Benzo[a]pyrene
+C07565	Acetanilide
+C07572	Citalopram
+C07585	N-Acetylisoniazid
+C07635	Epiandrosterone
+C07645	Aldophosphamide
+C07646	Carboxyphosphamide
+C07648	Thioguanine
+C07649	5-FU
+C08249	Pyrimidine 5'-deoxynucleotide
+C08276	3-(Methylthio)propanoate
+C08325	Amygdalin
+C08334	Lotaustralin
+C08362	(9Z)-Hexadecenoic acid
+C08492	3-Hexenol
+C08733	Ammeline
+C08735	2-Chloro-4-hydroxy-6-amino-1,3,5-triazine
+C08737	Melamine
+C08821	Isofucosterol
+C08830	24-Methylidenecycloartanol
+C09099	Naringenin 7-O-beta-D-glucoside
+C09126	Genistin
+C09306	Sulfur dioxide
+C09332	THF-L-glutamate
+C09736	Fisetinidol-4beta-ol
+C09751	Garbanzol
+C09789	Naringin
+C09814	Benzonitrile
+C09815	Benzamide
+C10208	Daidzein
+C10216	Daidzin
+C10419	Ferreirin
+C10517	2-(alpha-D-Glucosyl)-sn-glycerol 3-phosphate
+C10945	Caffeic aldehyde
+C11004	2,6-Dimethylaniline
+C11038	2'-Deoxy-5-hydroxymethylcytidine-5'-diphosphate
+C11039	2'-Deoxy-5-hydroxymethylcytidine-5'-triphosphate
+C11088	1,2-Dibromoethane
+C11145	Methanesulfonic acid
+C11148	TCE epoxide
+C11150	Trichloroacetate
+C11173	SN-38
+C11215	Arsenate ion
+C11249	Cyclohexane
+C11278	Aflatoxin B1exo-8,9-epoxide-GSH
+C11354	2-Hydroxy-cis-hex-2,4-dienoate
+C11355	4-Amino-4-deoxychorismate
+C11376	SN38 glucuronide
+C11383	(+)-(S)-Carvone
+C11409	(+)-trans-Carveol
+C11434	2-C-Methyl-D-erythritol 4-phosphate
+C11435	4-(Cytidine 5'-diphospho)-2-C-methyl-D-erythritol
+C11436	2-Phospho-4-(cytidine 5'-diphospho)-2-C-methyl-D-erythritol
+C11437	1-Deoxy-D-xylulose 5-phosphate
+C11439	Formyl-L-methionyl peptide
+C11440	Methionyl peptide
+C11453	2-C-Methyl-D-erythritol 2,4-cyclodiphosphate
+C11475	DNA containing guanine
+C11477	Sugar
+C11514	(E)-3-(Methoxycarbonyl)pent-2-enedioate
+C11516	2-(alpha-D-Mannosyl)-3-phosphoglycerate
+C11521	UDP-6-sulfoquinovose
+C11529	N-Carbamoyl-L-amino acid
+C11536	(2R)-O-Phospho-3-sulfolactate
+C11537	(2R)-3-Sulfolactate
+C11538	Cobalt-sirohydrochlorin
+C11539	Cobalt-precorrin 3
+C11540	Cobalt-precorrin 4
+C11544	2-O-(alpha-D-Mannosyl)-D-glycerate
+C11546	2-O-(alpha-D-Glucopyranosyl)glycerol
+C11552	Poly[(R)-3-hydroxybutanoate]x
+C11557	1-Phosphatidyl-1D-myo-inositol 5-phosphate
+C11583	4-Glutathionyl cyclophosphamide
+C11588	cis-3-(Carboxy-ethyl)-3,5-cyclo-hexadiene-1,2-diol
+C11630	15,16-Dihydrobiliverdin
+C11638	3-Amino-2-oxopropyl phosphate
+C11735	N-Ethylglycine
+C11736	5-Fluorodeoxyuridine
+C11785	Normorphine
+C11811	1-Hydroxy-2-methyl-2-butenyl 4-diphosphate
+C11821	5-Hydroxyisourate
+C11823	2,3-Ene acid
+C11831	Divinylprotochlorophyllide
+C11832	Divinyl chlorophyllide a
+C11837	N-Butyryl-L-homoserine lactone
+C11838	(S)-4,5-Dihydroxypentane-2,3-dione
+C11903	Methanophenazine
+C11904	Dihydromethanophenazine
+C11907	dTDP-4-oxo-6-deoxy-D-glucose
+C11924	Perillic acid
+C11945	trans-2-Methyl-5-isopropylhexa-2,5-dienoyl-CoA
+C11946	cis-2-Methyl-5-isopropylhexa-2,5-dienoyl-CoA
+C11947	3-Hydroxy-2,6-dimethyl-5-methylene-heptanoyl-CoA
+C12092	N-Methylanthraniloyl-CoA
+C12135	2'-Hydroxybiochanin A
+C12147	L-Threonine O-3-phosphate
+C12203	5-Hydroxyferuloyl-CoA
+C12204	5-Hydroxyconiferaldehyde
+C12205	5-Hydroxyconiferyl alcohol
+C12206	Caffeyl alcohol
+C12214	Aminofructose 6-phosphate
+C12215	Iminoerythrose 4-phosphate
+C12248	5-Hydroxy-2-oxo-4-ureido-2,5-dihydro-1H-imidazole-5-carboxylate
+C12314	1-Oxa-2-oxo-3-hydroxycycloheptane
+C12448	Ecgonine methyl ester
+C12455	5-Aminopentanal
+C12525	5alpha-Androstan-3beta,17beta-diol
+C12622	cis-3-(3-Carboxyethenyl)-3,5-cyclohexadiene-1,2-diol
+C12623	trans-2,3-Dihydroxycinnamate
+C12624	2-Hydroxy-6-ketononatrienedioate
+C12632	Luteolin 7-O-[beta-D-glucuronosyl-(1->2)-beta-D-glucuronide]
+C12650	Capecitabine
+C12739	5'-Deoxy-5-fluorouridine
+C12833	2,3,5-Trichloro-cis,cis-muconate
+C12834	2,5-Dichloro-carboxymethylenebut-2-en-4-olide
+C12835	2,5-Dichloro-4-oxohex-2-enedioate
+C12836	2-Chloro-3-oxoadipate
+C12838	trans-4-Carboxymethylenebut-2-en-4-olide
+C13378	alpha,beta-Dihydroxyethyl-TPP
+C13635	4-Hydroxyphenacyl alcohol
+C13645	Hydrobromic acid
+C13747	1,7-Dimethylxanthine
+C14040	1-Nitronaphthalene
+C14088	3-Methylsalicylate
+C14089	1-Hydroxymethylnaphthalene
+C14090	1-Naphthaldehyde
+C14099	2-Naphthaldehyde
+C14103	4-Methylsalicylate
+C14109	4-Hydroxymethylsalicylate
+C14110	4-Hydroxymethylcatechol
+C14144	5-Carboxy-2-pentenoyl-CoA
+C14145	(3S)-3-Hydroxyadipyl-CoA
+C14151	delta-Tocopherol
+C14152	beta-Tocopherol
+C14153	alpha-Tocotrienol
+C14154	beta-Tocotrienol
+C14155	gamma-Tocotrienol
+C14156	delta-Tocotrienol
+C14180	S-(Hydroxymethyl)glutathione
+C14463	(R)-3-Hydroxy-3-methyl-2-oxopentanoate
+C14556	9-Hydroxybenzo[a]pyrene
+C14610	(S)-5-Oxo-2,5-dihydrofuran-2-acetate
+C14749	19(S)-HETE
+C14768	5,6-EET
+C14769	8,9-EET
+C14770	11,12-EET
+C14771	14,15-EET
+C14778	16(R)-HETE
+C14782	11,12,15-THETA
+C14786	(1R,2S)-Naphthalene 1,2-oxide
+C14787	(1S,2R)-Naphthalene 1,2-oxide
+C14791	(1R)-Hydroxy-(2R)-glutathionyl-1,2-dihydronaphthalene
+C14792	(1S)-Hydroxy-(2S)-glutathionyl-1,2-dihydronaphthalene
+C14793	(1R)-Glutathionyl-(2R)-hydroxy-1,2-dihydronaphthalene
+C14800	1-Nitronaphthalene-5,6-oxide
+C14801	1-Nitro-5,6-dihydroxy-dihydronaphthalene
+C14802	1-Nitronaphthalene-7,8-oxide
+C14803	1-Nitro-7-hydroxy-8-glutathionyl-7,8-dihydronaphthalene
+C14804	1-Nitro-7-glutathionyl-8-hydroxy-7,8-dihydronaphthalene
+C14805	1-Nitro-5-hydroxy-6-glutathionyl-5,6-dihydronaphthalene
+C14806	1-Nitro-5-glutathionyl-6-hydroxy-5,6-dihydronaphthalene
+C14814	11,14,15-THETA
+C14818	Fe2+
+C14819	Fe3+
+C14825	9(10)-EpOME
+C14826	12(13)-EpOME
+C14839	Bromobenzene-3,4-oxide
+C14840	Bromobenzene-2,3-oxide
+C14842	Bromobenzene-2,3-dihydrodiol
+C14844	Bromobenzene-3,4-dihydrodiol
+C14847	3,4-Dihydro-3-hydroxy-4-S-glutathionyl bromobenzene
+C14848	2,3-Dihydro-2-S-glutathionyl-3-hydroxy bromobenzene
+C14849	Benzo[a]pyrene-9,10-oxide
+C14850	Benzo[a]pyrene-7,8-oxide
+C14851	Benzo[a]pyrene-4,5-oxide
+C14852	Benzo[a]pyrene-7,8-dihydrodiol
+C14853	Benzo[a]pyrene-7,8-dihydrodiol-9,10-oxide
+C14854	9-Hydroxybenzo[a]pyrene-4,5-oxide
+C14855	4,5-Dihydro-4-hydroxy-5-S-glutathionyl-benzo[a]pyrene
+C14856	7,8-Dihydro-7-hydroxy-8-S-glutathionyl-benzo[a]pyrene
+C14857	1,1-Dichloroethylene epoxide
+C14858	2,2-Dichloroacetaldehyde
+C14859	Chloroacetyl chloride
+C14861	S-(2,2-Dichloro-1-hydroxy)ethyl glutathione
+C14863	2-(S-Glutathionyl)acetyl glutathione
+C14864	S-(2-Chloroacetyl)glutathione
+C14866	Chloral
+C14868	S-(1,2-Dichlorovinyl)glutathione
+C14870	2-Bromoacetaldehyde
+C14871	S-(Formylmethyl)glutathione
+C14874	Glutathione episulfonium ion
+C14899	3-Dehydro-L-gulonate 6-phosphate
+C15489	S-2-(Indol-3-yl)acetyl-CoA
+C15492	all-trans-13,14-Dihydroretinol
+C15505	2,3,5,6-Tetrachlorophenol
+C15521	Alkanesulfonate
+C15522	4a-Hydroxytetrahydrobiopterin
+C15525	Eriodictyol chalcone
+C15532	N-Acetyl-L-citrulline
+C15541	NDP-glucose
+C15544	4-(N-Acetyl-beta-D-glucosaminyl)-beta-D-mannosyl-R
+C15547	1,4-Dihydroxy-2-naphthoyl-CoA
+C15548	2-alpha-D-Glucosyl-D-glucose
+C15556	L-3,4-Dihydroxybutan-2-one 4-phosphate
+C15563	2-Amino-5-formylamino-6-(5-phospho-D-ribosylamino)pyrimidin-4(3H)-one
+C15565	(S)-2-Hydroxyacid
+C15572	Guaiacol
+C15577	N-Acetyl-beta-D-galactosaminyl-(1->4)-beta-D-glucuronosylproteoglycan
+C15578	beta-D-Glucuronosyl-(1->3)-N-acetyl-beta-D-galactosaminyl-(1->4)-beta-D-glucuronosylproteoglycan
+C15585	myo-Inositol phosphate
+C15586	N-D-Ribosylpurine
+C15587	Purine
+C15596	n-Alkanal
+C15597	Alk-2-enal
+C15599	6-(2-Amino-2-carboxyethyl)-7,8-dioxo-1,2,3,4,7,8-hexahydroquinoline-2,4-dicarboxylate
+C15602	Quinone
+C15605	N-Formyl-D-kynurenine
+C15606	1,2-Dihydroxy-5-(methylthio)pent-1-en-3-one
+C15613	(25R)-3alpha,7alpha,12alpha-Trihydroxy-5beta-cholestan-26-oyl-CoA
+C15614	(24R,25R)-3alpha,7alpha,12alpha,24-Tetrahydroxy-5beta-cholestanoyl-CoA
+C15647	2-Acyl-1-(1-alkenyl)-sn-glycero-3-phosphate
+C15650	2,3-Diketo-5-methylthiopentyl-1-phosphate
+C15653	Peptide-L-methionine (R)-S-oxide
+C15658	6-(alpha-D-Glucosaminyl)-1D-myo-inositol
+C15667	5-Carboxyamino-1-(5-phospho-D-ribosyl)imidazole
+C15673	2-Dehydro-L-idonate
+C15699	gamma-L-Glutamylputrescine
+C15767	4-(L-gamma-Glutamylamino)butanoate
+C15780	5-Dehydroepisterol
+C15781	24-Methylenecholesterol
+C15783	5-Dehydroavenasterol
+C15804	p-Hydroxyphenyl lignin
+C15805	Guaiacyl lignin
+C15806	Syringyl lignin
+C15807	5-Hydroxy-guaiacyl lignin
+C15808	4alpha-Methylzymosterol-4-carboxylate
+C15816	3-Keto-4-methylzymosterol
+C15972	Enzyme N6-(lipoyl)lysine
+C15973	Enzyme N6-(dihydrolipoyl)lysine
+C15975	[Dihydrolipoyllysine-residue (2-methylpropanoyl)transferase] S-(3-methylbutanoyl)dihydrolipoyllysine
+C15977	[Dihydrolipoyllysine-residue (2-methylpropanoyl)transferase] S-(2-methylpropanoyl)dihydrolipoyllysine
+C15979	[Dihydrolipoyllysine-residue (2-methylpropanoyl)transferase] S-(2-methylbutanoyl)dihydrolipoyllysine
+C15980	(S)-2-Methylbutanoyl-CoA
+C15996	7-Cyano-7-carbaguanine
+C15999	L-Methionine (S)-S-oxide
+C16014	cis-Stilbene oxide
+C16015	(+)-(1R,2R)-1,2-Diphenylethane-1,2-diol
+C16074	Phenylacetonitrile
+C16138	L-Pyrrolysine
+C16139	tRNA(Pyl)
+C16143	(1E,4S,5E,7R)-Germacra-1(10),5-dien-11-ol
+C16149	(3Z)-4-(2-Carboxyphenyl)-2-oxobut-3-enoate
+C16162	(9Z,12Z,15Z)-Octadecatrienoyl-CoA
+C16163	(6Z,9Z,12Z,15Z)-Octadecatetraenoyl-CoA
+C16164	(8Z,11Z,14Z,17Z)-Icosatetraenoyl-CoA
+C16165	(5Z,8Z,11Z,14Z,17Z)-Icosapentaenoyl-CoA
+C16167	(9Z,12Z,15Z,18Z,21Z)-Tetracosapentaenoyl-CoA
+C16168	(6Z,9Z,12Z,15Z,18Z,21Z)-Tetracosahexaenoyl-CoA
+C16169	(4Z,7Z,10Z,13Z,16Z,19Z)-Docosahexaenoyl-CoA
+C16171	(9Z,12Z,15Z,18Z)-Tetracosatetraenoyl-CoA
+C16172	(6Z,9Z,12Z,15Z,18Z)-Tetracosapentaenoyl-CoA
+C16173	(4Z,7Z,10Z,13Z,16Z)-Docosapentaenoyl-CoA
+C16179	(11Z,14Z,17Z)-Icosatrienoyl-CoA
+C16180	(11Z,14Z)-Icosadienoyl-CoA
+C16182	beta-2,3,5,6-Tetrachloro-1,4-cyclohexanediol
+C16219	3-Oxostearoyl-[acp]
+C16220	(3R)-3-Hydroxyoctadecanoyl-[acyl-carrier protein]
+C16221	(2E)-Octadecenoyl-[acp]
+C16226	2',7-Dihydroxy-4',5'-methylenedioxyisoflavone
+C16227	(+)-Sophorol
+C16228	(-)-Sophorol
+C16236	[Protein]-N6-(octanoyl)-L-lysine
+C16237	Protein N6-(lipoyl)lysine
+C16239	Lipoyl-[acp]
+C16240	[Lipoyl-carrier protein]-L-lysine
+C16246	3,5-Dibromo-4-hydroxybenzamide
+C16248	2,6-Dibromohydroquinone
+C16249	2-Bromomaleylacetate
+C16254	[Dihydrolipoyllysine-residue succinyltransferase] S-succinyldihydrolipoyllysine
+C16255	[Dihydrolipoyllysine-residue acetyltransferase] S-acetyldihydrolipoyllysine
+C16265	N-Acetylgalactosamine 4-sulfate
+C16266	3-Chloro-2-hydroxymuconic semialdehyde
+C16269	(+)-epi-Isozizaene
+C16272	3-Hydroxy-5-oxohexanoate
+C16273	3-Hydroxy-5-oxohexanoyl-CoA
+C16286	Geosmin
+C16310	3-Hexenal
+C16327	OPC8-CoA
+C16328	trans-2-Enoyl-OPC8-CoA
+C16329	3-Hydroxy-OPC8-CoA
+C16330	3-Oxo-OPC8-CoA
+C16331	OPC6-CoA
+C16332	trans-2-Enoyl-OPC6-CoA
+C16333	3-Hydroxy-OPC6-CoA
+C16334	3-Oxo-OPC6-CoA
+C16335	OPC4-CoA
+C16336	trans-2-Enoyl-OPC4-CoA
+C16337	3-Hydroxy-OPC4-CoA
+C16338	3-Oxo-OPC4-CoA
+C16339	(+)-7-Isojasmonic acid CoA
+C16348	cis-3-Chloroallyl aldehyde
+C16356	1,7-Dimethyluric acid
+C16358	1-Methylxanthine
+C16361	1,3,7-Trimethyluric acid
+C16362	3,6,8-Trimethylallantoin
+C16365	5-Acetylamino-6-formylamino-3-methyluracil
+C16374	(2E,6Z,9Z,12Z,15Z,18Z,21Z)-Tetracosaheptaenoyl-CoA
+C16376	(6Z,9Z,12Z,15Z,18Z,21Z)-3-Oxotetracosahexaenoyl-CoA
+C16387	(2E,6Z,9Z,12Z,15Z,18Z)-Tetracosahexaenoyl-CoA
+C16389	(6Z,9Z,12Z,15Z,18Z)-3-Oxotetracosapentaenoyl-CoA
+C16396	2,4-Diamino-6-nitrotoluene
+C16399	2,4-Diamino-6-hydroxylaminotoluene
+C16404	Pinocembrin chalcone
+C16405	Homoeriodictyol chalcone
+C16415	5-Deoxyleucopelargonidin
+C16420	4-Acetamido-2-amino-6-nitrotoluene
+C16453	4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone
+C16463	3',5'-Cyclic diGMP
+C16466	7-Methyl-3-oxo-6-octenoyl-CoA
+C16468	(2E)-5-Methylhexa-2,4-dienoyl-CoA
+C16469	3-Hydroxy-5-methylhex-4-enoyl-CoA
+C16470	5-Methylhex-4-enoyl-CoA
+C16471	5-Methyl-3-oxo-4-hexenoyl-CoA
+C16472	3-Fluorocatechol
+C16473	4-Fluorocatechol
+C16474	3-Fluoro-cis,cis-muconate
+C16475	2-Fluoro-cis,cis-muconate
+C16476	4-Fluoromuconolactone
+C16477	5-Fluoromuconolactone
+C16478	3-Fluorocyclohexadiene-cis,cis-1,2-diol-1-carboxylate
+C16479	5-Fluorocyclohexadiene-cis,cis-1,2-diol-1-carboxylate
+C16480	4-Fluorocyclohexadiene-cis,cis-1,2-diol-1-carboxylate
+C16481	6-Fluorocyclohexadiene-cis,cis-1,2-diol-1-carboxylate
+C16482	2-Fluorocyclohexadiene-cis,cis-1,2-diol-1-carboxylate
+C16487	Hydrofluoric acid
+C16502	Farnesoic acid
+C16519	2-Succinyl-5-enolpyruvyl-6-hydroxy-3-cyclohexene-1-carboxylate
+C16520	Hexadecenoyl-[acyl-carrier protein]
+C16530	Icosenoyl-CoA
+C16541	Chlorophyllide b
+C16543	NPC
+C16545	Tamoxifen N-oxide
+C16546	N-Desmethyltamoxifen
+C16547	Endoxifen
+C16550	Dechloroethylcyclophosphamide
+C16551	Alcophosphamide
+C16555	2-Dechloroethylifosfamide
+C16560	3-Hydroxylidocaine
+C16561	Monoethylglycinexylidide
+C16565	Aminopropylcadaverine
+C16581	D-threo-Aldono-1,5-lactone
+C16586	2-Phenyl-1,3-propanediol monocarbamate
+C16587	3-Carbamoyl-2-phenylpropionaldehyde
+C16591	3-Carbamoyl-2-phenylpropionic acid
+C16595	4-Hydroxy-5-phenyltetrahydro-1,3-oxazin-2-one
+C16596	5-Phenyl-1,3-oxazinane-2,4-dione
+C16607	Citalopram N-oxide
+C16608	Demethylcitalopram
+C16609	Didemethylcitalopram
+C16612	Citalopram aldehyde
+C16614	6-Methylmercaptopurine
+C16615	6-Methylthiopurine 5'-monophosphate ribonucleotide
+C16618	6-Thioxanthine 5'-monophosphate
+C16619	6-Thioguanosine monophosphate
+C16620	6-Methylthioguanosine monophosphate
+C16622	N,N'-Diacetylhydrazine
+C16630	5,6-Dihydro-5-fluorouracil
+C16631	alpha-Fluoro-beta-ureidopropionic acid
+C16632	alpha-Fluoro-beta-alanine
+C16633	5-Fluorouridine
+C16634	5-Fluorouridine monophosphate
+C16635	5'-Deoxy-5-fluorocytidine
+C16636	tRNA(Sec)
+C16637	5-Deoxyribose-1-phosphate
+C16638	O-Phosphoseryl-tRNA(Sec)
+C16641	Irinotecan
+C16647	N,N-Diethylglycine
+C16663	Tryparedoxin
+C16664	Tryparedoxin disulfide
+C16672	Benzylpenicilloic acid
+C16675	7-Aminomethyl-7-carbaguanine
+C16677	all-trans-4-Hydroxyretinoic acid
+C16679	all-trans-18-Hydroxyretinoic acid
+C16680	all-trans-5,6-Epoxyretinoic acid
+C16684	N-Acetoxyarylamine
+C16685	N-Hydroxyarylamine
+C16688	Sucrose 6-phosphate
+C16738	Sulfuric monoester
+C16739	L-Arginyl-protein
+C16826	2-cis,6-trans-Farnesyl diphosphate
+C16828	Caffeoquinone
+C16832	[Protein]-N6-[(R)-dihydrolipoyl]-L-lysine
+C16834	1-Pentanol
+C16836	1,4'-Bipiperidine-1'-carboxylic acid
+C16837	4-Amino-1-piperidinecarboxylic acid
+C16999	Futalosine
+C17010	Dehypoxanthine futalosine
+C17022	O-Phosphoseryl-tRNA(Cys)
+C17023	Sulfur donor
+C17027	L-Pyrrolysyl-tRNA(Pyl)
+C17207	1,4-beta-D-Mannooligosaccharide
+C17211	2-Oxo-5-methylthiopentanoic acid
+C17213	Homomethionine
+C17216	2-Oxo-6-methylthiohexanoic acid
+C17217	Dihomomethionine
+C17234	2-Aminobut-2-enoate
+C17324	tRNA adenine
+C17339	4-Cholesten-7alpha,12alpha-diol-3-one
+C17343	(25S)-3alpha,7alpha,12alpha-Trihydroxy-5beta-cholestan-26-oyl-CoA
+C17345	(25R)-3alpha,7alpha-Dihydroxy-5beta-cholestanoyl-CoA
+C17346	(25S)-3alpha,7alpha-Dihydroxy-5beta-cholestanoyl-CoA
+C17509	Thymine dimer
+C17510	Two thymine residues (in DNA)
+C17556	di-trans,poly-cis-Undecaprenyl phosphate
+C17558	di-trans,poly-cis-Undecaprenol
+C17949	N-Acetyldemethylphosphinothricin
+C17952	N-Acetylphosphinothricin
+C17962	Demethylphosphinothricin
+C18026	(2S)-Ethylmalonyl-CoA
+C18028	L-Fucono-1,5-lactone
+C18043	Cholesterol sulfate
+C18044	3beta-Hydroxypregn-5-en-20-one sulfate
+C18048	N-Succinyl-L-citrulline
+C18049	N-Acyl-L-homoserine lactone
+C18050	beta-D-Fructofuranosyl-alpha-D-mannopyranoside 6F-phosphate
+C18054	2-Amino-2-deoxyisochorismate
+C18055	N-Acetyl-alpha-D-hexosamine 1-phosphate
+C18060	N-Acetyl-alpha-D-galactosamine 1-phosphate
+C18061	N-Acyl-L-homoserine
+C18075	11beta,17beta-Dihydroxy-4-androsten-3-one
+C18076	5'-Phosphoguanylyl(3'->5')guanosine
+C18091	Ethylnitronate
+C18094	UDP-L-arabinofuranose
+C18096	D-Allulose 6-phosphate
+C18233	Ferricytochrome cL
+C18234	Ferrocytochrome cL
+C18235	S-(Hydroxymethyl)mycothiol
+C18240	Tetrachlorocatechol
+C18241	Tetrachloro-cis,cis-muconate
+C18242	2,3,5-Trichlorodienelactone
+C18243	2,3,5-Trichloromaleylacetate
+C18244	2,4-Dichloro-3-oxoadipate
+C18303	3,5-Dichloro-2-methylmuconate
+C18304	2-Chloro-5-methyl-cis-dienelactone
+C18305	2-Chloro-5-methylmaleylacetate
+C18307	2-Methyl-3-oxoadipate
+C18309	3-Chloro-2-methyldienelactone
+C18310	3-Chloro-2-methylmaleylacetate
+C18345	4-Carboxy-2-hydroxy-6-methoxy-6-oxohexa-2,4-dienoate
+C18672	Methylmercury
+C18796	(2R)-2-Hydroxy-2-methylbutanenitrile
+C18902	Methylselenic acid
+C18933	Chloranil
+C19081	(4S)-Limonene-1,2-epoxide
+C19082	(1R,2R,4S)-Limonene-1,2-diol
+C19317	Allyl isothiocyanate
+C19488	7,12-Dimethylbenz[a]anthracene
+C19489	1a,11b-Dihydro-4,9-dimethylbenz[a]anthra[3,4-b]oxirene
+C19490	trans-3,4-Dihydro-3,4-dihydroxy-7,12-dimethylbenz[a]anthracene
+C19559	(1aalpha,2beta,3alpha,11calpha)-1a,2,3,11c-Tetrahydro-6,11-dimethylbenzo[6,7]phenanthro[3,4-b]oxirene-2,3-diol
+C19563	4-[(Hydroxymethyl)nitrosoamino]-1-(3-pyridinyl)-1-butanone
+C19566	4-Hydroxy-4-(methylnitrosoamino)-1-(3-pyridinyl)-1-butanone
+C19574	4-(Methylnitrosamino)-1-(3-pyridyl)-1-butanol
+C19577	1-(Methylnitrosoamino)-4-(3-pyridinyl)-1,4-butanediol
+C19580	alpha-[3-[(Hydroxymethyl)nitrosoamino]propyl]-3-pyridinemethanol
+C19585	Aflatoxin Q1
+C19586	Aflatoxin B1-exo-8,9-epoxide
+C19588	Aflatoxin B1 diol
+C19594	Aflatoxin-M1-8,9-epoxide
+C19595	Aflatoxin B1-endo-8,9-epoxide
+C19604	7,12-Dimethylbenz[a]anthracene 5,6-oxide
+C19607	trans-5,6-Dihydro-5,6-dihydroxy-7,12-dimethylbenz[a]anthracene
+C19673	Malonyl-[acp] methyl ester
+C19725	UDP-2,3-diacetamido-2,3-dideoxy-alpha-D-glucuronate
+C19745	UDP-2,3-diacetamido-2,3-dideoxy-alpha-D-mannuronate
+C19771	2'-(5-Triphosphoribosyl)-3'-dephospho-CoA
+C19843	L-Asp(4-L-Arg)
+C19845	Pimeloyl-[acyl-carrier protein]
+C19846	Pimeloyl-[acyl-carrier protein] methyl ester
+C19847	Demethylmenaquinol
+C20120	S-Farnesyl protein
+C20144	Androsta-1,4-diene-3,17-dione
+C20238	(2R)-Ethylmalonyl-CoA
+C20246	2-[(2R,5Z)-2-Carboxy-4-methylthiazol-5(2H)-ylidene]ethyl phosphate
+C20247	2-(2-Carboxy-4-methylthiazol-5-yl)ethyl phosphate
+C20252	5-Androstene-3,17-dione
+C20267	4-Amino-5-aminomethyl-2-methylpyrimidine
+C20372	3-Ketoglutaryl-[acp] methyl ester
+C20373	3-Hydroxyglutaryl-[acp] methyl ester
+C20374	Enoylglutaryl-[acp] methyl ester
+C20375	Glutaryl-[acp] methyl ester
+C20376	3-Ketopimeloyl-[acp] methyl ester
+C20377	3-Hydroxypimeloyl-[acp] methyl ester
+C20378	Enoylpimeloyl-[acp] methyl ester
+C20446	tRNA 7-aminomethyl-7-carbaguanine
+C20463	Purine deoxyribonucleoside
+C20646	(3S)-2-Oxo-3-phenylbutanoate
+C20683	Long-chain acyl-[acyl-carrier protein]
+C20776	N-Acetylaspartylglutamylglutamate
+C20840	(25S)-3-Oxocholest-4-en-26-oyl-CoA
+C20895	(2S,3S)-3-Methylphenylalanine
+C20908	Dermatan 4-sulfate
+C20988	[N-(6-Aminohexanoyl)]n
+C21015	gamma-L-Glutamyl-L-2-aminobutyrate
+C21016	Ophthalmate
+C21018	Enzyme N6-(S-propyldihydrolipoyl)lysine
+C21028	(R)-5,6-Dihydrothymine
+C21029	(R)-3-Ureidoisobutyrate
+C21031	5-Hydroxymethylcytosine in DNA
+C21072	Palmitoleoyl-CoA
+C21113	NMNH
+C21153	Adenosylcobalamin 5'-phosphate
+C21299	RCH2NHR'
+C21300	R'NH2
+C21386	L-Leucyl-L-arginyl-protein
+C21387	L-Leucyl-L-lysyl-protein
+C21388	L-Lysyl-protein
+C21392	Multi-methyl-branched acyl-[acp]
+C21393	C32-Mycocerosyl-[acp]
+C21417	(2R,3R)-Dihydroflavonol
+C21418	(2R,3S,4S)-Leucoanthocyanidin
+C21440	[Protein]-S-sulfanyl-L-cysteine
+C21464	4-O-[(2R)-1-Glycerophospho]-N-acetyl-beta-D-mannosaminyl-(1->4)-N-acetyl-alpha-D-glucosaminyl-diphospho-ditrans,octacis-undecaprenol
+C21748	5-Fluorouridine diphosphate
+C21749	5-Fluorouridine triphosphate
+C21750	5-Fluorodeoxyuridine diphosphate
+C21751	5-Fluorodeoxyuridine triphosphate
+C21758	Hepatotoxins
+C21775	1-(4-Methoxyphenyl)-N-methyl-N-[(3-methyloxetan-3-yl)methyl]methanamine
+C21776	2-({[(4-Methoxyphenyl)methyl](methyl)amino}methyl)-2-methylpropane-1,3-diol
+C21906	3-Oxochol-4-en-24-oyl-CoA
+C21913	Dihydro-4-coumaroyl-CoA
+C21925	Medium-chain fatty acid
+C21926	Medium-chain acyl-CoA
+C21935	(6Z,9Z)-Octadecadienoyl-CoA
+C21937	(8Z,11Z)-Icosadienoyl-CoA
+C21943	Sapienoyl-CoA
+C22084	1-Carboxybiuret
+C22111	3beta-Hydroxysteroid-4alpha-carboxylate
+C22112	4alpha-Carboxy-5alpha-cholesta-8,24-dien-3beta-ol
+C22136	Zymosterone
+C22150	Reduced [2Fe-2S] ferredoxin
+C22151	Oxidized [2Fe-2S] ferredoxin
+C22154	[Fe-S] cluster scaffold protein carrying a [4Fe-4S]2+ cluster
+C22155	[Fe-S] cluster scaffold protein
+C22157	Glycine cleavage system H
+C22158	Lipoyl-carrier protein E2
+C22159	[Glycine cleavage system H]-N6-octanoyl-L-lysine
+C22160	[Lipoyl-carrier protein E2]-N6-octanoyl-L-lysine
+C22239	4a-Hydroxy-5,6,7,8-tetrahydropteridine
+C22258	(2E,4Z)-2,4-Dienoyl-CoA
+C22288	5-Deoxy-D-ribose
+C22337	D-Ribulose 1-phosphate
+C22382	Aceneuramate
+C22395	N6-Succino-2-amino-2'-deoxyadenylate
+C22411	4-O-{Poly[(2R)-glycerophospho]-(2R)-glycerophospho}-N-acetyl-beta-D-mannosaminyl-(1->4)-N-acetyl-alpha-D-glucosaminyl-diphospho-ditrans,octacis-undecaprenol
+C22412	4-O-{Poly[(2R)-2-alpha-D-glucosyl-1-glycerophospho]-(2R)-glycerophospho}-N-acetyl-beta-D-mannosaminyl-(1->4)-N-acetyl-alpha-D-glucosaminyl-diphospho-ditrans,octacis-undecaprenol
+C22418	UDP-3-O-[(3R)-3-hydroxyacyl]-N-acetyl-alpha-D-glucosamine
+C22421	4-(1-Methyl-2-pyrrolidinyl)-3-oxobutanoate
+C22438	3,5-Dehydroshikimate
+C22441	dZMP
+C22442	dZDP
+C22443	dZTP
+C22467	Gangliotriaosylceramide-II3 sulfate
+C22500	2,8-Dihydroxyadenine
+C22501	alpha-D-Xylulofuranose
+C22502	alpha-D-Fructofuranose
+C22712	4-Deoxy-L-threo-hex-4-enopyranuronate
+C23006	3-[(3aS,4S,5R,7aS)-5-Hydroxy-7a-methyl-1-oxooctahydro-1H-inden-4-yl]-3-oxopropanoyl-CoA
+C23007	(3aS,4S,5R,7aS)-5-Hydroxy-7a-methyl-1-oxooctahydro-1H-indene-4-carboxyl-CoA
+C23011	(25R)-3-Oxocholest-4-en-26-oyl-CoA
+C23013	3,24-Dioxocholest-4-en-26-oyl-CoA
+C23016	3,22-Dioxochol-4-en-24-oyl-CoA
+C23017	3-Oxopregnene-20-carboxyl-CoA
+C23021	9-Carboxy-6-methyl-3,7-dioxononanoyl-CoA
+C23022	7-Carboxy-4-methyl-5-oxoheptanoyl-CoA
+C23240	Sinigrin-6-phosphate
