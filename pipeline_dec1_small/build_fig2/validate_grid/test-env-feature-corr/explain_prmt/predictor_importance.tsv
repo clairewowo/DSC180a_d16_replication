@@ -1,0 +1,9 @@
+predictor	permutation_importance	spearman_pooled	spearman_within_week	n_orders_using	orders_using
+MLD	0.38	0.637	0.725	14	Alteromonadales, Bacillales, Desulfobacterales, Flavobacteriales, Legionellales, Oceanospirillales, Planctomycetales, Prochlorales, Rhizobiales, Rhodobacterales, Rhodospirillales, Rickettsiales, Sphingomonadales, Xanthomonadales
+MCH	0.275	-0.729	-0.749	4	Oceanospirillales, Opitutales, Planctomycetales, Prochlorales
+MPO	0.08	0.158	0.196	12	Alteromonadales, Bacillales, Desulfobacterales, Flavobacteriales, Legionellales, Oceanospirillales, Planctomycetales, Prochlorales, Rhodobacterales, Rhodospirillales, Rickettsiales, Sphingomonadales
+MTM	0.039	0.204	0.319	11	Alteromonadales, Bacillales, Desulfobacterales, Legionellales, Oceanospirillales, Planctomycetales, Prochlorales, Rhodobacterales, Rhodospirillales, Sphingomonadales, Verrucomicrobiales
+MSL	0.002	0.249	0.293	11	Bacillales, Desulfobacterales, Legionellales, Oceanospirillales, Planctomycetales, Prochlorales, Rhizobiales, Rhodobacterales, Rickettsiales, Sphingomonadales, Xanthomonadales
+MNT	0.0	0.063	0.028	3	Opitutales, Planctomycetales, Prochlorales
+MO2	0.0	-0.539	-0.565	3	Opitutales, Planctomycetales, Prochlorales
+MKD	0.0	-0.327	-0.562	3	Opitutales, Planctomycetales, Prochlorales

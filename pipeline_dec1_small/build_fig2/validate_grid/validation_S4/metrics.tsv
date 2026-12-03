@@ -1,0 +1,31 @@
+test	compare	n	spearman	sign_agree	n_in_range	spearman_in_range	ours	S4
+T3 spatial	Mar	1646	-0.197	0.648	269.0	-0.01		
+T3 spatial	Jun	1646	-0.162	0.382	359.0	-0.374		
+T3 spatial	Sep	1646	0.046	0.515	405.0	0.117		
+T3 spatial	Dec	1646	-0.139	0.661	223.0	0.102		
+T1 change	Jun-Mar	1646	-0.316	0.503	269.0	-0.047	1.07	0.372
+T1 change	Sep-Mar	1646	0.024	0.654	269.0	0.017	3.117	0.388
+T1 change	Dec-Mar	1646	-0.088	0.954	269.0	-0.122	3.341	0.479
+T1 change	Sep-Jun	1646	0.142	0.566	359.0	-0.185	2.047	0.016
+T1 change	Dec-Jun	1646	-0.317	0.512	359.0	-0.325	2.271	0.108
+T1 change	Dec-Sep	1646	0.057	0.491	405.0	-0.1	0.224	0.091
+T2 box mean	Mar	1646		1.0			-1.882	-0.31
+T2 box mean	Jun	1646		0.0			-0.812	0.062
+T2 box mean	Sep	1646		1.0			1.235	0.078
+T2 box mean	Dec	1646		1.0			1.459	0.17
+baseline S4 vs predictor	MO2	6584	0.054					
+baseline ours vs predictor	MO2	6584	-0.565					
+baseline S4 vs predictor	MNT	6584	-0.001					
+baseline ours vs predictor	MNT	6584	0.028					
+baseline S4 vs predictor	MPO	6584	-0.021					
+baseline ours vs predictor	MPO	6584	0.196					
+baseline S4 vs predictor	MCH	6584	0.092					
+baseline ours vs predictor	MCH	6584	-0.749					
+baseline S4 vs predictor	MKD	6584	0.108					
+baseline ours vs predictor	MKD	6584	-0.562					
+baseline S4 vs predictor	MTM	6584	-0.095					
+baseline ours vs predictor	MTM	6584	0.319					
+baseline S4 vs predictor	MSL	6584	-0.041					
+baseline ours vs predictor	MSL	6584	0.293					
+baseline S4 vs predictor	MLD	6584	-0.107					
+baseline ours vs predictor	MLD	6584	0.725					

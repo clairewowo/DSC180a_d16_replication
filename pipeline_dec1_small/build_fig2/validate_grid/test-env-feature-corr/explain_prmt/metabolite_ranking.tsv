@@ -1,0 +1,2544 @@
+compound	name	n_ECs	sd	sd_per_enzyme	seasonal_share	spearman_with_focus	cofactor
+C00007	Oxygen	94	29.9263	0.3184	0.2223	-0.8125	False
+C00001	H2O	481	28.8446	0.06	0.1656	0.8254	True
+C00005	NADPH	125	18.5649	0.1485	0.2387	-0.7981	True
+C00006	NADP+	126	18.4391	0.1463	0.2366	0.7997	True
+C00080	H+	271	12.8988	0.0476	0.1041	-0.8657	True
+C00003	NAD+	152	11.8346	0.0779	0.6267	-0.3274	True
+C00004	NADH	144	11.4195	0.0793	0.6378	0.3069	True
+C00031	D-Glucose	27	8.4033	0.3112	0.6305	-0.0978	False
+C01352	FADH2	7	8.2563	1.1795	0.4498	0.4348	False
+C00016	FAD	8	8.2098	1.0262	0.448	-0.4353	False
+C00013	Diphosphate	110	8.0851	0.0735	0.6382	-0.1463	True
+C00009	Orthophosphate	142	7.2843	0.0513	0.0279	-0.5709	True
+C00996	Ferricytochrome b5	4	6.9022	1.7255	0.4233	0.2033	False
+C00999	Ferrocytochrome b5	4	6.9022	1.7255	0.4233	-0.2033	False
+C00124	D-Galactose	6	6.8773	1.1462	0.5384	-0.0685	False
+C00191	D-Glucuronate	5	6.3332	1.2666	0.4921	0.2047	False
+C00229	Acyl-carrier protein	17	6.3327	0.3725	0.5024	-0.4	False
+C00002	ATP	211	5.9483	0.0282	0.468	0.6219	True
+C00025	L-Glutamate	61	5.3555	0.0878	0.6449	0.2895	False
+C00014	Ammonia	92	4.9663	0.054	0.0992	0.8999	False
+C00094	Sulfite	16	4.3985	0.2749	0.4866	0.5418	False
+C00010	CoA	81	4.1383	0.0511	0.3316	0.0128	True
+C03024	[Reduced NADPH---hemoprotein reductase]	3	4.1342	1.3781	0.2727	-0.767	False
+C03161	[Oxidized NADPH---hemoprotein reductase]	3	4.1342	1.3781	0.2727	0.767	False
+C00033	Acetate	33	4.0702	0.1233	0.2783	0.7449	False
+C01209	Malonyl-[acyl-carrier protein]	5	4.0417	0.8083	0.5619	-0.3885	False
+C00219	Arachidonate	4	4.0144	1.0036	0.2854	-0.765	False
+C00011	CO2	115	3.6918	0.0321	0.1441	1.0	False
+C00221	beta-D-Glucose	8	3.4135	0.4267	0.6301	0.072	False
+C01327	Hydrochloric acid	9	3.2574	0.3619	0.5962	-0.1835	False
+C00027	Hydrogen peroxide	29	3.2416	0.1118	0.3773	-0.2945	False
+C00020	AMP	74	2.9859	0.0403	0.7551	0.048	True
+C00109	2-Oxobutanoate	13	2.9857	0.2297	0.4469	0.31	False
+C00091	Succinyl-CoA	12	2.8701	0.2392	0.5792	0.4605	False
+C00139	Oxidized ferredoxin	18	2.8388	0.1577	0.5946	0.3253	False
+C00138	Reduced ferredoxin	18	2.8388	0.1577	0.5946	-0.3253	False
+C00040	Acyl-CoA	10	2.812	0.2812	0.4593	-0.3821	False
+C00042	Succinate	15	2.8104	0.1874	0.5704	-0.5008	False
+C00658	trans-2,3-Dehydroacyl-CoA	4	2.8071	0.7018	0.4784	0.6134	False
+C00060	Carboxylate	23	2.7584	0.1199	0.6994	0.0517	False
+C00059	Sulfate	14	2.7227	0.1945	0.4189	-0.1916	False
+C00877	Crotonoyl-CoA	3	2.6467	0.8822	0.4649	0.3962	False
+C00664	5-Formiminotetrahydrofolate	2	2.6303	1.3152	0.5611	0.2032	False
+C00224	Adenylyl sulfate	5	2.5691	0.5138	0.4754	-0.3845	False
+C00136	Butanoyl-CoA	9	2.5434	0.2826	0.4806	-0.3547	False
+C00019	S-Adenosyl-L-methionine	42	2.5342	0.0603	0.76	-0.1377	False
+C00101	Tetrahydrofolate	13	2.534	0.1949	0.5863	-0.2532	False
+C00008	ADP	145	2.511	0.0173	0.3386	-0.7371	True
+C00162	Fatty acid	8	2.4982	0.3123	0.4255	-0.6661	False
+C00167	UDP-glucuronate	3	2.4504	0.8168	0.5132	-0.2425	False
+C00051	Glutathione	12	2.4234	0.2019	0.0907	-0.7527	False
+C00063	CTP	17	2.3425	0.1378	0.4135	0.3114	False
+C00065	L-Serine	9	2.3393	0.2599	0.5753	-0.1311	False
+C00159	D-Mannose	4	2.3177	0.5794	0.4406	0.1984	False
+C00058	Formate	17	2.3073	0.1357	0.6971	-0.2283	False
+C00048	Glyoxylate	10	2.1935	0.2194	0.6075	0.0246	False
+C00041	L-Alanine	16	2.176	0.136	0.6011	0.305	False
+C00270	N-Acetylneuraminate	5	2.1531	0.4306	0.3614	0.584	False
+C01203	Oleoyl-[acyl-carrier protein]	2	2.1508	1.0754	0.4987	0.376	False
+C16520	Hexadecenoyl-[acyl-carrier protein]	2	2.1508	1.0754	0.4987	0.376	False
+C00533	Nitric oxide	3	2.1488	0.7163	0.5074	-0.3285	False
+C00089	Sucrose	9	2.1366	0.2374	0.5377	0.5073	False
+C00518	Hyaluronate	2	2.1104	1.0552	0.4023	0.5512	False
+C00043	UDP-N-acetyl-alpha-D-glucosamine	11	2.0964	0.1906	0.5727	0.2886	False
+C00103	D-Glucose 1-phosphate	11	2.0739	0.1885	0.5675	-0.4306	False
+C00092	D-Glucose 6-phosphate	15	2.0601	0.1373	0.4684	-0.6088	False
+C00083	Malonyl-CoA	5	1.9635	0.3927	0.3235	-0.7548	False
+C00021	S-Adenosyl-L-homocysteine	36	1.9325	0.0537	0.5656	0.4662	False
+C16396	2,4-Diamino-6-nitrotoluene	5	1.8682	0.3736	0.612	-0.011	False
+C00956	L-2-Aminoadipate	1	1.8573	1.8573	0.4624	0.2981	False
+C16399	2,4-Diamino-6-hydroxylaminotoluene	4	1.8434	0.4608	0.5921	0.0016	False
+C05684	Selenite	4	1.8396	0.4599	0.351	0.5908	False
+C00069	Alcohol	10	1.8359	0.1836	0.5521	-0.0457	False
+C00283	Hydrogen sulfide	10	1.8305	0.1831	0.4817	-0.6241	False
+C06000	(S)-3-Hydroxyisobutyryl-CoA	2	1.8251	0.9126	0.5884	0.2872	False
+C05668	3-Hydroxypropionyl-CoA	2	1.8251	0.9126	0.5884	-0.2872	False
+C00279	D-Erythrose 4-phosphate	6	1.8237	0.3039	0.5253	0.5686	False
+C15973	Enzyme N6-(dihydrolipoyl)lysine	5	1.8214	0.3643	0.6169	0.3672	False
+C00133	D-Alanine	5	1.7931	0.3586	0.4919	0.4842	False
+C00134	Putrescine	10	1.7927	0.1793	0.3519	0.7115	False
+C00029	UDP-glucose	16	1.7717	0.1107	0.4847	-0.5516	False
+C00073	L-Methionine	14	1.7635	0.126	0.5783	-0.4608	False
+C06800	Aflatoxin B1	1	1.7499	1.7499	0.2603	-0.7818	False
+C02378	6-Aminohexanoate	1	1.7427	1.7427	0.46	0.383	False
+C00620	alpha-D-Ribose 1-phosphate	4	1.7416	0.4354	0.5051	0.4978	False
+C06366	sym-Homospermidine	1	1.7316	1.7316	0.5363	-0.2219	False
+C00082	L-Tyrosine	12	1.7309	0.1442	0.4005	-0.5939	False
+C00445	5,10-Methenyltetrahydrofolate	5	1.7308	0.3462	0.5941	-0.2416	False
+C00181	D-Xylose	3	1.7099	0.57	0.5319	-0.1444	False
+C00237	CO	4	1.7093	0.4273	0.5742	-0.0381	False
+C05378	beta-D-Fructose 1,6-bisphosphate	6	1.701	0.2835	0.5849	-0.2197	False
+C05557	Isopenicillin N	3	1.699	0.5663	0.3779	-0.4857	False
+C01013	3-Hydroxypropanoate	1	1.6965	1.6965	0.6019	0.1775	False
+C04047	3-Hydroxy-2-methylpropanoyl-CoA	1	1.6965	1.6965	0.6019	0.1775	False
+C01188	3-Hydroxy-2-methylpropanoate	2	1.6749	0.8374	0.5889	-0.29	False
+C06001	(S)-3-Hydroxyisobutyrate	2	1.6749	0.8374	0.5889	-0.29	False
+C00189	Ethanolamine	4	1.6743	0.4186	0.3077	0.7389	False
+C02338	beta-L-Rhamnose	1	1.6571	1.6571	0.456	0.4076	False
+C00088	Nitrite	7	1.6485	0.2355	0.4412	0.5052	False
+C15596	n-Alkanal	1	1.6167	1.6167	0.4769	-0.4127	False
+C15597	Alk-2-enal	1	1.6167	1.6167	0.4769	0.4127	False
+C01062	5-Dehydro-D-gluconate	3	1.6053	0.5351	0.383	0.6841	False
+C00282	Hydrogen	8	1.604	0.2005	0.4517	0.604	False
+C04942	beta-D-Mannosyl-R	1	1.6013	1.6013	0.5974	0.183	False
+C15544	4-(N-Acetyl-beta-D-glucosaminyl)-beta-D-mannosyl-R	1	1.6013	1.6013	0.5974	-0.183	False
+C00140	N-Acetyl-D-glucosamine	6	1.5962	0.266	0.4541	-0.0491	False
+C00350	Phosphatidylethanolamine	6	1.5678	0.2613	0.3877	-0.6728	False
+C06021	Co(I) corrinoid protein	3	1.5649	0.5216	0.5248	-0.0738	False
+C06020	Methyl-Co(III) corrinoid protein	3	1.5649	0.5216	0.5248	0.0738	False
+C00153	Nicotinamide	5	1.5614	0.3123	0.46	0.6629	False
+C01291	3-(4-Methylpent-3-en-1-yl)pent-2-enedioyl-CoA	2	1.5521	0.7761	0.5279	-0.3564	False
+C00588	Choline phosphate	5	1.5501	0.31	0.3461	0.637	False
+C00354	D-Fructose 1,6-bisphosphate	6	1.5466	0.2578	0.5636	-0.2383	False
+C00119	5-Phospho-alpha-D-ribose 1-diphosphate	10	1.5365	0.1537	0.5551	0.4673	False
+C00416	Phosphatidate	7	1.5284	0.2183	0.4938	0.5517	False
+C00455	Nicotinamide D-ribonucleotide	6	1.5206	0.2534	0.4862	-0.465	False
+C00130	IMP	8	1.516	0.1895	0.4967	-0.5142	False
+C05703	Methaneselenol	3	1.5102	0.5034	0.4344	0.2231	False
+C00064	L-Glutamine	20	1.5011	0.0751	0.6507	-0.263	False
+C00036	Oxaloacetate	20	1.4921	0.0746	0.3805	0.5826	False
+C00510	Oleoyl-CoA	3	1.4802	0.4934	0.5505	-0.5352	False
+C00097	L-Cysteine	14	1.4507	0.1036	0.59	0.4326	False
+C00243	Lactose	1	1.4281	1.4281	0.5459	-0.079	False
+C11552	Poly[(R)-3-hydroxybutanoate]x	1	1.4209	1.4209	0.6157	-0.3585	False
+C00577	D-Glyceraldehyde	4	1.4011	0.3503	0.6286	0.1127	False
+C05956	Prostaglandin G2	1	1.4001	1.4001	0.3216	0.7476	False
+C05345	beta-D-Fructose 6-phosphate	13	1.3983	0.1076	0.7097	0.0025	False
+C00154	Palmitoyl-CoA	7	1.3905	0.1986	0.2711	-0.1968	False
+C03415	N2-Succinyl-L-ornithine	3	1.3892	0.4631	0.5554	-0.1747	False
+C00161	2-Oxo acid	16	1.3874	0.0867	0.6563	-0.2018	False
+C00439	N-Formimino-L-glutamate	4	1.3794	0.3449	0.4792	-0.5257	False
+C00951	Estradiol-17beta	3	1.3733	0.4578	0.1999	-0.8233	False
+C00272	Tetrahydrobiopterin	3	1.3717	0.4572	0.5621	0.423	False
+C00395	Penicillin	3	1.3235	0.4412	0.5424	0.3125	False
+C05551	Penicillin G	3	1.3235	0.4412	0.5424	0.3125	False
+C00777	Retinoate	1	1.3124	1.3124	0.2603	-0.7818	False
+C07535	Benzo[a]pyrene	1	1.3124	1.3124	0.2603	-0.7818	False
+C00137	myo-Inositol	5	1.2998	0.26	0.4661	-0.5313	False
+C05359	e-	2	1.2865	0.6432	0.2924	-0.7521	False
+C02492	1,4-beta-D-Mannan	2	1.2773	0.6387	0.4695	-0.266	False
+C00068	Thiamin diphosphate	7	1.2731	0.1819	0.6144	-0.303	False
+C00249	Hexadecanoic acid	4	1.2727	0.3182	0.5614	-0.3206	False
+C02679	Dodecanoic acid	1	1.2611	1.2611	0.5134	-0.4098	False
+C08362	(9Z)-Hexadecenoic acid	1	1.2611	1.2611	0.5134	-0.4098	False
+C06424	Tetradecanoic acid	1	1.2611	1.2611	0.5134	-0.4098	False
+C00714	Pectin	1	1.2584	1.2584	0.5314	-0.0335	False
+C00470	Pectate	1	1.2584	1.2584	0.5314	0.0335	False
+C00143	5,10-Methylenetetrahydrofolate	7	1.2579	0.1797	0.4791	0.4847	False
+C00712	(9Z)-Octadecenoic acid	2	1.2328	0.6164	0.5108	-0.4297	False
+C01530	Octadecanoic acid	2	1.2328	0.6164	0.5108	-0.4297	False
+C00071	Aldehyde	10	1.2143	0.1214	0.6704	-0.2992	False
+C00641	1,2-Diacyl-sn-glycerol	6	1.2133	0.2022	0.1689	-0.8244	False
+C00300	Creatine	3	1.2121	0.404	0.4807	-0.5807	False
+C00794	D-Sorbitol	5	1.2078	0.2416	0.2549	-0.7865	False
+C00245	Taurine	6	1.1916	0.1986	0.4732	-0.5619	False
+C15492	all-trans-13,14-Dihydroretinol	1	1.1708	1.1708	0.4619	-0.4382	False
+C01213	(R)-Methylmalonyl-CoA	2	1.1619	0.581	0.4	-0.6859	False
+C00022	Pyruvate	52	1.1494	0.0221	0.1689	-0.5646	False
+C05686	Adenylyl selenate	3	1.1446	0.3815	0.4544	-0.2489	False
+C03479	Folinic acid	3	1.1439	0.3813	0.5771	0.19	False
+C00251	Chorismate	7	1.1309	0.1616	0.6417	-0.2616	False
+C00342	Thioredoxin	11	1.1277	0.1025	0.4602	-0.5085	False
+C00343	Thioredoxin disulfide	11	1.1277	0.1025	0.4602	0.5085	False
+C00365	dUMP	9	1.1248	0.125	0.5937	0.4551	False
+C00307	CDP-choline	1	1.1214	1.1214	0.4187	-0.5492	False
+C05674	CMP-N-trimethyl-2-aminoethylphosphonate	1	1.1214	1.1214	0.4187	-0.5492	False
+C06459	N-Trimethyl-2-aminoethylphosphonate	1	1.1214	1.1214	0.4187	0.5492	False
+C18048	N-Succinyl-L-citrulline	1	1.1208	1.1208	0.461	0.4443	False
+C00030	Reduced acceptor	19	1.119	0.0589	0.4528	0.4402	False
+C17234	2-Aminobut-2-enoate	3	1.117	0.3723	0.5091	0.279	False
+C07281	[eIF5A-precursor]-lysine	1	1.1146	1.1146	0.4585	-0.2901	False
+C07282	[eIF5A-precursor]-deoxyhypusine	1	1.1146	1.1146	0.4585	0.2901	False
+C00044	GTP	19	1.1091	0.0584	0.4219	0.5206	False
+C00262	Hypoxanthine	7	1.0923	0.156	0.4932	0.4856	False
+C00132	Methanol	7	1.075	0.1536	0.5862	0.0414	False
+C16614	6-Methylmercaptopurine	2	1.061	0.5305	0.5599	-0.4381	False
+C01083	alpha,alpha-Trehalose	6	1.0541	0.1757	0.4743	0.3831	False
+C01167	Protein tyrosine phosphate	3	1.0534	0.3511	0.2546	0.7685	False
+C00585	Protein tyrosine	3	1.0534	0.3511	0.2546	-0.7685	False
+C00418	(R)-Mevalonate	5	1.0482	0.2096	0.457	-0.2714	False
+C05271	trans-Hex-2-enoyl-CoA	2	1.047	0.5235	0.4558	0.6372	False
+C05275	trans-Dec-2-enoyl-CoA	2	1.047	0.5235	0.4558	0.6372	False
+C16328	trans-2-Enoyl-OPC8-CoA	2	1.047	0.5235	0.4558	0.6372	False
+C05273	trans-Tetradec-2-enoyl-CoA	2	1.047	0.5235	0.4558	0.6372	False
+C05272	trans-Hexadec-2-enoyl-CoA	2	1.047	0.5235	0.4558	0.6372	False
+C05276	trans-Oct-2-enoyl-CoA	2	1.047	0.5235	0.4558	0.6372	False
+C16336	trans-2-Enoyl-OPC4-CoA	2	1.047	0.5235	0.4558	0.6372	False
+C16332	trans-2-Enoyl-OPC6-CoA	2	1.047	0.5235	0.4558	0.6372	False
+C00672	2-Deoxy-D-ribose 1-phosphate	5	1.0425	0.2085	0.6075	0.3455	False
+C00473	Retinol	2	1.0272	0.5136	0.3995	0.3391	False
+C01081	Thiamin monophosphate	6	1.0259	0.171	0.4936	0.5222	False
+C06313	Biopterin	1	1.0248	1.0248	0.5979	-0.3616	False
+C04752	4-Amino-5-hydroxymethyl-2-methylpyrimidine diphosphate	1	1.0215	1.0215	0.5459	-0.5465	False
+C00106	Uracil	8	1.0211	0.1276	0.606	0.2883	False
+C00986	1,3-Diaminopropane	5	1.0162	0.2032	0.4784	0.1524	False
+C00105	UMP	12	1.0112	0.0843	0.3494	-0.6225	False
+C00346	Ethanolamine phosphate	4	1.0039	0.251	0.5945	-0.3193	False
+C00242	Guanine	7	1.0016	0.1431	0.5133	0.4448	False
+C00061	FMN	7	1.0012	0.143	0.7046	-0.0284	False
+C11904	Dihydromethanophenazine	1	1.0005	1.0005	0.5611	0.249	False
+C11903	Methanophenazine	1	1.0005	1.0005	0.5611	-0.249	False
+C00734	Chitosan	1	0.9957	0.9957	0.2662	0.7591	False
+C00461	Chitin	1	0.9957	0.9957	0.2662	-0.7591	False
+C00074	Phosphoenolpyruvate	15	0.9824	0.0655	0.3491	0.0441	False
+C05761	Tetradecanoyl-[acp]	5	0.9755	0.1951	0.5463	0.062	False
+C05223	Dodecanoyl-[acyl-carrier protein]	5	0.9755	0.1951	0.5463	0.062	False
+C00429	5,6-Dihydrouracil	2	0.9737	0.4869	0.2994	-0.7311	False
+C21028	(R)-5,6-Dihydrothymine	2	0.9737	0.4869	0.2994	-0.7311	False
+C00129	Isopentenyl diphosphate	6	0.9737	0.1623	0.68	0.0699	False
+C04409	2-Amino-3-carboxymuconate semialdehyde	2	0.9733	0.4866	0.5517	-0.008	False
+C15548	2-alpha-D-Glucosyl-D-glucose	1	0.9687	0.9687	0.4584	-0.4276	False
+C00085	D-Fructose 6-phosphate	18	0.9654	0.0536	0.5946	-0.1397	False
+C00231	D-Xylulose 5-phosphate	5	0.9618	0.1924	0.5339	0.4815	False
+C00096	GDP-mannose	6	0.9601	0.16	0.5715	-0.2552	False
+C03576	Coenzyme M	2	0.9571	0.4786	0.4873	-0.559	False
+C00441	L-Aspartate 4-semialdehyde	4	0.9509	0.2377	0.5062	0.5946	False
+C00328	L-Kynurenine	2	0.9492	0.4746	0.4655	-0.4551	False
+C00267	alpha-D-Glucose	13	0.9454	0.0727	0.2521	-0.7422	False
+C17207	1,4-beta-D-Mannooligosaccharide	1	0.9449	0.9449	0.4725	0.2733	False
+C00389	Quercetin	3	0.9405	0.3135	0.4697	0.4052	False
+C00024	Acetyl-CoA	48	0.937	0.0195	0.2827	0.0082	False
+C06790	Trichloroethene	2	0.9348	0.4674	0.2425	-0.7882	False
+C00424	(S)-Lactaldehyde	5	0.9329	0.1866	0.6835	0.1563	False
+C01239	N-Acetyl-beta-D-glucosaminylamine	1	0.9325	0.9325	0.4702	0.3718	False
+C04540	N4-(Acetyl-beta-D-glucosaminyl)asparagine	1	0.9325	0.9325	0.4702	-0.3718	False
+C00218	Methylamine	4	0.9248	0.2312	0.5975	-0.2218	False
+C00507	L-Rhamnose	2	0.9245	0.4623	0.3621	0.6856	False
+C03145	N-Formylmethionine	1	0.924	0.924	0.6457	0.3175	False
+C16327	OPC8-CoA	1	0.9212	0.9212	0.458	-0.4152	False
+C16374	(2E,6Z,9Z,12Z,15Z,18Z,21Z)-Tetracosaheptaenoyl-CoA	1	0.9212	0.9212	0.458	0.4152	False
+C16387	(2E,6Z,9Z,12Z,15Z,18Z)-Tetracosahexaenoyl-CoA	1	0.9212	0.9212	0.458	0.4152	False
+C00338	Lipopolysaccharide	3	0.9211	0.307	0.736	0.3057	False
+C00482	Sinapate	2	0.9199	0.4599	0.4894	-0.529	False
+C16162	(9Z,12Z,15Z)-Octadecatrienoyl-CoA	2	0.9173	0.4586	0.472	-0.2465	False
+C02050	Linoleoyl-CoA	2	0.9173	0.4586	0.472	-0.2465	False
+C00180	Benzoate	9	0.8996	0.1	0.6321	0.1843	False
+C00575	3',5'-Cyclic AMP	2	0.8993	0.4496	0.4784	-0.5546	False
+C01417	Cyanate	1	0.8985	0.8985	0.6303	0.3234	False
+C01045	N-Formyl-L-glutamate	3	0.8965	0.2988	0.6158	0.0578	False
+C00942	3',5'-Cyclic GMP	3	0.8908	0.2969	0.4924	-0.5067	False
+C18026	(2S)-Ethylmalonyl-CoA	2	0.8907	0.4454	0.4237	-0.6444	False
+C19574	4-(Methylnitrosamino)-1-(3-pyridyl)-1-butanol	2	0.8907	0.4454	0.3274	-0.7262	False
+C01040	L-Gulono-1,4-lactone	2	0.8872	0.4436	0.4506	0.5549	False
+C16179	(11Z,14Z,17Z)-Icosatrienoyl-CoA	1	0.8867	0.8867	0.4693	-0.2771	False
+C16180	(11Z,14Z)-Icosadienoyl-CoA	1	0.8867	0.8867	0.4693	-0.2771	False
+C16171	(9Z,12Z,15Z,18Z)-Tetracosatetraenoyl-CoA	1	0.8867	0.8867	0.4693	-0.2771	False
+C21943	Sapienoyl-CoA	1	0.8867	0.8867	0.4693	0.2771	False
+C21937	(8Z,11Z)-Icosadienoyl-CoA	1	0.8867	0.8867	0.4693	0.2771	False
+C21935	(6Z,9Z)-Octadecadienoyl-CoA	1	0.8867	0.8867	0.4693	0.2771	False
+C16530	Icosenoyl-CoA	1	0.8867	0.8867	0.4693	-0.2771	False
+C16164	(8Z,11Z,14Z,17Z)-Icosatetraenoyl-CoA	1	0.8867	0.8867	0.4693	0.2771	False
+C16163	(6Z,9Z,12Z,15Z)-Octadecatetraenoyl-CoA	1	0.8867	0.8867	0.4693	0.2771	False
+C16167	(9Z,12Z,15Z,18Z,21Z)-Tetracosapentaenoyl-CoA	1	0.8867	0.8867	0.4693	-0.2771	False
+C02666	Coniferyl aldehyde	2	0.8838	0.4419	0.4335	0.6027	False
+C05610	Sinapoyl aldehyde	2	0.8838	0.4419	0.4335	0.6027	False
+C00689	alpha,alpha'-Trehalose 6-phosphate	5	0.8833	0.1767	0.3266	0.7795	False
+C00697	Nitrogen	1	0.8785	0.8785	0.2887	-0.7558	False
+C01080	Reduced coenzyme F420	1	0.8783	0.8783	0.6245	-0.1573	False
+C00876	Coenzyme F420	1	0.8783	0.8783	0.6245	0.1573	False
+C00468	Estrone	4	0.8776	0.2194	0.1733	-0.8281	False
+C01595	Linoleate	3	0.8773	0.2924	0.278	-0.7666	False
+C00829	Naphthalene	1	0.875	0.875	0.2603	-0.7818	False
+C14040	1-Nitronaphthalene	1	0.875	0.875	0.2603	-0.7818	False
+C19488	7,12-Dimethylbenz[a]anthracene	1	0.875	0.875	0.2603	-0.7818	False
+C01516	Morphine	1	0.875	0.875	0.2603	-0.7818	False
+C07047	Ifosfamide	1	0.875	0.875	0.2603	-0.7818	False
+C20988	[N-(6-Aminohexanoyl)]n	1	0.8713	0.8713	0.46	-0.383	False
+C00247	L-Sorbose	2	0.8707	0.4353	0.2028	0.8399	False
+C16453	4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone	2	0.8702	0.4351	0.2009	-0.8289	False
+C01494	Ferulate	4	0.8701	0.2175	0.384	-0.6524	False
+C05274	Decanoyl-CoA	2	0.87	0.435	0.4645	-0.1853	False
+C01944	Octanoyl-CoA	2	0.87	0.435	0.4645	-0.1853	False
+C05270	Hexanoyl-CoA	2	0.87	0.435	0.4645	-0.1853	False
+C01832	Lauroyl-CoA	2	0.87	0.435	0.4645	-0.1853	False
+C16335	OPC4-CoA	2	0.87	0.435	0.4645	-0.1853	False
+C16331	OPC6-CoA	2	0.87	0.435	0.4645	-0.1853	False
+C02593	Tetradecanoyl-CoA	2	0.87	0.435	0.4645	-0.1853	False
+C01528	Hydrogen selenide	4	0.8672	0.2168	0.4593	-0.6233	False
+C00207	Acetone	3	0.867	0.289	0.4086	-0.6594	False
+C05298	2-Hydroxyestrone	2	0.867	0.4335	0.3108	0.7344	False
+C05301	2-Hydroxyestradiol	2	0.867	0.4335	0.3108	0.7344	False
+C03405	Lactosylceramide sulfate	2	0.8666	0.4333	0.5123	0.0129	False
+C01335	ROH	3	0.8658	0.2886	0.4058	0.6995	False
+C02291	L-Cystathionine	3	0.8654	0.2885	0.3366	-0.4364	False
+C00818	D-Glucarate	2	0.8617	0.4309	0.37	0.705	False
+C05966	15(S)-HPETE	2	0.8599	0.43	0.2305	-0.8061	False
+C00037	Glycine	19	0.859	0.0452	0.6502	0.0681	False
+C00213	Sarcosine	5	0.8586	0.1717	0.5094	0.4022	False
+C03595	8,11,14-Eicosatrienoyl-CoA	2	0.8567	0.4283	0.4658	0.3123	False
+C03035	gamma-Linolenoyl-CoA	2	0.8567	0.4283	0.4658	0.3123	False
+C00155	L-Homocysteine	8	0.85	0.1062	0.4821	-0.2889	False
+C00111	Glycerone phosphate	15	0.8484	0.0566	0.3737	0.3228	False
+C03589	4-Hydroxy-2-oxopentanoate	2	0.8416	0.4208	0.5949	-0.2893	False
+C00170	5'-Methylthioadenosine	5	0.841	0.1682	0.2432	-0.754	False
+C00638	Long-chain fatty acid	6	0.8401	0.14	0.4993	0.0868	False
+C00204	2-Dehydro-3-deoxy-D-gluconate	5	0.8392	0.1678	0.4735	0.5412	False
+C00226	Primary alcohol	5	0.8373	0.1675	0.7518	-0.0199	False
+C00100	Propanoyl-CoA	16	0.8334	0.0521	0.1086	0.2612	False
+C07649	5-FU	3	0.8318	0.2773	0.4511	-0.6043	False
+C00315	Spermidine	8	0.8298	0.1037	0.5553	-0.1634	False
+C05625	Rutin	1	0.8285	0.8285	0.456	-0.4076	False
+C09789	Naringin	1	0.8285	0.8285	0.456	-0.4076	False
+C01750	Quercitrin	1	0.8285	0.8285	0.456	-0.4076	False
+C01879	5-Oxoproline	1	0.8282	0.8282	0.6049	0.0342	False
+C00227	Acetyl phosphate	11	0.827	0.0752	0.0456	0.7415	False
+C05973	2-Acyl-sn-glycero-3-phosphoethanolamine	3	0.8249	0.275	0.6072	0.4105	False
+C00422	Triacylglycerol	1	0.8242	0.8242	0.6101	0.3528	False
+C02591	Sucrose 6'-phosphate	2	0.82	0.41	0.4225	0.5269	False
+C01290	Lactosylceramide	6	0.8199	0.1366	0.5564	-0.3	False
+C00353	Geranylgeranyl diphosphate	2	0.8154	0.4077	0.1386	-0.7691	False
+C00593	Sulfoacetaldehyde	2	0.814	0.407	0.4333	-0.5972	False
+C01920	Geranoyl-CoA	1	0.8116	0.8116	0.5422	0.3474	False
+C00632	3-Hydroxyanthranilate	3	0.8111	0.2704	0.5212	-0.1528	False
+C00148	L-Proline	6	0.8052	0.1342	0.5834	0.2571	False
+C00164	Acetoacetate	9	0.804	0.0893	0.4251	0.5191	False
+C15587	Purine	2	0.8028	0.4014	0.4493	0.529	False
+C00894	Propenoyl-CoA	3	0.8011	0.267	0.3849	0.7031	False
+C00385	Xanthine	5	0.7976	0.1595	0.3779	0.5532	False
+C06370	alpha-D-Glucuronoside	1	0.7926	0.7926	0.4738	-0.3571	False
+C03108	D-Glucosylsphingosine	1	0.787	0.787	0.4758	-0.3562	False
+C00954	Indole-3-acetate	4	0.7824	0.1956	0.2922	0.7174	False
+C11538	Cobalt-sirohydrochlorin	1	0.7821	0.7821	0.5425	-0.2759	False
+C00319	Sphingosine	2	0.7801	0.39	0.4795	0.3433	False
+C01146	2-Hydroxy-3-oxopropanoate	3	0.7795	0.2598	0.2055	-0.7929	False
+C01163	3-Carboxy-cis,cis-muconate	2	0.7792	0.3896	0.6101	-0.3616	False
+C00364	dTMP	7	0.7785	0.1112	0.4838	-0.5105	False
+C01424	Gallate	2	0.7754	0.3877	0.5368	0.517	False
+C00118	D-Glyceraldehyde 3-phosphate	16	0.7753	0.0485	0.3247	-0.5645	False
+C12632	Luteolin 7-O-[beta-D-glucuronosyl-(1->2)-beta-D-glucuronide]	1	0.7747	0.7747	0.4962	0.1955	False
+C05787	Bilirubin beta-diglucuronide	1	0.7747	0.7747	0.4962	-0.1955	False
+C05791	D-Urobilinogen	1	0.7747	0.7747	0.4962	0.1955	False
+C04900	Luteolin 7-O-[beta-D-glucuronosyl-(1->2)-beta-D-glucuronide]-4'-O-beta-D-glucuronide	1	0.7747	0.7747	0.4962	-0.1955	False
+C11376	SN38 glucuronide	1	0.7747	0.7747	0.4962	-0.1955	False
+C03033	beta-D-Glucuronoside	1	0.7747	0.7747	0.4962	-0.1955	False
+C00695	Cholic acid	2	0.774	0.387	0.3531	-0.6236	False
+C00168	Hydroxypyruvate	5	0.7701	0.154	0.3736	0.3974	False
+C02222	2-Maleylacetate	3	0.7699	0.2566	0.4336	-0.448	False
+C07572	Citalopram	2	0.7696	0.3848	0.2423	-0.8109	False
+C00558	D-Tagaturonate	2	0.7693	0.3846	0.5253	0.4899	False
+C04052	5-Carboxy-2-oxohept-3-enedioate	2	0.7605	0.3802	0.5114	0.4494	False
+C01885	1-Acylglycerol	3	0.7601	0.2534	0.5236	-0.5572	False
+C05744	Acetoacetyl-[acp]	4	0.7562	0.189	0.5762	0.4596	False
+C19843	L-Asp(4-L-Arg)	1	0.7525	0.7525	0.4635	0.3602	False
+C04506	Protein C-terminal S-farnesyl-L-cysteine	2	0.7522	0.3761	0.63	-0.0701	False
+C00817	D-Altronate	2	0.7514	0.3757	0.5287	-0.472	False
+C03221	2-trans-Dodecenoyl-CoA	3	0.7513	0.2504	0.4419	0.2537	False
+C16561	Monoethylglycinexylidide	2	0.7505	0.3752	0.3597	0.7052	False
+C04832	Coenzyme M 7-mercaptoheptanoylthreonine-phosphate heterodisulfide	2	0.748	0.374	0.4127	0.6771	False
+C04628	Coenzyme B	2	0.748	0.374	0.4127	-0.6771	False
+C03459	2-Hydroxy-3-oxosuccinate	1	0.7465	0.7465	0.3271	0.6673	False
+C05404	D-Gal alpha 1->6D-Gal alpha 1->6D-Glucose	2	0.7465	0.3732	0.4571	-0.4395	False
+C04153	rRNA containing N2-methylguanine	4	0.7408	0.1852	0.21	-0.7821	False
+C00240	rRNA	4	0.7408	0.1852	0.21	0.7821	False
+C01847	Reduced FMN	3	0.7372	0.2457	0.5602	0.4303	False
+C00015	UDP	28	0.7356	0.0263	0.1836	0.2604	False
+C00582	Phenylacetyl-CoA	2	0.7345	0.3673	0.4406	-0.1176	False
+C00603	(S)-Ureidoglycolate	2	0.7339	0.3669	0.7629	0.3045	False
+C16619	6-Thioguanosine monophosphate	3	0.7331	0.2444	0.5885	0.3746	False
+C05125	2-(alpha-Hydroxyethyl)thiamine diphosphate	2	0.7321	0.3661	0.7374	0.107	False
+C00084	Acetaldehyde	13	0.7316	0.0563	0.5226	0.4953	False
+C03671	2-Pyrone-4,6-dicarboxylate	3	0.7279	0.2426	0.4818	-0.5826	False
+C00108	Anthranilate	5	0.7262	0.1452	0.5338	0.5604	False
+C06508	Adenosyl cobinamide	4	0.7258	0.1815	0.6375	0.0079	False
+C05364	4-Carboxy-2-oxo-3-hexenedioate	2	0.7221	0.361	0.6267	-0.0856	False
+C06754	Chloroacetaldehyde	4	0.721	0.1802	0.2086	0.8514	False
+C00898	(R,R)-Tartaric acid	2	0.7197	0.3599	0.3779	-0.576	False
+C13378	alpha,beta-Dihydroxyethyl-TPP	1	0.7182	0.7182	0.5391	0.4884	False
+C01143	(R)-5-Diphosphomevalonate	2	0.7167	0.3583	0.4329	-0.3713	False
+C00026	2-Oxoglutarate	39	0.7154	0.0183	0.0474	0.1175	False
+C00356	(S)-3-Hydroxy-3-methylglutaryl-CoA	5	0.7153	0.1431	0.5663	-0.4282	False
+C15647	2-Acyl-1-(1-alkenyl)-sn-glycero-3-phosphate	1	0.7151	0.7151	0.3116	0.7325	False
+C05688	L-Selenocysteine	3	0.7146	0.2382	0.3442	0.4191	False
+C05403	3-Ketolactose	1	0.7141	0.7141	0.5459	-0.079	False
+C00962	beta-D-Galactose	1	0.7141	0.7141	0.5459	0.079	False
+C05394	3-Keto-beta-D-galactose	1	0.7141	0.7141	0.5459	0.079	False
+C05689	Se-Methyl-L-selenocysteine	2	0.713	0.3565	0.4958	-0.5246	False
+C00770	L-Idonate	2	0.7127	0.3564	0.285	-0.6278	False
+C04015	N-Acetyl-4-O-acetylneuraminate	1	0.7126	0.7126	0.4887	-0.2501	False
+C03708	N-Acetyl-O-acetylneuraminate	1	0.7126	0.7126	0.4887	-0.2501	False
+C04017	N-Acetyl-9-O-acetylneuraminate	1	0.7126	0.7126	0.4887	-0.2501	False
+C01219	CDP-4-dehydro-6-deoxy-D-glucose	2	0.7124	0.3562	0.4867	-0.0675	False
+C00256	(R)-Lactate	3	0.7117	0.2372	0.4463	-0.6174	False
+C06143	Poly-beta-hydroxybutyrate	1	0.7104	0.7104	0.6157	0.3585	False
+C04911	D-Galactosyl-N-acetyl-D-galactosaminyl-(N-acetylneuraminyl)-D-galactosyl-D-glucosylceramide	2	0.7103	0.3552	0.6531	0.0169	False
+C06612	cis-3-Chloro-2-propene-1-ol	2	0.7012	0.3506	0.5895	-0.3826	False
+C06611	trans-3-Chloro-2-propene-1-ol	2	0.7012	0.3506	0.5895	-0.3826	False
+C00055	CMP	12	0.7008	0.0584	0.3684	-0.6629	False
+C02557	Methylmalonyl-CoA	2	0.7002	0.3501	0.169	-0.8101	False
+C14818	Fe2+	3	0.6997	0.2332	0.6075	-0.3636	False
+C02225	2-Methylcitrate	2	0.697	0.3485	0.4736	0.5564	False
+C00311	Isocitrate	3	0.6924	0.2308	0.5811	0.4332	False
+C00149	(S)-Malate	9	0.6908	0.0768	0.2618	0.2109	False
+C00327	L-Citrulline	6	0.6904	0.1151	0.5093	-0.4824	False
+C00791	Creatinine	1	0.6879	0.6879	0.6071	0.1144	False
+C00493	Shikimate	3	0.6857	0.2286	0.7333	0.3213	False
+C00049	L-Aspartate	22	0.6849	0.0311	0.0612	0.7422	False
+C00257	D-Gluconic acid	6	0.6844	0.1141	0.5946	-0.2733	False
+C03283	L-2,4-Diaminobutanoate	4	0.684	0.171	0.4721	-0.5084	False
+C04006	1D-myo-Inositol 3-phosphate	2	0.6827	0.3414	0.602	-0.1757	False
+C05698	Selenohomocysteine	3	0.681	0.227	0.5739	-0.354	False
+C00440	5-Methyltetrahydrofolate	2	0.6801	0.34	0.325	-0.6609	False
+C04546	(R)-3-((R)-3-Hydroxybutanoyloxy)butanoate	2	0.6785	0.3392	0.5252	-0.5765	False
+C00241	Amide	12	0.6773	0.0564	0.1525	-0.8041	False
+C06753	2-Chloroethanol	3	0.6773	0.2258	0.5269	-0.5724	False
+C01190	Glucosylceramide	3	0.676	0.2253	0.3409	0.7258	False
+C05623	Isoquercitrin	2	0.6741	0.337	0.4273	0.4417	False
+C09099	Naringenin 7-O-beta-D-glucoside	2	0.6741	0.337	0.4273	0.4417	False
+C00655	Xanthosine 5'-phosphate	6	0.6739	0.1123	0.6414	-0.2827	False
+C07446	Isonicotinic acid	1	0.6706	0.6706	0.4943	-0.5268	False
+C11004	2,6-Dimethylaniline	1	0.6706	0.6706	0.4943	-0.5268	False
+C00141	3-Methyl-2-oxobutanoic acid	7	0.6699	0.0957	0.758	0.028	False
+C05167	alpha-Amino acid	14	0.6669	0.0476	0.4038	0.1888	False
+C20683	Long-chain acyl-[acyl-carrier protein]	2	0.6664	0.3332	0.2718	0.0418	False
+C00857	Deamino-NAD+	5	0.6638	0.1328	0.3748	0.3951	False
+C00125	Ferricytochrome c	11	0.6624	0.0602	0.1133	-0.5758	False
+C00126	Ferrocytochrome c	11	0.6624	0.0602	0.1133	0.5758	False
+C00160	Glycolate	7	0.6598	0.0943	0.3962	-0.0971	False
+C00514	D-Mannonate	2	0.655	0.3275	0.5208	-0.4653	False
+C00721	Dextrin	2	0.6545	0.3272	0.6262	-0.1115	False
+C00158	Citrate	5	0.654	0.1308	0.6266	0.3821	False
+C04675	3-Hydroxy-3-(4-methylpent-3-en-1-yl)glutaryl-CoA	2	0.6504	0.3252	0.5241	0.1071	False
+C16675	7-Aminomethyl-7-carbaguanine	2	0.6485	0.3242	0.5205	0.4835	False
+C01157	Hydroxyproline	3	0.6465	0.2155	0.6451	-0.2582	False
+C00344	Phosphatidylglycerol	3	0.6449	0.215	0.0783	0.8071	False
+C01674	Chitobiose	2	0.6449	0.3224	0.4047	-0.6985	False
+C00409	Methanethiol	2	0.6447	0.3224	0.5212	-0.0239	False
+C00666	LL-2,6-Diaminoheptanedioate	4	0.6441	0.161	0.5526	0.22	False
+C00435	Oxidized rubredoxin	4	0.6409	0.1602	0.2657	0.6546	False
+C00340	Reduced rubredoxin	4	0.6409	0.1602	0.2657	-0.6546	False
+C00462	Halide	4	0.6403	0.1601	0.7164	-0.1361	False
+C21072	Palmitoleoyl-CoA	1	0.6371	0.6371	0.5467	-0.4589	False
+C00309	D-Ribulose	4	0.6322	0.158	0.7251	0.121	False
+C02359	2-Fluorobenzoate	1	0.6301	0.6301	0.5942	0.2139	False
+C02364	3-Fluorobenzoate	1	0.6301	0.6301	0.5942	0.2139	False
+C03972	2,3,4,5-Tetrahydrodipicolinate	3	0.63	0.21	0.5328	0.0588	False
+C06507	Adenosyl cobyrinate hexaamide	3	0.6297	0.2099	0.6616	0.1433	False
+C05819	Menaquinol	2	0.6279	0.314	0.2822	0.6366	False
+C00828	Menaquinone	2	0.6279	0.314	0.2822	-0.6366	False
+C04646	6-Thioinosine-5'-monophosphate	3	0.6269	0.209	0.5571	0.4206	False
+C01165	L-Glutamate 5-semialdehyde	2	0.6256	0.3128	0.4329	0.2377	False
+C00491	L-Cystine	1	0.6226	0.6226	0.4598	-0.3316	False
+C01962	Thiocysteine	1	0.6226	0.6226	0.4598	0.3316	False
+C02637	3-Dehydroshikimate	2	0.6219	0.311	0.7082	-0.3489	False
+C03506	Indoleglycerol phosphate	2	0.6218	0.3109	0.5276	-0.4733	False
+C02191	Protoporphyrin	2	0.6217	0.3108	0.2052	-0.7907	False
+C04212	3',5'-Cyclic nucleotide	1	0.6217	0.6217	0.5037	-0.172	False
+C05335	L-Selenomethionine	6	0.6197	0.1033	0.2399	-0.1022	False
+C04864	4-Deoxy-beta-D-gluc-4-enuronosyl-(1,3)-N-acetyl-D-galactosamine 4-sulfate	1	0.6188	0.6188	0.7342	-0.2855	False
+C00047	L-Lysine	8	0.6186	0.0773	0.3089	0.7393	False
+C00288	HCO3-	13	0.6186	0.0476	0.5188	0.1824	False
+C00412	Stearoyl-CoA	2	0.618	0.309	0.5282	0.5092	False
+C01132	N-Acetyl-D-galactosamine	2	0.6173	0.3087	0.432	0.0287	False
+C03586	2-Oxo-2,3-dihydrofuran-5-acetate	3	0.6172	0.2057	0.5906	-0.3046	False
+C20120	S-Farnesyl protein	1	0.616	0.616	0.5464	0.1266	False
+C02538	Estrone 3-sulfate	1	0.6138	0.6138	0.5162	-0.1595	False
+C01182	D-Ribulose 1,5-bisphosphate	2	0.6084	0.3042	0.2079	-0.7886	False
+C00199	D-Ribulose 5-phosphate	9	0.6082	0.0676	0.3705	0.0258	False
+C18233	Ferricytochrome cL	1	0.6076	0.6076	0.7143	0.2838	False
+C18234	Ferrocytochrome cL	1	0.6076	0.6076	0.7143	-0.2838	False
+C15602	Quinone	5	0.6052	0.121	0.1692	-0.7876	False
+C11831	Divinylprotochlorophyllide	2	0.6027	0.3014	0.131	0.8867	False
+C02954	6-Aminopenicillanate	1	0.6016	0.6016	0.7069	-0.0445	False
+C20238	(2R)-Ethylmalonyl-CoA	1	0.6005	0.6005	0.2995	0.7456	False
+C00081	ITP	5	0.5995	0.1199	0.2653	0.1156	False
+C07073	Lidocaine	2	0.5993	0.2996	0.1682	-0.8606	False
+C02582	Protein disulfide	1	0.5976	0.5976	0.2742	-0.7494	False
+C02315	Protein dithiol	1	0.5976	0.5976	0.2742	0.7494	False
+C00474	Ribitol	1	0.5948	0.5948	0.2968	-0.7625	False
+C00449	N6-(L-1,3-Dicarboxypropyl)-L-lysine	3	0.592	0.1973	0.3624	-0.6919	False
+C01204	Phytic acid	2	0.5906	0.2953	0.4316	0.6389	False
+C00236	3-Phospho-D-glyceroyl phosphate	5	0.5906	0.1181	0.0882	0.8931	False
+C04575	(4R,5S)-4,5,6-Trihydroxy-2,3-dioxohexanoate	2	0.5902	0.2951	0.1429	-0.833	False
+C00169	Carbamoyl phosphate	7	0.5885	0.0841	0.2147	-0.5092	False
+C04277	1,8-Diazacyclotetradecane-2,9-dione	1	0.5882	0.5882	0.2821	-0.7503	False
+C01255	N-(6-Aminohexanoyl)-6-aminohexanoate	1	0.5882	0.5882	0.2821	0.7503	False
+C01170	UDP-N-acetyl-D-mannosamine	2	0.588	0.294	0.2862	-0.684	False
+C00811	4-Coumarate	3	0.5876	0.1959	0.2847	0.7576	False
+C03785	D-Tagatose 1,6-bisphosphate	4	0.5857	0.1464	0.3992	0.6112	False
+C06103	6-Hydroxyhexanoic acid	2	0.5845	0.2923	0.5972	-0.2291	False
+C00800	L-Gulonate	2	0.5845	0.2923	0.5972	-0.2291	False
+C00296	Quinate	1	0.5835	0.5835	0.672	0.3887	False
+C00583	Propane-1,2-diol	3	0.5827	0.1942	0.1731	0.8981	False
+C05422	Dehydroascorbate	2	0.5817	0.2909	0.6226	0.2043	False
+C05746	3-Oxohexanoyl-[acp]	3	0.5804	0.1935	0.5437	0.4909	False
+C05756	3-Oxododecanoyl-[acp]	3	0.5804	0.1935	0.5437	0.4909	False
+C00685	3-Oxoacyl-[acyl-carrier protein]	3	0.5804	0.1935	0.5437	0.4909	False
+C05762	3-Oxohexadecanoyl-[acp]	3	0.5804	0.1935	0.5437	0.4909	False
+C05759	3-Oxotetradecanoyl-[acp]	3	0.5804	0.1935	0.5437	0.4909	False
+C05750	3-Oxooctanoyl-[acp]	3	0.5804	0.1935	0.5437	0.4909	False
+C05753	3-Oxodecanoyl-[acp]	3	0.5804	0.1935	0.5437	0.4909	False
+C00555	4-Aminobutyraldehyde	5	0.5799	0.116	0.2415	-0.741	False
+C00175	Cobalt ion	2	0.5796	0.2898	0.585	-0.0956	False
+C01563	Carbamate	1	0.5771	0.5771	0.4708	0.6018	False
+C00195	N-Acylsphingosine	4	0.5753	0.1438	0.1108	-0.3982	False
+C00253	Nicotinate	3	0.5712	0.1904	0.5189	0.4625	False
+C04349	(4S)-4,6-Dihydroxy-2,5-dioxohexanoate	2	0.5673	0.2836	0.4967	0.491	False
+C00679	5-Dehydro-4-deoxy-D-glucarate	4	0.5672	0.1418	0.266	-0.7494	False
+C00698	Cl-	4	0.564	0.141	0.7351	-0.1116	False
+C00944	3-Dehydroquinate	3	0.5628	0.1876	0.6386	-0.4251	False
+C06416	Precorrin 5	2	0.5627	0.2814	0.227	0.8009	False
+C01042	N-Acetyl-L-aspartate	2	0.5624	0.2812	0.6238	0.2594	False
+C00310	D-Xylulose	5	0.5619	0.1124	0.3015	0.723	False
+C00997	Ferricytochrome c2	1	0.5601	0.5601	0.4463	-0.6378	False
+C05358	Reduced azurin	1	0.5601	0.5601	0.4463	0.6378	False
+C01000	Ferrocytochrome c2	1	0.5601	0.5601	0.4463	0.6378	False
+C05357	Oxidized azurin	1	0.5601	0.5601	0.4463	-0.6378	False
+C01044	N-Formyl-L-aspartate	1	0.5585	0.5585	0.651	0.2088	False
+C02715	N-Acyl-L-aspartate	1	0.5585	0.5585	0.651	0.2088	False
+C01279	4-Amino-5-hydroxymethyl-2-methylpyrimidine	2	0.5574	0.2787	0.5473	0.076	False
+C00268	Dihydrobiopterin	2	0.5574	0.2787	0.5867	-0.3932	False
+C01078	Procollagen L-proline	1	0.5566	0.5566	0.6485	0.2122	False
+C04398	Procollagen trans-4-hydroxy-L-proline	1	0.5566	0.5566	0.6485	-0.2122	False
+C01107	(R)-5-Phosphomevalonate	2	0.5553	0.2777	0.4204	0.3684	False
+C00035	GDP	13	0.5549	0.0427	0.5996	0.0655	False
+C16609	Didemethylcitalopram	2	0.5535	0.2767	0.2792	0.7115	False
+C03227	3-Hydroxy-L-kynurenine	2	0.5524	0.2762	0.493	0.0636	False
+C00802	Oxalureate	1	0.5518	0.5518	0.664	-0.4133	False
+C12147	L-Threonine O-3-phosphate	1	0.5512	0.5512	0.4985	0.3537	False
+C00565	Trimethylamine	3	0.5508	0.1836	0.682	-0.1735	False
+C00173	Acyl-[acyl-carrier protein]	8	0.5503	0.0688	0.6727	0.2751	False
+C04188	S-Methyl-5-thio-D-ribose 1-phosphate	3	0.5503	0.1834	0.5103	-0.3147	False
+C01935	Maltodextrin	6	0.5468	0.0911	0.6376	-0.2404	False
+C14180	S-(Hydroxymethyl)glutathione	2	0.5442	0.2721	0.4046	0.6906	False
+C04563	D-myo-Inositol 1,2,4,5,6-pentakisphosphate	1	0.5439	0.5439	0.6382	-0.2295	False
+C00905	D-Fructuronate	2	0.5432	0.2716	0.498	0.5067	False
+C05778	Sirohydrochlorin	4	0.5419	0.1355	0.634	0.1786	False
+C00900	2-Acetolactate	2	0.5413	0.2706	0.65	-0.3307	False
+C01077	O-Acetyl-L-homoserine	3	0.5387	0.1796	0.4174	-0.4964	False
+C00436	N-Carbamoylputrescine	3	0.5368	0.1789	0.6468	0.1618	False
+C15996	7-Cyano-7-carbaguanine	1	0.5367	0.5367	0.5123	-0.4864	False
+C00501	CDP-glucose	2	0.5365	0.2683	0.3957	0.6618	False
+C01324	Bromide	2	0.5333	0.2666	0.6542	-0.2071	False
+C01172	beta-D-Glucose 6-phosphate	7	0.5323	0.076	0.0995	-0.8671	False
+C00147	Adenine	9	0.532	0.0591	0.5717	-0.0954	False
+C01371	Alkane	4	0.5267	0.1317	0.132	-0.9337	False
+C02501	2-Hydroxymuconate	1	0.5261	0.5261	0.2804	0.7779	False
+C06210	2-Hydroxy-6-keto-2,4-heptadienoate	1	0.5261	0.5261	0.2804	0.7779	False
+C06336	3-Sulfocatechol	1	0.5261	0.5261	0.2804	-0.7779	False
+C00682	2-Hydroxymuconate semialdehyde	1	0.5261	0.5261	0.2804	0.7779	False
+C07085	3-Vinylcatechol	1	0.5261	0.5261	0.2804	-0.7779	False
+C06760	2-Hydroxy-5-methyl-cis,cis-muconic semialdehyde	1	0.5261	0.5261	0.2804	0.7779	False
+C07087	2-Hydroxy-6-oxoocta-2,4,7-trienoate	1	0.5261	0.5261	0.2804	0.7779	False
+C07089	5-Chloro-2-hydroxymuconic semialdehyde	1	0.5261	0.5261	0.2804	0.7779	False
+C01598	Melatonin	3	0.525	0.175	0.5425	-0.4946	False
+C00166	Phenylpyruvate	8	0.5241	0.0655	0.2747	0.7248	False
+C01185	Nicotinate D-ribonucleotide	6	0.524	0.0873	0.5657	-0.127	False
+C00463	Indole	1	0.5226	0.5226	0.2885	0.6413	False
+C04053	5-Dehydro-4-deoxy-D-glucuronate	2	0.5221	0.261	0.2763	-0.7607	False
+C01880	epsilon-Caprolactone	2	0.5214	0.2607	0.4839	0.5226	False
+C00075	UTP	13	0.5198	0.04	0.2424	0.5669	False
+C00264	3-Oxoacyl-CoA	4	0.5185	0.1296	0.6005	-0.3666	False
+C02475	alpha-L-Fucoside	1	0.5181	0.5181	0.5169	-0.1577	False
+C16519	2-Succinyl-5-enolpyruvyl-6-hydroxy-3-cyclohexene-1-carboxylate	2	0.5166	0.2583	0.3964	0.6244	False
+C00201	Nucleoside triphosphate	7	0.5161	0.0737	0.0771	0.5479	False
+C00671	(S)-3-Methyl-2-oxopentanoic acid	5	0.5157	0.1031	0.768	0.0824	False
+C02356	(S)-2-Aminobutanoate	3	0.5156	0.1719	0.5473	-0.4558	False
+C01872	1-Haloalkane	1	0.5144	0.5144	0.5787	0.3981	False
+C06597	1,3,4,6-Tetrachloro-1,4-cyclohexadiene	1	0.5144	0.5144	0.5787	0.3981	False
+C06609	trans-1,3-Dichloropropene	1	0.5144	0.5144	0.5787	0.3981	False
+C06752	1,2-Dichloroethane	1	0.5144	0.5144	0.5787	0.3981	False
+C06610	cis-1,3-Dichloropropene	1	0.5144	0.5144	0.5787	0.3981	False
+C16182	beta-2,3,5,6-Tetrachloro-1,4-cyclohexanediol	1	0.5144	0.5144	0.5787	-0.3981	False
+C06988	beta-1,2,3,4,5,6-Hexachlorocyclohexane	1	0.5144	0.5144	0.5787	0.3981	False
+C06599	2,5-Dichloro-2,5-cyclohexadiene-1,4-diol	1	0.5144	0.5144	0.5787	-0.3981	False
+C02661	Bromochloromethane	1	0.5144	0.5144	0.5787	0.3981	False
+C00846	3-Oxoadipate	3	0.5138	0.1713	0.5396	0.3701	False
+C16474	3-Fluoro-cis,cis-muconate	2	0.5135	0.2568	0.5218	-0.4479	False
+C03585	3-Chloro-cis,cis-muconate	2	0.5135	0.2568	0.5218	-0.4479	False
+C06755	Chloroacetic acid	3	0.5134	0.1711	0.5948	0.3561	False
+C00850	Aryl sulfate	2	0.5125	0.2563	0.3364	-0.4734	False
+C00793	D-Cysteine	1	0.5125	0.5125	0.3728	0.697	False
+C00239	dCMP	4	0.5122	0.1281	0.5112	-0.1035	False
+C11823	2,3-Ene acid	4	0.5069	0.1267	0.5381	0.5073	False
+C07086	Phenylacetic acid	6	0.5061	0.0844	0.7174	0.2604	False
+C03023	Peptide-L-methionine	2	0.5059	0.253	0.5997	-0.4588	False
+C22151	Oxidized [2Fe-2S] ferredoxin	2	0.5059	0.2529	0.6229	-0.3415	False
+C22150	Reduced [2Fe-2S] ferredoxin	2	0.5059	0.2529	0.6229	0.3415	False
+C15586	N-D-Ribosylpurine	2	0.5053	0.2526	0.3782	-0.6013	False
+C06762	4-Hydroxy-2-oxohexanoic acid	1	0.5052	0.5052	0.6204	-0.297	False
+C06761	(4E)-2-Oxohexenoic acid	1	0.5052	0.5052	0.6204	0.297	False
+C00979	O-Acetyl-L-serine	3	0.5052	0.1684	0.5267	-0.4631	False
+C00077	L-Ornithine	9	0.5051	0.0561	0.1548	0.1671	False
+C00535	Testosterone	3	0.505	0.1683	0.1202	-0.9	False
+C00275	D-Mannose 6-phosphate	2	0.5046	0.2523	0.5786	-0.2935	False
+C00447	Sedoheptulose 1,7-bisphosphate	3	0.5045	0.1682	0.4901	-0.6014	False
+C00208	Maltose	7	0.504	0.072	0.5433	-0.517	False
+C00062	L-Arginine	12	0.5037	0.042	0.1442	0.6639	False
+C04884	N-Acetyl-D-galactosaminyl-(N-acetylneuraminyl)-D-galactosyl-D-glucosylceramide	3	0.5019	0.1673	0.4061	0.4622	False
+C02780	2,5-Didehydro-D-gluconate	2	0.4969	0.2484	0.4256	-0.6254	False
+C05382	Sedoheptulose 7-phosphate	4	0.4942	0.1236	0.6395	-0.2324	False
+C01036	4-Maleylacetoacetate	2	0.493	0.2465	0.5803	0.3535	False
+C05300	16alpha-Hydroxyestrone	2	0.4923	0.2462	0.1312	0.8749	False
+C00380	Cytosine	3	0.4922	0.1641	0.8344	-0.0155	False
+C05634	5-Hydroxyindoleacetaldehyde	2	0.4916	0.2458	0.4142	-0.5148	False
+C05936	N4-Acetylaminobutanal	2	0.4916	0.2458	0.4142	-0.5148	False
+C00067	Formaldehyde	14	0.4888	0.0349	0.0281	-0.616	False
+C00797	Ethylamine	1	0.4886	0.4886	0.5301	-0.4335	False
+C00156	4-Hydroxybenzoate	6	0.4883	0.0814	0.509	0.511	False
+C00379	Xylitol	4	0.4873	0.1218	0.1114	-0.9032	False
+C00093	sn-Glycerol 3-phosphate	10	0.4868	0.0487	0.4405	-0.1773	False
+C00332	Acetoacetyl-CoA	9	0.4848	0.0539	0.0346	0.5218	False
+C00726	Nitrile	4	0.4842	0.121	0.4442	-0.5199	False
+C16635	5'-Deoxy-5-fluorocytidine	2	0.4826	0.2413	0.4886	-0.5539	False
+C06135	GA2	3	0.4816	0.1605	0.7264	0.0088	False
+C05139	16alpha-Hydroxydehydroepiandrosterone	2	0.481	0.2405	0.1229	0.8993	False
+C14852	Benzo[a]pyrene-7,8-dihydrodiol	3	0.4808	0.1603	0.302	-0.7225	False
+C07108	Tamoxifen	2	0.4792	0.2396	0.2834	-0.7603	False
+C02527	Butanoylphosphate	2	0.4714	0.2357	0.1902	0.8112	False
+C01144	(S)-3-Hydroxybutanoyl-CoA	3	0.4683	0.1561	0.4151	-0.6718	False
+C06321	(1R,6S)-1,6-Dihydroxycyclohexa-2,4-diene-1-carboxylate	2	0.4669	0.2334	0.5569	-0.3042	False
+C00117	D-Ribose 5-phosphate	9	0.4656	0.0517	0.1666	0.6168	False
+C00186	(S)-Lactate	5	0.4651	0.093	0.0991	-0.8448	False
+C01137	S-Adenosylmethioninamine	3	0.465	0.155	0.1986	0.7503	False
+C13747	1,7-Dimethylxanthine	2	0.465	0.2325	0.1869	-0.8331	False
+C00258	D-Glycerate	8	0.4643	0.058	0.0659	0.2489	False
+C00469	Ethanol	4	0.4633	0.1158	0.5207	-0.4887	False
+C02514	3-Fumarylpyruvate	3	0.4627	0.1542	0.5789	-0.38	False
+C05729	R-S-Cysteinylglycine	4	0.4625	0.1156	0.479	0.589	False
+C01419	Cys-Gly	4	0.4625	0.1156	0.479	0.589	False
+C02112	2-Acylglycerol	2	0.4619	0.2309	0.6509	-0.2747	False
+C00618	3-Dehydro-L-gulonate	2	0.4603	0.2302	0.6255	0.4088	False
+C03838	5'-Phosphoribosylglycinamide	2	0.4589	0.2295	0.6532	-0.206	False
+C01227	Dehydroepiandrosterone	4	0.4583	0.1146	0.1254	-0.8952	False
+C04756	O-1-Alk-1-enyl-2-acyl-sn-glycero-3-phosphoethanolamine	2	0.4573	0.2286	0.175	-0.7933	False
+C04115	4-Carboxy-4-hydroxy-2-oxoadipate	2	0.457	0.2285	0.6027	0.3616	False
+C01094	D-Fructose 1-phosphate	3	0.4566	0.1522	0.2045	-0.7244	False
+C03862	Dolichyl phosphate D-mannose	1	0.4552	0.4552	0.4687	0.1929	False
+C00280	Androstenedione	5	0.4531	0.0906	0.5357	-0.5421	False
+C16684	N-Acetoxyarylamine	1	0.4529	0.4529	0.451	-0.6314	False
+C02709	N-(Acetyloxy)benzenamine	1	0.4529	0.4529	0.451	-0.6314	False
+C16685	N-Hydroxyarylamine	1	0.4529	0.4529	0.451	0.6314	False
+C02720	Hydroxylaminobenzene	1	0.4529	0.4529	0.451	0.6314	False
+C00392	Mannitol	2	0.4516	0.2258	0.3723	-0.6747	False
+C01876	3-Oxosteroid	3	0.4508	0.1503	0.6688	-0.3257	False
+C06006	(S)-2-Aceto-2-hydroxybutanoate	2	0.4502	0.2251	0.6525	0.3053	False
+C02528	Chenodeoxycholate	1	0.448	0.448	0.3435	-0.7074	False
+C04483	Deoxycholic acid	1	0.448	0.448	0.3435	-0.7074	False
+C21018	Enzyme N6-(S-propyldihydrolipoyl)lysine	2	0.4423	0.2212	0.667	-0.2344	False
+C04088	Octadecanoyl-[acyl-carrier protein]	3	0.4406	0.1469	0.3321	0.5144	False
+C02686	Galactosylceramide	4	0.4402	0.1101	0.0278	0.0241	False
+C16632	alpha-Fluoro-beta-alanine	1	0.4401	0.4401	0.2608	0.7911	False
+C01205	(R)-3-Amino-2-methylpropanoate	1	0.4401	0.4401	0.2608	0.7911	False
+C05141	Estriol	2	0.4393	0.2197	0.464	0.5723	False
+C01548	Acetylene	1	0.4393	0.4393	0.2887	-0.7558	False
+C06547	Ethylene	1	0.4393	0.4393	0.2887	0.7558	False
+C15979	[Dihydrolipoyllysine-residue (2-methylpropanoyl)transferase] S-(2-methylbutanoyl)dihydrolipoyllysine	2	0.4392	0.2196	0.7064	-0.1709	False
+C15977	[Dihydrolipoyllysine-residue (2-methylpropanoyl)transferase] S-(2-methylpropanoyl)dihydrolipoyllysine	2	0.4392	0.2196	0.7064	-0.1709	False
+C15975	[Dihydrolipoyllysine-residue (2-methylpropanoyl)transferase] S-(3-methylbutanoyl)dihydrolipoyllysine	2	0.4392	0.2196	0.7064	-0.1709	False
+C05172	Selenophosphoric acid	3	0.4381	0.146	0.3692	0.653	False
+C16680	all-trans-5,6-Epoxyretinoic acid	1	0.4375	0.4375	0.2603	0.7818	False
+C16679	all-trans-18-Hydroxyretinoic acid	1	0.4375	0.4375	0.2603	0.7818	False
+C16677	all-trans-4-Hydroxyretinoic acid	1	0.4375	0.4375	0.2603	0.7818	False
+C19566	4-Hydroxy-4-(methylnitrosoamino)-1-(3-pyridinyl)-1-butanone	1	0.4375	0.4375	0.2603	0.7818	False
+C19580	alpha-[3-[(Hydroxymethyl)nitrosoamino]propyl]-3-pyridinemethanol	1	0.4375	0.4375	0.2603	0.7818	False
+C19577	1-(Methylnitrosoamino)-4-(3-pyridinyl)-1,4-butanediol	1	0.4375	0.4375	0.2603	0.7818	False
+C11785	Normorphine	1	0.4375	0.4375	0.2603	0.7818	False
+C06174	Codeine	1	0.4375	0.4375	0.2603	0.7818	False
+C06868	Carbamazepine	1	0.4375	0.4375	0.2603	-0.7818	False
+C05296	7alpha-Hydroxyandrost-4-ene-3,17-dione	1	0.4375	0.4375	0.2603	0.7818	False
+C05291	7alpha-Hydroxytestosterone	1	0.4375	0.4375	0.2603	0.7818	False
+C05011	Hydroxytamoxifen	1	0.4375	0.4375	0.2603	0.7818	False
+C14771	14,15-EET	1	0.4375	0.4375	0.2603	0.7818	False
+C14778	16(R)-HETE	1	0.4375	0.4375	0.2603	0.7818	False
+C19585	Aflatoxin Q1	1	0.4375	0.4375	0.2603	0.7818	False
+C14556	9-Hydroxybenzo[a]pyrene	1	0.4375	0.4375	0.2603	-0.7818	False
+C14854	9-Hydroxybenzo[a]pyrene-4,5-oxide	1	0.4375	0.4375	0.2603	0.7818	False
+C14853	Benzo[a]pyrene-7,8-dihydrodiol-9,10-oxide	1	0.4375	0.4375	0.2603	0.7818	False
+C14866	Chloral	1	0.4375	0.4375	0.2603	0.7818	False
+C11148	TCE epoxide	1	0.4375	0.4375	0.2603	0.7818	False
+C14826	12(13)-EpOME	1	0.4375	0.4375	0.2603	0.7818	False
+C14825	9(10)-EpOME	1	0.4375	0.4375	0.2603	0.7818	False
+C14814	11,14,15-THETA	1	0.4375	0.4375	0.2603	0.7818	False
+C14849	Benzo[a]pyrene-9,10-oxide	1	0.4375	0.4375	0.2603	0.7818	False
+C14782	11,12,15-THETA	1	0.4375	0.4375	0.2603	0.7818	False
+C14770	11,12-EET	1	0.4375	0.4375	0.2603	0.7818	False
+C14769	8,9-EET	1	0.4375	0.4375	0.2603	0.7818	False
+C14768	5,6-EET	1	0.4375	0.4375	0.2603	0.7818	False
+C19595	Aflatoxin B1-endo-8,9-epoxide	1	0.4375	0.4375	0.2603	0.7818	False
+C19594	Aflatoxin-M1-8,9-epoxide	1	0.4375	0.4375	0.2603	0.7818	False
+C19559	(1aalpha,2beta,3alpha,11calpha)-1a,2,3,11c-Tetrahydro-6,11-dimethylbenzo[6,7]phenanthro[3,4-b]oxirene-2,3-diol	1	0.4375	0.4375	0.2603	0.7818	False
+C16607	Citalopram N-oxide	1	0.4375	0.4375	0.2603	0.7818	False
+C16560	3-Hydroxylidocaine	1	0.4375	0.4375	0.2603	0.7818	False
+C16555	2-Dechloroethylifosfamide	1	0.4375	0.4375	0.2603	0.7818	False
+C16550	Dechloroethylcyclophosphamide	1	0.4375	0.4375	0.2603	0.7818	False
+C16547	Endoxifen	1	0.4375	0.4375	0.2603	0.7818	False
+C16546	N-Desmethyltamoxifen	1	0.4375	0.4375	0.2603	-0.7818	False
+C19563	4-[(Hydroxymethyl)nitrosoamino]-1-(3-pyridinyl)-1-butanone	1	0.4375	0.4375	0.2603	0.7818	False
+C14749	19(S)-HETE	1	0.4375	0.4375	0.2603	0.7818	False
+C06604	Parathion	1	0.4375	0.4375	0.2603	-0.7818	False
+C16358	1-Methylxanthine	1	0.4375	0.4375	0.2603	0.7818	False
+C16356	1,7-Dimethyluric acid	1	0.4375	0.4375	0.2603	0.7818	False
+C06606	Paraoxon	1	0.4375	0.4375	0.2603	0.7818	False
+C05643	6-Hydroxymelatonin	1	0.4375	0.4375	0.2603	0.7818	False
+C07496	Carbamazepine-10,11-epoxide	1	0.4375	0.4375	0.2603	0.7818	False
+C07481	Caffeine	1	0.4375	0.4375	0.2603	-0.7818	False
+C00087	Sulfur	1	0.4375	0.4375	0.2603	0.7818	False
+C05102	alpha-Hydroxy fatty acid	1	0.4375	0.4375	0.2603	0.7818	False
+C00911	Ribonucleoside	2	0.4369	0.2184	0.7499	0.0506	False
+C00116	Glycerol	6	0.4351	0.0725	0.0606	0.6233	False
+C05402	Melibiose	1	0.435	0.435	0.2663	-0.7633	False
+C00492	Raffinose	1	0.435	0.435	0.2663	0.7633	False
+C00644	D-Mannitol 1-phosphate	1	0.4349	0.4349	0.0975	0.8782	False
+C06148	2,5-Diamino-6-(5'-triphosphoryl-3',4'-trihydroxy-2'-oxopentyl)-amino-4-oxopyrimidine	1	0.434	0.434	0.2976	-0.6589	False
+C00266	Glycolaldehyde	4	0.4326	0.1082	0.7093	-0.1255	False
+C16487	Hydrofluoric acid	2	0.4317	0.2158	0.12	-0.801	False
+C01241	Phosphatidyl-N-methylethanolamine	2	0.4301	0.2151	0.2873	0.7179	False
+C00969	3-Hydroxypropanal	2	0.4283	0.2142	0.7435	-0.2756	False
+C00798	Formyl-CoA	2	0.4277	0.2138	0.7927	-0.0852	False
+C00313	Oxalyl-CoA	2	0.4277	0.2138	0.7927	0.0852	False
+C03688	Apo-[acyl-carrier protein]	4	0.4263	0.1066	0.6624	0.2605	False
+C07090	Protoanemonin	2	0.4252	0.2126	0.1917	0.7922	False
+C16476	4-Fluoromuconolactone	2	0.4252	0.2126	0.1917	0.7922	False
+C19604	7,12-Dimethylbenz[a]anthracene 5,6-oxide	2	0.4244	0.2122	0.3549	0.6998	False
+C19489	1a,11b-Dihydro-4,9-dimethylbenz[a]anthra[3,4-b]oxirene	2	0.4244	0.2122	0.3549	0.6998	False
+C19490	trans-3,4-Dihydro-3,4-dihydroxy-7,12-dimethylbenz[a]anthracene	2	0.4244	0.2122	0.3549	-0.6998	False
+C14850	Benzo[a]pyrene-7,8-oxide	2	0.4244	0.2122	0.3549	0.6998	False
+C00110	Dolichyl phosphate	2	0.4241	0.212	0.1048	-0.5682	False
+C04233	2-Acyl-sn-glycero-3-phosphocholine	1	0.4238	0.4238	0.12	-0.8141	False
+C00423	trans-Cinnamate	4	0.4237	0.1059	0.7524	-0.0251	False
+C00333	D-Galacturonate	3	0.4232	0.1411	0.0901	-0.7891	False
+C06319	Precorrin 6Y	2	0.423	0.2115	0.1955	-0.8155	False
+C00144	GMP	10	0.4216	0.0422	0.2482	-0.6674	False
+C00301	ADP-ribose	1	0.4199	0.4199	0.4821	0.5265	False
+C00299	Uridine	7	0.4195	0.0599	0.1962	0.6799	False
+C00670	sn-Glycero-3-phosphocholine	2	0.4194	0.2097	0.4635	-0.2367	False
+C00012	Peptide	2	0.4161	0.208	0.2849	0.1254	False
+C00246	Butanoic acid	4	0.4154	0.1038	0.3763	-0.6314	False
+C01028	N6-Hydroxy-L-lysine	2	0.4153	0.2076	0.2098	0.5296	False
+C16612	Citalopram aldehyde	1	0.4125	0.4125	0.2759	-0.3854	False
+C04186	5-Carboxymethyl-2-hydroxymuconate	2	0.4125	0.2062	0.5421	-0.1465	False
+C00596	2-Hydroxy-2,4-pentadienoate	3	0.412	0.1373	0.3067	0.7158	False
+C01179	3-(4-Hydroxyphenyl)pyruvate	6	0.4119	0.0687	0.4776	0.4683	False
+C11544	2-O-(alpha-D-Mannosyl)-D-glycerate	1	0.4115	0.4115	0.5365	-0.4882	False
+C03291	L-Xylulose 5-phosphate	3	0.4102	0.1367	0.3638	-0.7213	False
+C06178	1-Methylpyrrolinium	2	0.4092	0.2046	0.3177	-0.7659	False
+C18241	Tetrachloro-cis,cis-muconate	2	0.4091	0.2045	0.7569	0.0207	False
+C16475	2-Fluoro-cis,cis-muconate	2	0.4091	0.2045	0.7569	0.0207	False
+C05400	Epimelibiose	1	0.409	0.409	0.5335	0.1289	False
+C06126	Digalactosylceramide	1	0.409	0.409	0.5335	0.1289	False
+C01235	alpha-D-Galactosyl-(1->3)-1D-myo-inositol	1	0.409	0.409	0.5335	0.1289	False
+C00198	D-Glucono-1,5-lactone	4	0.4077	0.1019	0.69	0.3526	False
+C00506	L-Cysteate	3	0.4071	0.1357	0.5193	0.4784	False
+C00681	1-Acyl-sn-glycerol 3-phosphate	3	0.4063	0.1354	0.0927	0.6013	False
+C04411	(2R,3S)-3-Isopropylmalate	2	0.4059	0.2029	0.5715	-0.3537	False
+C00640	(3S)-3-Hydroxyacyl-CoA	2	0.4053	0.2027	0.3194	-0.6487	False
+C03232	3-Phosphonooxypyruvate	2	0.4047	0.2024	0.57	0.4661	False
+C00519	Hypotaurine	2	0.4044	0.2022	0.4919	-0.5377	False
+C01300	6-(Hydroxymethyl)-7,8-dihydropterin	3	0.4027	0.1342	0.5219	0.5663	False
+C00636	D-Mannose 1-phosphate	2	0.4027	0.2013	0.651	0.2358	False
+C03289	L-xylo-Hexulonolactone	1	0.4023	0.4023	0.3318	-0.5452	False
+C06125	Sulfatide	2	0.4015	0.2008	0.2408	0.1894	False
+C21925	Medium-chain fatty acid	1	0.4005	0.4005	0.4381	-0.4	False
+C21926	Medium-chain acyl-CoA	1	0.4005	0.4005	0.4381	0.4	False
+C05635	5-Hydroxyindoleacetate	2	0.4005	0.2002	0.5693	0.4021	False
+C11516	2-(alpha-D-Mannosyl)-3-phosphoglycerate	2	0.4	0.2	0.4116	0.6661	False
+C01096	Sorbitol 6-phosphate	1	0.3998	0.3998	0.181	0.8808	False
+C00842	dTDP-glucose	3	0.3985	0.1328	0.4253	-0.6426	False
+C06672	Vanillate	1	0.3951	0.3951	0.6008	0.2124	False
+C01613	Stachyose	2	0.3946	0.1973	0.1575	0.8508	False
+C06509	Adenosyl cobinamide phosphate	2	0.3945	0.1972	0.4477	0.6359	False
+C00488	Formamide	2	0.3944	0.1972	0.1649	-0.852	False
+C00984	alpha-D-Galactose	2	0.3941	0.1971	0.4279	0.628	False
+C00184	Glycerone	4	0.393	0.0983	0.1523	-0.9056	False
+C05421	15-cis-Phytoene	1	0.3929	0.3929	0.2331	0.5952	False
+C05413	all-trans-Phytoene	1	0.3929	0.3929	0.2331	0.5952	False
+C01672	Cadaverine	4	0.3924	0.0981	0.1958	0.7759	False
+C01756	Thiopurine	1	0.3922	0.3922	0.5424	0.4675	False
+C16620	6-Methylthioguanosine monophosphate	1	0.3922	0.3922	0.5424	-0.4675	False
+C04230	1-Acyl-sn-glycero-3-phosphocholine	2	0.3915	0.1958	0.5221	0.3242	False
+C14610	(S)-5-Oxo-2,5-dihydrofuran-2-acetate	2	0.3909	0.1955	0.4442	0.5331	False
+C06398	ADP-L-glycero-beta-D-manno-heptose	1	0.3907	0.3907	0.2722	-0.7438	False
+C06397	ADP-D-glycero-beta-D-manno-heptose	1	0.3907	0.3907	0.2722	0.7438	False
+C00157	Phosphatidylcholine	7	0.3893	0.0556	0.0925	0.7001	False
+C03561	(R)-3-Hydroxybutanoyl-CoA	2	0.3892	0.1946	0.1674	-0.2765	False
+C17949	N-Acetyldemethylphosphinothricin	1	0.3886	0.3886	0.5051	0.5125	False
+C17952	N-Acetylphosphinothricin	1	0.3886	0.3886	0.5051	0.5125	False
+C17962	Demethylphosphinothricin	1	0.3886	0.3886	0.5051	-0.5125	False
+C04650	L-Phosphinothricin	1	0.3886	0.3886	0.5051	-0.5125	False
+C00430	5-Aminolevulinate	3	0.3879	0.1293	0.6988	-0.1983	False
+C01019	L-Fucose	3	0.3877	0.1292	0.1897	0.1503	False
+C00086	Urea	8	0.3875	0.0484	0.2733	0.792	False
+C14851	Benzo[a]pyrene-4,5-oxide	2	0.3871	0.1935	0.2958	0.7738	False
+C03921	2-Dehydro-3-deoxy-D-glucarate	2	0.3871	0.1935	0.2397	-0.7792	False
+C02463	Precorrin 2	3	0.3862	0.1287	0.6686	0.1899	False
+C02876	Propanoyl phosphate	3	0.3844	0.1281	0.2429	-0.8049	False
+C01268	5-Amino-6-(5'-phosphoribosylamino)uracil	2	0.3825	0.1913	0.6119	0.2687	False
+C19586	Aflatoxin B1-exo-8,9-epoxide	3	0.382	0.1273	0.4052	0.6717	False
+C14786	(1R,2S)-Naphthalene 1,2-oxide	3	0.382	0.1273	0.4052	0.6717	False
+C16565	Aminopropylcadaverine	1	0.3813	0.3813	0.3134	-0.731	False
+C06010	(S)-2-Acetolactate	2	0.3809	0.1905	0.6608	-0.2621	False
+C00405	D-Amino acid	4	0.3802	0.095	0.2335	0.6593	False
+C01089	(R)-3-Hydroxybutanoate	2	0.3788	0.1894	0.4921	0.6255	False
+C00536	Triphosphate	3	0.3787	0.1262	0.4475	0.3854	False
+C02743	[Protein]-L-cysteine	4	0.3786	0.0947	0.7059	0.0418	False
+C02336	beta-D-Fructose	3	0.3782	0.1261	0.1112	-0.8966	False
+C00163	Propanoate	6	0.378	0.063	0.0289	-0.1229	False
+C04272	(R)-2,3-Dihydroxy-3-methylbutanoate	2	0.3778	0.1889	0.5493	-0.467	False
+C02962	D-Allose 6-phosphate	2	0.3764	0.1882	0.8066	-0.1083	False
+C01097	D-Tagatose 6-phosphate	5	0.3761	0.0752	0.0988	-0.8484	False
+C00458	dCTP	5	0.3759	0.0752	0.5499	0.4764	False
+C03193	(5-L-Glutamyl)-peptide	1	0.3758	0.3758	0.4172	-0.6154	False
+C00623	sn-Glycerol 1-phosphate	1	0.3752	0.3752	0.759	-0.2593	False
+C00263	L-Homoserine	4	0.3745	0.0936	0.7569	-0.0909	False
+C03089	5-Methylthio-D-ribose	2	0.3742	0.1871	0.4541	0.1134	False
+C00320	Thiosulfate	3	0.3737	0.1246	0.444	-0.5724	False
+C00552	meso-Tartaric acid	1	0.3733	0.3733	0.3271	-0.6673	False
+C02375	4-Chlorocatechol	3	0.3721	0.124	0.1893	-0.933	False
+C01149	4-Trimethylammoniobutanal	1	0.372	0.372	0.4308	-0.6197	False
+C05130	Imidazole-4-acetaldehyde	1	0.372	0.372	0.4308	-0.6197	False
+C02670	D-Glucuronolactone	1	0.372	0.372	0.4308	-0.6197	False
+C02576	Perillyl aldehyde	1	0.372	0.372	0.4308	-0.6197	False
+C03461	2-trans,6-trans-Farnesal	1	0.372	0.372	0.4308	-0.6197	False
+C04554	3alpha,7alpha-Dihydroxy-5beta-cholestanate	1	0.372	0.372	0.4308	0.6197	False
+C06615	cis-3-Chloroacrylic acid	1	0.372	0.372	0.4308	0.6197	False
+C06614	trans-3-Chloroacrylic acid	1	0.372	0.372	0.4308	0.6197	False
+C02835	Imidazole-4-acetate	1	0.372	0.372	0.4308	0.6197	False
+C02946	4-Acetamidobutanoate	1	0.372	0.372	0.4308	0.6197	False
+C16502	Farnesoic acid	1	0.372	0.372	0.4308	0.6197	False
+C00804	Propynoate	1	0.372	0.372	0.4308	0.6197	False
+C02170	Methylmalonate	1	0.372	0.372	0.4308	0.6197	False
+C11924	Perillic acid	1	0.372	0.372	0.4308	0.6197	False
+C02167	Maleylpyruvate	3	0.3716	0.1239	0.5686	0.364	False
+C04122	D-1-Aminopropan-2-ol O-phosphate	2	0.3715	0.1858	0.4097	-0.5667	False
+C04512	(2E,4E)-2,4-Dienoyl-CoA	1	0.3706	0.3706	0.5048	-0.5068	False
+C22258	(2E,4Z)-2,4-Dienoyl-CoA	1	0.3706	0.3706	0.5048	-0.5068	False
+C03203	1-Hydroxy-2-naphthoate	2	0.3705	0.1852	0.2362	-0.7949	False
+C00369	Starch	7	0.3698	0.0528	0.6069	0.4472	False
+C00250	Pyridoxal	4	0.3696	0.0924	0.2415	0.7258	False
+C06206	Benzoyl phosphate	1	0.3664	0.3664	0.3067	0.7255	False
+C02133	Acyl phosphate	1	0.3664	0.3664	0.3067	0.7255	False
+C01234	1-Aminocyclopropane-1-carboxylate	1	0.3644	0.3644	0.4556	-0.2394	False
+C00255	Riboflavin	4	0.3636	0.0909	0.6934	-0.3701	False
+C04564	[Isocitrate dehydrogenase (NADP+)] phosphate	1	0.3626	0.3626	0.5138	-0.4956	False
+C04125	[Isocitrate dehydrogenase (NADP+)]	1	0.3626	0.3626	0.5138	0.4956	False
+C00805	Salicylate	2	0.3616	0.1808	0.4214	-0.6066	False
+C00919	Choline sulfate	1	0.3599	0.3599	0.2188	-0.7918	False
+C04257	N-Acetyl-D-mannosamine 6-phosphate	3	0.3595	0.1198	0.1126	-0.9133	False
+C06482	L-Selenocysteinyl-tRNA(Sec)	2	0.3592	0.1796	0.3953	-0.6992	False
+C12214	Aminofructose 6-phosphate	1	0.3591	0.3591	0.5391	-0.4884	False
+C12215	Iminoerythrose 4-phosphate	1	0.3591	0.3591	0.5391	0.4884	False
+C04144	Tetrahydropteroyltri-L-glutamate	2	0.3587	0.1794	0.674	0.1608	False
+C04489	5-Methyltetrahydropteroyltri-L-glutamate	2	0.3587	0.1794	0.674	-0.1608	False
+C14787	(1S,2R)-Naphthalene 1,2-oxide	3	0.3585	0.1195	0.4311	0.5118	False
+C14800	1-Nitronaphthalene-5,6-oxide	3	0.3585	0.1195	0.4311	0.5118	False
+C02480	cis,cis-Muconate	1	0.3581	0.3581	0.682	-0.0402	False
+C18240	Tetrachlorocatechol	1	0.3581	0.3581	0.682	0.0402	False
+C04112	3-Methyl-cis,cis-hexadienedioate	1	0.3581	0.3581	0.682	-0.0402	False
+C00305	Magnesium cation	1	0.358	0.358	0.2581	-0.7437	False
+C15972	Enzyme N6-(lipoyl)lysine	4	0.3574	0.0893	0.5101	-0.372	False
+C06136	GA1	1	0.357	0.357	0.5459	-0.079	False
+C00437	N-Acetylornithine	4	0.3551	0.0888	0.4337	-0.2739	False
+C05665	3-Aminopropanal	4	0.355	0.0887	0.3639	-0.6708	False
+C00122	Fumarate	7	0.3546	0.0507	0.2807	0.178	False
+C01164	7-Dehydrocholesterol	1	0.3546	0.3546	0.3625	-0.5603	False
+C05726	S-Substituted L-cysteine	3	0.3544	0.1181	0.4561	-0.5924	False
+C14802	1-Nitronaphthalene-7,8-oxide	2	0.3537	0.1769	0.319	0.7113	False
+C11536	(2R)-O-Phospho-3-sulfolactate	2	0.3536	0.1768	0.7686	-0.23	False
+C00079	L-Phenylalanine	10	0.3532	0.0353	0.1259	0.6134	False
+C02205	alpha-D-Xylose	1	0.3529	0.3529	0.5046	-0.4841	False
+C22502	alpha-D-Fructofuranose	1	0.3529	0.3529	0.5046	0.4841	False
+C22501	alpha-D-Xylulofuranose	1	0.3529	0.3529	0.5046	0.4841	False
+C00222	3-Oxopropanoate	3	0.3525	0.1175	0.4447	0.2768	False
+C03618	L-threo-3-Methylaspartate	2	0.3523	0.1761	0.7647	0.2282	False
+C04501	N-Acetyl-alpha-D-glucosamine 1-phosphate	2	0.3512	0.1756	0.5642	0.4843	False
+C07054	Isoniazid	2	0.3511	0.1755	0.6235	0.324	False
+C01181	4-Trimethylammoniobutanoate	2	0.3493	0.1746	0.454	0.587	False
+C00230	3,4-Dihydroxybenzoate	5	0.3478	0.0696	0.1012	0.7395	False
+C00352	D-Glucosamine 6-phosphate	6	0.347	0.0578	0.5974	0.2212	False
+C00114	Choline	9	0.3466	0.0385	0.0513	-0.1678	False
+C14088	3-Methylsalicylate	1	0.3464	0.3464	0.2664	-0.7711	False
+C14110	4-Hydroxymethylcatechol	1	0.3464	0.3464	0.2664	0.7711	False
+C14103	4-Methylsalicylate	1	0.3464	0.3464	0.2664	-0.7711	False
+C14109	4-Hydroxymethylsalicylate	1	0.3464	0.3464	0.2664	-0.7711	False
+C03012	Naphthalene-1,2-diol	1	0.3464	0.3464	0.2664	0.7711	False
+C22337	D-Ribulose 1-phosphate	2	0.3456	0.1728	0.174	-0.9117	False
+C01099	L-Fuculose 1-phosphate	2	0.3456	0.1728	0.174	-0.9117	False
+C15547	1,4-Dihydroxy-2-naphthoyl-CoA	1	0.3446	0.3446	0.5632	-0.0554	False
+C04593	(2S,3R)-3-Hydroxybutane-1,2,3-tricarboxylate	1	0.3444	0.3444	0.4798	0.6202	False
+C00402	D-Aspartate	2	0.3443	0.1721	0.2093	-0.7801	False
+C00630	2-Methylpropanoyl-CoA	2	0.344	0.172	0.3363	0.7208	False
+C15980	(S)-2-Methylbutanoyl-CoA	2	0.344	0.172	0.3363	0.7208	False
+C02939	3-Methylbutanoyl-CoA	2	0.344	0.172	0.3363	0.7208	False
+C00406	Feruloyl-CoA	4	0.3439	0.086	0.3695	-0.2071	False
+C00637	Indole-3-acetaldehyde	3	0.3438	0.1146	0.1119	-0.5867	False
+C20375	Glutaryl-[acp] methyl ester	3	0.3432	0.1144	0.6185	-0.2851	False
+C02139	Chlorophyllide	2	0.3428	0.1714	0.1747	-0.9233	False
+C20246	2-[(2R,5Z)-2-Carboxy-4-methylthiazol-5(2H)-ylidene]ethyl phosphate	1	0.3405	0.3405	0.5459	-0.5465	False
+C20247	2-(2-Carboxy-4-methylthiazol-5-yl)ethyl phosphate	1	0.3405	0.3405	0.5459	-0.5465	False
+C03601	Chloramphenicol 3-acetate	1	0.3397	0.3397	0.5011	0.3333	False
+C00918	Chloramphenicol	1	0.3397	0.3397	0.5011	-0.3333	False
+C01142	(3S)-3,6-Diaminohexanoate	2	0.3395	0.1697	0.3609	-0.1178	False
+C00683	(S)-Methylmalonyl-CoA	4	0.3394	0.0849	0.1127	0.882	False
+C07585	N-Acetylisoniazid	2	0.3392	0.1696	0.3396	0.6847	False
+C05361	Hydrazine	2	0.3392	0.1696	0.3396	-0.6847	False
+C01104	Trimethylamine N-oxide	1	0.3392	0.3392	0.42	0.5611	False
+C00512	Benzoyl-CoA	2	0.339	0.1695	0.5698	0.2521	False
+C05817	(1R,6R)-6-Hydroxy-2-succinylcyclohexa-2,4-diene-1-carboxylate	2	0.3385	0.1692	0.1002	-0.8448	False
+C04643	7-Oxodeoxycholate	1	0.3383	0.3383	0.3414	0.5904	False
+C15489	S-2-(Indol-3-yl)acetyl-CoA	1	0.338	0.338	0.4933	0.0995	False
+C02478	beta-D-Mannoside	1	0.3369	0.3369	0.4489	-0.2608	False
+C03160	2-Succinylbenzoyl-CoA	2	0.3364	0.1682	0.5592	0.0521	False
+C01984	(S)-Mandelate	1	0.3359	0.3359	0.2554	-0.7676	False
+C05343	(R)-4-Hydroxymandelate	1	0.3359	0.3359	0.2554	0.7676	False
+C01983	(R)-Mandelate	1	0.3359	0.3359	0.2554	0.7676	False
+C03198	(S)-4-Hydroxymandelate	1	0.3359	0.3359	0.2554	-0.7676	False
+C14899	3-Dehydro-L-gulonate 6-phosphate	2	0.3358	0.1679	0.185	0.8072	False
+C00511	Acrylic acid	3	0.3355	0.1118	0.3715	-0.3324	False
+C00104	IDP	4	0.3355	0.0839	0.22	0.0621	False
+C00212	Adenosine	6	0.3353	0.0559	0.4939	-0.5285	False
+C16647	N,N-Diethylglycine	1	0.3353	0.3353	0.4943	-0.5268	False
+C01416	Cocaine	1	0.3353	0.3353	0.4943	0.5268	False
+C16834	1-Pentanol	1	0.3353	0.3353	0.4943	-0.5268	False
+C16837	4-Amino-1-piperidinecarboxylic acid	1	0.3353	0.3353	0.4943	-0.5268	False
+C16641	Irinotecan	1	0.3353	0.3353	0.4943	0.5268	False
+C12448	Ecgonine methyl ester	1	0.3353	0.3353	0.4943	-0.5268	False
+C16543	NPC	1	0.3353	0.3353	0.4943	0.5268	False
+C07447	Acetylhydrazine	1	0.3353	0.3353	0.4943	-0.5268	False
+C12650	Capecitabine	1	0.3353	0.3353	0.4943	0.5268	False
+C16836	1,4'-Bipiperidine-1'-carboxylic acid	1	0.3353	0.3353	0.4943	-0.5268	False
+C02391	Ester	1	0.3353	0.3353	0.4943	0.5268	False
+C05985	2-Propynal	2	0.3348	0.1674	0.6647	0.0543	False
+C04441	Peptide 2-(3-carboxy-3-aminopropyl)-L-histidine	1	0.3344	0.3344	0.7132	-0.3091	False
+C01573	Peptide diphthine	1	0.3344	0.3344	0.7132	0.3091	False
+C00826	L-Arogenate	4	0.3344	0.0836	0.6338	-0.2191	False
+C00206	dADP	4	0.3331	0.0833	0.4409	0.4941	False
+C19673	Malonyl-[acp] methyl ester	2	0.3329	0.1665	0.5509	-0.4241	False
+C05823	3-Mercaptolactate	1	0.3322	0.3322	0.5964	-0.0458	False
+C05984	2-Hydroxybutanoic acid	1	0.3322	0.3322	0.5964	-0.0458	False
+C05332	Phenethylamine	3	0.3317	0.1106	0.4906	0.3313	False
+C06007	(R)-2,3-Dihydroxy-3-methylpentanoate	2	0.3316	0.1658	0.54	-0.4779	False
+C01260	P1,P4-Bis(5'-adenosyl)tetraphosphate	3	0.3315	0.1105	0.0981	0.8978	False
+C00542	Cystathionine	2	0.3306	0.1653	0.3428	0.2041	False
+C01641	tRNA(Glu)	3	0.3305	0.1102	0.7417	0.1355	False
+C02987	L-Glutamyl-tRNA(Glu)	3	0.3305	0.1102	0.7417	-0.1355	False
+C02730	2-Succinylbenzoate	2	0.3292	0.1646	0.6359	0.1819	False
+C00232	Succinate semialdehyde	4	0.3292	0.0823	0.2846	0.7625	False
+C00269	CDP-diacylglycerol	6	0.3291	0.0548	0.4624	0.5584	False
+C00957	Mercaptopyruvate	2	0.3278	0.1639	0.7053	-0.0868	False
+C02376	5-Methylcytosine	1	0.3271	0.3271	0.6137	0.3361	False
+C00844	Prunasin	1	0.3269	0.3269	0.5296	-0.1783	False
+C00214	Thymidine	6	0.3262	0.0544	0.5577	0.291	False
+C00234	10-Formyltetrahydrofolate	7	0.326	0.0466	0.1983	0.7968	False
+C04737	alpha-D-Galactosyl-(1->4)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1)-ceramide	2	0.3252	0.1626	0.5054	0.0901	False
+C05279	trans,cis-Lauro-2,6-dienoyl-CoA	1	0.3246	0.3246	0.4208	-0.67	False
+C05280	cis,cis-3,6-Dodecadienoyl-CoA	1	0.3246	0.3246	0.4208	0.67	False
+C02944	3-cis-Dodecenoyl-CoA	1	0.3246	0.3246	0.4208	0.67	False
+C00606	3-Sulfino-L-alanine	4	0.3243	0.0811	0.2094	0.7891	False
+C11947	3-Hydroxy-2,6-dimethyl-5-methylene-heptanoyl-CoA	1	0.3237	0.3237	0.2781	0.6786	False
+C11557	1-Phosphatidyl-1D-myo-inositol 5-phosphate	1	0.3235	0.3235	0.7466	-0.2797	False
+C04637	1-Phosphatidyl-D-myo-inositol 4,5-bisphosphate	1	0.3235	0.3235	0.7466	0.2797	False
+C05775	alpha-Ribazole	2	0.3224	0.1612	0.7923	-0.104	False
+C00448	trans,trans-Farnesyl diphosphate	6	0.3217	0.0536	0.6935	-0.1504	False
+C01346	dUDP	3	0.3216	0.1072	0.6169	-0.2956	False
+C05755	Decanoyl-[acp]	4	0.3215	0.0804	0.3479	-0.6935	False
+C05749	Hexanoyl-[acp]	4	0.3215	0.0804	0.3479	-0.6935	False
+C00438	N-Carbamoyl-L-aspartate	2	0.3213	0.1606	0.5785	0.5378	False
+C02938	3-Indoleacetonitrile	2	0.3207	0.1603	0.3539	-0.656	False
+C00178	Thymine	5	0.3199	0.064	0.1451	0.8194	False
+C00819	D-Glutamine	2	0.3192	0.1596	0.3326	0.7026	False
+C15653	Peptide-L-methionine (R)-S-oxide	1	0.3182	0.3182	0.6042	0.4173	False
+C19847	Demethylmenaquinol	1	0.3181	0.3181	0.5533	-0.0653	False
+C05847	all-trans-Polyprenyl diphosphate	1	0.3181	0.3181	0.5533	0.0653	False
+C02631	2-Isopropylmaleate	1	0.3174	0.3174	0.5644	0.3198	False
+C01645	tRNA(Leu)	2	0.3171	0.1585	0.584	0.4925	False
+C02047	L-Leucyl-tRNA	2	0.3171	0.1585	0.584	-0.4925	False
+C02479	beta-L-Arabinopyranose	1	0.3166	0.3166	0.5869	0.0494	False
+C00795	D-Tagatose	1	0.3166	0.3166	0.5869	-0.0494	False
+C04473	3-alpha-D-Galactosyl-[lipopolysaccharide glucose]	1	0.3166	0.3166	0.7383	-0.2869	False
+C05772	Precorrin 3A	2	0.3166	0.1583	0.5153	0.4469	False
+C04294	5-(2-Hydroxyethyl)-4-methylthiazole	3	0.3162	0.1054	0.7549	-0.0703	False
+C01764	tRNA containing uridine at position 54	1	0.3154	0.3154	0.3964	0.6808	False
+C03446	tRNA containing ribothymidine at position 54	1	0.3154	0.3154	0.3964	-0.6808	False
+C21153	Adenosylcobalamin 5'-phosphate	2	0.3152	0.1576	0.1724	0.7968	False
+C16482	2-Fluorocyclohexadiene-cis,cis-1,2-diol-1-carboxylate	1	0.3151	0.3151	0.5942	-0.2139	False
+C16481	6-Fluorocyclohexadiene-cis,cis-1,2-diol-1-carboxylate	1	0.3151	0.3151	0.5942	-0.2139	False
+C02371	4-Fluorobenzoate	1	0.3151	0.3151	0.5942	0.2139	False
+C04634	1,6-Dihydroxycyclohexa-2,4-diene-1-carboxylate	1	0.3151	0.3151	0.5942	-0.2139	False
+C02923	2,3-Dihydroxytoluene	3	0.3144	0.1048	0.1371	-0.7899	False
+C03058	2-Hydroxyglutaryl-CoA	1	0.3143	0.3143	0.4868	0.1058	False
+C02214	(E)-Glutaconate	1	0.3143	0.3143	0.4868	-0.1058	False
+C02411	Glutaconyl-1-CoA	1	0.3143	0.3143	0.4868	0.1058	False
+C06473	2-Keto-D-gluconic acid	4	0.3129	0.0782	0.353	-0.6218	False
+C06406	Precorrin 3B	2	0.3125	0.1563	0.5147	-0.4428	False
+C00937	(R)-Lactaldehyde	2	0.3125	0.1562	0.2469	-0.871	False
+C18243	2,3,5-Trichloromaleylacetate	2	0.3113	0.1557	0.0642	-0.8685	False
+C07293	Glutaredoxin disulfide	1	0.3104	0.3104	0.6749	0.1965	False
+C11215	Arsenate ion	1	0.3104	0.3104	0.6749	-0.1965	False
+C06697	Arsenite	1	0.3104	0.3104	0.6749	0.1965	False
+C07292	Glutaredoxin	1	0.3104	0.3104	0.6749	-0.1965	False
+C04895	7,8-Dihydroneopterin 3'-triphosphate	2	0.3103	0.1551	0.2768	0.5798	False
+C20908	Dermatan 4-sulfate	1	0.3094	0.3094	0.7342	0.2855	False
+C00635	Chondroitin 6-sulfate	1	0.3094	0.3094	0.7342	0.2855	False
+C04865	4-Deoxy-beta-D-gluc-4-enuronosyl-(1,3)-N-acetyl-D-galactosamine 6-sulfate	1	0.3094	0.3094	0.7342	-0.2855	False
+C00634	Chondroitin 4-sulfate	1	0.3094	0.3094	0.7342	0.2855	False
+C20463	Purine deoxyribonucleoside	1	0.3092	0.3092	0.5508	-0.3832	False
+C06055	O-Phospho-4-hydroxy-L-threonine	3	0.3088	0.1029	0.4989	-0.4551	False
+C01487	D-Allose	1	0.3086	0.3086	0.759	0.2817	False
+C04539	N-Acetyl-D-glucosaminyllipopolysaccharide	1	0.3086	0.3086	0.751	-0.2808	False
+C00363	dTDP	3	0.3082	0.1027	0.5708	-0.4426	False
+C02320	R-S-Glutathione	2	0.3078	0.1539	0.1079	0.539	False
+C03758	Dopamine	6	0.305	0.0508	0.2714	0.5803	False
+C05932	N-Succinyl-L-glutamate 5-semialdehyde	2	0.3044	0.1522	0.7602	0.0417	False
+C00633	4-Hydroxybenzaldehyde	2	0.3032	0.1516	0.6935	0.0564	False
+C01101	L-Ribulose 5-phosphate	3	0.3023	0.1008	0.1271	0.8747	False
+C03859	D-Glucosyllipopolysaccharide	1	0.3012	0.3012	0.6996	-0.3552	False
+C15650	2,3-Diketo-5-methylthiopentyl-1-phosphate	2	0.3005	0.1502	0.3087	0.7297	False
+C03598	CDP-3,6-dideoxy-D-glucose	1	0.2998	0.2998	0.1631	-0.8323	False
+C03599	CDP-3,6-dideoxy-D-mannose	1	0.2998	0.2998	0.1631	0.8323	False
+C00235	Dimethylallyl diphosphate	3	0.2992	0.0997	0.5131	-0.457	False
+C00508	L-Ribulose	2	0.2991	0.1495	0.5788	-0.0478	False
+C00179	Agmatine	3	0.2989	0.0996	0.3571	-0.6963	False
+C06730	4-Methylcatechol	4	0.2988	0.0747	0.5543	-0.576	False
+C02967	5-Methylcytosine in DNA	1	0.2987	0.2987	0.2841	0.1319	False
+C06400	1-alpha-D-[(1->4)-alpha-D-Glucosyl](n-1)-alpha-D-glucopyranoside	2	0.2972	0.1486	0.4183	0.5478	False
+C04881	N-Acetyl-beta-D-mannosaminyl-1,4-N-acetyl-D-glucosaminyldiphosphoundecaprenol	1	0.297	0.297	0.6333	-0.0518	False
+C01289	N-Acetyl-D-glucosaminyldiphosphoundecaprenol	1	0.297	0.297	0.6333	0.0518	False
+C22155	[Fe-S] cluster scaffold protein	1	0.2957	0.2957	0.5231	-0.4825	False
+C22154	[Fe-S] cluster scaffold protein carrying a [4Fe-4S]2+ cluster	1	0.2957	0.2957	0.5231	0.4825	False
+C05699	L-Selenocystathionine	3	0.2952	0.0984	0.0219	-0.4607	False
+C16074	Phenylacetonitrile	2	0.2945	0.1473	0.097	-0.8571	False
+C09814	Benzonitrile	2	0.2945	0.1473	0.097	-0.8571	False
+C04376	5'-Phosphoribosyl-N-formylglycinamide	2	0.2944	0.1472	0.7357	0.0392	False
+C04225	(Z)-But-2-ene-1,2,3-tricarboxylate	1	0.2942	0.2942	0.3874	-0.4475	False
+C04322	Delta1-Pyrroline-5-carboxylate	1	0.2933	0.2933	0.4429	0.2342	False
+C03194	(R)-1-Aminopropan-2-ol	2	0.2913	0.1457	0.7203	-0.1845	False
+C00233	4-Methyl-2-oxopentanoate	4	0.2913	0.0728	0.7604	-0.3079	False
+C00674	5alpha-Androstane-3,17-dione	3	0.291	0.097	0.7249	-0.2341	False
+C05306	Chlorophyll a	1	0.2907	0.2907	0.1379	0.8558	False
+C05307	Chlorophyll b	1	0.2907	0.2907	0.1379	0.8558	False
+C16541	Chlorophyllide b	1	0.2907	0.2907	0.1379	-0.8558	False
+C03454	1-Alkenyl-2-acylglycerol	1	0.2904	0.2904	0.5642	-0.5146	False
+C01115	L-Galactono-1,4-lactone	1	0.2904	0.2904	0.2498	0.7638	False
+C02143	D-threo-Aldose	1	0.2904	0.2904	0.2498	-0.7638	False
+C16581	D-threo-Aldono-1,5-lactone	1	0.2904	0.2904	0.2498	0.7638	False
+C18028	L-Fucono-1,5-lactone	1	0.2904	0.2904	0.2498	0.7638	False
+C01825	L-Galactose	1	0.2904	0.2904	0.2498	-0.7638	False
+C00323	Caffeoyl-CoA	3	0.2902	0.0967	0.2984	-0.754	False
+C06481	L-Seryl-tRNA(Sec)	3	0.2896	0.0965	0.2815	0.7366	False
+C01010	Urea-1-carboxylate	2	0.289	0.1445	0.0986	-0.9367	False
+C00479	Propanal	2	0.2882	0.1441	0.4234	-0.6176	False
+C02282	Glutaminyl-tRNA	2	0.287	0.1435	0.733	-0.0328	False
+C00366	Urate	2	0.2862	0.1431	0.5989	0.3495	False
+C01319	Hg	1	0.286	0.286	0.6317	0.035	False
+C00772	Mevaldate	2	0.2859	0.143	0.6765	0.1951	False
+C00576	Betaine aldehyde	4	0.2856	0.0714	0.4812	0.2413	False
+C00337	(S)-Dihydroorotate	1	0.285	0.285	0.5735	-0.5139	False
+C06196	2'-Deoxyinosine 5'-phosphate	1	0.2843	0.2843	0.6512	-0.1861	False
+C02520	5'-Ribonucleotide	1	0.2843	0.2843	0.6512	-0.1861	False
+C11521	UDP-6-sulfoquinovose	1	0.2842	0.2842	0.1001	0.8225	False
+C01762	Xanthosine	3	0.2832	0.0944	0.1245	-0.7728	False
+C05427	Phytyl diphosphate	2	0.2829	0.1414	0.1382	-0.8594	False
+C05840	Iminoaspartate	3	0.2826	0.0942	0.5645	-0.4313	False
+C00197	3-Phospho-D-glycerate	8	0.2825	0.0353	0.217	0.5209	False
+C07648	Thioguanine	1	0.2821	0.2821	0.5908	-0.237	False
+C04442	2-Dehydro-3-deoxy-6-phospho-D-gluconate	3	0.2817	0.0939	0.5699	-0.1147	False
+C01274	5-Formyl-5,6,7,8-tetrahydromethanopterin	2	0.2812	0.1406	0.7056	0.1529	False
+C00135	L-Histidine	4	0.2811	0.0703	0.3152	0.6327	False
+C00357	N-Acetyl-D-glucosamine 6-phosphate	4	0.2801	0.07	0.1352	0.8774	False
+C01253	ADP-D-ribosyl-[dinitrogen reductase]	1	0.2801	0.2801	0.1187	0.8309	False
+C03315	[Dinitrogen reductase]	1	0.2801	0.2801	0.1187	-0.8309	False
+C16405	Homoeriodictyol chalcone	1	0.2793	0.2793	0.3944	0.7198	False
+C22421	4-(1-Methyl-2-pyrrolidinyl)-3-oxobutanoate	1	0.2793	0.2793	0.3944	0.7198	False
+C16404	Pinocembrin chalcone	1	0.2793	0.2793	0.3944	0.7198	False
+C00774	Phloretin	1	0.2793	0.2793	0.3944	0.7198	False
+C06561	Naringenin chalcone	1	0.2793	0.2793	0.3944	0.7198	False
+C15525	Eriodictyol chalcone	1	0.2793	0.2793	0.3944	0.7198	False
+C21913	Dihydro-4-coumaroyl-CoA	1	0.2793	0.2793	0.3944	-0.7198	False
+C03284	L-3-Aminoisobutanoate	1	0.278	0.278	0.4799	-0.1281	False
+C00360	dAMP	4	0.2774	0.0694	0.6735	-0.2086	False
+C05714	alpha-Aminopropiononitrile	1	0.2773	0.2773	0.1661	-0.8241	False
+C05715	gamma-Amino-gamma-cyanobutanoate	1	0.2773	0.2773	0.1661	-0.8241	False
+C01401	Alanine	1	0.2773	0.2773	0.1661	0.8241	False
+C00187	Cholesterol	4	0.2772	0.0693	0.0317	0.3871	False
+C01194	1-Phosphatidyl-D-myo-inositol	3	0.2767	0.0922	0.4449	0.4244	False
+C05600	2-Hydroxyhepta-2,4-dienedioate	1	0.2759	0.2759	0.4553	-0.6122	False
+C03063	2-Oxohept-3-enedioate	1	0.2759	0.2759	0.4553	-0.6122	False
+C05198	5'-Deoxyadenosine	4	0.2753	0.0688	0.2985	-0.7446	False
+C06112	L-Glutamyl-tRNA(Gln)	2	0.2753	0.1377	0.667	-0.1967	False
+C00860	L-Histidinol	2	0.2746	0.1373	0.1585	-0.7859	False
+C00643	5-Hydroxy-L-tryptophan	2	0.2737	0.1369	0.7516	0.2366	False
+C00341	Geranyl diphosphate	2	0.2734	0.1367	0.6937	0.1555	False
+C03402	L-Asparaginyl-tRNA(Asn)	2	0.2733	0.1366	0.7079	-0.033	False
+C02995	Maltose 6'-phosphate	1	0.2718	0.2718	0.5759	0.471	False
+C05480	Pregnanolone	2	0.2709	0.1355	0.7398	0.2634	False
+C05478	3alpha,21-Dihydroxy-5beta-pregnane-11,20-dione	2	0.2709	0.1355	0.7398	0.2634	False
+C05470	Tetrahydrocortisone	2	0.2709	0.1355	0.7398	0.2634	False
+C05472	Urocortisol	2	0.2709	0.1355	0.7398	0.2634	False
+C11173	SN-38	2	0.2709	0.1355	0.1267	-0.215	False
+C14819	Fe3+	1	0.2709	0.2709	0.6015	-0.1058	False
+C04536	Magnesium protoporphyrin monomethyl ester	2	0.2701	0.1351	0.0874	-0.7964	False
+C00785	Urocanate	2	0.2682	0.1341	0.5562	0.4828	False
+C03557	2-Aminoethylphosphonate	1	0.2677	0.2677	0.5111	0.4925	False
+C00302	Glutamate	2	0.2674	0.1337	0.1534	0.8336	False
+C00244	Nitrate	3	0.2666	0.0889	0.0736	-0.5294	False
+C03297	N3-Acetylgentamicin C	2	0.2661	0.133	0.7493	-0.253	False
+C01918	Gentamicin C	2	0.2661	0.133	0.7493	0.253	False
+C16634	5-Fluorouridine monophosphate	3	0.266	0.0887	0.6932	0.1908	False
+C01438	Methane	2	0.2656	0.1328	0.7774	0.0376	False
+C03508	L-2-Amino-3-oxobutanoic acid	2	0.2654	0.1327	0.5228	0.5116	False
+C06188	Salicin 6-phosphate	1	0.2653	0.2653	0.0746	0.9297	False
+C06187	Arbutin 6-phosphate	1	0.2653	0.2653	0.0746	0.9297	False
+C02323	Salicyl alcohol	1	0.2653	0.2653	0.0746	-0.9297	False
+C23240	Sinigrin-6-phosphate	1	0.2653	0.2653	0.0746	0.9297	False
+C04534	6-Phospho-beta-D-glucosyl-(1,4)-D-glucose	1	0.2653	0.2653	0.0746	0.9297	False
+C19317	Allyl isothiocyanate	1	0.2653	0.2653	0.0746	-0.9297	False
+C01086	(3R)-3-Hydroxyacyl-CoA	2	0.2653	0.1326	0.7579	0.0539	False
+C06054	2-Oxo-3-hydroxy-4-phosphobutanoate	2	0.2651	0.1326	0.3202	-0.7269	False
+C22288	5-Deoxy-D-ribose	1	0.2649	0.2649	0.4879	-0.5193	False
+C15521	Alkanesulfonate	1	0.264	0.264	0.3229	0.6929	False
+C11145	Methanesulfonic acid	1	0.264	0.264	0.3229	0.6929	False
+C00417	cis-Aconitate	1	0.2638	0.2638	0.4385	-0.559	False
+C04582	S-Methyl-5-thio-D-ribulose 1-phosphate	2	0.2636	0.1318	0.156	0.8208	False
+C06311	Galactitol 1-phosphate	1	0.2635	0.2635	0.6309	0.4389	False
+C03590	4-Hydroxyphenylglyoxylate	1	0.2635	0.2635	0.6664	-0.0665	False
+C02137	alpha-Oxo-benzeneacetic acid	1	0.2635	0.2635	0.6664	-0.0665	False
+C00217	D-Glutamate	6	0.2632	0.0439	0.1081	0.5299	False
+C22500	2,8-Dihydroxyadenine	1	0.2626	0.2626	0.3929	0.6792	False
+C11434	2-C-Methyl-D-erythritol 4-phosphate	2	0.2619	0.131	0.4183	0.2288	False
+C06113	L-Aspartyl-tRNA(Asn)	2	0.2605	0.1302	0.6964	-0.1323	False
+C02630	2-Hydroxyglutarate	3	0.2603	0.0868	0.091	-0.7411	False
+C00562	Phosphoprotein	3	0.2603	0.0868	0.7078	-0.1677	False
+C00526	Deoxyuridine	7	0.2599	0.0371	0.1921	0.6887	False
+C16254	[Dihydrolipoyllysine-residue succinyltransferase] S-succinyldihydrolipoyllysine	2	0.2596	0.1298	0.3442	-0.4769	False
+C16240	[Lipoyl-carrier protein]-L-lysine	1	0.2595	0.2595	0.5484	0.4861	False
+C04730	GM3	2	0.2594	0.1297	0.6687	-0.1348	False
+C05662	Homoisocitrate	2	0.259	0.1295	0.6413	-0.4625	False
+C01229	Phospholipid olefinic fatty acid	1	0.2578	0.2578	0.4786	0.3964	False
+C04340	Phospholipid cyclopropane fatty acid	1	0.2578	0.2578	0.4786	-0.3964	False
+C00475	Cytidine	6	0.2569	0.0428	0.1779	0.6068	False
+C06503	Hydrogenobyrinate a,c diamide	2	0.2564	0.1282	0.3616	-0.6591	False
+C00498	ADP-glucose	5	0.2561	0.0512	0.1824	-0.5607	False
+C01100	L-Histidinol phosphate	2	0.2559	0.128	0.6343	-0.0808	False
+C00483	Tyramine	5	0.2559	0.0512	0.2635	0.5687	False
+C01412	Butanal	1	0.2547	0.2547	0.1092	0.8605	False
+C00540	Cinnamoyl-CoA	2	0.2546	0.1273	0.2338	-0.7852	False
+C00223	p-Coumaroyl-CoA	2	0.2546	0.1273	0.2338	-0.7852	False
+C00543	Dimethylamine	3	0.2545	0.0848	0.3499	-0.4984	False
+C01334	RCl	1	0.2537	0.2537	0.6895	-0.1033	False
+C00017	Protein	5	0.2532	0.0506	0.7547	-0.1004	False
+C02941	3-Oxo-Delta1-steroid	1	0.2524	0.2524	0.4227	0.4713	False
+C20144	Androsta-1,4-diene-3,17-dione	1	0.2524	0.2524	0.4227	0.4713	False
+C04633	(3R)-3-Hydroxypalmitoyl-[acyl-carrier protein]	1	0.2517	0.2517	0.5169	-0.5067	False
+C04618	(3R)-3-Hydroxybutanoyl-[acyl-carrier protein]	1	0.2517	0.2517	0.5169	-0.5067	False
+C04619	(3R)-3-Hydroxydecanoyl-[acyl-carrier protein]	1	0.2517	0.2517	0.5169	-0.5067	False
+C04620	(3R)-3-Hydroxyoctanoyl-[acyl-carrier protein]	1	0.2517	0.2517	0.5169	-0.5067	False
+C16220	(3R)-3-Hydroxyoctadecanoyl-[acyl-carrier protein]	1	0.2517	0.2517	0.5169	0.5067	False
+C20373	3-Hydroxyglutaryl-[acp] methyl ester	1	0.2517	0.2517	0.5169	0.5067	False
+C20377	3-Hydroxypimeloyl-[acp] methyl ester	1	0.2517	0.2517	0.5169	0.5067	False
+C05757	(3R)-3-Hydroxydodecanoyl-[acyl-carrier protein]	1	0.2517	0.2517	0.5169	-0.5067	False
+C05747	(3R)-3-Hydroxyhexanoyl-[acyl-carrier protein]	1	0.2517	0.2517	0.5169	-0.5067	False
+C05583	3-Methoxy-4-hydroxyphenylglycolaldehyde	2	0.251	0.1255	0.1084	-0.6011	False
+C00399	Ubiquinone	3	0.251	0.0837	0.0568	-0.4662	False
+C00390	Ubiquinol	3	0.251	0.0837	0.0568	0.4662	False
+C07305	Products of ATP breakdown	1	0.2508	0.2508	0.3575	0.3126	False
+C00045	Amino acid	1	0.2505	0.2505	0.4172	-0.6154	False
+C03363	5-L-Glutamyl amino acid	1	0.2505	0.2505	0.4172	0.6154	False
+C15606	1,2-Dihydroxy-5-(methylthio)pent-1-en-3-one	2	0.2504	0.1252	0.2374	-0.7764	False
+C00183	L-Valine	4	0.2503	0.0626	0.1291	0.8315	False
+C01888	Aminoacetone	2	0.2502	0.1251	0.2574	0.6008	False
+C04330	5,10-Methenyltetrahydromethanopterin	2	0.2501	0.1251	0.7205	-0.3148	False
+C06140	GT1b	1	0.2499	0.2499	0.1703	0.5718	False
+C15767	4-(L-gamma-Glutamylamino)butanoate	1	0.2495	0.2495	0.6737	0.3728	False
+C04874	7,8-Dihydroneopterin	2	0.2482	0.1241	0.4273	-0.5365	False
+C15556	L-3,4-Dihydroxybutan-2-one 4-phosphate	1	0.2479	0.2479	0.5265	0.5562	False
+C01233	sn-Glycero-3-phosphoethanolamine	2	0.2477	0.1239	0.4503	-0.1282	False
+C00334	4-Aminobutanoate	7	0.2474	0.0353	0.625	-0.1179	False
+C00433	2,5-Dioxopentanoate	3	0.2472	0.0824	0.7077	0.3321	False
+C00647	Pyridoxamine phosphate	3	0.2469	0.0823	0.3277	-0.6854	False
+C03771	5-Guanidino-2-oxopentanoate	4	0.2467	0.0617	0.4022	0.5128	False
+C00827	Lactoyl-CoA	1	0.2466	0.2466	0.2714	0.0026	False
+C02091	(S)-Ureidoglycine	1	0.2465	0.2465	0.6502	-0.4262	False
+C00413	Streptomycin	4	0.246	0.0615	0.651	0.3782	False
+C04500	N-Acetyl-D-glucosaminyldiphosphodolichol	1	0.2456	0.2456	0.6026	0.4282	False
+C05197	Protein glycine	1	0.2455	0.2455	0.1981	0.7483	False
+C05196	Dihydroflavodoxin	1	0.2455	0.2455	0.1981	0.7483	False
+C05312	Protein glycin-2-yl radical	1	0.2455	0.2455	0.1981	-0.7483	False
+C05199	Flavodoxin semiquinone	1	0.2455	0.2455	0.1981	-0.7483	False
+C00194	Cobamide coenzyme	3	0.2454	0.0818	0.1067	-0.5042	False
+C16333	3-Hydroxy-OPC6-CoA	2	0.2448	0.1224	0.3456	-0.6433	False
+C05258	(S)-3-Hydroxyhexadecanoyl-CoA	2	0.2448	0.1224	0.3456	-0.6433	False
+C05260	(S)-3-Hydroxytetradecanoyl-CoA	2	0.2448	0.1224	0.3456	-0.6433	False
+C04405	(2S,3S)-3-Hydroxy-2-methylbutanoyl-CoA	2	0.2448	0.1224	0.3456	-0.6433	False
+C05266	(S)-3-Hydroxyoctanoyl-CoA	2	0.2448	0.1224	0.3456	-0.6433	False
+C05268	(S)-Hydroxyhexanoyl-CoA	2	0.2448	0.1224	0.3456	-0.6433	False
+C16337	3-Hydroxy-OPC4-CoA	2	0.2448	0.1224	0.3456	-0.6433	False
+C16329	3-Hydroxy-OPC8-CoA	2	0.2448	0.1224	0.3456	-0.6433	False
+C05262	(S)-3-Hydroxydodecanoyl-CoA	2	0.2448	0.1224	0.3456	-0.6433	False
+C05264	(S)-Hydroxydecanoyl-CoA	2	0.2448	0.1224	0.3456	-0.6433	False
+C11838	(S)-4,5-Dihydroxypentane-2,3-dione	1	0.2436	0.2436	0.0923	-0.8417	False
+C04171	(2S,3S)-2,3-Dihydro-2,3-dihydroxybenzoate	2	0.2434	0.1217	0.294	0.5027	False
+C04133	N-Acetyl-L-glutamate 5-phosphate	2	0.2434	0.1217	0.6079	-0.4046	False
+C18305	2-Chloro-5-methylmaleylacetate	2	0.2427	0.1213	0.0921	-0.8204	False
+C12835	2,5-Dichloro-4-oxohex-2-enedioate	2	0.2427	0.1213	0.0921	-0.8204	False
+C06329	2-Chloromaleylacetate	2	0.2427	0.1213	0.0921	-0.8204	False
+C18235	S-(Hydroxymethyl)mycothiol	1	0.2423	0.2423	0.6129	-0.4836	False
+C05850	Reduced Vitamin K	1	0.2422	0.2422	0.1716	0.8069	False
+C02059	Phylloquinone	1	0.2422	0.2422	0.1716	-0.8069	False
+C01628	Vitamin K	1	0.2422	0.2422	0.1716	-0.8069	False
+C03313	Phylloquinol	1	0.2422	0.2422	0.1716	0.8069	False
+C05227	UDP-sugar	1	0.242	0.242	0.1098	0.8273	False
+C00991	alpha-D-Aldose 1-phosphate	1	0.242	0.242	0.1098	-0.8273	False
+C16226	2',7-Dihydroxy-4',5'-methylenedioxyisoflavone	1	0.242	0.242	0.0817	0.1174	False
+C02669	D-Galactono-1,5-lactone	1	0.2413	0.2413	0.4183	0.0285	False
+C03383	D-Galactono-1,4-lactone	1	0.2413	0.2413	0.4183	0.0285	False
+C04039	2,3-Dihydroxy-3-methylbutanoate	2	0.2411	0.1205	0.5042	-0.5179	False
+C03114	Dimethylbenzimidazole	1	0.241	0.241	0.5576	-0.5407	False
+C12622	cis-3-(3-Carboxyethenyl)-3,5-cyclohexadiene-1,2-diol	1	0.2408	0.2408	0.5825	-0.2318	False
+C11588	cis-3-(Carboxy-ethyl)-3,5-cyclo-hexadiene-1,2-diol	1	0.2408	0.2408	0.5825	-0.2318	False
+C05440	Ergosta-5,7,22,24(28)-tetraen-3beta-ol	1	0.2397	0.2397	0.6994	-0.291	False
+C01694	Ergosterol	1	0.2397	0.2397	0.6994	0.291	False
+C15522	4a-Hydroxytetrahydrobiopterin	2	0.2396	0.1198	0.6495	0.177	False
+C08276	3-(Methylthio)propanoate	1	0.2395	0.2395	0.3792	-0.685	False
+C05475	11beta,21-Dihydroxy-5beta-pregnane-3,20-dione	1	0.2395	0.2395	0.6973	-0.1384	False
+C05474	3alpha,11beta,21-Trihydroxy-20-oxo-5beta-pregnan-18-al	1	0.2395	0.2395	0.6973	0.1384	False
+C05454	3alpha,7alpha,12alpha-Trihydroxy-5beta-cholestane	1	0.2395	0.2395	0.6973	0.1384	False
+C04373	Etiocholanolone	1	0.2395	0.2395	0.6973	0.1384	False
+C03072	3alpha-Hydroxysteroid	1	0.2395	0.2395	0.6973	0.1384	False
+C05469	17alpha,21-Dihydroxy-5beta-pregnane-3,11,20-trione	1	0.2395	0.2395	0.6973	-0.1384	False
+C05471	Dihydrocortisol	1	0.2395	0.2395	0.6973	-0.1384	False
+C05473	11beta,21-Dihydroxy-3,20-oxo-5beta-pregnan-18-al	1	0.2395	0.2395	0.6973	-0.1384	False
+C03772	5beta-Androstane-3,17-dione	1	0.2395	0.2395	0.6973	-0.1384	False
+C00523	Androsterone	1	0.2395	0.2395	0.6973	0.1384	False
+C05452	3alpha,7alpha-Dihydroxy-5beta-cholestane	1	0.2395	0.2395	0.6973	0.1384	False
+C05476	Tetrahydrocorticosterone	1	0.2395	0.2395	0.6973	0.1384	False
+C05479	5beta-Pregnane-3,20-dione	1	0.2395	0.2395	0.6973	-0.1384	False
+C05477	21-Hydroxy-5beta-pregnane-3,11,20-trione	1	0.2395	0.2395	0.6973	-0.1384	False
+C05451	7alpha-Hydroxy-5beta-cholestan-3-one	1	0.2395	0.2395	0.6973	-0.1384	False
+C05453	7alpha,12alpha-Dihydroxy-5beta-cholestan-3-one	1	0.2395	0.2395	0.6973	-0.1384	False
+C00388	Histamine	1	0.2392	0.2392	0.7753	-0.2677	False
+C00398	Tryptamine	2	0.2387	0.1194	0.5822	0.1554	False
+C06504	Cob(II)yrinate a,c diamide	2	0.2386	0.1193	0.1296	0.8682	False
+C05697	Selenate	2	0.2385	0.1192	0.5963	-0.4856	False
+C04421	N-Succinyl-LL-2,6-diaminoheptanedioate	2	0.2384	0.1192	0.4285	-0.1395	False
+C00261	Benzaldehyde	3	0.2384	0.0795	0.6169	0.038	False
+C05235	Hydroxyacetone	1	0.2382	0.2382	0.1835	-0.8004	False
+C00605	2,3-Dehydroacyl-CoA	3	0.2381	0.0794	0.765	0.0189	False
+C01113	D-Galactose 6-phosphate	2	0.2379	0.119	0.4476	0.3088	False
+C00396	Pyrimidine	2	0.2374	0.1187	0.7338	-0.4014	False
+C03169	Pyrimidine nucleoside	2	0.2374	0.1187	0.7338	0.4014	False
+C02917	(S)-Propane-1,2-diol	1	0.2373	0.2373	0.5262	0.6046	False
+C02912	(R)-Propane-1,2-diol	1	0.2373	0.2373	0.5262	0.6046	False
+C01380	Ethylene glycol	1	0.2373	0.2373	0.5262	0.6046	False
+C00624	N-Acetyl-L-glutamate	3	0.237	0.079	0.0664	0.5699	False
+C01177	Inositol 1-phosphate	3	0.2367	0.0789	0.3289	-0.4987	False
+C07645	Aldophosphamide	3	0.2365	0.0788	0.1624	-0.7727	False
+C03939	Acetyl-[acyl-carrier protein]	3	0.2364	0.0788	0.4219	-0.6918	False
+C02130	Acetyl-maltose	1	0.2359	0.2359	0.1737	-0.5598	False
+C16587	3-Carbamoyl-2-phenylpropionaldehyde	2	0.2356	0.1178	0.591	0.138	False
+C04105	2,5-Dihydro-5-oxofuran-2-acetate	2	0.2355	0.1178	0.2943	-0.635	False
+C01659	Acrylamide	2	0.2352	0.1176	0.4708	0.475	False
+C09815	Benzamide	2	0.2352	0.1176	0.4708	-0.475	False
+C02505	2-Phenylacetamide	2	0.2352	0.1176	0.4708	-0.475	False
+C04559	4-Methylmuconolactone	1	0.2348	0.2348	0.1578	-0.8253	False
+C04558	3-Methylmuconolactone	1	0.2348	0.2348	0.1578	0.8253	False
+C04327	4-Methyl-5-(2-phosphooxyethyl)thiazole	2	0.2341	0.117	0.5659	-0.1916	False
+C06310	Diploptene	1	0.2339	0.2339	0.6557	-0.104	False
+C19771	2'-(5-Triphosphoribosyl)-3'-dephospho-CoA	2	0.2338	0.1169	0.1391	0.6711	False
+C01267	3-(Imidazol-4-yl)-2-oxopropyl phosphate	2	0.2337	0.1168	0.5486	0.441	False
+C15699	gamma-L-Glutamylputrescine	1	0.2331	0.2331	0.6446	-0.4157	False
+C01117	Nucleoside 5'-phosphate	2	0.233	0.1165	0.3449	-0.4578	False
+C01024	Hydroxymethylbilane	2	0.233	0.1165	0.6051	-0.4335	False
+C03920	2-(Methylthio)ethanesulfonate	2	0.2329	0.1164	0.6768	0.1268	False
+C11638	3-Amino-2-oxopropyl phosphate	2	0.2319	0.116	0.4257	0.5314	False
+C05764	Hexadecanoyl-[acp]	6	0.2317	0.0386	0.225	-0.2275	False
+C00361	dGDP	4	0.2314	0.0578	0.4013	0.4708	False
+C01222	GDP-4-dehydro-6-deoxy-D-mannose	1	0.2311	0.2311	0.5619	0.0791	False
+C18049	N-Acyl-L-homoserine lactone	2	0.2308	0.1154	0.4775	-0.0775	False
+C00625	N-Acyl-D-mannosamine	2	0.2302	0.1151	0.3035	0.793	False
+C01384	Maleic acid	2	0.2297	0.1149	0.1538	-0.8888	False
+C12739	5'-Deoxy-5-fluorouridine	2	0.229	0.1145	0.373	0.4295	False
+C04556	4-Amino-2-methyl-5-(phosphooxymethyl)pyrimidine	1	0.2276	0.2276	0.5526	0.4464	False
+C04136	N-Acyl-D-glucosamine 6-phosphate	1	0.2271	0.2271	0.1301	-0.8371	False
+C00378	Thiamine	6	0.227	0.0378	0.2235	-0.5589	False
+C00619	3-Oxo-Delta4-steroid	2	0.2263	0.1132	0.561	0.4705	False
+C03684	6-Pyruvoyltetrahydropterin	3	0.225	0.075	0.4959	-0.152	False
+C05122	Taurocholate	1	0.224	0.224	0.3435	0.7074	False
+C05465	Taurochenodeoxycholate	1	0.224	0.224	0.3435	0.7074	False
+C05463	Taurodeoxycholate	1	0.224	0.224	0.3435	0.7074	False
+C05464	Glycodeoxycholate	1	0.224	0.224	0.3435	0.7074	False
+C01921	Glycocholate	1	0.224	0.224	0.3435	0.7074	False
+C05466	Glycochenodeoxycholate	1	0.224	0.224	0.3435	0.7074	False
+C17556	di-trans,poly-cis-Undecaprenyl phosphate	4	0.2234	0.0558	0.1678	0.379	False
+C00192	Hydroxylamine	1	0.2228	0.2228	0.6796	-0.2499	False
+C03167	Phosphonoacetaldehyde	3	0.2222	0.0741	0.1846	-0.7209	False
+C16633	5-Fluorouridine	2	0.2219	0.1109	0.6185	0.0522	False
+C05556	delta-(L-2-Aminoadipyl)-L-cysteinyl-D-valine	1	0.2219	0.2219	0.765	0.2393	False
+C18304	2-Chloro-5-methyl-cis-dienelactone	2	0.2218	0.1109	0.4487	0.4512	False
+C12838	trans-4-Carboxymethylenebut-2-en-4-olide	2	0.2218	0.1109	0.4487	0.4512	False
+C16477	5-Fluoromuconolactone	2	0.2218	0.1109	0.4487	0.4512	False
+C18309	3-Chloro-2-methyldienelactone	2	0.2218	0.1109	0.4487	0.4512	False
+C18242	2,3,5-Trichlorodienelactone	2	0.2218	0.1109	0.4487	0.4512	False
+C12834	2,5-Dichloro-carboxymethylenebut-2-en-4-olide	2	0.2218	0.1109	0.4487	0.4512	False
+C04431	cis-4-Carboxymethylenebut-2-en-4-olide	2	0.2218	0.1109	0.4487	0.4512	False
+C00668	alpha-D-Glucose 6-phosphate	9	0.2215	0.0246	0.2083	-0.3755	False
+C00988	2-Phosphoglycolate	2	0.2213	0.1106	0.0979	0.8389	False
+C00054	Adenosine 3',5'-bisphosphate	4	0.2201	0.055	0.1139	-0.9132	False
+C16237	Protein N6-(lipoyl)lysine	2	0.2195	0.1098	0.4746	-0.4339	False
+C01251	(R)-2-Hydroxybutane-1,2,4-tricarboxylate	1	0.2192	0.2192	0.1121	0.752	False
+C03371	[Protein]-S-(long-chain-acyl)-L-cysteine	2	0.2177	0.1088	0.7487	-0.277	False
+C01035	4-Guanidinobutanoate	4	0.2177	0.0544	0.4178	0.582	False
+C16688	Sucrose 6-phosphate	1	0.2175	0.2175	0.2663	0.7633	False
+C00599	Cholest-4-en-3-one	2	0.2174	0.1087	0.5507	0.4038	False
+C03451	(R)-S-Lactoylglutathione	2	0.2173	0.1086	0.3676	0.1145	False
+C08249	Pyrimidine 5'-deoxynucleotide	1	0.2172	0.2172	0.5427	0.6142	False
+C17510	Two thymine residues (in DNA)	1	0.2172	0.2172	0.5427	0.6142	False
+C03103	Cyclobutadipyrimidine	1	0.2172	0.2172	0.5427	-0.6142	False
+C17509	Thymine dimer	1	0.2172	0.2172	0.5427	-0.6142	False
+C01216	2-Dehydro-3-deoxy-D-galactonate	2	0.2169	0.1084	0.4319	-0.6317	False
+C00209	Oxalate	2	0.2167	0.1083	0.6982	0.1524	False
+C01217	5,6,7,8-Tetrahydromethanopterin	2	0.2165	0.1083	0.7049	0.2009	False
+C18076	5'-Phosphoguanylyl(3'->5')guanosine	1	0.2165	0.2165	0.0976	-0.8721	False
+C05986	2-Propyn-1-ol	1	0.216	0.216	0.1506	-0.8936	False
+C01153	Orthophosphoric monoester	2	0.2157	0.1078	0.2471	0.7268	False
+C18303	3,5-Dichloro-2-methylmuconate	1	0.2151	0.2151	0.3201	0.3236	False
+C00642	4-Hydroxyphenylacetate	2	0.2148	0.1074	0.631	-0.214	False
+C03955	N6-Acetyl-N6-hydroxy-L-lysine	1	0.2146	0.2146	0.6495	-0.3974	False
+C05745	Butyryl-[acp]	5	0.2138	0.0428	0.1343	-0.8126	False
+C04311	Protein L-isoaspartate methyl ester	1	0.2137	0.2137	0.3855	0.619	False
+C03306	Protein L-isoaspartate	1	0.2137	0.2137	0.3855	-0.619	False
+C05653	Formylanthranilate	1	0.2128	0.2128	0.3868	0.7098	False
+C00703	Mercury(2+)	2	0.2128	0.1064	0.423	-0.4614	False
+C00739	D-Lysine	2	0.2116	0.1058	0.288	-0.7183	False
+C00704	Superoxide	3	0.2116	0.0705	0.7694	-0.0768	False
+C03765	4-Hydroxyphenylacetaldehyde	5	0.2113	0.0423	0.3266	-0.41	False
+C00601	Phenylacetaldehyde	5	0.2113	0.0423	0.3266	-0.41	False
+C00515	D-Ornithine	2	0.2107	0.1054	0.251	-0.7503	False
+C00792	D-Arginine	2	0.2107	0.1054	0.251	-0.7503	False
+C01110	5-Amino-2-oxopentanoic acid	2	0.2107	0.1054	0.251	0.7503	False
+C01909	Dethiobiotin	2	0.2106	0.1053	0.593	-0.3153	False
+C00459	dTTP	4	0.2104	0.0526	0.0277	0.3792	False
+C04324	(1E,3E)-4-Hydroxybuta-1,3-diene-1,2,4-tricarboxylate	2	0.2097	0.1048	0.6005	-0.0839	False
+C02565	N-Methylhydantoin	1	0.2089	0.2089	0.1931	-0.7282	False
+C05445	3alpha,7alpha-Dihydroxy-5beta-cholestan-26-al	2	0.2085	0.1042	0.2261	-0.6757	False
+C06613	trans-3-Chloroallyl aldehyde	2	0.2085	0.1042	0.2261	-0.6757	False
+C16348	cis-3-Chloroallyl aldehyde	2	0.2085	0.1042	0.2261	-0.6757	False
+C06124	Sphingosine 1-phosphate	2	0.2075	0.1037	0.5261	0.1095	False
+C01120	Sphinganine 1-phosphate	2	0.2075	0.1037	0.5261	0.1095	False
+C02097	dTDP-galactose	1	0.2072	0.2072	0.4527	0.6155	False
+C05822	3'-CMP	2	0.2065	0.1033	0.6598	0.13	False
+C06193	Guanosine 3'-phosphate	2	0.2065	0.1033	0.6598	0.13	False
+C01367	3'-AMP	2	0.2065	0.1033	0.6598	0.13	False
+C01368	3'-UMP	2	0.2065	0.1033	0.6598	0.13	False
+C00203	UDP-N-acetyl-D-galactosamine	3	0.2065	0.0688	0.1054	0.9519	False
+C07271	Limonene-1,2-epoxide	1	0.2063	0.2063	0.5424	-0.4738	False
+C19081	(4S)-Limonene-1,2-epoxide	1	0.2063	0.2063	0.5424	-0.4738	False
+C19082	(1R,2R,4S)-Limonene-1,2-diol	1	0.2063	0.2063	0.5424	0.4738	False
+C07276	Limonene-1,2-diol	1	0.2063	0.2063	0.5424	0.4738	False
+C00387	Guanosine	5	0.2057	0.0411	0.4864	-0.208	False
+C11907	dTDP-4-oxo-6-deoxy-D-glucose	2	0.2057	0.1028	0.5927	0.2631	False
+C00854	Cyclohexanol	1	0.2053	0.2053	0.1168	0.8145	False
+C01387	Octane	1	0.2053	0.2053	0.1168	-0.8145	False
+C11249	Cyclohexane	1	0.2053	0.2053	0.1168	-0.8145	False
+C03547	omega-Hydroxy fatty acid	1	0.2053	0.2053	0.1168	0.8145	False
+C00052	UDP-alpha-D-galactose	6	0.2048	0.0341	0.0451	-0.4525	False
+C04507	alpha-D-Galactosyl-diphosphoundecaprenol	1	0.2046	0.2046	0.4854	0.1782	False
+C05401	3-beta-D-Galactosyl-sn-glycerol	1	0.2045	0.2045	0.5335	0.1289	False
+C05399	Melibiitol	1	0.2045	0.2045	0.5335	0.1289	False
+C06037	Digalactosyl-diacylglycerol	1	0.2045	0.2045	0.5335	0.1289	False
+C03692	1,2-Diacyl-3-beta-D-galactosyl-sn-glycerol	1	0.2045	0.2045	0.5335	-0.1289	False
+C04478	3-Deoxy-D-manno-octulosonate 8-phosphate	2	0.2044	0.1022	0.1826	0.7602	False
+C03979	2-Dehydro-3-deoxy-L-rhamnonate	1	0.2044	0.2044	0.6343	-0.4167	False
+C01934	L-Rhamnonate	1	0.2044	0.2044	0.6343	0.4167	False
+C01647	tRNA(Met)	1	0.2034	0.2034	0.5236	0.4975	False
+C06118	4-(4-Deoxy-alpha-D-gluc-4-enuronosyl)-D-galacturonate	3	0.2032	0.0677	0.6673	-0.3114	False
+C03201	1-Alkyl-2-acylglycerol	1	0.203	0.203	0.7231	-0.2737	False
+C05977	2-Acyl-1-alkyl-sn-glycero-3-phosphate	1	0.203	0.203	0.7231	0.2737	False
+C06222	Sedoheptulose 1-phosphate	1	0.2028	0.2028	0.6933	-0.2862	False
+C02076	Sedoheptulose	1	0.2028	0.2028	0.6933	0.2862	False
+C01118	O-Succinyl-L-homoserine	2	0.2024	0.1012	0.5152	0.2215	False
+C01061	4-Fumarylacetoacetate	2	0.2023	0.1012	0.0272	-0.0162	False
+C03044	(R,R)-Butane-2,3-diol	1	0.2022	0.2022	0.2529	-0.6841	False
+C00748	Siroheme	1	0.202	0.202	0.4008	0.6675	False
+C00196	2,3-Dihydroxybenzoate	1	0.2007	0.2007	0.1339	-0.8524	False
+C06123	Hexadecenal	1	0.2005	0.2005	0.5434	-0.0626	False
+C00517	Hexadecanal	1	0.2005	0.2005	0.5434	-0.0626	False
+C06588	Biphenyl	1	0.2001	0.2001	0.6772	-0.3565	False
+C06584	4-Chlorobiphenyl	1	0.2001	0.2001	0.6772	-0.3565	False
+C00870	4-Nitrophenol	3	0.1997	0.0666	0.0909	-0.5803	False
+C03360	4-Nitrophenyl phosphate	3	0.1997	0.0666	0.0909	0.5803	False
+C03125	L-Cysteinyl-tRNA(Cys)	2	0.1996	0.0998	0.771	0.1016	False
+C14099	2-Naphthaldehyde	1	0.1994	0.1994	0.5442	0.3131	False
+C16596	5-Phenyl-1,3-oxazinane-2,4-dione	1	0.1994	0.1994	0.5442	0.3131	False
+C16551	Alcophosphamide	1	0.1994	0.1994	0.5442	0.3131	False
+C16586	2-Phenyl-1,3-propanediol monocarbamate	1	0.1994	0.1994	0.5442	-0.3131	False
+C08492	3-Hexenol	1	0.1994	0.1994	0.5442	0.3131	False
+C07490	Trichloroethanol	1	0.1994	0.1994	0.5442	0.3131	False
+C02909	(2-Naphthyl)methanol	1	0.1994	0.1994	0.5442	-0.3131	False
+C14090	1-Naphthaldehyde	1	0.1994	0.1994	0.5442	0.3131	False
+C16310	3-Hexenal	1	0.1994	0.1994	0.5442	-0.3131	False
+C01545	Octanal	1	0.1994	0.1994	0.5442	0.3131	False
+C00376	Retinal	1	0.1994	0.1994	0.5442	0.3131	False
+C14089	1-Hydroxymethylnaphthalene	1	0.1994	0.1994	0.5442	-0.3131	False
+C16595	4-Hydroxy-5-phenyltetrahydro-1,3-oxazin-2-one	1	0.1994	0.1994	0.5442	-0.3131	False
+C05444	3alpha,7alpha,26-Trihydroxy-5beta-cholestane	1	0.1994	0.1994	0.5442	-0.3131	False
+C04640	2-(Formamido)-N1-(5'-phosphoribosyl)acetamidine	2	0.199	0.0995	0.3743	0.7011	False
+C01771	2-Butenoate	1	0.199	0.199	0.7228	-0.278	False
+C01639	tRNA(Cys)	2	0.1989	0.0994	0.7977	-0.0576	False
+C18310	3-Chloro-2-methylmaleylacetate	1	0.1989	0.1989	0.2267	-0.7174	False
+C04706	cis-2-Chloro-4-carboxymethylenebut-2-en-1,4-olide	1	0.1989	0.1989	0.2267	0.7174	False
+C07091	cis-Acetylacrylate	1	0.1989	0.1989	0.2267	-0.7174	False
+C03082	4-Phospho-L-aspartate	2	0.1969	0.0984	0.3831	-0.5831	False
+C03427	Prephytoene diphosphate	1	0.1965	0.1965	0.2331	-0.5952	False
+C16472	3-Fluorocatechol	2	0.1961	0.098	0.6482	0.0324	False
+C00885	Isochorismate	3	0.196	0.0653	0.4044	0.0701	False
+C05584	3-Methoxy-4-hydroxymandelate	2	0.1958	0.0979	0.4079	0.4133	False
+C05582	Homovanillate	2	0.1958	0.0979	0.4079	0.4133	False
+C00980	Polyvinyl alcohol	1	0.1956	0.1956	0.7236	0.1776	False
+C01166	Oxidized polyvinyl alcohol	1	0.1956	0.1956	0.7236	-0.1776	False
+C00053	3'-Phosphoadenylyl sulfate	4	0.1955	0.0489	0.3498	-0.5153	False
+C01079	Protoporphyrinogen IX	2	0.1949	0.0975	0.0819	0.877	False
+C03741	(S)-4-Amino-5-oxopentanoate	2	0.1949	0.0975	0.5907	-0.0872	False
+C07345	Betaine aldehyde hydrate	1	0.1942	0.1942	0.5477	-0.1902	False
+C00131	dATP	4	0.1942	0.0486	0.5	-0.1974	False
+C03620	Monocarboxylic acid amide	2	0.1941	0.097	0.1191	-0.8434	False
+C18091	Ethylnitronate	1	0.194	0.194	0.6257	-0.2541	False
+C06205	1,2-Dihydronaphthalene-1,2-diol	1	0.1936	0.1936	0.2356	0.6051	False
+C18244	2,4-Dichloro-3-oxoadipate	1	0.1935	0.1935	0.2322	0.6278	False
+C06472	L-Iduronic acid	1	0.1935	0.1935	0.1997	0.5335	False
+C18902	Methylselenic acid	1	0.1923	0.1923	0.519	0.4559	False
+C05526	S-Glutathionyl-L-cysteine	1	0.1923	0.1923	0.519	-0.4559	False
+C22441	dZMP	2	0.1923	0.0961	0.555	0.4361	False
+C00254	Prephenate	5	0.192	0.0384	0.6242	0.1925	False
+C05396	Lactose 6'-phosphate	1	0.1916	0.1916	0.7454	-0.1168	False
+C04579	Inositol 1,2,3,5,6-pentakisphosphate	1	0.1911	0.1911	0.2124	-0.8475	False
+C04570	Reduced electron-transferring flavoprotein	2	0.1909	0.0954	0.6057	-0.1442	False
+C04253	Electron-transferring flavoprotein	2	0.1909	0.0954	0.6057	0.1442	False
+C04261	Protein N(pi)-phospho-L-histidine	2	0.1906	0.0953	0.1362	-0.1724	False
+C00615	Protein histidine	2	0.1906	0.0953	0.1362	0.1724	False
+C22382	Aceneuramate	1	0.1903	0.1903	0.0965	0.8999	False
+C03895	Peptide-L-methionine (S)-S-oxide	1	0.1903	0.1903	0.5768	0.4597	False
+C15999	L-Methionine (S)-S-oxide	1	0.1903	0.1903	0.5768	0.4597	False
+C06893	2-Deoxy-5-keto-D-gluconic acid 6-phosphate	2	0.1901	0.095	0.0432	0.4015	False
+C00677	Deoxynucleoside triphosphate	3	0.1899	0.0633	0.3934	0.6527	False
+C04232	2'-Deoxyribonucleoside diphosphate	1	0.1898	0.1898	0.1155	0.3431	False
+C03723	Ribonucleoside diphosphate	1	0.1898	0.1898	0.1155	-0.3431	False
+C09306	Sulfur dioxide	1	0.1892	0.1892	0.734	-0.2608	False
+C01898	Cellodextrin	2	0.189	0.0945	0.498	-0.2604	False
+C05640	Cinnavalininate	1	0.1889	0.1889	0.5696	0.2922	False
+C02693	(Indol-3-yl)acetamide	3	0.1888	0.0629	0.063	-0.7467	False
+C00879	D-Galactarate	1	0.1887	0.1887	0.1937	0.7861	False
+C01102	O-Phospho-L-homoserine	2	0.1887	0.0943	0.2724	-0.709	False
+C06060	Amidine	4	0.1883	0.0471	0.6564	-0.149	False
+C16255	[Dihydrolipoyllysine-residue acetyltransferase] S-acetyldihydrolipoyllysine	2	0.1881	0.094	0.5947	-0.2818	False
+C00614	Protein glutamate	3	0.1879	0.0626	0.6513	0.0764	False
+C15673	2-Dehydro-L-idonate	2	0.1878	0.0939	0.5843	0.3946	False
+C20267	4-Amino-5-aminomethyl-2-methylpyrimidine	1	0.1872	0.1872	0.4376	-0.1763	False
+C00627	Pyridoxine phosphate	4	0.1863	0.0466	0.2192	-0.6767	False
+C03344	2-Methylacetoacetyl-CoA	3	0.1862	0.0621	0.5453	0.3495	False
+C05269	3-Oxohexanoyl-CoA	3	0.1862	0.0621	0.5453	0.3495	False
+C14145	(3S)-3-Hydroxyadipyl-CoA	3	0.1861	0.062	0.5128	-0.2392	False
+C05947	L-erythro-4-Hydroxyglutamate	2	0.1856	0.0928	0.0903	0.6446	False
+C05946	(4R)-4-Hydroxy-2-oxoglutarate	2	0.1856	0.0928	0.0903	-0.6446	False
+C05576	3,4-Dihydroxyphenylethyleneglycol	2	0.185	0.0925	0.3024	-0.7358	False
+C01134	Pantetheine 4'-phosphate	4	0.185	0.0462	0.1136	-0.9034	False
+C01218	6-Phospho-2-dehydro-D-gluconate	2	0.1845	0.0922	0.6317	0.1781	False
+C00486	Bilirubin	2	0.1842	0.0921	0.3459	-0.6528	False
+C00740	D-Serine	2	0.1842	0.0921	0.2902	0.7419	False
+C00916	Cephalosporin C	2	0.1839	0.0919	0.4707	-0.5312	False
+C00934	Sugar phosphate	1	0.1839	0.1839	0.3168	0.7709	False
+C11477	Sugar	1	0.1839	0.1839	0.3168	-0.7709	False
+C13645	Hydrobromic acid	1	0.1834	0.1834	0.0644	0.6624	False
+C16466	7-Methyl-3-oxo-6-octenoyl-CoA	2	0.183	0.0915	0.2746	0.7315	False
+C01953	Pregnenolone	2	0.183	0.0915	0.4762	-0.5167	False
+C03069	3-Methylcrotonyl-CoA	3	0.1829	0.061	0.5147	-0.0244	False
+C03453	gamma-Oxalocrotonate	1	0.1826	0.1826	0.6311	-0.3594	False
+C11354	2-Hydroxy-cis-hex-2,4-dienoate	1	0.1826	0.1826	0.6311	0.3594	False
+C07479	2-Oxo-5-methyl-cis-muconate	1	0.1826	0.1826	0.6311	-0.3594	False
+C01997	Histone N6-acetyl-L-lysine	1	0.1819	0.1819	0.7573	0.2957	False
+C02415	Histone-L-lysine	1	0.1819	0.1819	0.7573	-0.2957	False
+C01732	Mesaconate	1	0.1819	0.1819	0.7533	-0.2379	False
+C05650	Tetrahydropteridine	1	0.1813	0.1813	0.421	0.475	False
+C22239	4a-Hydroxy-5,6,7,8-tetrahydropteridine	1	0.1813	0.1813	0.421	-0.475	False
+C05752	Octanoyl-[acp]	5	0.1809	0.0362	0.3361	-0.0612	False
+C00252	Isomaltose	1	0.1809	0.1809	0.4479	0.1422	False
+C03319	dTDP-L-rhamnose	1	0.1807	0.1807	0.5562	0.3744	False
+C05577	3,4-Dihydroxymandelaldehyde	3	0.1803	0.0601	0.182	-0.2899	False
+C00078	L-Tryptophan	7	0.1802	0.0257	0.232	0.3632	False
+C00628	2,5-Dihydroxybenzoate	1	0.1799	0.1799	0.4862	-0.0106	False
+C04807	6-Hydroxymethyl-7,8-dihydropterin diphosphate	2	0.1798	0.0899	0.5944	-0.3882	False
+C04454	5-Amino-6-(5'-phospho-D-ribitylamino)uracil	1	0.1797	0.1797	0.6059	-0.2729	False
+C04438	1-Acyl-sn-glycero-3-phosphoethanolamine	1	0.1792	0.1792	0.4471	0.5372	False
+C00460	dUTP	4	0.179	0.0447	0.6521	-0.2412	False
+C03957	Peptide 3-hydroxy-L-aspartate	1	0.1788	0.1788	0.4595	-0.4011	False
+C02871	Peptide L-aspartate	1	0.1788	0.1788	0.4595	0.4011	False
+C00729	Tropine	1	0.1786	0.1786	0.6842	0.206	False
+C00783	Tropinone	1	0.1786	0.1786	0.6842	-0.206	False
+C01043	N-Carbamoylsarcosine	2	0.1785	0.0893	0.0709	0.637	False
+C05629	Phenylpropanoate	2	0.1784	0.0892	0.0381	0.6455	False
+C06899	Chloral hydrate	2	0.1784	0.0892	0.4075	-0.5703	False
+C04434	(1E)-4-Oxobut-1-ene-1,2,4-tricarboxylate	3	0.1783	0.0594	0.03	0.4362	False
+C03539	S-Ribosyl-L-homocysteine	2	0.1778	0.0889	0.6066	0.35	False
+C02729	O-Phosphoprotamine	1	0.1774	0.1774	0.527	-0.4556	False
+C01609	Protamine	1	0.1774	0.1774	0.527	0.4556	False
+C15780	5-Dehydroepisterol	1	0.1773	0.1773	0.3625	0.5603	False
+C15783	5-Dehydroavenasterol	1	0.1773	0.1773	0.3625	0.5603	False
+C08821	Isofucosterol	1	0.1773	0.1773	0.3625	-0.5603	False
+C15781	24-Methylenecholesterol	1	0.1773	0.1773	0.3625	-0.5603	False
+C05138	17alpha-Hydroxypregnenolone	1	0.1772	0.1772	0.4836	-0.4773	False
+C05140	16alpha-Hydroxyandrost-4-ene-3,17-dione	1	0.1772	0.1772	0.4836	-0.4773	False
+C05488	11-Deoxycortisol	1	0.1772	0.1772	0.4836	-0.4773	False
+C01176	17alpha-Hydroxyprogesterone	1	0.1772	0.1772	0.4836	0.4773	False
+C05487	17alpha,21-Dihydroxypregnenolone	1	0.1772	0.1772	0.4836	0.4773	False
+C05489	11beta,17alpha,21-Trihydroxypregnenolone	1	0.1772	0.1772	0.4836	0.4773	False
+C01034	3-Oxo-Delta5-steroid	1	0.1772	0.1772	0.4836	-0.4773	False
+C03205	11-Deoxycorticosterone	1	0.1772	0.1772	0.4836	0.4773	False
+C00410	Progesterone	1	0.1772	0.1772	0.4836	0.4773	False
+C00735	Cortisol	1	0.1772	0.1772	0.4836	-0.4773	False
+C05485	21-Hydroxypregnenolone	1	0.1772	0.1772	0.4836	-0.4773	False
+C04778	N1-(5-Phospho-alpha-D-ribosyl)-5,6-dimethylbenzimidazole	3	0.1772	0.0591	0.4671	0.6699	False
+C02700	L-Formylkynurenine	3	0.177	0.059	0.093	-0.8734	False
+C11537	(2R)-3-Sulfolactate	2	0.177	0.0885	0.5339	0.4297	False
+C00185	Cellobiose	3	0.1759	0.0586	0.5704	-0.0866	False
+C04748	Protein C-terminal S-farnesyl-L-cysteine methyl ester	1	0.1757	0.1757	0.6629	-0.1992	False
+C00856	DNA cytosine	2	0.1756	0.0878	0.341	-0.17	False
+C00294	Inosine	5	0.1755	0.0351	0.2936	-0.3282	False
+C04298	Holo-[citrate (pro-3S)-lyase]	1	0.1753	0.1753	0.0919	0.8882	False
+C04334	Acetyl-[citrate (pro-3S)-lyase]	1	0.1753	0.1753	0.0919	-0.8882	False
+C00312	L-Xylulose	3	0.1753	0.0584	0.3503	0.6194	False
+C11736	5-Fluorodeoxyuridine	2	0.1751	0.0876	0.2642	-0.0878	False
+C03626	NG,NG-Dimethyl-L-arginine	1	0.1747	0.1747	0.484	0.1324	False
+C00547	L-Noradrenaline	2	0.1741	0.087	0.4948	0.0741	False
+C00788	L-Adrenaline	2	0.1741	0.087	0.4948	0.0741	False
+C01005	O-Phospho-L-serine	4	0.1736	0.0434	0.1642	-0.8225	False
+C01629	Wax ester	1	0.1735	0.1735	0.774	-0.2266	False
+C04377	5,10-Methylenetetrahydromethanopterin	2	0.1734	0.0867	0.804	0.0216	False
+C20252	5-Androstene-3,17-dione	2	0.1733	0.0866	0.4906	-0.4304	False
+C01063	Pimeloyl-CoA	2	0.1728	0.0864	0.5717	0.5249	False
+C11735	N-Ethylglycine	2	0.1721	0.0861	0.4902	0.1617	False
+C03294	N-Formylmethionyl-tRNA	1	0.172	0.172	0.5906	-0.4535	False
+C00127	Glutathione disulfide	2	0.1716	0.0858	0.2402	-0.1183	False
+C02508	3'-Ribonucleotide	1	0.1716	0.1716	0.7711	0.2138	False
+C00756	1-Octanol	2	0.1713	0.0857	0.5719	0.4806	False
+C04295	Androstenediol	2	0.171	0.0855	0.4897	0.376	False
+C03231	3-Methylglutaconyl-CoA	2	0.1707	0.0853	0.1425	0.7016	False
+C00663	beta-D-Glucose 1-phosphate	5	0.1704	0.0341	0.3511	-0.0101	False
+C03078	4-Guanidinobutanamide	1	0.1691	0.1691	0.1973	-0.7697	False
+C06244	Acetamide	1	0.1691	0.1691	0.1973	-0.7697	False
+C00152	L-Asparagine	5	0.1688	0.0338	0.2867	0.0283	False
+C04312	RNA terminal-2',3'-cyclic-phosphate	1	0.168	0.168	0.3541	-0.6779	False
+C03638	RNA 3'-terminal-phosphate	1	0.168	0.168	0.3541	0.6779	False
+C04043	3,4-Dihydroxyphenylacetaldehyde	4	0.1678	0.0419	0.1303	-0.5414	False
+C11539	Cobalt-precorrin 3	1	0.1677	0.1677	0.114	-0.7949	False
+C11540	Cobalt-precorrin 4	1	0.1677	0.1677	0.114	0.7949	False
+C00763	D-Proline	2	0.1674	0.0837	0.1121	0.2817	False
+C06585	cis-2,3-Dihydro-2,3-dihydroxy-4'-chlorobiphenyl	2	0.1673	0.0836	0.658	0.3383	False
+C06589	cis-2,3-Dihydro-2,3-dihydroxybiphenyl	2	0.1673	0.0836	0.658	0.3383	False
+C05829	N-Carbamyl-L-glutamate	1	0.1671	0.1671	0.1666	0.8235	False
+C11529	N-Carbamoyl-L-amino acid	1	0.1671	0.1671	0.1666	-0.8235	False
+C05682	Phosphonoacetate	1	0.1669	0.1669	0.5741	-0.3868	False
+C06408	Precorrin 8X	1	0.1668	0.1668	0.1141	0.7955	False
+C11832	Divinyl chlorophyllide a	1	0.1667	0.1667	0.7144	-0.3094	False
+C02880	Protochlorophyllide	1	0.1667	0.1667	0.7144	0.3094	False
+C02403	Fatty acid anion	1	0.1666	0.1666	0.5078	-0.6625	False
+C16273	3-Hydroxy-5-oxohexanoyl-CoA	1	0.1666	0.1666	0.5078	-0.6625	False
+C16272	3-Hydroxy-5-oxohexanoate	1	0.1666	0.1666	0.5078	0.6625	False
+C00504	Folate	1	0.1658	0.1658	0.0684	-0.7349	False
+C01021	Aromatic amino acid	1	0.1653	0.1653	0.4318	-0.4383	False
+C20646	(3S)-2-Oxo-3-phenylbutanoate	1	0.1653	0.1653	0.4318	0.4383	False
+C00972	Aromatic oxo acid	1	0.1653	0.1653	0.4318	0.4383	False
+C01180	4-Methylthio-2-oxobutanoic acid	1	0.1653	0.1653	0.4318	-0.4383	False
+C20895	(2S,3S)-3-Methylphenylalanine	1	0.1653	0.1653	0.4318	-0.4383	False
+C06715	3-Oxopimeloyl-CoA	2	0.1653	0.0826	0.3129	0.7122	False
+C16471	5-Methyl-3-oxo-4-hexenoyl-CoA	2	0.1653	0.0826	0.3129	0.7122	False
+C15532	N-Acetyl-L-citrulline	2	0.165	0.0825	0.6277	-0.3444	False
+C01450	Ketone	2	0.1648	0.0824	0.2095	0.7896	False
+C01612	Secondary alcohol	2	0.1648	0.0824	0.2095	-0.7896	False
+C01269	5-O-(1-Carboxyvinyl)-3-phosphoshikimate	2	0.1644	0.0822	0.5707	0.23	False
+C00151	L-Amino acid	4	0.1642	0.041	0.2582	0.1726	False
+C00513	CDP-glycerol	2	0.1642	0.0821	0.1843	-0.172	False
+C01638	tRNA(Asp)	2	0.1641	0.082	0.4801	0.0505	False
+C02984	L-Aspartyl-tRNA(Asp)	2	0.1641	0.082	0.4801	-0.0505	False
+C05713	Cyanoglycoside	1	0.1635	0.1635	0.5296	-0.1783	False
+C01594	Linamarin	1	0.1635	0.1635	0.5296	-0.1783	False
+C05712	Cyanohydrin	1	0.1635	0.1635	0.5296	0.1783	False
+C18796	(2R)-2-Hydroxy-2-methylbutanenitrile	1	0.1635	0.1635	0.5296	0.1783	False
+C00509	Naringenin	1	0.1635	0.1635	0.5296	0.1783	False
+C00561	Mandelonitrile	1	0.1635	0.1635	0.5296	0.1783	False
+C05143	Dhurrin	1	0.1635	0.1635	0.5296	-0.1783	False
+C02659	Acetone cyanohydrin	1	0.1635	0.1635	0.5296	0.1783	False
+C08334	Lotaustralin	1	0.1635	0.1635	0.5296	-0.1783	False
+C05838	cis-2-Hydroxycinnamate	1	0.1635	0.1635	0.5296	0.1783	False
+C05839	cis-beta-D-Glucosyl-2-hydroxycinnamate	1	0.1635	0.1635	0.5296	-0.1783	False
+C10208	Daidzein	1	0.1635	0.1635	0.5296	0.1783	False
+C06563	Genistein	1	0.1635	0.1635	0.5296	0.1783	False
+C03742	(S)-4-Hydroxymandelonitrile	1	0.1635	0.1635	0.5296	0.1783	False
+C08325	Amygdalin	1	0.1635	0.1635	0.5296	0.1783	False
+C10216	Daidzin	1	0.1635	0.1635	0.5296	-0.1783	False
+C09126	Genistin	1	0.1635	0.1635	0.5296	-0.1783	False
+C00963	beta-D-Glucoside	1	0.1635	0.1635	0.5296	-0.1783	False
+C00322	2-Oxoadipate	1	0.1626	0.1626	0.6522	0.4262	False
+C02571	O-Acetylcarnitine	1	0.1626	0.1626	0.7603	-0.2421	False
+C18075	11beta,17beta-Dihydroxy-4-androsten-3-one	1	0.1622	0.1622	0.4131	-0.5613	False
+C05284	11beta-Hydroxyandrost-4-ene-3,17-dione	1	0.1622	0.1622	0.4131	0.5613	False
+C16739	L-Arginyl-protein	2	0.162	0.081	0.5841	0.0775	False
+C11946	cis-2-Methyl-5-isopropylhexa-2,5-dienoyl-CoA	1	0.1618	0.1618	0.2781	-0.6786	False
+C11945	trans-2-Methyl-5-isopropylhexa-2,5-dienoyl-CoA	1	0.1618	0.1618	0.2781	-0.6786	False
+C05998	3-Hydroxyisovaleryl-CoA	1	0.1618	0.1618	0.2781	-0.6786	False
+C05067	(3E)-3-Enoyl-CoA	1	0.1618	0.1618	0.2781	0.6786	False
+C16468	(2E)-5-Methylhexa-2,4-dienoyl-CoA	1	0.1618	0.1618	0.2781	-0.6786	False
+C01122	cis-2,3-Dehydroacyl-CoA	1	0.1618	0.1618	0.2781	0.6786	False
+C14144	5-Carboxy-2-pentenoyl-CoA	1	0.1618	0.1618	0.2781	-0.6786	False
+C03460	2-Methylprop-2-enoyl-CoA	1	0.1618	0.1618	0.2781	-0.6786	False
+C03345	2-Methylbut-2-enoyl-CoA	1	0.1618	0.1618	0.2781	0.6786	False
+C00673	2-Deoxy-D-ribose 5-phosphate	3	0.1613	0.0538	0.4294	-0.6277	False
+C02220	2-Aminomuconate	1	0.161	0.161	0.4168	0.4941	False
+C04566	Membrane-derived-oligosaccharide D-glucose	1	0.1609	0.1609	0.0918	0.8524	False
+C06040	Diglucosyldiacylglycerol	1	0.1609	0.1609	0.0918	0.8524	False
+C04809	Membrane-derived-oligosaccharide 6-(glycerophospho)-D-glucose	1	0.1609	0.1609	0.0918	-0.8524	False
+C06365	alpha-Kojibiosyldiacylglycerol	1	0.1609	0.1609	0.0918	0.8524	False
+C01640	tRNA(Gln)	2	0.1607	0.0804	0.0342	0.234	False
+C01586	Hippurate	1	0.1605	0.1605	0.1359	-0.7848	False
+C11837	N-Butyryl-L-homoserine lactone	1	0.1605	0.1605	0.6514	-0.1715	False
+C05528	3-Sulfopyruvate	3	0.1605	0.0535	0.0904	-0.7846	False
+C01278	2-Carboxy-2,5-dihydro-5-oxofuran-2-acetate	2	0.1599	0.08	0.3486	-0.316	False
+C00415	Dihydrofolate	3	0.1598	0.0533	0.3511	-0.6874	False
+C03731	Streptomycin 3''-phosphate	1	0.1596	0.1596	0.7686	-0.1513	False
+C02469	Uroporphyrin III	1	0.1593	0.1593	0.4761	-0.3142	False
+C00487	Carnitine	2	0.1588	0.0794	0.7134	0.3384	False
+C03239	6-Amino-2-oxohexanoate	1	0.1586	0.1586	0.1328	0.7658	False
+C02265	D-Phenylalanine	1	0.1586	0.1586	0.1328	-0.7658	False
+C01642	tRNA(Gly)	1	0.1586	0.1586	0.5232	0.4511	False
+C02412	Glycyl-tRNA(Gly)	1	0.1586	0.1586	0.5232	-0.4511	False
+C03120	Glycerophosphodiester	1	0.1585	0.1585	0.2406	0.7025	False
+C14839	Bromobenzene-3,4-oxide	2	0.1584	0.0792	0.137	-0.7792	False
+C14840	Bromobenzene-2,3-oxide	2	0.1584	0.0792	0.137	-0.7792	False
+C00653	Poly(ribitol phosphate)	1	0.1583	0.1583	0.422	0.5305	False
+C04260	O-D-Alanyl-poly(ribitol phosphate)	1	0.1583	0.1583	0.422	-0.5305	False
+C04462	N-Succinyl-2-L-amino-6-oxoheptanedioate	2	0.158	0.079	0.6708	0.0038	False
+C16480	4-Fluorocyclohexadiene-cis,cis-1,2-diol-1-carboxylate	2	0.1578	0.0789	0.4513	-0.464	False
+C16479	5-Fluorocyclohexadiene-cis,cis-1,2-diol-1-carboxylate	2	0.1578	0.0789	0.4513	-0.464	False
+C16478	3-Fluorocyclohexadiene-cis,cis-1,2-diol-1-carboxylate	2	0.1578	0.0789	0.4513	-0.464	False
+C06735	Aminoacetaldehyde	2	0.1577	0.0789	0.541	-0.2938	False
+C01998	Acrylonitrile	2	0.1574	0.0787	0.7095	0.0948	False
+C01977	tRNA guanine	3	0.1571	0.0524	0.1093	0.6183	False
+C03917	Dihydrotestosterone	4	0.1568	0.0392	0.3181	0.3329	False
+C15658	6-(alpha-D-Glucosaminyl)-1D-myo-inositol	1	0.1563	0.1563	0.7295	-0.2838	False
+C04195	Glycoprotein phosphatidylinositol	1	0.1563	0.1563	0.7295	0.2838	False
+C03121	Glycoprotein inositol	1	0.1563	0.1563	0.7295	-0.2838	False
+C05696	3'-Phosphoadenylyl selenate	1	0.1556	0.1556	0.2359	-0.7039	False
+C00750	Spermine	1	0.1553	0.1553	0.7262	-0.2838	False
+C04216	all-trans-Heptaprenyl diphosphate	1	0.1551	0.1551	0.5716	0.0273	False
+C01187	3-Deoxy-D-manno-octulosonate	2	0.1544	0.0772	0.7467	0.0199	False
+C00645	N-Acetyl-D-mannosamine	4	0.1542	0.0385	0.0709	-0.7791	False
+C04598	2-Acetyl-1-alkyl-sn-glycero-3-phosphocholine	1	0.1538	0.1538	0.5419	0.0077	False
+C04317	1-Organyl-2-lyso-sn-glycero-3-phosphocholine	1	0.1538	0.1538	0.5419	-0.0077	False
+C12455	5-Aminopentanal	3	0.1534	0.0511	0.1911	-0.678	False
+C05618	3-Chlorocatechol	1	0.1528	0.1528	0.3839	-0.5349	False
+C16266	3-Chloro-2-hydroxymuconic semialdehyde	1	0.1528	0.1528	0.3839	0.5349	False
+C00431	5-Aminopentanoate	1	0.1525	0.1525	0.1405	-0.8089	False
+C01051	Uroporphyrinogen III	3	0.1523	0.0508	0.004	-0.0366	False
+C04281	L-1-Pyrroline-3-hydroxy-5-carboxylate	1	0.1515	0.1515	0.5904	0.4155	False
+C03912	(S)-1-Pyrroline-5-carboxylate	1	0.1515	0.1515	0.5904	0.4155	False
+C03462	3''-Adenylylstreptomycin	1	0.1515	0.1515	0.4072	-0.637	False
+C11437	1-Deoxy-D-xylulose 5-phosphate	3	0.1509	0.0503	0.0688	0.4009	False
+C04297	CDP-4-dehydro-3,6-dideoxy-D-glucose	1	0.1505	0.1505	0.2515	-0.1018	False
+C04178	Bromoxynil	2	0.1503	0.0752	0.625	-0.2526	False
+C03926	3-Dehydro-2-deoxy-D-gluconate	1	0.1501	0.1501	0.4295	0.4592	False
+C02782	2-Deoxy-D-gluconate	1	0.1501	0.1501	0.4295	-0.4592	False
+C00286	dGTP	5	0.1501	0.03	0.3586	-0.2615	False
+C03303	[Peptide]-(2S)-2-hydroxyglycine	1	0.1501	0.1501	0.3848	-0.3372	False
+C02303	[Peptide]-glycine	1	0.1501	0.1501	0.3848	0.3372	False
+C01041	Monodehydroascorbate	1	0.1501	0.1501	0.3848	-0.3372	False
+C00039	DNA	1	0.1494	0.1494	0.2841	-0.1319	False
+C01031	S-Formylglutathione	2	0.1485	0.0742	0.528	-0.0331	False
+C01637	tRNA(Asn)	2	0.1484	0.0742	0.0163	0.0962	False
+C22411	4-O-{Poly[(2R)-glycerophospho]-(2R)-glycerophospho}-N-acetyl-beta-D-mannosaminyl-(1->4)-N-acetyl-alpha-D-glucosaminyl-diphospho-ditrans,octacis-undecaprenol	2	0.1481	0.074	0.3189	0.4044	False
+C04248	6-(alpha-D-Glucosaminyl)-1-phosphatidyl-1D-myo-inositol	2	0.148	0.074	0.6994	0.3271	False
+C00882	Dephospho-CoA	2	0.1478	0.0739	0.5692	0.5087	False
+C00330	Deoxyguanosine	6	0.1477	0.0246	0.4484	-0.1533	False
+C01883	Acetic ester	1	0.1471	0.1471	0.7537	0.2965	False
+C06250	Holo-[carboxylase]	2	0.147	0.0735	0.6094	-0.3686	False
+C00568	4-Aminobenzoate	2	0.1463	0.0732	0.1574	0.6445	False
+C02489	(R)-2-Hydroxyacid	2	0.1463	0.0731	0.0824	-0.7894	False
+C01468	4-Cresol	1	0.1462	0.1462	0.0506	0.6908	False
+C01467	3-Cresol	1	0.1462	0.1462	0.0506	0.6908	False
+C01228	Guanosine 3',5'-bis(diphosphate)	2	0.1461	0.073	0.4423	0.3192	False
+C11439	Formyl-L-methionyl peptide	1	0.1453	0.1453	0.5904	0.3219	False
+C04258	N-Formyl-L-methionylaminoacyl-tRNA	1	0.1453	0.1453	0.5904	0.3219	False
+C03617	L-Methionylaminoacyl-tRNA	1	0.1453	0.1453	0.5904	-0.3219	False
+C11440	Methionyl peptide	1	0.1453	0.1453	0.5904	-0.3219	False
+C01656	3-Oxo acid	1	0.1453	0.1453	0.6235	0.2972	False
+C00525	D-Tryptophan	1	0.1452	0.1452	0.7354	0.2669	False
+C05647	Formyl-5-hydroxykynurenamine	1	0.1452	0.1452	0.7354	-0.2669	False
+C05648	5-Hydroxy-N-formylkynurenine	1	0.1452	0.1452	0.7354	-0.2669	False
+C05642	Formyl-N-acetyl-5-methoxykynurenamine	1	0.1452	0.1452	0.7354	-0.2669	False
+C15605	N-Formyl-D-kynurenine	1	0.1452	0.1452	0.7354	-0.2669	False
+C05616	3-O-Methylgallate	1	0.1451	0.1451	0.0443	0.2663	False
+C02986	L-Glutaminyl-peptide	1	0.145	0.145	0.6658	0.0849	False
+C02805	5-Oxoprolyl-peptide	1	0.145	0.145	0.6658	-0.0849	False
+C04823	1-(5'-Phosphoribosyl)-5-amino-4-(N-succinocarboxamide)-imidazole	2	0.1447	0.0724	0.6215	-0.2599	False
+C00099	beta-Alanine	9	0.1445	0.0161	0.2995	0.7814	False
+C06320	Precorrin 6X	2	0.1443	0.0722	0.3088	-0.6825	False
+C05768	Coproporphyrinogen I	1	0.1442	0.1442	0.5516	-0.4417	False
+C05766	Uroporphyrinogen I	1	0.1442	0.1442	0.5516	0.4417	False
+C03806	Substituted beta-amino acid	1	0.1434	0.1434	0.4152	-0.555	False
+C06567	Penicilloic acid	1	0.1434	0.1434	0.4152	-0.555	False
+C16672	Benzylpenicilloic acid	1	0.1434	0.1434	0.4152	-0.555	False
+C01866	beta-Lactam	1	0.1434	0.1434	0.4152	0.555	False
+C16630	5,6-Dihydro-5-fluorouracil	2	0.1434	0.0717	0.0961	0.7031	False
+C00716	Serine	1	0.143	0.143	0.0994	0.738	False
+C06393	2,3-Diaminopropanoate	1	0.143	0.143	0.0994	0.738	False
+C06002	(S)-Methylmalonate semialdehyde	3	0.143	0.0477	0.3499	-0.581	False
+C05581	3-Methoxy-4-hydroxyphenylacetaldehyde	2	0.1428	0.0714	0.0338	-0.6552	False
+C00780	Serotonin	3	0.1427	0.0476	0.177	0.4587	False
+C00383	Malonate	1	0.1423	0.1423	0.5147	-0.1678	False
+C04919	2,3,2'3'-Tetrakis(3-hydroxytetradecanoyl)-D-glucosaminyl-1,6-beta-D-glucosamine 1,4'-bisphosphate	1	0.142	0.142	0.5296	-0.457	False
+C04751	1-(5-Phospho-D-ribosyl)-5-amino-4-imidazolecarboxylate	2	0.1419	0.071	0.6603	0.2577	False
+C02103	(S)-2-Haloacid	1	0.1417	0.1417	0.4458	0.2173	False
+C05587	3-Methoxytyramine	2	0.1413	0.0707	0.075	0.7137	False
+C05589	L-Normetanephrine	2	0.1413	0.0707	0.075	0.7137	False
+C05588	L-Metanephrine	2	0.1413	0.0707	0.075	0.7137	False
+C06367	1-Carboxyvinyl carboxyphosphonate	1	0.1413	0.1413	0.6766	0.0702	False
+C06368	3-(Hydrohydroxyphosphoryl)pyruvate	1	0.1413	0.1413	0.6766	-0.0702	False
+C05974	2-Acyl-sn-glycero-3-phosphoserine	1	0.1413	0.1413	0.12	-0.8141	False
+C01271	(3R)-3-Hydroxyacyl-[acyl-carrier protein]	2	0.1412	0.0706	0.4355	-0.4258	False
+C04688	(3R)-3-Hydroxytetradecanoyl-[acyl-carrier protein]	2	0.1412	0.0706	0.4355	-0.4258	False
+C02929	2-Hydroxy carboxylate	1	0.1409	0.1409	0.4095	-0.2221	False
+C03899	S-(2-Hydroxyacyl)glutathione	1	0.1409	0.1409	0.4095	0.2221	False
+C00205	hn	2	0.1408	0.0704	0.6788	0.2392	False
+C02583	Protein glutamine	2	0.1405	0.0703	0.3952	-0.2232	False
+C04574	di-trans,poly-cis-Undecaprenyl diphosphate	2	0.1404	0.0702	0.5608	-0.4698	False
+C00880	D-Galactonate	2	0.1404	0.0702	0.3366	-0.2036	False
+C06742	2'-Hydroxybiphenyl-2-sulfinate	1	0.1403	0.1403	0.7434	0.273	False
+C02499	2-Hydroxybiphenyl	1	0.1403	0.1403	0.7434	-0.273	False
+C01664	Alkylamine	1	0.1403	0.1403	0.0244	0.0286	False
+C03636	Protein N5-alkylglutamine	1	0.1403	0.1403	0.0244	-0.0286	False
+C04810	Oligosaccharide with 4-deoxy-alpha-D-gluc-4-enuronosyl group	1	0.1402	0.1402	0.1474	-0.8373	False
+C06427	(9Z,12Z,15Z)-Octadecatrienoic acid	2	0.1398	0.0699	0.0697	-0.7987	False
+C01959	Taurocyamine	1	0.1394	0.1394	0.7581	-0.1939	False
+C02723	N-Methylputrescine	1	0.1388	0.1388	0.1644	0.7388	False
+C00375	RCH2NH2	1	0.1388	0.1388	0.1644	0.7388	False
+C06156	alpha-D-Glucosamine 1-phosphate	1	0.1388	0.1388	0.4137	0.2871	False
+C06399	Hydrogenobyrinate	1	0.1385	0.1385	0.1021	-0.7545	False
+C21440	[Protein]-S-sulfanyl-L-cysteine	1	0.1381	0.1381	0.327	0.4587	False
+C03175	Shikimate 3-phosphate	2	0.138	0.069	0.4405	-0.4487	False
+C02737	Phosphatidylserine	3	0.1379	0.046	0.1344	0.6577	False
+C05127	N-Methylhistamine	1	0.1375	0.1375	0.2759	0.3854	False
+C21300	R'NH2	1	0.1375	0.1375	0.2759	-0.3854	False
+C16608	Demethylcitalopram	1	0.1375	0.1375	0.2759	0.3854	False
+C05637	4,8-Dihydroxyquinoline	1	0.1375	0.1375	0.2759	-0.3854	False
+C05639	4,6-Dihydroxyquinoline	1	0.1375	0.1375	0.2759	-0.3854	False
+C05636	3-Hydroxykynurenamine	1	0.1375	0.1375	0.2759	0.3854	False
+C21299	RCH2NHR'	1	0.1375	0.1375	0.2759	0.3854	False
+C03516	Magnesium protoporphyrin	2	0.1372	0.0686	0.501	0.0381	False
+C11355	4-Amino-4-deoxychorismate	2	0.137	0.0685	0.7369	0.0405	False
+C03802	Ribonucleoside triphosphate	1	0.1367	0.1367	0.3583	-0.5924	False
+C15565	(S)-2-Hydroxyacid	1	0.1367	0.1367	0.1093	-0.6799	False
+C05326	Uridylyl-[protein-PII]	1	0.1361	0.1361	0.3832	-0.1918	False
+C05250	[Protein-PII]	1	0.1361	0.1361	0.3832	0.1918	False
+C00292	Aniline	2	0.136	0.068	0.1861	-0.2495	False
+C01299	Adenylyl-[L-glutamate:ammonia ligase (ADP-forming)]	1	0.1356	0.1356	0.3963	-0.1783	False
+C01281	[L-Glutamate:ammonia ligase (ADP-forming)]	1	0.1356	0.1356	0.3963	0.1783	False
+C02380	6-Mercaptopurine	2	0.1345	0.0673	0.3169	0.7127	False
+C16615	6-Methylthiopurine 5'-monophosphate ribonucleotide	2	0.1345	0.0673	0.3169	-0.7127	False
+C06324	Isocarbostyril	1	0.1344	0.1344	0.6166	0.2503	False
+C06323	Isoquinoline	1	0.1344	0.1344	0.6166	-0.2503	False
+C16246	3,5-Dibromo-4-hydroxybenzamide	1	0.1339	0.1339	0.5375	0.1935	False
+C02244	Aliphatic amide	1	0.1339	0.1339	0.5375	-0.1935	False
+C00329	D-Glucosamine	1	0.1338	0.1338	0.5131	-0.5119	False
+C00810	(R)-Acetoin	2	0.1337	0.0669	0.0466	0.5473	False
+C00120	Biotin	2	0.1328	0.0664	0.6443	0.3004	False
+C11811	1-Hydroxy-2-methyl-2-butenyl 4-diphosphate	1	0.1327	0.1327	0.4127	-0.2265	False
+C03485	Aromatic primary alcohol	2	0.1323	0.0662	0.0462	-0.726	False
+C00193	Aromatic aldehyde	2	0.1323	0.0662	0.0462	0.726	False
+C05651	5-Hydroxykynurenine	1	0.1316	0.1316	0.7364	-0.1835	False
+C04652	UDP-2,3-bis(3-hydroxytetradecanoyl)glucosamine	1	0.1315	0.1315	0.5228	0.477	False
+C04824	Lipid X	1	0.1315	0.1315	0.5228	0.477	False
+C04287	3D-3,5/4-Trihydroxycyclohexane-1,2-dione	1	0.1308	0.1308	0.1904	0.7324	False
+C04367	3-(3,5-Diiodo-4-hydroxyphenyl)lactate	1	0.1307	0.1307	0.5591	0.3579	False
+C01244	3,5-Diiodo-4-hydroxyphenylpyruvate	1	0.1307	0.1307	0.5591	-0.3579	False
+C01029	N8-Acetylspermidine	1	0.1306	0.1306	0.1382	-0.5763	False
+C01636	tRNA(Arg)	2	0.1299	0.065	0.0767	0.6673	False
+C02163	L-Arginyl-tRNA(Arg)	2	0.1299	0.065	0.0767	-0.6673	False
+C00718	Amylose	4	0.1299	0.0325	0.1984	-0.7779	False
+C02949	4-Hydroxybenzoyl-CoA	1	0.1299	0.1299	0.5545	0.0233	False
+C22158	Lipoyl-carrier protein E2	1	0.1297	0.1297	0.5484	0.4861	False
+C22157	Glycine cleavage system H	1	0.1297	0.1297	0.5484	0.4861	False
+C16239	Lipoyl-[acp]	1	0.1297	0.1297	0.5484	0.4861	False
+C02341	trans-Aconitate	1	0.1293	0.1293	0.499	-0.2231	False
+C11514	(E)-3-(Methoxycarbonyl)pent-2-enedioate	1	0.1293	0.1293	0.499	0.2231	False
+C05979	Propane-1-ol	1	0.1292	0.1292	0.6955	0.2135	False
+C02457	Propane-1,3-diol	1	0.1292	0.1292	0.6955	0.2135	False
+C05763	trans-Hexadec-2-enoyl-[acp]	2	0.1291	0.0646	0.3536	0.6042	False
+C05748	trans-Hex-2-enoyl-[acp]	2	0.1291	0.0646	0.3536	0.6042	False
+C00693	trans-2,3-Dehydroacyl-[acyl-carrier protein]	2	0.1291	0.0646	0.3536	0.6042	False
+C04246	But-2-enoyl-[acyl-carrier protein]	2	0.1291	0.0646	0.3536	0.6042	False
+C05754	trans-Dec-2-enoyl-[acp]	2	0.1291	0.0646	0.3536	0.6042	False
+C05751	trans-Oct-2-enoyl-[acp]	2	0.1291	0.0646	0.3536	0.6042	False
+C05758	trans-Dodec-2-enoyl-[acp]	2	0.1291	0.0646	0.3536	0.6042	False
+C05760	trans-Tetradec-2-enoyl-[acp]	2	0.1291	0.0646	0.3536	0.6042	False
+C00581	Guanidinoacetate	2	0.129	0.0645	0.7429	-0.2513	False
+C06586	2,3-Dihydroxy-4'-chlorobiphenyl	2	0.129	0.0645	0.2578	-0.4527	False
+C02526	Biphenyl-2,3-diol	2	0.129	0.0645	0.2578	-0.4527	False
+C00559	Deoxyadenosine	5	0.1286	0.0257	0.4673	-0.0368	False
+C00527	Glutaryl-CoA	2	0.1281	0.0641	0.2007	-0.6308	False
+C03680	4-Imidazolone-5-propanoate	2	0.128	0.064	0.4992	-0.4039	False
+C07343	2-Hydroxyphytanoyl-CoA	1	0.1278	0.1278	0.7249	0.354	False
+C02060	Phytanoyl-CoA	1	0.1278	0.1278	0.7249	-0.354	False
+C06587	2-Hydroxy-6-oxo-6-(4'-chlorophenyl)-hexa-2,4-dienoate	2	0.1277	0.0638	0.2425	0.4556	False
+C01273	2-Hydroxy-6-oxo-6-phenylhexa-2,4-dienoate	2	0.1277	0.0638	0.2425	0.4556	False
+C01801	Deoxyribose	1	0.127	0.127	0.0907	0.6592	False
+C01326	Hydrogen cyanide	3	0.1268	0.0423	0.2893	0.4232	False
+C05786	(3Z)-Phycocyanobilin	1	0.1267	0.1267	0.5221	0.5087	False
+C06892	2-Deoxy-5-keto-D-gluconic acid	1	0.1261	0.1261	0.0727	-0.5969	False
+C04121	CMP-3-deoxy-D-manno-octulosonate	1	0.1259	0.1259	0.4969	-0.5397	False
+C05827	Methylimidazole acetaldehyde	2	0.1255	0.0628	0.1084	-0.6011	False
+C02166	Leukotriene C4	1	0.1253	0.1253	0.4172	-0.6154	False
+C05695	gamma-Glutamyl-Se-methylselenocysteine	1	0.1253	0.1253	0.4172	0.6154	False
+C05670	3-Aminopropiononitrile	1	0.1253	0.1253	0.4172	-0.6154	False
+C05711	gamma-Glutamyl-beta-cyanoalanine	1	0.1253	0.1253	0.4172	0.6154	False
+C03740	(5-L-Glutamyl)-L-amino acid	1	0.1253	0.1253	0.4172	0.6154	False
+C02512	3-Cyano-L-alanine	1	0.1253	0.1253	0.4172	-0.6154	False
+C05951	Leukotriene D4	1	0.1253	0.1253	0.4172	0.6154	False
+C05844	5-L-Glutamyl-taurine	1	0.1253	0.1253	0.4172	0.6154	False
+C06114	gamma-Glutamyl-beta-aminopropiononitrile	1	0.1253	0.1253	0.4172	0.6154	False
+C16826	2-cis,6-trans-Farnesyl diphosphate	1	0.1253	0.1253	0.5223	0.5072	False
+C04132	N-Acetyl-D-glucosamine 6-sulfate	1	0.1252	0.1252	0.4294	0.0446	False
+C22467	Gangliotriaosylceramide-II3 sulfate	1	0.1252	0.1252	0.4294	-0.0446	False
+C00881	Deoxycytidine	3	0.125	0.0417	0.6854	0.0793	False
+C06128	GM4	1	0.1249	0.1249	0.1703	-0.5718	False
+C04927	N-Acetylneuraminyl-D-galactosyl-N-acetyl-D-galactosaminyl-(N-acetylneuraminyl)-D-galactosyl-D-glucosylceramide	1	0.1249	0.1249	0.1703	-0.5718	False
+C06141	GD1b	1	0.1249	0.1249	0.1703	-0.5718	False
+C21113	NMNH	1	0.1249	0.1249	0.3956	0.0128	False
+C07646	Carboxyphosphamide	1	0.1249	0.1249	0.3194	0.3028	False
+C05638	5-Hydroxykynurenamine	2	0.1243	0.0622	0.1789	0.6763	False
+C00188	L-Threonine	5	0.1241	0.0248	0.1829	-0.6015	False
+C21464	4-O-[(2R)-1-Glycerophospho]-N-acetyl-beta-D-mannosaminyl-(1->4)-N-acetyl-alpha-D-glucosaminyl-diphospho-ditrans,octacis-undecaprenol	1	0.124	0.124	0.0303	0.0511	False
+C00691	2,4,6/3,5-Pentahydroxycyclohexanone	3	0.1239	0.0413	0.3161	0.5953	False
+C22418	UDP-3-O-[(3R)-3-hydroxyacyl]-N-acetyl-alpha-D-glucosamine	1	0.1238	0.1238	0.5098	-0.4832	False
+C04738	UDP-3-O-(3-hydroxytetradecanoyl)-N-acetylglucosamine	1	0.1238	0.1238	0.5098	-0.4832	False
+C01050	UDP-N-acetylmuramate	1	0.1236	0.1236	0.5316	0.4389	False
+C01022	Caldesmon phosphate	1	0.1235	0.1235	0.5205	0.5056	False
+C00759	Caldesmon	1	0.1235	0.1235	0.5205	-0.5056	False
+C00822	Dopaquinone	1	0.1232	0.1232	0.1172	0.7785	False
+C00072	Ascorbate	2	0.1228	0.0614	0.0269	0.5597	False
+C00751	Squalene	2	0.1226	0.0613	0.2442	0.559	False
+C00821	DNA adenine	1	0.1225	0.1225	0.5256	-0.442	False
+C03391	DNA 6-methylaminopurine	1	0.1225	0.1225	0.5256	0.442	False
+C00407	L-Isoleucine	3	0.1225	0.0408	0.0133	0.0026	False
+C02739	1-(5-Phospho-D-ribosyl)-ATP	2	0.1221	0.061	0.579	-0.3679	False
+C05116	3-Hydroxybutanoyl-CoA	2	0.1217	0.0609	0.3709	-0.1043	False
+C18061	N-Acyl-L-homoserine	1	0.1214	0.1214	0.0641	-0.0483	False
+C03287	L-Glutamyl 5-phosphate	2	0.1212	0.0606	0.478	-0.2403	False
+C06718	S-Formylmycothiol	1	0.1211	0.1211	0.6129	0.4836	False
+C06717	Mycothiol	1	0.1211	0.1211	0.6129	0.4836	False
+C02504	alpha-Isopropylmalate	1	0.1211	0.1211	0.0869	-0.3269	False
+C10419	Ferreirin	1	0.121	0.121	0.0817	-0.1174	False
+C16227	(+)-Sophorol	1	0.121	0.121	0.0817	-0.1174	False
+C16228	(-)-Sophorol	1	0.121	0.121	0.0817	-0.1174	False
+C12135	2'-Hydroxybiochanin A	1	0.121	0.121	0.0817	0.1174	False
+C00786	(-)-Vestitone	1	0.121	0.121	0.0817	-0.1174	False
+C02920	2'-Hydroxyformononetin	1	0.121	0.121	0.0817	0.1174	False
+C16265	N-Acetylgalactosamine 4-sulfate	1	0.1207	0.1207	0.5222	-0.0725	False
+C01074	N-Acetylgalactosamine	1	0.1207	0.1207	0.5222	-0.0725	False
+C15563	2-Amino-5-formylamino-6-(5-phospho-D-ribosylamino)pyrimidin-4(3H)-one	1	0.1204	0.1204	0.6021	0.4557	False
+C00688	dTDP-4-dehydro-beta-L-rhamnose	2	0.1204	0.0602	0.7343	-0.1466	False
+C05774	Cobinamide	1	0.1194	0.1194	0.4288	-0.4294	False
+C00853	Cob(I)alamin	1	0.1194	0.1194	0.4288	-0.4294	False
+C00541	Cob(II)alamin	1	0.1194	0.1194	0.4288	-0.4294	False
+C06505	Cob(I)yrinate a,c diamide	1	0.1194	0.1194	0.4288	-0.4294	False
+C03112	Deacetylcephalosporin C	1	0.1193	0.1193	0.3619	0.504	False
+C00454	NDP	8	0.1189	0.0149	0.2533	-0.6268	False
+C06241	N-Acetylneuraminate 9-phosphate	1	0.1187	0.1187	0.3996	-0.2656	False
+C02297	N-Acetyldiamine	1	0.1183	0.1183	0.1172	-0.6405	False
+C03687	Alkane-alpha,omega-diamine	1	0.1183	0.1183	0.1172	0.6405	False
+C02953	7,8-Dihydrobiopterin	2	0.1181	0.059	0.5078	-0.5399	False
+C04794	3-(4-Deoxy-beta-D-gluc-4-enuronosyl)-N-acetyl-D-glucosamine	1	0.1178	0.1178	0.7402	-0.1683	False
+C05912	(3Z)-Phycoerythrobilin	1	0.1176	0.1176	0.6139	0.4867	False
+C00123	L-Leucine	3	0.1174	0.0391	0.0082	-0.1456	False
+C01037	7,8-Diaminononanoate	2	0.1173	0.0586	0.3974	0.6423	False
+C01768	(Alginate)n	1	0.117	0.117	0.4066	0.5442	False
+C05392	Oligouronide with 4-deoxy-alpha-L-erythro-hex-4-enopyranuronosyl group	1	0.117	0.117	0.4066	-0.5442	False
+C05329	(2R)-2-Methylacyl-CoA	1	0.117	0.117	0.3807	0.3976	False
+C05232	(2S)-2-Methylacyl-CoA	1	0.117	0.117	0.3807	-0.3976	False
+C17346	(25S)-3alpha,7alpha-Dihydroxy-5beta-cholestanoyl-CoA	1	0.117	0.117	0.3807	0.3976	False
+C17345	(25R)-3alpha,7alpha-Dihydroxy-5beta-cholestanoyl-CoA	1	0.117	0.117	0.3807	-0.3976	False
+C15613	(25R)-3alpha,7alpha,12alpha-Trihydroxy-5beta-cholestan-26-oyl-CoA	1	0.117	0.117	0.3807	-0.3976	False
+C23011	(25R)-3-Oxocholest-4-en-26-oyl-CoA	1	0.117	0.117	0.3807	-0.3976	False
+C17343	(25S)-3alpha,7alpha,12alpha-Trihydroxy-5beta-cholestan-26-oyl-CoA	1	0.117	0.117	0.3807	0.3976	False
+C20840	(25S)-3-Oxocholest-4-en-26-oyl-CoA	1	0.117	0.117	0.3807	0.3976	False
+C00719	Betaine	4	0.117	0.0293	0.0415	-0.1757	False
+C03172	S-Methyl-L-methionine	1	0.1165	0.1165	0.3817	0.4423	False
+C00411	Sinapoyl-CoA	2	0.1161	0.0581	0.7597	-0.1013	False
+C04390	N6-Acetyl-LL-2,6-diaminoheptanedioate	1	0.1161	0.1161	0.0419	-0.0918	False
+C03406	N-(L-Arginino)succinate	2	0.1159	0.058	0.329	-0.6446	False
+C00345	6-Phospho-D-gluconate	5	0.1158	0.0232	0.0809	-0.8192	False
+C02656	Pimelate	1	0.1153	0.1153	0.5669	-0.4239	False
+C04691	2-Dehydro-3-deoxy-D-arabino-heptonate 7-phosphate	2	0.115	0.0575	0.1662	-0.6354	False
+C04545	tRNA containing 2'-O-methylguanosine	1	0.1148	0.1148	0.0917	-0.6546	False
+C06378	N-Acyl-D-amino acid	1	0.1146	0.1146	0.726	-0.2868	False
+C05512	Deoxyinosine	4	0.1146	0.0287	0.1624	-0.3545	False
+C22412	4-O-{Poly[(2R)-2-alpha-D-glucosyl-1-glycerophospho]-(2R)-glycerophospho}-N-acetyl-beta-D-mannosaminyl-(1->4)-N-acetyl-alpha-D-glucosaminyl-diphospho-ditrans,octacis-undecaprenol	1	0.1144	0.1144	0.4259	-0.5954	False
+C05892	UDP-N-acetylmuramoyl-L-alanyl-gamma-D-glutamyl-L-lysine	1	0.1144	0.1144	0.5139	0.4528	False
+C03871	L-2-Amino-6-oxoheptanedioate	1	0.1136	0.1136	0.8897	0.2227	False
+C04910	1,3-beta-D-Galactosyl-N-acetyl-D-glucosaminyl-1,3-beta-D-galactosyl-1,4-D-glucosylceramide	1	0.1135	0.1135	0.6329	-0.4094	False
+C00611	N-Acetyllactosamine	1	0.1135	0.1135	0.6329	-0.4094	False
+C01242	[Protein]-S8-aminomethyldihydrolipoyllysine	2	0.1133	0.0567	0.4877	-0.4878	False
+C01617	Taxifolin	1	0.1132	0.1132	0.7575	0.2581	False
+C01378	Fustin	1	0.1132	0.1132	0.7575	0.2581	False
+C05906	Leucocyanidin	1	0.1132	0.1132	0.7575	-0.2581	False
+C05909	Leucodelphinidin	1	0.1132	0.1132	0.7575	-0.2581	False
+C16415	5-Deoxyleucopelargonidin	1	0.1132	0.1132	0.7575	-0.2581	False
+C09736	Fisetinidol-4beta-ol	1	0.1132	0.1132	0.7575	-0.2581	False
+C09751	Garbanzol	1	0.1132	0.1132	0.7575	0.2581	False
+C00974	Dihydrokaempferol	1	0.1132	0.1132	0.7575	0.2581	False
+C02906	Dihydromyricetin	1	0.1132	0.1132	0.7575	0.2581	False
+C03648	cis-3,4-Leucopelargonidin	1	0.1132	0.1132	0.7575	-0.2581	False
+C21417	(2R,3R)-Dihydroflavonol	1	0.1132	0.1132	0.7575	0.2581	False
+C21418	(2R,3S,4S)-Leucoanthocyanidin	1	0.1132	0.1132	0.7575	-0.2581	False
+C03852	Androstan-3alpha,17beta-diol	2	0.1132	0.0566	0.3985	-0.3178	False
+C12623	trans-2,3-Dihydroxycinnamate	1	0.1131	0.1131	0.3256	0.2525	False
+C04044	3-(2,3-Dihydroxyphenyl)propanoate	1	0.1131	0.1131	0.3256	0.2525	False
+C12624	2-Hydroxy-6-ketononatrienedioate	1	0.1131	0.1131	0.3256	-0.2525	False
+C04479	2-Hydroxy-6-oxonona-2,4-diene-1,9-dioate	1	0.1131	0.1131	0.3256	-0.2525	False
+C01646	tRNA(Lys)	1	0.1129	0.1129	0.5396	0.4468	False
+C01931	L-Lysyl-tRNA	1	0.1129	0.1129	0.5396	-0.4468	False
+C20446	tRNA 7-aminomethyl-7-carbaguanine	1	0.1124	0.1124	0.555	-0.486	False
+C04432	tRNA containing 6-isopentenyladenosine	1	0.1119	0.1119	0.5051	-0.5009	False
+C17324	tRNA adenine	1	0.1119	0.1119	0.5051	0.5009	False
+C05945	L-Arginine phosphate	1	0.1112	0.1112	0.8602	0.1187	False
+C04425	S-Adenosyl-4-methylthio-2-oxobutanoate	1	0.1112	0.1112	0.565	-0.1777	False
+C05448	(24R,25R)-3alpha,7alpha,24-Trihydroxy-5beta-cholestanoyl-CoA	1	0.1103	0.1103	0.7458	-0.277	False
+C15614	(24R,25R)-3alpha,7alpha,12alpha,24-Tetrahydroxy-5beta-cholestanoyl-CoA	1	0.1103	0.1103	0.7458	0.277	False
+C05460	(24E)-3alpha,7alpha,12alpha-Trihydroxy-5beta-cholest-24-enoyl-CoA	1	0.1103	0.1103	0.7458	-0.277	False
+C05447	(24E)-3alpha,7alpha-Dihydroxy-5beta-cholest-24-enoyl-CoA	1	0.1103	0.1103	0.7458	0.277	False
+C00609	Long-chain aldehyde	2	0.1099	0.0549	0.3643	0.2528	False
+C02350	(S)-Allantoin	1	0.1098	0.1098	0.1212	0.8063	False
+C03722	Quinolinate	2	0.1096	0.0548	0.5151	0.4735	False
+C00314	Pyridoxine	4	0.1095	0.0274	0.3653	0.2263	False
+C05539	N-Acetyl-L-2-amino-6-oxopimelate	1	0.1095	0.1095	0.0117	-0.1141	False
+C02051	Lipoylprotein	2	0.1091	0.0546	0.3428	-0.3671	False
+C06442	N(gamma)-Acetyldiaminobutyrate	2	0.1087	0.0544	0.5927	0.2057	False
+C18096	D-Allulose 6-phosphate	1	0.108	0.108	0.4679	-0.5331	False
+C00966	2-Dehydropantoate	1	0.1079	0.1079	0.5866	-0.44	False
+C03572	2-Chloro-cis,cis-muconate	1	0.1075	0.1075	0.3201	0.3236	False
+C04729	trans-2-Chloro-4-carboxymethylenebut-2-en-1,4-olide	1	0.1075	0.1075	0.3201	0.3236	False
+C12833	2,3,5-Trichloro-cis,cis-muconate	1	0.1075	0.1075	0.3201	0.3236	False
+C07095	2,5-Dichloro-cis,cis-muconate	1	0.1075	0.1075	0.3201	-0.3236	False
+C04522	2-Chloro-2,5-dihydro-5-oxofuran-2-acetate	1	0.1075	0.1075	0.3201	0.3236	False
+C20376	3-Ketopimeloyl-[acp] methyl ester	3	0.1074	0.0358	0.3892	0.1032	False
+C20372	3-Ketoglutaryl-[acp] methyl ester	3	0.1074	0.0358	0.3892	0.1032	False
+C16219	3-Oxostearoyl-[acp]	3	0.1074	0.0358	0.3892	0.1032	False
+C00921	Dihydropteroate	3	0.1074	0.0358	0.7019	0.1644	False
+C02015	CoA-disulfide	1	0.1069	0.1069	0.7398	-0.277	False
+C16221	(2E)-Octadecenoyl-[acp]	1	0.1062	0.1062	0.2246	-0.5544	False
+C05928	(6R)-10-Formyltetrahydropteroyldiglutamate	1	0.1055	0.1055	0.5154	-0.4525	False
+C00113	PQQ	1	0.1054	0.1054	0.3489	0.5299	False
+C15599	6-(2-Amino-2-carboxyethyl)-7,8-dioxo-1,2,3,4,7,8-hexahydroquinoline-2,4-dicarboxylate	1	0.1054	0.1054	0.3489	-0.5299	False
+C09332	THF-L-glutamate	1	0.105	0.105	0.5173	-0.4525	False
+C05929	10-Formyltetrahydrofolylpolyglutamate	1	0.105	0.105	0.5173	-0.4525	False
+C01304	2,5-Diamino-6-(5-phospho-D-ribosylamino)pyrimidin-4(3H)-one	2	0.1043	0.0522	0.1053	0.3173	False
+C00331	Indolepyruvate	2	0.1042	0.0521	0.058	-0.589	False
+C01652	tRNA(Trp)	1	0.1042	0.1042	0.5039	0.5343	False
+C03512	L-Tryptophanyl-tRNA(Trp)	1	0.1042	0.1042	0.5039	-0.5343	False
+C00112	CDP	7	0.104	0.0149	0.0634	0.4125	False
+C03764	para-(Dimethylamino)azobenzene	1	0.1032	0.1032	0.0184	-0.0543	False
+C04203	N,N-Dimethyl-1,4-phenylenediamine	1	0.1032	0.1032	0.0184	0.0543	False
+C12092	N-Methylanthraniloyl-CoA	1	0.1031	0.1031	0.6915	0.4132	False
+C02247	Anthraniloyl-CoA	1	0.1031	0.1031	0.6915	0.4132	False
+C03005	N-Methylanthranilate	1	0.1031	0.1031	0.6915	-0.4132	False
+C00534	Pyridoxamine	3	0.1029	0.0343	0.047	0.7158	False
+C00924	Ferrocytochrome	1	0.1028	0.1028	0.0013	0.0437	False
+C06109	Cytochrome P-450 oxidized form	1	0.1028	0.1028	0.0013	-0.0437	False
+C06110	Cytochrome P-450 reduced form	1	0.1028	0.1028	0.0013	0.0437	False
+C00923	Ferricytochrome	1	0.1028	0.1028	0.0013	-0.0437	False
+C16637	5-Deoxyribose-1-phosphate	1	0.1023	0.1023	0.1457	-0.2353	False
+C06202	Salicylaldehyde	1	0.1021	0.1021	0.5127	-0.4053	False
+C01168	Pseudouridine 5'-phosphate	1	0.102	0.102	0.6957	0.0176	False
+C21748	5-Fluorouridine diphosphate	3	0.1019	0.034	0.0985	-0.6314	False
+C05336	Selenomethionyl-tRNA(Met)	1	0.1017	0.1017	0.5236	-0.4975	False
+C01812	Haloacetate	1	0.1017	0.1017	0.427	-0.5456	False
+C06108	Fluoroacetate	1	0.1017	0.1017	0.427	0.5456	False
+C04631	UDP-N-acetyl-3-(1-carboxyvinyl)-D-glucosamine	1	0.1017	0.1017	0.4979	-0.5685	False
+C03000	N-Acyl-D-glucosamine	1	0.1015	0.1015	0.7042	-0.2067	False
+C06102	Adipate semialdehyde	1	0.1014	0.1014	0.7731	-0.0619	False
+C02988	L-Histidyl-tRNA(His)	1	0.1014	0.1014	0.5383	-0.4852	False
+C01643	tRNA(His)	1	0.1014	0.1014	0.5383	0.4852	False
+C01345	dITP	1	0.1013	0.1013	0.5461	-0.4278	False
+C01344	dIDP	1	0.1013	0.1013	0.5461	0.4278	False
+C21749	5-Fluorouridine triphosphate	1	0.1013	0.1013	0.5461	-0.4278	False
+C11038	2'-Deoxy-5-hydroxymethylcytidine-5'-diphosphate	1	0.1013	0.1013	0.5461	0.4278	False
+C22443	dZTP	1	0.1013	0.1013	0.5461	-0.4278	False
+C01649	tRNA(Pro)	1	0.1011	0.1011	0.5359	0.5251	False
+C02702	L-Prolyl-tRNA(Pro)	1	0.1011	0.1011	0.5359	-0.5251	False
+C00503	Erythritol	1	0.1009	0.1009	0.3515	-0.4035	False
+C03494	D-Erythritol 4-phosphate	1	0.1009	0.1009	0.3515	0.4035	False
+C06506	Adenosyl cobyrinate a,c diamide	2	0.1007	0.0504	0.2511	-0.8093	False
+C02647	4-Guanidinobutanal	2	0.1006	0.0503	0.7221	0.1033	False
+C00989	4-Hydroxybutanoic acid	1	0.1004	0.1004	0.5767	-0.5194	False
+C01651	tRNA(Thr)	1	0.1004	0.1004	0.518	0.5359	False
+C02992	L-Threonyl-tRNA(Thr)	1	0.1004	0.1004	0.518	-0.5359	False
+C01236	D-Glucono-1,5-lactone 6-phosphate	2	0.1003	0.0501	0.3711	-0.3281	False
+C01644	tRNA(Ile)	1	0.1003	0.1003	0.5366	0.5207	False
+C03127	L-Isoleucyl-tRNA(Ile)	1	0.1003	0.1003	0.5366	-0.5207	False
+C04002	(Z)-But-1-ene-1,2,4-tricarboxylate	1	0.1001	0.1001	0.579	0.5052	False
+C02691	Heteropyrithiamine	1	0.1	0.1	0.6847	0.3751	False
+C00747	Pyridine	1	0.1	0.1	0.6847	-0.3751	False
+C01507	L-Iditol	1	0.1	0.1	0.6737	-0.2036	False
+C04677	1-(5'-Phosphoribosyl)-5-amino-4-imidazolecarboxamide	3	0.0997	0.0332	0.5111	0.4381	False
+C05898	Undecaprenyl-diphospho-N-acetylmuramoyl-(N-acetylglucosamine)-L-alanyl-D-glutamyl-meso-2,6-diaminopimeloyl-D-alanyl-D-alanine	1	0.0997	0.0997	0.4939	-0.5189	False
+C05893	Undecaprenyl-diphospho-N-acetylmuramoyl-(N-acetylglucosamine)-L-alanyl-gamma-D-glutamyl-L-lysyl-D-alanyl-D-alanine	1	0.0997	0.0997	0.4939	-0.5189	False
+C03546	myo-Inositol 4-phosphate	1	0.0996	0.0996	0.4642	-0.0265	False
+C15585	myo-Inositol phosphate	1	0.0996	0.0996	0.4642	-0.0265	False
+C11821	5-Hydroxyisourate	2	0.0995	0.0497	0.3629	0.0479	False
+C04250	DNA containing 6-O-methylguanine	1	0.0991	0.0991	0.3209	-0.0373	False
+C11475	DNA containing guanine	1	0.0991	0.0991	0.3209	0.0373	False
+C03800	Protein S-methyl-L-cysteine	1	0.0991	0.0991	0.3209	0.0373	False
+C00835	Sepiapterin	1	0.0989	0.0989	0.6832	0.3751	False
+C00584	Prostaglandin E2	1	0.0989	0.0989	0.6832	0.3751	False
+C00639	Prostaglandin F2alpha	1	0.0989	0.0989	0.6832	-0.3751	False
+C01250	N-Acetyl-L-glutamate 5-semialdehyde	2	0.0988	0.0494	0.3194	0.6028	False
+C00018	Pyridoxal phosphate	3	0.0985	0.0328	0.2344	-0.5933	False
+C06019	D-arabino-Hex-3-ulose 6-phosphate	2	0.0984	0.0492	0.2227	0.5546	False
+C18050	beta-D-Fructofuranosyl-alpha-D-mannopyranoside 6F-phosphate	1	0.0982	0.0982	0.7044	0.1617	False
+C00686	N-Acyl-D-mannosamine 6-phosphate	2	0.0981	0.049	0.5868	0.2843	False
+C22084	1-Carboxybiuret	1	0.098	0.098	0.5912	-0.1299	False
+C06554	Cyanuric acid	1	0.098	0.098	0.5912	0.1299	False
+C02714	N-Acetylputrescine	2	0.0979	0.049	0.1624	-0.1862	False
+C04244	6-Lactoyl-5,6,7,8-tetrahydropterin	2	0.0977	0.0489	0.5947	-0.4582	False
+C11546	2-O-(alpha-D-Glucopyranosyl)glycerol	1	0.0977	0.0977	0.5803	0.5044	False
+C00500	Biliverdin	4	0.0977	0.0244	0.6746	-0.0994	False
+C00349	2-Methyl-3-oxopropanoate	1	0.0976	0.0976	0.1949	0.5853	False
+C02972	Dihydrolipoylprotein	3	0.0976	0.0325	0.5293	0.4127	False
+C03393	4-Phospho-D-erythronate	2	0.0976	0.0488	0.5995	0.0187	False
+C02273	Digalacturonate	2	0.0973	0.0486	0.3571	0.3029	False
+C00993	D-Alanyl-D-alanine	2	0.0972	0.0486	0.3317	0.3397	False
+C05226	N-Carbamoyl-D-amino acid	1	0.0971	0.0971	0.1981	-0.5335	False
+C02553	L-Seryl-tRNA(Ser)	1	0.0971	0.0971	0.5409	-0.455	False
+C01650	tRNA(Ser)	1	0.0971	0.0971	0.5409	0.455	False
+C16636	tRNA(Sec)	1	0.0971	0.0971	0.5409	0.455	False
+C00602	beta-D-Galactoside	1	0.0971	0.0971	0.136	0.7622	False
+C03773	6-Acetyl-beta-D-galactoside	1	0.0971	0.0971	0.136	-0.7622	False
+C02119	3-Acylpyruvate	1	0.097	0.097	0.3169	-0.4574	False
+C03880	N-Substituted aminoacyl-tRNA	1	0.0969	0.0969	0.5421	0.441	False
+C00066	tRNA	1	0.0969	0.0969	0.5421	-0.441	False
+C03523	N-Substituted amino acid	1	0.0969	0.0969	0.5421	-0.441	False
+C01653	tRNA(Val)	1	0.0968	0.0968	0.5426	0.4481	False
+C02554	L-Valyl-tRNA(Val)	1	0.0968	0.0968	0.5426	-0.4481	False
+C21776	2-({[(4-Methoxyphenyl)methyl](methyl)amino}methyl)-2-methylpropane-1,3-diol	1	0.0968	0.0968	0.2356	0.6051	False
+C14801	1-Nitro-5,6-dihydroxy-dihydronaphthalene	1	0.0968	0.0968	0.2356	0.6051	False
+C14842	Bromobenzene-2,3-dihydrodiol	1	0.0968	0.0968	0.2356	0.6051	False
+C16015	(+)-(1R,2R)-1,2-Diphenylethane-1,2-diol	1	0.0968	0.0968	0.2356	0.6051	False
+C21775	1-(4-Methoxyphenyl)-N-methyl-N-[(3-methyloxetan-3-yl)methyl]methanamine	1	0.0968	0.0968	0.2356	-0.6051	False
+C16014	cis-Stilbene oxide	1	0.0968	0.0968	0.2356	-0.6051	False
+C19607	trans-5,6-Dihydro-5,6-dihydroxy-7,12-dimethylbenz[a]anthracene	1	0.0968	0.0968	0.2356	0.6051	False
+C14844	Bromobenzene-3,4-dihydrodiol	1	0.0968	0.0968	0.2356	0.6051	False
+C19588	Aflatoxin B1 diol	1	0.0968	0.0968	0.2356	0.6051	False
+C12836	2-Chloro-3-oxoadipate	1	0.0968	0.0968	0.2322	0.6278	False
+C18307	2-Methyl-3-oxoadipate	1	0.0968	0.0968	0.2322	0.6278	False
+C16249	2-Bromomaleylacetate	1	0.0968	0.0968	0.2322	-0.6278	False
+C16473	4-Fluorocatechol	2	0.0966	0.0483	0.0504	-0.0986	False
+C00362	dGMP	4	0.0964	0.0241	0.407	-0.3038	False
+C02843	Long-chain acyl-CoA	4	0.0962	0.024	0.1215	0.274	False
+C01026	N,N-Dimethylglycine	2	0.0961	0.0481	0.6517	-0.3386	False
+C00499	Allantoate	3	0.0959	0.032	0.0986	0.7076	False
+C03847	6-Phospho-beta-D-galactoside	1	0.0958	0.0958	0.7454	-0.1168	False
+C14463	(R)-3-Hydroxy-3-methyl-2-oxopentanoate	1	0.0953	0.0953	0.5826	0.4126	False
+C04181	3-Hydroxy-3-methyl-2-oxobutanoic acid	1	0.0953	0.0953	0.5826	0.4126	False
+C01725	Levanbiose	1	0.095	0.095	0.535	0.4427	False
+C06215	Levan	1	0.095	0.095	0.535	-0.4427	False
+C01721	L-Fuculose	2	0.0948	0.0474	0.6717	-0.0576	False
+C05691	Se-Adenosylselenomethionine	1	0.0947	0.0947	0.5011	-0.4504	False
+C01635	tRNA(Ala)	1	0.0941	0.0941	0.562	0.3825	False
+C00886	L-Alanyl-tRNA	1	0.0941	0.0941	0.562	-0.3825	False
+C19725	UDP-2,3-diacetamido-2,3-dideoxy-alpha-D-glucuronate	1	0.0937	0.0937	0.7482	0.1058	False
+C19745	UDP-2,3-diacetamido-2,3-dideoxy-alpha-D-mannuronate	1	0.0937	0.0937	0.7482	-0.1058	False
+C00248	Lipoamide	1	0.0937	0.0937	0.3489	-0.4092	False
+C00579	Dihydrolipoamide	1	0.0937	0.0937	0.3489	0.4092	False
+C22712	4-Deoxy-L-threo-hex-4-enopyranuronate	1	0.0928	0.0928	0.1792	-0.8245	False
+C04236	(2S)-2-Isopropyl-3-oxosuccinate	1	0.0925	0.0925	0.5462	0.5089	False
+C07216	3-Methylbenzyl alcohol	1	0.0924	0.0924	0.5066	0.0034	False
+C00556	Benzyl alcohol	1	0.0924	0.0924	0.5066	0.0034	False
+C06757	4-Methylbenzyl alcohol	1	0.0924	0.0924	0.5066	0.0034	False
+C07213	2-Methylbenzyl alcohol	1	0.0924	0.0924	0.5066	0.0034	False
+C05853	Phenylethyl alcohol	1	0.0924	0.0924	0.5066	0.0034	False
+C06044	4-Hydroxyphenylethanol	1	0.0924	0.0924	0.5066	0.0034	False
+C02798	3-Phosphonopyruvate	2	0.0923	0.0462	0.6226	-0.0509	False
+C02232	3-Oxoadipyl-CoA	5	0.0922	0.0184	0.2182	-0.4194	False
+C04348	L-Malyl-CoA	2	0.0919	0.046	0.7201	-0.2845	False
+C00935	UDP-L-arabinose	1	0.0918	0.0918	0.1155	-0.8379	False
+C03733	UDP-alpha-D-galactofuranose	1	0.0918	0.0918	0.1155	0.8379	False
+C18094	UDP-L-arabinofuranose	1	0.0918	0.0918	0.1155	0.8379	False
+C04160	tRNA containing N7-methylguanine	1	0.0918	0.0918	0.5796	0.3004	False
+C03735	alpha-D-Hexose 6-phosphate	1	0.0918	0.0918	0.5846	0.0782	False
+C01171	alpha-D-Hexose 1-phosphate	1	0.0918	0.0918	0.5846	-0.0782	False
+C14868	S-(1,2-Dichlorovinyl)glutathione	1	0.0917	0.0917	0.0644	0.6624	False
+C14804	1-Nitro-7-glutathionyl-8-hydroxy-7,8-dihydronaphthalene	1	0.0917	0.0917	0.0644	0.6624	False
+C14847	3,4-Dihydro-3-hydroxy-4-S-glutathionyl bromobenzene	1	0.0917	0.0917	0.0644	0.6624	False
+C14791	(1R)-Hydroxy-(2R)-glutathionyl-1,2-dihydronaphthalene	1	0.0917	0.0917	0.0644	0.6624	False
+C14793	(1R)-Glutathionyl-(2R)-hydroxy-1,2-dihydronaphthalene	1	0.0917	0.0917	0.0644	0.6624	False
+C01322	RX	1	0.0917	0.0917	0.0644	-0.6624	False
+C14857	1,1-Dichloroethylene epoxide	1	0.0917	0.0917	0.0644	-0.6624	False
+C14856	7,8-Dihydro-7-hydroxy-8-S-glutathionyl-benzo[a]pyrene	1	0.0917	0.0917	0.0644	0.6624	False
+C14792	(1S)-Hydroxy-(2S)-glutathionyl-1,2-dihydronaphthalene	1	0.0917	0.0917	0.0644	0.6624	False
+C11583	4-Glutathionyl cyclophosphamide	1	0.0917	0.0917	0.0644	0.6624	False
+C14848	2,3-Dihydro-2-S-glutathionyl-3-hydroxy bromobenzene	1	0.0917	0.0917	0.0644	0.6624	False
+C14806	1-Nitro-5-glutathionyl-6-hydroxy-5,6-dihydronaphthalene	1	0.0917	0.0917	0.0644	0.6624	False
+C14864	S-(2-Chloroacetyl)glutathione	1	0.0917	0.0917	0.0644	0.6624	False
+C14870	2-Bromoacetaldehyde	1	0.0917	0.0917	0.0644	-0.6624	False
+C14805	1-Nitro-5-hydroxy-6-glutathionyl-5,6-dihydronaphthalene	1	0.0917	0.0917	0.0644	0.6624	False
+C21758	Hepatotoxins	1	0.0917	0.0917	0.0644	-0.6624	False
+C14858	2,2-Dichloroacetaldehyde	1	0.0917	0.0917	0.0644	-0.6624	False
+C14855	4,5-Dihydro-4-hydroxy-5-S-glutathionyl-benzo[a]pyrene	1	0.0917	0.0917	0.0644	0.6624	False
+C14803	1-Nitro-7-hydroxy-8-glutathionyl-7,8-dihydronaphthalene	1	0.0917	0.0917	0.0644	0.6624	False
+C14859	Chloroacetyl chloride	1	0.0917	0.0917	0.0644	-0.6624	False
+C14871	S-(Formylmethyl)glutathione	1	0.0917	0.0917	0.0644	0.6624	False
+C14861	S-(2,2-Dichloro-1-hydroxy)ethyl glutathione	1	0.0917	0.0917	0.0644	0.6624	False
+C16738	Sulfuric monoester	1	0.0917	0.0917	0.0644	-0.6624	False
+C11278	Aflatoxin B1exo-8,9-epoxide-GSH	1	0.0917	0.0917	0.0644	0.6624	False
+C11088	1,2-Dibromoethane	1	0.0917	0.0917	0.0644	-0.6624	False
+C14863	2-(S-Glutathionyl)acetyl glutathione	1	0.0917	0.0917	0.0644	0.6624	False
+C14874	Glutathione episulfonium ion	1	0.0917	0.0917	0.0644	0.6624	False
+C05730	Glutathionylspermidine	2	0.0917	0.0459	0.6836	0.0102	False
+C06157	[Dihydrolipoyllysine-residue succinyltransferase] S-glutaryldihydrolipoyllysine	1	0.0916	0.0916	0.0939	0.0589	False
+C16469	3-Hydroxy-5-methylhex-4-enoyl-CoA	2	0.0913	0.0457	0.1055	0.7171	False
+C00590	Coniferyl alcohol	2	0.0912	0.0456	0.4978	-0.0663	False
+C02325	Sinapyl alcohol	2	0.0912	0.0456	0.4978	-0.0663	False
+C16361	1,3,7-Trimethyluric acid	1	0.0909	0.0909	0.5274	-0.4846	False
+C16362	3,6,8-Trimethylallantoin	1	0.0909	0.0909	0.5274	0.4846	False
+C16389	(6Z,9Z,12Z,15Z,18Z)-3-Oxotetracosapentaenoyl-CoA	1	0.0907	0.0907	0.1603	-0.7927	False
+C23007	(3aS,4S,5R,7aS)-5-Hydroxy-7a-methyl-1-oxooctahydro-1H-indene-4-carboxyl-CoA	1	0.0907	0.0907	0.1603	-0.7927	False
+C23006	3-[(3aS,4S,5R,7aS)-5-Hydroxy-7a-methyl-1-oxooctahydro-1H-inden-4-yl]-3-oxopropanoyl-CoA	1	0.0907	0.0907	0.1603	0.7927	False
+C21906	3-Oxochol-4-en-24-oyl-CoA	1	0.0907	0.0907	0.1603	-0.7927	False
+C07118	Benzoylacetyl-CoA	1	0.0907	0.0907	0.1603	0.7927	False
+C16376	(6Z,9Z,12Z,15Z,18Z,21Z)-3-Oxotetracosahexaenoyl-CoA	1	0.0907	0.0907	0.1603	-0.7927	False
+C16339	(+)-7-Isojasmonic acid CoA	1	0.0907	0.0907	0.1603	0.7927	False
+C16470	5-Methylhex-4-enoyl-CoA	1	0.0907	0.0907	0.1603	-0.7927	False
+C16173	(4Z,7Z,10Z,13Z,16Z)-Docosapentaenoyl-CoA	1	0.0907	0.0907	0.1603	0.7927	False
+C23016	3,22-Dioxochol-4-en-24-oyl-CoA	1	0.0907	0.0907	0.1603	0.7927	False
+C23017	3-Oxopregnene-20-carboxyl-CoA	1	0.0907	0.0907	0.1603	-0.7927	False
+C23021	9-Carboxy-6-methyl-3,7-dioxononanoyl-CoA	1	0.0907	0.0907	0.1603	0.7927	False
+C23013	3,24-Dioxocholest-4-en-26-oyl-CoA	1	0.0907	0.0907	0.1603	0.7927	False
+C23022	7-Carboxy-4-methyl-5-oxoheptanoyl-CoA	1	0.0907	0.0907	0.1603	-0.7927	False
+C16169	(4Z,7Z,10Z,13Z,16Z,19Z)-Docosahexaenoyl-CoA	2	0.0907	0.0453	0.0755	0.7804	False
+C01161	3,4-Dihydroxyphenylacetate	4	0.0897	0.0224	0.3003	0.0852	False
+C00973	Cyclomaltodextrin	2	0.0893	0.0446	0.2219	-0.1594	False
+C07300	Cutin monomer	1	0.0891	0.0891	0.4217	0.5786	False
+C07299	Cutin	1	0.0891	0.0891	0.4217	-0.5786	False
+C06714	3-Hydroxypimeloyl-CoA	1	0.0891	0.0891	0.4421	-0.4565	False
+C21016	Ophthalmate	1	0.0888	0.0888	0.296	-0.2385	False
+C00587	3-Hydroxybenzoate	2	0.0879	0.044	0.0292	0.6507	False
+C06231	Ectoine	1	0.0877	0.0877	0.2618	-0.6691	False
+C00550	Sphingomyelin	1	0.0876	0.0876	0.0834	-0.0238	False
+C16463	3',5'-Cyclic diGMP	2	0.0875	0.0438	0.7409	0.2352	False
+C04242	5-Fluorodeoxyuridine monophosphate	3	0.0875	0.0292	0.5238	-0.0009	False
+C02646	4-Coumaryl alcohol	2	0.0874	0.0437	0.6673	0.0726	False
+C12205	5-Hydroxyconiferyl alcohol	2	0.0874	0.0437	0.6673	0.0726	False
+C01092	8-Amino-7-oxononanoate	2	0.0866	0.0433	0.092	-0.8608	False
+C15807	5-Hydroxy-guaiacyl lignin	1	0.0866	0.0866	0.6122	-0.0483	False
+C15804	p-Hydroxyphenyl lignin	1	0.0866	0.0866	0.6122	-0.0483	False
+C15805	Guaiacyl lignin	1	0.0866	0.0866	0.6122	-0.0483	False
+C15806	Syringyl lignin	1	0.0866	0.0866	0.6122	-0.0483	False
+C01904	D-Arabitol	1	0.0864	0.0864	0.4671	0.4321	False
+C17027	L-Pyrrolysyl-tRNA(Pyl)	1	0.0858	0.0858	0.5999	0.4171	False
+C16139	tRNA(Pyl)	1	0.0858	0.0858	0.5999	-0.4171	False
+C16138	L-Pyrrolysine	1	0.0858	0.0858	0.5999	-0.4171	False
+C21393	C32-Mycocerosyl-[acp]	1	0.0836	0.0836	0.5786	0.4451	False
+C21392	Multi-methyl-branched acyl-[acp]	1	0.0836	0.0836	0.5786	0.4451	False
+C00680	meso-2,6-Diaminoheptanedioate	4	0.0834	0.0208	0.1774	0.4324	False
+C05660	5-Methoxyindoleacetate	1	0.0829	0.0829	0.5906	0.4671	False
+C00978	N-Acetylserotonin	1	0.0829	0.0829	0.5906	-0.4671	False
+C06680	4-Hydroxyphthalate	1	0.082	0.082	0.1879	-0.6517	False
+C03233	4,5-Dihydroxyphthalate	1	0.082	0.082	0.1879	-0.6517	False
+C16622	N,N'-Diacetylhydrazine	1	0.0819	0.0819	0.3542	0.6179	False
+C16365	5-Acetylamino-6-formylamino-3-methyluracil	1	0.0819	0.0819	0.3542	0.6179	False
+C16420	4-Acetamido-2-amino-6-nitrotoluene	1	0.0819	0.0819	0.3542	0.6179	False
+C07565	Acetanilide	1	0.0819	0.0819	0.3542	0.6179	False
+C04734	1-(5'-Phosphoribosyl)-5-formamido-4-imidazolecarboxamide	2	0.0819	0.0409	0.6943	0.2295	False
+C00546	Methylglyoxal	7	0.0819	0.0117	0.2378	-0.2405	False
+C00717	Alditol	1	0.0812	0.0812	0.6513	-0.4244	False
+C01370	Aldose	1	0.0812	0.0812	0.6513	0.4244	False
+C02532	O-Phospho-D-serine	1	0.081	0.081	0.3961	0.23	False
+C01131	L-Rhamnulose 1-phosphate	2	0.0809	0.0404	0.6073	0.0137	False
+C06441	L-Xylulose 1-phosphate	2	0.0809	0.0404	0.6073	0.0137	False
+C21387	L-Leucyl-L-lysyl-protein	1	0.0808	0.0808	0.5796	0.4847	False
+C02429	L-Leucyl-protein	1	0.0808	0.0808	0.5796	0.4847	False
+C21386	L-Leucyl-L-arginyl-protein	1	0.0808	0.0808	0.5796	0.4847	False
+C21388	L-Lysyl-protein	1	0.0808	0.0808	0.5796	-0.4847	False
+C01186	(3S,5S)-3,5-Diaminohexanoate	1	0.0807	0.0807	0.6395	0.4198	False
+C05161	(2R,5S)-2,5-Diaminohexanoate	1	0.0807	0.0807	0.6395	0.4198	False
+C03269	D-galacto-Hexodialdose	1	0.0804	0.0804	0.4571	0.5398	False
+C22395	N6-Succino-2-amino-2'-deoxyadenylate	1	0.0801	0.0801	0.5998	-0.374	False
+C03419	Nucleoside 3'-phosphate	1	0.0801	0.0801	0.0487	-0.3072	False
+C06194	2',3'-Cyclic GMP	1	0.0801	0.0801	0.0487	0.3072	False
+C02354	2',3'-Cyclic CMP	1	0.0801	0.0801	0.0487	0.3072	False
+C02355	2',3'-Cyclic UMP	1	0.0801	0.0801	0.0487	0.3072	False
+C01240	2',3'-Cyclic nucleotide	1	0.0801	0.0801	0.0487	0.3072	False
+C02353	2',3'-Cyclic AMP	1	0.0801	0.0801	0.0487	0.3072	False
+C11409	(+)-trans-Carveol	1	0.0801	0.0801	0.5745	-0.4451	False
+C11383	(+)-(S)-Carvone	1	0.0801	0.0801	0.5745	0.4451	False
+C04299	D-myo-Inositol 1,2-cyclic phosphate	1	0.0798	0.0798	0.0492	0.0419	False
+C17211	2-Oxo-5-methylthiopentanoic acid	1	0.0797	0.0797	0.2874	-0.7099	False
+C17213	Homomethionine	1	0.0797	0.0797	0.2874	0.7099	False
+C17217	Dihomomethionine	1	0.0797	0.0797	0.2874	0.7099	False
+C17216	2-Oxo-6-methylthiohexanoic acid	1	0.0797	0.0797	0.2874	-0.7099	False
+C11039	2'-Deoxy-5-hydroxymethylcytidine-5'-triphosphate	2	0.0794	0.0397	0.4414	-0.5103	False
+C01151	D-Ribose 1,5-bisphosphate	1	0.0792	0.0792	0.1245	0.2556	False
+C02642	3-Ureidopropionate	2	0.0791	0.0395	0.3328	-0.6716	False
+C16631	alpha-Fluoro-beta-ureidopropionic acid	2	0.0791	0.0395	0.3328	-0.6716	False
+C21029	(R)-3-Ureidoisobutyrate	2	0.0791	0.0395	0.3328	-0.6716	False
+C15541	NDP-glucose	2	0.0791	0.0395	0.3658	-0.3334	False
+C01103	Orotidine 5'-phosphate	2	0.079	0.0395	0.6248	-0.4889	False
+C05302	2-Methoxy-17beta-estradiol	1	0.079	0.079	0.4861	0.5609	False
+C01502	o-Methoxyphenol	1	0.079	0.079	0.4861	0.5609	False
+C05299	2-Methoxyestrone	1	0.079	0.079	0.4861	0.5609	False
+C15572	Guaiacol	1	0.079	0.079	0.4861	0.5609	False
+C05594	3-Methoxy-4-hydroxyphenylethyleneglycol	1	0.079	0.079	0.4861	0.5609	False
+C00613	Protein-L-arginine	1	0.0789	0.0789	0.6181	-0.405	False
+C03022	Protein L-citrulline	1	0.0789	0.0789	0.6181	0.405	False
+C04735	Apo-[acetyl-CoA:carbon-dioxide ligase (ADP-forming)]	1	0.0789	0.0789	0.5606	0.439	False
+C04681	[Acetyl-CoA:carbon-dioxide ligase (ADP-forming)]	1	0.0789	0.0789	0.5606	-0.439	False
+C06249	Apo-[carboxylase]	1	0.0789	0.0789	0.5606	0.439	False
+C03922	2-Deoxystreptamine antibiotic	1	0.0786	0.0786	0.2302	0.0147	False
+C04504	N3-Acetyl-2-deoxystreptamine antibiotic	1	0.0786	0.0786	0.2302	-0.0147	False
+C14151	delta-Tocopherol	1	0.0782	0.0782	0.5027	-0.4945	False
+C14152	beta-Tocopherol	1	0.0782	0.0782	0.5027	0.4945	False
+C14156	delta-Tocotrienol	1	0.0782	0.0782	0.5027	-0.4945	False
+C14155	gamma-Tocotrienol	1	0.0782	0.0782	0.5027	-0.4945	False
+C14153	alpha-Tocotrienol	1	0.0782	0.0782	0.5027	0.4945	False
+C02477	alpha-Tocopherol	1	0.0782	0.0782	0.5027	0.4945	False
+C14154	beta-Tocotrienol	1	0.0782	0.0782	0.5027	0.4945	False
+C02483	gamma-Tocopherol	1	0.0782	0.0782	0.5027	-0.4945	False
+C05702	O-Phosphorylhomoserine	1	0.0782	0.0782	0.4191	0.0289	False
+C08735	2-Chloro-4-hydroxy-6-amino-1,3,5-triazine	1	0.0778	0.0778	0.6273	0.4346	False
+C08737	Melamine	1	0.0778	0.0778	0.6273	-0.4346	False
+C06560	Deisopropyldeethylatrazine	1	0.0778	0.0778	0.6273	-0.4346	False
+C06551	Atrazine	1	0.0778	0.0778	0.6273	-0.4346	False
+C08733	Ammeline	1	0.0778	0.0778	0.6273	0.4346	False
+C06552	Hydroxyatrazine	1	0.0778	0.0778	0.6273	0.4346	False
+C02146	Dialkyl ketone	1	0.0772	0.0772	0.5748	0.4846	False
+C02623	2,2-Dialkylglycine	1	0.0772	0.0772	0.5748	-0.4846	False
+C03824	2-Aminomuconate semialdehyde	2	0.0771	0.0385	0.527	0.3599	False
+C04642	2-Hydroxy-5-carboxymethylmuconate semialdehyde	2	0.0769	0.0384	0.5937	-0.0537	False
+C05852	2-Hydroxyphenylacetate	1	0.0766	0.0766	0.0393	-0.3634	False
+C03440	cis-4-Hydroxy-D-proline	2	0.0763	0.0382	0.0746	-0.7712	False
+C00177	Cyanide ion	2	0.076	0.038	0.1708	-0.2559	False
+C03090	5-Phosphoribosylamine	2	0.0759	0.0379	0.645	-0.4243	False
+C19845	Pimeloyl-[acyl-carrier protein]	1	0.0751	0.0751	0.3486	0.5912	False
+C02041	Eicosanoyl-CoA	2	0.0742	0.0371	0.306	-0.5014	False
+C03641	Sterol 3-beta-D-glucoside	1	0.074	0.074	0.5698	0.5016	False
+C02430	L-Methionyl-tRNA	2	0.0738	0.0369	0.6364	0.3015	False
+C05580	3,4-Dihydroxymandelate	2	0.0729	0.0365	0.0723	-0.1042	False
+C04712	(7R)-7-(5-Carboxy-5-oxopentanoyl)aminocephalosporinate	1	0.0727	0.0727	0.5597	0.5002	False
+C03564	1-Pyrroline-2-carboxylate	1	0.0727	0.0727	0.5597	0.5002	False
+C04282	1-Pyrroline-4-hydroxy-2-carboxylate	1	0.0727	0.0727	0.5597	0.5002	False
+C04484	4-Carboxy-2-hydroxymuconate semialdehyde	1	0.0726	0.0726	0.0443	-0.2663	False
+C18345	4-Carboxy-2-hydroxy-6-methoxy-6-oxohexa-2,4-dienoate	1	0.0726	0.0726	0.0443	-0.2663	False
+C03150	Nicotinamide-beta-riboside	2	0.0725	0.0363	0.0152	-0.4349	False
+C05841	Nicotinate D-ribonucleoside	2	0.0725	0.0363	0.0152	-0.4349	False
+C22438	3,5-Dehydroshikimate	1	0.0724	0.0724	0.7421	0.1254	False
+C05619	5-Hydroxyferulic acid	1	0.0716	0.0716	0.7404	0.2379	False
+C04783	cis-4,5-Dihydroxycyclohexa-1(6),2-diene-1,2-dicarboxylate	1	0.0714	0.0714	0.5501	0.4936	False
+C01606	Phthalate	1	0.0714	0.0714	0.5501	-0.4936	False
+C21750	5-Fluorodeoxyuridine diphosphate	3	0.071	0.0237	0.5701	-0.1452	False
+C00705	dCDP	3	0.071	0.0237	0.5701	-0.1452	False
+C04051	5-Amino-4-imidazolecarboxyamide	1	0.0709	0.0709	0.4108	-0.1064	False
+C05267	3-Oxooctanoyl-CoA	2	0.0708	0.0354	0.2208	-0.3388	False
+C05259	3-Oxopalmitoyl-CoA	2	0.0708	0.0354	0.2208	-0.3388	False
+C16330	3-Oxo-OPC8-CoA	2	0.0708	0.0354	0.2208	-0.3388	False
+C05261	3-Oxotetradecanoyl-CoA	2	0.0708	0.0354	0.2208	-0.3388	False
+C16334	3-Oxo-OPC6-CoA	2	0.0708	0.0354	0.2208	-0.3388	False
+C16338	3-Oxo-OPC4-CoA	2	0.0708	0.0354	0.2208	-0.3388	False
+C05265	3-Oxodecanoyl-CoA	2	0.0708	0.0354	0.2208	-0.3388	False
+C05263	3-Oxododecanoyl-CoA	2	0.0708	0.0354	0.2208	-0.3388	False
+C04142	Protein glutamate methyl ester	2	0.0707	0.0353	0.397	0.4856	False
+C03794	N6-(1,2-Dicarboxyethyl)-AMP	2	0.0704	0.0352	0.5051	0.3194	False
+C12248	5-Hydroxy-2-oxo-4-ureido-2,5-dihydro-1H-imidazole-5-carboxylate	1	0.0704	0.0704	0.0778	0.6998	False
+C03633	Peptidylproline (omega=0)	1	0.07	0.07	0.6395	0.1526	False
+C03798	Peptidylproline (omega=180)	1	0.07	0.07	0.6395	-0.1526	False
+C04419	Carboxybiotin-carboxyl-carrier protein	1	0.0697	0.0697	0.6389	0.2935	False
+C00662	Reduced adrenal ferredoxin	1	0.0694	0.0694	0.0235	-0.0327	False
+C00667	Oxidized adrenal ferredoxin	1	0.0694	0.0694	0.0235	0.0327	False
+C03410	N-Glycoloyl-neuraminate	1	0.0682	0.0682	0.1956	-0.1729	False
+C03691	CMP-N-glycoloylneuraminate	1	0.0682	0.0682	0.1956	0.1729	False
+C01064	CMP-N-acylneuraminate	1	0.0682	0.0682	0.1956	0.1729	False
+C00128	CMP-N-acetylneuraminate	1	0.0682	0.0682	0.1956	0.1729	False
+C00591	N-Acylneuraminate	1	0.0682	0.0682	0.1956	-0.1729	False
+C06379	N-Acyl-D-glutamate	1	0.0675	0.0675	0.6098	0.0041	False
+C00355	3,4-Dihydroxy-L-phenylalanine	3	0.0665	0.0222	0.0162	0.1045	False
+C01596	Maleamate	1	0.0661	0.0661	0.5786	0.178	False
+C05484	Pregnanediol	1	0.0659	0.0659	0.3488	-0.7271	False
+C05481	Cortolone	1	0.0659	0.0659	0.3488	-0.7271	False
+C05482	Cortol	1	0.0659	0.0659	0.3488	-0.7271	False
+C05483	3alpha,20alpha,21-Trihydroxy-5beta-pregnan-11-one	1	0.0659	0.0659	0.3488	-0.7271	False
+C02625	2,4-Dichlorophenol	1	0.0646	0.0646	0.2338	-0.1959	False
+C02933	3,5-Dichlorocatechol	1	0.0646	0.0646	0.2338	0.1959	False
+C02124	4-Chlorophenol	1	0.0646	0.0646	0.2338	-0.1959	False
+C01353	Carbonic acid	1	0.0643	0.0643	0.6758	0.0053	False
+C04076	L-2-Aminoadipate 6-semialdehyde	3	0.0639	0.0213	0.146	0.6911	False
+C06056	4-Hydroxy-L-threonine	1	0.0639	0.0639	0.4409	-0.2156	False
+C15577	N-Acetyl-beta-D-galactosaminyl-(1->4)-beta-D-glucuronosylproteoglycan	1	0.0638	0.0638	0.7111	0.2414	False
+C15578	beta-D-Glucuronosyl-(1->3)-N-acetyl-beta-D-galactosaminyl-(1->4)-beta-D-glucuronosylproteoglycan	1	0.0638	0.0638	0.7111	-0.2414	False
+C16172	(6Z,9Z,12Z,15Z,18Z)-Tetracosapentaenoyl-CoA	2	0.0634	0.0317	0.0802	-0.5401	False
+C16168	(6Z,9Z,12Z,15Z,18Z,21Z)-Tetracosahexaenoyl-CoA	2	0.0634	0.0317	0.0802	-0.5401	False
+C04800	D-Glucuronyl-N-acetyl-1,3-beta-D-galactosaminylproteoglycan	1	0.0634	0.0634	0.7146	0.2414	False
+C04913	N-Acetyl-beta-D-galactosaminyl-1,4-beta-D-glucuronyl-N-acetyl-1,3-beta-D-galactosaminylproteoglycan	1	0.0634	0.0634	0.7146	-0.2414	False
+C03170	Trypanothione disulfide	1	0.0633	0.0633	0.1155	0.3431	False
+C02090	Trypanothione	1	0.0633	0.0633	0.1155	-0.3431	False
+C16664	Tryparedoxin disulfide	1	0.0633	0.0633	0.1155	0.3431	False
+C16663	Tryparedoxin	1	0.0633	0.0633	0.1155	-0.3431	False
+C06658	Proclavaminic acid	1	0.063	0.063	0.7177	0.2414	False
+C06660	Clavaminic acid	1	0.063	0.063	0.7177	-0.2414	False
+C06657	Guanidinoproclavaminic acid	1	0.063	0.063	0.7177	-0.2414	False
+C06656	Deoxyguanidinoproclavaminic acid	1	0.063	0.063	0.7177	0.2414	False
+C04599	1-Methyl-4-phenyl-1,2,3,6-tetrahydropyridine	1	0.0625	0.0625	0.2746	-0.4304	False
+C04731	1-Methyl-4-phenyl-1,2,3,6-tetrahydropyridine N-oxide	1	0.0625	0.0625	0.2746	0.4304	False
+C02846	N,N-Dimethylaniline	1	0.0625	0.0625	0.2746	-0.4304	False
+C01183	N,N-Dimethylaniline N-oxide	1	0.0625	0.0625	0.2746	0.4304	False
+C16545	Tamoxifen N-oxide	1	0.0625	0.0625	0.2746	0.4304	False
+C06139	GQ1	1	0.0625	0.0625	0.1703	-0.5718	False
+C16591	3-Carbamoyl-2-phenylpropionic acid	1	0.0624	0.0624	0.3194	0.3028	False
+C11150	Trichloroacetate	1	0.0624	0.0624	0.3194	0.3028	False
+C05828	Methylimidazoleacetic acid	1	0.0624	0.0624	0.3194	0.3028	False
+C00861	L-Rhamnulose	2	0.0622	0.0311	0.5602	0.0367	False
+C01231	alpha-D-Glucose 1,6-bisphosphate	1	0.0619	0.0619	0.0281	-0.0511	False
+C02741	Phosphoribosyl-AMP	2	0.0619	0.0309	0.5075	0.0674	False
+C02010	Blasticidin S	1	0.0618	0.0618	0.0306	0.0511	False
+C03860	Deaminohydroxyblasticidin S	1	0.0618	0.0618	0.0306	-0.0511	False
+C05176	(S)-N-Methylcoclaurine	1	0.0616	0.0616	0.1172	-0.7785	False
+C02351	o-Benzoquinone	1	0.0616	0.0616	0.1172	0.7785	False
+C05579	Indole-5,6-quinone	1	0.0616	0.0616	0.1172	0.7785	False
+C05578	5,6-Dihydroxyindole	1	0.0616	0.0616	0.1172	-0.7785	False
+C16828	Caffeoquinone	1	0.0616	0.0616	0.1172	0.7785	False
+C00472	p-Benzoquinone	1	0.0616	0.0616	0.1172	0.7785	False
+C05202	3'-Hydroxy-N-methyl-(S)-coclaurine	1	0.0616	0.0616	0.1172	0.7785	False
+C02713	N-Acetylmuramate	1	0.0615	0.0615	0.6171	-0.1135	False
+C02999	N-Acetylmuramoyl-Ala	1	0.0615	0.0615	0.6171	0.1135	False
+C02839	L-Tyrosyl-tRNA(Tyr)	1	0.0613	0.0613	0.0675	-0.0661	False
+C00787	tRNA(Tyr)	1	0.0613	0.0613	0.0675	0.0661	False
+C00825	Kanamycin B	1	0.0613	0.0613	0.0113	-0.3737	False
+C03154	N6'-Acetylkanamycin-B	1	0.0613	0.0613	0.0113	0.3737	False
+C00531	Itaconyl-CoA	1	0.0601	0.0601	0.2329	-0.4465	False
+C00490	Itaconate	1	0.0601	0.0601	0.2329	0.4465	False
+C08830	24-Methylidenecycloartanol	1	0.0593	0.0593	0.667	-0.2193	False
+C01902	Cycloartenol	1	0.0593	0.0593	0.667	0.2193	False
+C05437	Zymosterol	1	0.0593	0.0593	0.667	0.2193	False
+C04525	Fecosterol	1	0.0593	0.0593	0.667	-0.2193	False
+C17339	4-Cholesten-7alpha,12alpha-diol-3-one	1	0.0587	0.0587	0.6298	-0.4163	False
+C02940	3-Oxo-5alpha-steroid	1	0.0587	0.0587	0.6298	-0.4163	False
+C05458	7alpha,12alpha-Dihydroxy-5alpha-cholestan-3-one	1	0.0587	0.0587	0.6298	0.4163	False
+C03373	Aminoimidazole ribotide	2	0.058	0.029	0.4629	-0.3124	False
+C02357	2-Chlorobenzoate	1	0.058	0.058	0.4057	-0.6531	False
+C10517	2-(alpha-D-Glucosyl)-sn-glycerol 3-phosphate	2	0.058	0.029	0.6913	-0.1236	False
+C18672	Methylmercury	1	0.0578	0.0578	0.6066	0.178	False
+C01343	Alkylmercury	1	0.0578	0.0578	0.6066	0.178	False
+C04332	6,7-Dimethyl-8-(D-ribityl)lumazine	1	0.057	0.057	0.7216	-0.2232	False
+C04732	5-Amino-6-(1-D-ribitylamino)uracil	1	0.057	0.057	0.7216	0.2232	False
+C04847	alpha-D-Galactosyl-1,3-beta-D-galactosyl-1,4-N-acetyl-D-glucosamine	1	0.0568	0.0568	0.6329	0.4094	False
+C04855	alpha-D-Galactosyl-1,3-beta-D-galactosyl-1,4-N-acetyl-D-glucosaminyl-R	1	0.0568	0.0568	0.6329	0.4094	False
+C00694	beta-D-Galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-R	1	0.0568	0.0568	0.6329	-0.4094	False
+C01958	Steryl ester	1	0.0566	0.0566	0.6132	-0.1932	False
+C00976	GDP-D-mannuronate	1	0.0553	0.0553	0.4761	-0.3426	False
+C04717	(9Z,11E)-(13S)-13-Hydroperoxyoctadeca-9,11-dienoic acid	1	0.0553	0.0553	0.6249	-0.1932	False
+C03296	N2-Succinyl-L-arginine	2	0.0553	0.0276	0.3256	-0.0043	False
+C07215	o-Toluate	1	0.055	0.055	0.4658	0.047	False
+C07211	m-Methylbenzoate	1	0.055	0.055	0.4658	0.047	False
+C03067	3-Hydroxybenzaldehyde	1	0.055	0.055	0.4658	-0.047	False
+C01454	Toluate	1	0.055	0.055	0.4658	0.047	False
+C05309	Semiquinone	2	0.0547	0.0273	0.0987	0.842	False
+C03281	Kanamycin A 3'-phosphate	1	0.0541	0.0541	0.0247	0.5972	False
+C01822	Kanamycin A	1	0.0541	0.0541	0.0247	-0.5972	False
+C17558	di-trans,poly-cis-Undecaprenol	1	0.0539	0.0539	0.5849	-0.0228	False
+C06758	p-Tolualdehyde	2	0.0533	0.0267	0.3033	0.0741	False
+C07209	3-Methylbenzaldehyde	2	0.0533	0.0267	0.3033	0.0741	False
+C07214	2-Methylbenzaldehyde	2	0.0533	0.0267	0.3033	0.0741	False
+C04083	N6-(Delta2-Isopentenyl)-adenine	1	0.053	0.053	0.6446	-0.4328	False
+C07330	3-Methyl-2-butenal	1	0.053	0.053	0.6446	0.4328	False
+C12525	5alpha-Androstan-3beta,17beta-diol	1	0.0525	0.0525	0.093	-0.0533	False
+C00522	(R)-Pantoate	2	0.0519	0.0259	0.5172	0.425	False
+C01648	tRNA(Phe)	1	0.0518	0.0518	0.2534	0.4428	False
+C03511	L-Phenylalanyl-tRNA(Phe)	1	0.0518	0.0518	0.2534	-0.4428	False
+C01286	2-Dehydro-3-deoxy-6-phospho-D-galactonate	2	0.0518	0.0259	0.214	-0.6545	False
+C03196	(S)-2-Hydroxyglutarate	1	0.0513	0.0513	0.6332	-0.4328	False
+C01112	D-Arabinose 5-phosphate	2	0.0511	0.0255	0.3775	-0.4927	False
+C06564	Penicillin N	1	0.0509	0.0509	0.4458	0.3145	False
+C06741	Feruloyl-polysaccharide	1	0.05	0.05	0.1976	0.5433	False
+C00420	Polysaccharide	1	0.05	0.05	0.1976	-0.5433	False
+C01138	Streptomycin 6-phosphate	2	0.0499	0.0249	0.5636	0.7498	False
+C04524	2-Protocatechoylphloroglucinolcarboxylate	1	0.0488	0.0488	0.4799	0.0795	False
+C02872	Peptide diphthamide	1	0.0484	0.0484	0.4751	-0.2561	False
+C04339	Peptide N-(ADP-D-ribosyl)diphthamide	1	0.0484	0.0484	0.4751	0.2561	False
+C02814	Benzene-1,2,4-triol	1	0.0477	0.0477	0.2786	-0.5676	False
+C03057	2-Carboxybenzaldehyde	1	0.0476	0.0476	0.1338	0.6892	False
+C05527	3-Sulfinylpyruvate	1	0.0468	0.0468	0.0499	0.0442	False
+C06032	D-erythro-3-Methylmalate	1	0.0463	0.0463	0.5462	0.5089	False
+C02370	4-Chlorobenzoate	1	0.0462	0.0462	0.5722	0.7701	False
+C01147	2-Hydroxycyclohexan-1-one	1	0.0458	0.0458	0.0483	-0.7608	False
+C00414	Cyclohexanone	1	0.0458	0.0458	0.0483	-0.7608	False
+C12314	1-Oxa-2-oxo-3-hydroxycycloheptane	1	0.0458	0.0458	0.0483	0.7608	False
+C03356	3-Phospho-D-erythronate	1	0.0457	0.0457	0.6688	-0.3447	False
+C00631	2-Phospho-D-glycerate	1	0.0457	0.0457	0.6688	-0.3447	False
+C04309	Phosphoenol-4-deoxy-3-tetrulosonate	1	0.0457	0.0457	0.6688	0.3447	False
+C01114	L-Arabinono-1,4-lactone	2	0.0451	0.0225	0.5639	0.2214	False
+C12203	5-Hydroxyferuloyl-CoA	2	0.0436	0.0218	0.2781	-0.551	False
+C03715	O-Alkylglycerone phosphate	1	0.0432	0.0432	0.5644	-0.0701	False
+C03372	Acylglycerone phosphate	1	0.0432	0.0432	0.5644	0.0701	False
+C03129	Long-chain acid anion	1	0.0432	0.0432	0.5644	-0.0701	False
+C00339	Long-chain alcohol	1	0.0432	0.0432	0.5644	0.0701	False
+C00545	L-Arabinonate	2	0.043	0.0215	0.5164	-0.1254	False
+C00831	Pantetheine	1	0.0426	0.0426	0.7124	-0.1619	False
+C04079	N-((R)-Pantothenoyl)-L-cysteine	1	0.0426	0.0426	0.7124	-0.1619	False
+C03240	6-Deoxyerythronolide B	1	0.0425	0.0425	0.5859	0.3246	False
+C04352	(R)-4'-Phosphopantothenoyl-L-cysteine	3	0.0422	0.0141	0.7123	0.1622	False
+C00544	Homogentisate	2	0.0421	0.021	0.3945	-0.5209	False
+C03110	DNA N4-methylcytosine	1	0.042	0.042	0.339	0.487	False
+C00370	Sterol	2	0.0419	0.0209	0.1359	-0.7278	False
+C20378	Enoylpimeloyl-[acp] methyl ester	1	0.0413	0.0413	0.5281	-0.7701	False
+C19846	Pimeloyl-[acyl-carrier protein] methyl ester	1	0.0413	0.0413	0.5281	0.7701	False
+C20374	Enoylglutaryl-[acp] methyl ester	1	0.0413	0.0413	0.5281	-0.7701	False
+C18054	2-Amino-2-deoxyisochorismate	1	0.0406	0.0406	0.3644	-0.4104	False
+C00295	Orotate	1	0.0406	0.0406	0.6005	0.479	False
+C03028	Thiamin triphosphate	1	0.0404	0.0404	0.0347	0.2138	False
+C04666	D-erythro-1-(Imidazol-4-yl)glycerol 3-phosphate	1	0.0402	0.0402	0.6122	-0.4277	False
+C06023	D-Glucosaminide	1	0.04	0.04	0.3951	0.0795	False
+C00676	Deoxynucleoside 5'-phosphate	1	0.0399	0.0399	0.4047	0.0795	False
+C01407	Benzene	1	0.0397	0.0397	0.5188	-0.7701	False
+C04091	cis-1,2-Dihydrobenzene-1,2-diol	1	0.0397	0.0397	0.5188	0.7701	False
+C03892	Phosphatidylglycerophosphate	2	0.0379	0.019	0.5959	-0.1794	False
+C04494	Guanosine 3'-diphosphate 5'-triphosphate	2	0.0377	0.0188	0.4685	0.1399	False
+C06426	(6Z,9Z,12Z)-Octadecatrienoic acid	1	0.0371	0.0371	0.3868	-0.0156	False
+C06428	(5Z,8Z,11Z,14Z,17Z)-Icosapentaenoic acid	1	0.0371	0.0371	0.3868	-0.0156	False
+C16165	(5Z,8Z,11Z,14Z,17Z)-Icosapentaenoyl-CoA	1	0.0371	0.0371	0.3868	0.0156	False
+C03242	Dihomo-gamma-linolenate	1	0.0371	0.0371	0.3868	-0.0156	False
+C02249	Arachidonyl-CoA	1	0.0371	0.0371	0.3868	0.0156	False
+C06425	Icosanoic acid	1	0.0371	0.0371	0.3868	-0.0156	False
+C06429	(4Z,7Z,10Z,13Z,16Z,19Z)-Docosahexaenoic acid	1	0.0371	0.0371	0.3868	-0.0156	False
+C16269	(+)-epi-Isozizaene	1	0.037	0.037	0.3098	0.4674	False
+C21751	5-Fluorodeoxyuridine triphosphate	2	0.0367	0.0183	0.4345	0.4715	False
+C16248	2,6-Dibromohydroquinone	1	0.0364	0.0364	0.3376	0.4204	False
+C15505	2,3,5,6-Tetrachlorophenol	1	0.0364	0.0364	0.3376	-0.4204	False
+C18933	Chloranil	1	0.0364	0.0364	0.3376	0.4204	False
+C03434	Tetrachlorohydroquinone	1	0.0364	0.0364	0.3376	0.4204	False
+C02575	Pentachlorophenol	1	0.0364	0.0364	0.3376	-0.4204	False
+C16832	[Protein]-N6-[(R)-dihydrolipoyl]-L-lysine	2	0.0359	0.018	0.215	-0.2023	False
+C01302	1-(2-Carboxyphenylamino)-1-deoxy-D-ribulose 5-phosphate	2	0.0355	0.0178	0.5344	-0.3781	False
+C16143	(1E,4S,5E,7R)-Germacra-1(10),5-dien-11-ol	1	0.0348	0.0348	0.2713	0.4674	False
+C16286	Geosmin	1	0.0348	0.0348	0.2713	0.4674	False
+C13635	4-Hydroxyphenacyl alcohol	1	0.0344	0.0344	0.1006	-0.7555	False
+C04916	N-(5'-Phospho-D-1'-ribulosylformimino)-5-amino-1-(5''-phospho-D-ribosyl)-4-imidazolecarboxamide	1	0.0336	0.0336	0.5843	0.5322	False
+C17023	Sulfur donor	1	0.033	0.033	0.1428	0.7238	False
+C03657	1,4-Dihydroxy-2-naphthoate	2	0.0327	0.0164	0.4688	0.3547	False
+C02269	Deoxynucleoside	2	0.0325	0.0162	0.3706	0.1231	False
+C22160	[Lipoyl-carrier protein E2]-N6-octanoyl-L-lysine	2	0.0324	0.0162	0.5881	-0.3718	False
+C16236	[Protein]-N6-(octanoyl)-L-lysine	2	0.0324	0.0162	0.5881	-0.3718	False
+C22159	[Glycine cleavage system H]-N6-octanoyl-L-lysine	2	0.0324	0.0162	0.5881	-0.3718	False
+C03263	Coproporphyrinogen III	2	0.0318	0.0159	0.0413	-0.0788	False
+C16638	O-Phosphoseryl-tRNA(Sec)	2	0.0312	0.0156	0.0428	-0.405	False
+C02682	Ferricytochrome c3	1	0.0301	0.0301	0.4535	-0.1091	False
+C02684	Ferrocytochrome c3	1	0.0301	0.0301	0.4535	0.1091	False
+C21031	5-Hydroxymethylcytosine in DNA	1	0.0297	0.0297	0.5992	-0.2362	False
+C20776	N-Acetylaspartylglutamylglutamate	1	0.0295	0.0295	0.2134	-0.7505	False
+C00836	Sphinganine	2	0.0266	0.0133	0.1595	-0.6689	False
+C16618	6-Thioxanthine 5'-monophosphate	2	0.0264	0.0132	0.613	0.1435	False
+C00446	alpha-D-Galactose 1-phosphate	2	0.0262	0.0131	0.0768	-0.1131	False
+C00700	XTP	1	0.0256	0.0256	0.101	0.3022	False
+C01261	P1,P4-Bis(5'-guanosyl) tetraphosphate	1	0.0256	0.0256	0.101	-0.3022	False
+C06198	P1,P4-Bis(5'-uridyl) tetraphosphate	1	0.0256	0.0256	0.101	-0.3022	False
+C04392	P1,P4-Bis(5'-xanthosyl) tetraphosphate	1	0.0256	0.0256	0.101	-0.3022	False
+C04840	3beta-Hydroxy-4beta-methyl-5alpha-cholest-7-ene-4alpha-carboxylate	1	0.0251	0.0251	0.1481	-0.5674	False
+C22111	3beta-Hydroxysteroid-4alpha-carboxylate	1	0.0251	0.0251	0.1481	-0.5674	False
+C04453	4alpha-Methyl-5alpha-cholest-7-en-3-one	1	0.0251	0.0251	0.1481	0.5674	False
+C17022	O-Phosphoseryl-tRNA(Cys)	2	0.0247	0.0123	0.0284	-0.3989	False
+C03676	3-Hydroxy-cis,cis-muconate	1	0.0238	0.0238	0.2786	0.5676	False
+C00684	2-Dehydro-3-deoxy-L-arabinonate	2	0.0235	0.0118	0.0545	-0.2575	False
+C04211	N(6)-[(Indol-3-yl)acetyl]-L-lysine	1	0.023	0.023	0.0615	0.3435	False
+C03956	Oligoglycosylglucosylceramide	1	0.0222	0.0222	0.1459	-0.6892	False
+C03018	Oligoglycosylglucose	1	0.0222	0.0222	0.1459	0.6892	False
+C06580	2,3-Dihydroxy-p-cumate	1	0.0222	0.0222	0.0588	0.3435	False
+C06579	cis-2,3-Dihydroxy-2,3-dihydro-p-cumate	1	0.0222	0.0222	0.0588	-0.3435	False
+C05608	4-Hydroxycinnamyl aldehyde	1	0.0218	0.0218	0.0554	-0.3435	False
+C02394	Cinnamyl alcohol	1	0.0218	0.0218	0.0554	0.3435	False
+C12204	5-Hydroxyconiferaldehyde	1	0.0218	0.0218	0.0554	-0.3435	False
+C10945	Caffeic aldehyde	1	0.0218	0.0218	0.0554	-0.3435	False
+C00903	Cinnamaldehyde	1	0.0218	0.0218	0.0554	-0.3435	False
+C12206	Caffeyl alcohol	1	0.0218	0.0218	0.0554	0.3435	False
+C04302	N-(5-Phospho-D-ribosyl)anthranilate	2	0.0217	0.0108	0.3935	-0.3903	False
+C00665	beta-D-Fructose 2,6-bisphosphate	1	0.0209	0.0209	0.0738	0.5674	False
+C06027	L-erythro-3-Methylmalyl-CoA	1	0.0208	0.0208	0.0946	0.6831	False
+C04555	Dehydroepiandrosterone sulfate	1	0.0202	0.0202	0.0916	-0.6831	False
+C18043	Cholesterol sulfate	1	0.0202	0.0202	0.0916	0.6831	False
+C18044	3beta-Hydroxypregn-5-en-20-one sulfate	1	0.0202	0.0202	0.0916	0.6831	False
+C00701	Base	1	0.0197	0.0197	0.135	-0.6528	False
+C06326	(2S)-2-{[1-(R)-Carboxyethyl]amino}pentanoate	1	0.0189	0.0189	0.0826	-0.6831	False
+C01826	L-Norvaline	1	0.0189	0.0189	0.0826	0.6831	False
+C00864	Pantothenate	2	0.0185	0.0092	0.2861	0.5949	False
+C05931	N-Succinyl-L-glutamate	2	0.0181	0.009	0.3117	-0.0519	False
+C07635	Epiandrosterone	1	0.0174	0.0174	0.0776	-0.6831	False
+C02934	3-Dehydrosphinganine	1	0.0173	0.0173	0.1954	0.6528	False
+C01212	UDP-N-acetylmuramoyl-L-alanine	2	0.0171	0.0086	0.5391	-0.3257	False
+C04896	5-(5-Phospho-D-ribosylaminoformimino)-1-(5-phosphoribosyl)-imidazole-4-carboxamide	2	0.0163	0.0081	0.2053	-0.0143	False
+C01841	Pentalenene	1	0.0158	0.0158	0.4274	0.3706	False
+C01159	2,3-Bisphospho-D-glycerate	1	0.0151	0.0151	0.0588	0.6528	False
+C22442	dZDP	2	0.0149	0.0075	0.2187	-0.7091	False
+C01566	Cyanamide	1	0.0148	0.0148	0.4403	0.3706	False
+C01288	N-Acetyl-D-glucosaminylphosphatidylinositol	1	0.0142	0.0142	0.4992	-0.3686	False
+C03136	N-Acetyl-D-hexosamine	1	0.0142	0.0142	0.1114	-0.5676	False
+C18060	N-Acetyl-alpha-D-galactosamine 1-phosphate	1	0.0142	0.0142	0.1114	0.5676	False
+C18055	N-Acetyl-alpha-D-hexosamine 1-phosphate	1	0.0142	0.0142	0.1114	0.5676	False
+C04932	Lipid A disaccharide	2	0.0141	0.0071	0.3466	0.378	False
+C17010	Dehypoxanthine futalosine	1	0.0139	0.0139	0.0954	0.5676	False
+C16999	Futalosine	1	0.0139	0.0139	0.0954	-0.5676	False
+C15667	5-Carboxyamino-1-(5-phospho-D-ribosyl)imidazole	2	0.0131	0.0066	0.2285	0.3225	False
+C22112	4alpha-Carboxy-5alpha-cholesta-8,24-dien-3beta-ol	1	0.0125	0.0125	0.1481	-0.5674	False
+C15816	3-Keto-4-methylzymosterol	1	0.0125	0.0125	0.1481	0.5674	False
+C01189	Lathosterol	1	0.0125	0.0125	0.1481	-0.5674	False
+C22136	Zymosterone	1	0.0125	0.0125	0.1481	0.5674	False
+C05111	Methostenol	1	0.0125	0.0125	0.1481	0.5674	False
+C15808	4alpha-Methylzymosterol-4-carboxylate	1	0.0125	0.0125	0.1481	-0.5674	False
+C05897	Undecaprenyl-diphospho-N-acetylmuramoyl-L-alanyl-D-glutamyl-meso-2,6-diaminopimeloyl-D-alanyl-D-alanine	2	0.0122	0.0061	0.4984	-0.3081	False
+C04851	MurAc(oyl-L-Ala-D-gamma-Glu-L-Lys-D-Ala-D-Ala)-diphospho-undecaprenol	2	0.0122	0.0061	0.4984	-0.3081	False
+C00931	Porphobilinogen	2	0.0107	0.0054	0.509	0.0271	False
+C06407	Precorrin 4	2	0.0106	0.0053	0.1368	-0.4008	False
+C03197	(S)-3-Hydroxybutanoate	1	0.0103	0.0103	0.1086	-0.5674	False
+C01087	(R)-2-Hydroxyglutarate	1	0.0103	0.0103	0.1086	0.5674	False
+C03797	Oxidized Photinus luciferin	1	0.0098	0.0098	0.0977	0.5674	False
+C02740	Photinus luciferin	1	0.0098	0.0098	0.0977	-0.5674	False
+C01294	1-Guanidino-1-deoxy-scyllo-inositol 4-phosphate	1	0.0096	0.0096	0.4037	0.3706	False
+C01283	1-Amino-1-deoxy-scyllo-inositol 4-phosphate	2	0.0096	0.0048	0.4037	-0.3706	False
+C01785	Benzenediol	1	0.0095	0.0095	0.1174	-0.5674	False
+C00318	L-Carnitine	1	0.0092	0.0092	0.4031	-0.3686	False
+C02990	L-Palmitoylcarnitine	1	0.0092	0.0092	0.4031	0.3686	False
+C00692	UDP-N-acetylmuramoyl-L-alanyl-D-glutamate	2	0.0092	0.0046	0.342	0.5617	False
+C11435	4-(Cytidine 5'-diphospho)-2-C-methyl-D-erythritol	2	0.0088	0.0044	0.039	0.1127	False
+C03492	D-4'-Phosphopantothenate	2	0.0083	0.0042	0.593	-0.3804	False
+C00669	gamma-L-Glutamyl-L-cysteine	2	0.0073	0.0037	0.0901	0.1049	False
+C21015	gamma-L-Glutamyl-L-2-aminobutyrate	2	0.0073	0.0037	0.0901	0.1049	False
+C04702	UDPMurNAc(oyl-L-Ala-D-gamma-Glu-L-Lys-D-Ala-D-Ala)	2	0.0067	0.0034	0.2523	-0.1	False
+C04882	UDP-N-acetylmuramoyl-L-alanyl-D-glutamyl-6-carboxy-L-lysyl-D-alanyl-D-alanine	2	0.0067	0.0034	0.2523	-0.1	False
+C03442	dTDP-L-dihydrostreptose	1	0.0066	0.0066	0.4025	-0.4008	False
+C04767	O-(1->4)-alpha-L-Dihydrostreptosyl-streptidine 6-phosphate	1	0.0066	0.0066	0.4025	0.4008	False
+C01121	Streptidine 6-phosphate	1	0.0066	0.0066	0.4025	-0.4008	False
+C04877	UDP-N-acetylmuramoyl-L-alanyl-gamma-D-glutamyl-meso-2,6-diaminopimelate	2	0.0052	0.0026	0.0317	-0.5305	False
+C11436	2-Phospho-4-(cytidine 5'-diphospho)-2-C-methyl-D-erythritol	2	0.0049	0.0025	0.0225	0.0096	False
+C16149	(3Z)-4-(2-Carboxyphenyl)-2-oxobut-3-enoate	2	0.0044	0.0022	0.0625	0.1648	False
+C01275	(3E)-4-(2-Carboxyphenyl)-2-oxobut-3-enoate	2	0.0044	0.0022	0.0625	0.1648	False
+C11453	2-C-Methyl-D-erythritol 2,4-cyclodiphosphate	2	0.0021	0.001	0.0059	-0.1052	False
+C11630	15,16-Dihydrobiliverdin	2	0.0011	0.0006	0.1174	-0.0229	False
+C01996	Acetylcholine	1	0.0006	0.0006	0.0	-0.0591	False
+C06655	L-N2-(2-Carboxyethyl)arginine	1	0.0	0.0	0.4047	0.399	False
+C00940	2-Oxoglutaramate	1	0.0	0.0	0.4023	0.3859	False
+C01214	1-Amino-1-deoxy-scyllo-inositol	2	0.0	0.0	0.4023	0.3859	False
+C02764	tRNA pseudouridine	1	0.0	0.0			False
+C00868	tRNA uridine	1	0.0	0.0			False

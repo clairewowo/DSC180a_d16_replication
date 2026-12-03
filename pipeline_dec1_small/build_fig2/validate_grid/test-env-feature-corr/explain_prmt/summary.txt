@@ -1,0 +1,74 @@
+Drivers of PRMT-CO2 (C00011) on the grid (6584 cell-weeks, model=map)
+
+Predictor importance (permutation within weeks: 1 - Spearman(original, shuffled)):
+predictor  permutation_importance  spearman_within_week  spearman_pooled  n_orders_using
+      MLD                   0.380                 0.725            0.637              14
+      MCH                   0.275                -0.749           -0.729               4
+      MPO                   0.080                 0.196            0.158              12
+      MTM                   0.039                 0.319            0.204              11
+      MSL                   0.002                 0.293            0.249              11
+      MNT                   0.000                 0.028            0.063               3
+      MO2                   0.000                -0.565           -0.539               3
+      MKD                   0.000                -0.562           -0.327               3
+
+Orders most associated with PRMT-CO2 (Spearman):
+             order  spearman_with_focus  mean_pct  sd_pct
+   Actinomycetales               -0.895     0.695   0.039
+   Burkholderiales               -0.895     0.689   0.039
+ Enterobacteriales               -0.895     0.368   0.021
+     Cyanobacteria               -0.895     1.898   0.106
+   Pseudomonadales               -0.895     1.183   0.066
+   Methylophilales               -0.895     1.382   0.077
+       Vibrionales               -0.895     0.642   0.036
+Sphingobacteriales               -0.895     0.132   0.007
+
+Enzymes explaining most of the variance of PRMT-CO2 (115 enzymes touch it):
+       EC  M_weight  variance_share  sd_contribution                                               main_carriers_in_S1
+ 2.3.1.41     -11.0           0.468            4.373    Legionellales 14%, Flavobacteriales 12%, Enterobacteriales 10%
+1.14.13.1      -5.0           0.358            1.732         Burkholderiales 37%, Rhizobiales 24%, Rhodobacterales 19%
+ 2.3.1.74      -6.0           0.283            1.676             Rhizobiales 16%, Opitutales 11%, Sphingomonadales 11%
+  3.5.1.6      -3.0           0.278            1.320         Rhizobiales 28%, Burkholderiales 27%, Rhodobacterales 23%
+  4.1.1.9      -2.0           0.260            1.382                              Rhizobiales 83%, Rhodobacterales 17%
+  1.2.7.3       1.0           0.093            0.942 Desulfobacterales 37%, Methylophilales 14%, Sphingobacteriales 7%
+  2.5.1.3      -2.0           0.086            0.681          Rhizobiales 9%, Flavobacteriales 7%, Sphingomonadales 7%
+ 3.5.1.54      -1.0           0.073            0.313          Burkholderiales 41%, Rhizobiales 39%, Rhodobacterales 8%
+  1.2.4.4      -7.0           0.065            0.293         Sphingomonadales 29%, Alteromonadales 10%, Bacillales 10%
+ 4.1.1.33      -1.0           0.063            0.749   Flavobacteriales 37%, Legionellales 37%, Sphingobacteriales 11%
+ 4.2.1.41      -1.0           0.062            0.286         Rhizobiales 37%, Pseudomonadales 15%, Burkholderiales 14%
+  1.2.7.7      -3.0           0.060            0.581                                              Methylophilales 100%
+
+Metabolites with the largest PRMT spread (cofactors excluded, >= 5 enzymes):
+                          name  n_ECs     sd  seasonal_share  spearman_with_focus
+                        Oxygen     94 29.926           0.222               -0.813
+                     D-Glucose     27  8.403           0.630               -0.098
+                         FADH2      7  8.256           0.450                0.435
+                           FAD      8  8.210           0.448               -0.435
+                   D-Galactose      6  6.877           0.538               -0.069
+                 D-Glucuronate      5  6.333           0.492                0.205
+          Acyl-carrier protein     17  6.333           0.502               -0.400
+                   L-Glutamate     61  5.356           0.645                0.289
+                       Ammonia     92  4.966           0.099                0.900
+                       Sulfite     16  4.398           0.487                0.542
+                       Acetate     33  4.070           0.278                0.745
+Malonyl-[acyl-carrier protein]      5  4.042           0.562               -0.388
+                           CO2    115  3.692           0.144                1.000
+                beta-D-Glucose      8  3.414           0.630                0.072
+             Hydrochloric acid      9  3.257           0.596               -0.184
+
+Metabolites with the strongest seasonal signal (cofactors excluded, >= 5 enzymes):
+                            name  n_ECs    sd  seasonal_share  spearman_with_focus
+(S)-3-Methyl-2-oxopentanoic acid      5 0.516           0.768                0.082
+         S-Adenosyl-L-methionine     42 2.534           0.760               -0.138
+     3-Methyl-2-oxobutanoic acid      7 0.670           0.758                0.028
+                         Protein      5 0.253           0.755               -0.100
+                 Primary alcohol      5 0.837           0.752               -0.020
+               Phenylacetic acid      6 0.506           0.717                0.260
+     beta-D-Fructose 6-phosphate     13 1.398           0.710                0.003
+                             FMN      7 1.001           0.705               -0.028
+                     Carboxylate     23 2.758           0.699                0.052
+                         Formate     17 2.307           0.697               -0.228
+trans,trans-Farnesyl diphosphate      6 0.322           0.694               -0.150
+                (S)-Lactaldehyde      5 0.933           0.683                0.156
+         Isopentenyl diphosphate      6 0.974           0.680                0.070
+     Acyl-[acyl-carrier protein]      8 0.550           0.673                0.275
+                        Aldehyde     10 1.214           0.670               -0.299
