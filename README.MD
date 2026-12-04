@@ -27,7 +27,7 @@ conda env create -f environment.yml
 conda activate <name_from_file>
 ```
 
-### Description of 16s_processing (folder)
+## Description of 16s_processing (folder)
 This is one of the first steps in our pipeline. Everything else will be described in READMEs in build_fig[#] folders for their corresponding figures. 
 
 Runs process_V6.py, which takes in the original V6 amplicons (fasta-1794098140692_ICM_PML_Bv6.fa), downloads OTUs from greengenes, classifies sequences, keeps only the paper's 24 orders. 
