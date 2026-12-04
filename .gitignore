@@ -2,3 +2,7 @@ data/
 .ipynb_checkpoints/
 gg_13_8_otus/
 gg_intax.fa
+pipeline_dec1_small/build_fig2/grid_ec.csv
+pipeline_dec1_small/copernicus_data/copernicus_output_03-08
+pipeline_dec1_small/build_fig3/ec_inputs_by_year.zip
+pipeline_dec1_small/build_fig3/copernicus_2009-2010/copernicus_data_2009_2010
