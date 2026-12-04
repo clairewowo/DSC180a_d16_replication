@@ -1,18 +1,26 @@
 #!/usr/bin/env python3
-"""Build the model-derived (Copernicus NW-Shelf) predictor table for train_map_pysr.py.
+"""Build the L4 predictor table (Copernicus NW-Shelf reanalysis) used to train MAP.
 
-One row per L4 sampling date, one column per variable, same convention as
-L4_matched_satellite_by_sampling_date.tsv (index = date, +/-3 day mean).
+Input:  the NWS_*_daily_WEC.nc files written by fetch_copernicus_nws_wec-newtimes.sh (daily means 2003-2008,
+        depth 0-10 m, Western English Channel box).
+Output: one row per L4 sampling date, one column per variable (MO2, MNT, MPO, MCH, MKD, MTM, MSL, MLD, plus
+        8 extra variables not used by MAP). For each variable: mean over depth (0, 3, 10 m), mean of the
+        --ncells ocean cells nearest L4 (default 4), then mean over +/- --halfwindow days (default 3) around
+        each sampling date.
 
-usage (from the Larsen2015_ISMEJ_data folder):
-  python3 build_copernicus_features.py --indir <folder with the 16 NWS_*.nc files>
-Options: --depth {mean,surface,10m}  --ncells K  --halfwindow 3
+usage (from copernicus_data/; this is how the table used for MAP was made):
+  python3 build_copernicus_features_updated.py --indir copernicus_output_03-08 \
+      --abundance-table ../final_map_training/V6_24orders_by_date_relabund_test2.tsv \
+      --out L4_matched_copernicus_V6_by_sampling_date_test2.tsv
+  The output is passed to train_map_pysr_v6_two_tables.py and cv_map.py with --env.
+  build_grid_inputs.py repeats the same steps for every grid cell (it checks that its 4 cells nearest L4
+  reproduce this table).
 
-V6 time series (2003-2008): take the sampling dates from the V6 abundance table instead of the V4 sample sheet
-  python3 build_copernicus_features_v6.py --indir <folder with the .nc files> \
-      --abundance-table V6_24orders_by_date_relabund.tsv
-  -> writes L4_matched_copernicus_V6_by_sampling_date.tsv (the V4 table is left untouched);
-     pass it to the training script with --cmems-table.
+Options: --depth {mean,surface,10m} (default mean)   --ncells K (default 4)   --halfwindow N (default 3)
+         --abundance-table FILE  take the sampling dates from this Order-abundance table (dates as rows or columns)
+         --out FILE              output name (default L4_matched_copernicus_V6_by_sampling_date.tsv with
+                                 --abundance-table, otherwise L4_matched_copernicus_by_sampling_date.tsv)
+Without --abundance-table the dates come from the 2009-2010 V4 sample sheet under --root (older workflow).
 """
 import argparse, os
 import numpy as np, pandas as pd, xarray as xr
