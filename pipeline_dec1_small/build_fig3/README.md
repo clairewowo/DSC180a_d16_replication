@@ -12,8 +12,8 @@ Note: I was not paying close attention and accidentally applied this on 2003-200
 
 | Step | What it does | Output |
 |---|---|---|
-| 9 | Build grid inputs, apply MAP | `grid_map_output_2009_2010_pred_orders.tsv`, `grid_map_output_2003_2008.tsv` |
-| 10 | Build grid inputs for Copernicus 2003-2008 and apply MAP | `grid_map_output_2003_2008_pred_orders.tsv`, `grid_map_output_2009_2010_pred_orders.tsv` |
+| 9 | Build grid inputs | `grid_inputs_2009_2010.tsv`, `grid_inputs_2003_2008.tsv` |
+| 10 | Apply MAP | `grid_map_output_2003_2008_pred_orders.tsv`, `grid_map_output_2009_2010_pred_orders.tsv` |
 | 11 | Build the enzyme count (EC) matrix | `ec_inputs_by_year.zip` |
 | 12 | Build the PRMT grid from the EC matrix | `PRMT_grid_all/prmt_by_year.zip` |
 | 13 | Produce the final figure | figure3.pdf, figure3.png |
