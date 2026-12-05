@@ -53,5 +53,7 @@ To understand the rest of the pipeline, refer to pipeline_dec1_small/build_fig2,
 - Claude also helped with some environment setup and helped me improve certain domain knowledge
 
 **Terran**
-
-
+- Finding Copernicus dataset
+- Understanding the paper by drawing out each step, its logic, and where we had to deviate due to resources we didn't have access to
+- looked at data and processes used in build_fig3 to guide decisions in build_fig4
+- Summarizing overall processes for the writeup
