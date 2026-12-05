@@ -13,7 +13,7 @@ Steps
   1. S4 rows "2008-03-17T12:00:00.000Z,lat,lon" (the AUG file holds 2008-09-22) are paired with our weeks by date.
   2. The compound is matched by name on both sides (case and punctuation ignored; S4 writes ( ) [ ] as
      _LPR_ _RPR_ _LBK_ _RBK_).
-  3. S4 is regridded onto our grid: the S4 cells inside each of our cells are averaged (S4 is finer), so each of
+  3. S4 is regridded onto our grid: the S4 cells inside each of our cells are averaged, so each of
      our cells counts once. Cells that are land on either side are dropped.
   4. Both sides are re-referenced the same way: the compound minus its mean over the shared cell-weeks.
 Tests

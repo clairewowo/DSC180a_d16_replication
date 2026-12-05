@@ -1,6 +1,6 @@
 # Replicating Larsen et al. 2015 (ISME J): predicted community, metagenome and PRMT maps for the Western English Channel
 
-UCSD DSC180A. This pipeline reproduces the paper's map figure (predicted gene copies of cyanase, CO dehydrogenase and
+This pipeline reproduces the paper's map figure (predicted gene copies of cyanase, CO dehydrogenase and
 malate dehydrogenase, plus PRMT-CO2, for four weeks of 2008) with substitute inputs:
 
 | Paper | This replication |
@@ -20,6 +20,8 @@ Copernicus .nc ──> L4 predictor table ──> MAP equations (PySR) ──> p
                  KEGG reactions ──> M (EC x metabolite)              predicted metagenome at L4 ──> PRMT at L4
                                           │
 Grid:  Copernicus .nc ──> grid inputs ──> MAP ──> grid metagenome ──> grid PRMT ──> Figure 2
+                                                                            │
+                                               paper's S4 PRMT ──> comparison (seasonal + spatial)
 ```
 
 ## Repository layout
@@ -31,6 +33,7 @@ get_EC/                 step 6     predicted metagenome at L4 (also holds S1)
 get_M/                  step 7     EC x metabolite matrix M (also holds the KEGG files)
 PRMT/                   step 8     PRMT at L4
 build_fig2/             step 9-13  grid inputs, grid community, grid metagenome, grid PRMT, Figure 2
+build_fig2/validate_grid/  step 14 comparison of our grid PRMT-CO2 with the paper's (S4)
 ```
 
 Files marked **(not in repo)** are larger than GitHub allows and are listed in `.gitignore`; rerun the step shown to
@@ -48,6 +51,25 @@ Inputs not produced by this pipeline (included in the repo):
 - `get_EC/S1_EC_by_24Orders_matrix.txt`: the paper's Supplementary Table S1 (EC copies per genome of each Order)
 - `get_M/04_KEGG_reaction_maps/`: KEGG `list_compound.tsv`, `list_reaction.tsv`, `link_reaction_compound.tsv`,
   `link_ec_reaction.tsv` (and `list_enzyme.tsv`, not used by the scripts)
+
+Input not in the repo (too large): the paper's Supplementary S4 PRMT scores, four files
+`MAR_PRMTscores.txt`, `JUN_PRMTscores.txt`, `AUG_PRMTscores.txt` (holds 2008-09-22), `DEC_PRMTscores.txt`
+(5,904 grid cells x 2,893 metabolites each, ~190 MB), used only in step 14.
+
+How to get them:
+1. Download the supplementary information of Larsen et al. 2015, ISME J 9:166-179,
+   doi:10.1038/ismej.2014.107. It is available from the article's page on the journal site (Supplementary
+   information section) and from the open-access copy in the WHOI repository, https://hdl.handle.net/1912/7223
+   (the item's files include the article, figure legends, Figures S1-S3 and the supplementary data archives).
+   S4 (all PRMT scores) is the zip archive of PRMT score grids, (ismej2014107x8.zip).
+2. Unzip it outside the repo, e.g. next to it:
+   ```bash
+   mkdir -p S4_extracted && unzip <S4 zip file> -d S4_extracted
+   ls S4_extracted/S4-AllPRMTscores     # MAR_PRMTscores.txt  JUN_PRMTscores.txt  AUG_PRMTscores.txt  DEC_PRMTscores.txt
+   ```
+3. Pass that folder to step 14 with `--s4-dir`. Each file has one header row (metabolite names, with `( ) [ ]`
+   written as `_LPR_ _RPR_ _LBK_ _RBK_`) and one row per grid cell, labelled like
+   `2008-03-17T12:00:00.000Z,50.25,-4.21` (date, latitude, longitude).
 
 All commands below start from the repository root.
 
@@ -204,6 +226,53 @@ blue = accumulating). Land is black; the star is L4.
 Options: `--gene-scale shared` (one colour bar for the genes, as in the paper), `--outline` and `--support-row`
 (show where predictors are outside the L4 training range), `--compound NAME` (map another metabolite).
 
+## 14. Compare with the paper's PRMT (`build_fig2/validate_grid/`)
+
+```bash
+cd build_fig2/validate_grid
+python3 validate_grid_s4.py --prmt ../PRMT_grid_2008/prmt_by_date.tsv \
+    --inputs ../build_inputs/grid_inputs_2008.tsv \
+    --s4-dir <folder with the four S4 files> --cache-dir validation_S4/s4_cache --outdir validation_S4
+```
+The first run reads the four S4 files (slow) and caches them in `validation_S4/s4_cache/` **(not in repo)**; later
+runs reuse the cache and do not need `--s4-dir`.
+
+What it does:
+1. Pairs each S4 file with our week by date (the "AUG" file is 2008-09-22).
+2. Puts S4 on our grid: S4 is stored on a 0.05 deg grid of points, so every S4 point is assigned to the Copernicus
+   cell containing it and the points in each cell are averaged (median 2 per cell); land on either side is dropped.
+   All 6,584 of our cell-weeks are covered.
+3. Re-references both sides the same way (PRMT-CO2 minus its mean over the shared cell-weeks), because the two
+   use different references and scales (ours is ~100x larger).
+4. Tests:
+   - **T2, seasonal (box mean per week):** is the average over the box positive or negative in the same weeks?
+   - **T1, seasonal change:** between each pair of weeks, does the box shift the same way (mean change, % of cells
+     with the same sign), and does the spatial pattern of the change agree (Spearman across cells)?
+   - **T3, spatial pattern within each week:** Spearman across cells and % of cells with the same sign.
+   - T1 and T3 are repeated on the cells with all 8 predictors inside the L4 training range.
+   - **Baseline:** Spearman of each predictor with PRMT-CO2 within each week, for S4 and for ours: does the paper's
+     spatial pattern follow any of our inputs?
+
+   Spearman = correlation of the ranks of the cells on the two sides (+1 same order, 0 unrelated, -1 reversed); it
+   ignores scale and any shift shared by every cell. No p-values are reported (neighbouring cells are not
+   independent, and there are only 4 weeks).
+
+Outputs in `validation_S4/`:
+- `maps_compare.png`: our PRMT-CO2 (top row, Copernicus inputs) above the paper's (bottom row, S4 regridded), one
+  column per week, each side z-scored so both share one blue (accumulating) to red (consuming) scale
+- `metrics.tsv`: every test as a table; `summary.txt`: the same, readable, with the week pairing and coverage
+
+Results (PRMT-CO2):
+- **Seasonal trend matches:** both show relative accumulation in March and consumption in September and December
+  (T2: same sign in 3 of 4 weeks; June differs, ours accumulating, the paper about neutral), and the box-wide
+  shift from March to December has the same sign in 95% of cells (T1). Only 4 weeks: suggestive, not conclusive.
+- **Spatial pattern does not match:** within-week Spearman -0.20 to +0.05 (T3), no better in the cells inside the L4
+  training range.
+- **Baseline:** the paper's PRMT-CO2 is unrelated to all 8 of our predictors (|rho| <= 0.11), so its spatial
+  structure comes from inputs we do not have (its own model/satellite fields). Ours follows chlorophyll
+  (rho = -0.75) and mixed-layer depth (rho = +0.73): lower (accumulating) in productive, shallow-mixed coastal water,
+  higher (consuming) in deeply mixed offshore water.
+
 ---
 
 ## Known limitations
@@ -213,7 +282,10 @@ Options: `--gene-scale shared` (one colour bar for the genes, as in the paper), 
 - Gene copies are per genome (about 0-1); the paper's 0-9 scale uses an unstated normalisation. Compare patterns, not values.
 - PRMT is relative genetic potential (gene copies), not measured enzyme activity or metabolite concentration; its
   sign follows KEGG's reaction direction.
-- PRMT magnitudes differ from the paper's S4 values (different reference and M weighting).
+- PRMT magnitudes differ from the paper's S4 values (different reference and M weighting); the comparison in
+  step 14 therefore uses ranks, signs and re-referenced values only.
+- Our predictions reproduce the paper's seasonal direction of PRMT-CO2 but not its spatial pattern within weeks,
+  most likely because the environmental inputs were substituted (step 14).
 
 ## Not in the repository
 
@@ -224,3 +296,5 @@ Regenerate with the step shown:
 | `copernicus_data/copernicus_output_03-08/*.nc` | 1 |
 | `build_fig2/grid_ec.csv` | 11 |
 | `build_fig2/PRMT_grid_2008/` | 12 |
+| `build_fig2/validate_grid/validation_S4/s4_cache/` | 14 (needs the S4 files) |
+| the paper's S4 files (`*_PRMTscores.txt`) | paper supplementary material |
