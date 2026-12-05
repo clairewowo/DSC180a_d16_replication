@@ -47,6 +47,8 @@ To understand the rest of the pipeline, refer to pipeline_dec1_small/build_fig2,
 - build_fig3 (folder) was done with some assistance from Claude (asking questions) but code was mostly generated myself
 
 **Jonathan**
+- Claude assisted in developing the scripts, which I prompted through understanding of the paper's pipeline and then adjusted to match the paper's methods better
+- Claude also helped with some environment setup and helped me improve certain domain knowledge
 
 **Terran**
 
