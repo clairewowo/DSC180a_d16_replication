@@ -17,6 +17,8 @@ Larsen PE, Scott N, Post AF, Field D, Knight R, Hamada Y, Gilbert JA. Satellite 
 - **pipeline_dec1_small**: our main folder used for this project
     - Each subfolder in the format build_fig[number] has its own README that goes through how the figure was made. More information will be found there
 
+**Note about the figures**: we generate only figures 2-4 because figure 1 in the original paper is there to explain how the entire pipeline works, not to show a finding.  
+
 
 ## Set up
 `analysis_env.yml` has the environment used to run everything except for downloading from copernicus. To download from copernicus, use `copernicus_env.yml`. 
