@@ -51,6 +51,7 @@ To understand the rest of the pipeline, refer to pipeline_dec1_small/build_fig2,
 **Jonathan**
 - Claude assisted in developing the scripts, which I prompted through understanding of the paper's pipeline and then adjusted to match the paper's methods better
 - Claude also helped with some environment setup and helped me improve certain domain knowledge
+- Helped with moving our project report into the Latex template
 
 **Terran**
 - Finding Copernicus dataset
